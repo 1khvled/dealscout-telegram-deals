@@ -1422,7 +1422,7 @@
     "1005011778197787": 1794488939.6119785,
     "1005012839355198": 1794822570.4027405,
     "1005010133081414": 1793467151.9364934,
-    "1005005373032877": 1793600283.7397804,
+    "1005005373032877": 1795875721.519427,
     "1005007869955343": 1795863051.4933047,
     "1005012644570693": 1793441338.6619778,
     "1005003949106838": 1795790218.8535633,
@@ -3343,7 +3343,8 @@
     "Anker Nano Charger, 65W",
     "UGREEN Nexode Air 100W GaN Charger",
     "Realme GT8 12/256",
-    "MAONO T5 Wireless Lavalier Microphone"
+    "MAONO T5 Wireless Lavalier Microphone",
+    "MAONO PD200X XLR/USB Dynamic Microphone"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4680,10 +4681,10 @@
     "Anker Nano Charger, 65W": 1795872037.5797396,
     "UGREEN Nexode Air 100W GaN Charger": 1795874244.2251217,
     "Realme GT8 12/256": 1795874798.8590598,
-    "MAONO T5 Wireless Lavalier Microphone": 1795875530.1454737
+    "MAONO T5 Wireless Lavalier Microphone": 1795875530.1454737,
+    "MAONO PD200X XLR/USB Dynamic Microphone": 1795875721.519427
   },
   "published_post_keys": [
-    "zedstoreonline:40308",
     "zedstoreonline:40310",
     "aniscoupons:35101",
     "aniscoupons:35102",
@@ -5682,11 +5683,12 @@
     "zedstoreonline:40868",
     "zedstoreonline:40869",
     "zedstoreonline:40870",
-    "zedstoreonline:40871"
+    "zedstoreonline:40871",
+    "zedstoreonline:40872"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795875530.1454737,
+  "last_run_time": 1795875721.519427,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5713,8 +5715,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40871,
-      "last_check_time": 1795875532.254364
+      "last_message_id": 40872,
+      "last_check_time": 1795875723.701354
     },
     "aniscoupons": {
       "last_message_id": 35903,
@@ -6062,7 +6064,7 @@
     "1005011778197787": 155.2,
     "1005012839355198": 157.29,
     "1005010133081414": 715.0,
-    "1005005373032877": 61.03,
+    "1005005373032877": 57.2,
     "1005007869955343": 35.9,
     "1005012644570693": 558.0,
     "1005003949106838": 115.9,
@@ -37737,6 +37739,16 @@
       "price": 43.9,
       "timestamp": 1795875530.1454737,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40872": {
+      "channel_msg_id": 4098,
+      "product_id": "1005005373032877",
+      "title": "MAONO PD200X XLR/USB Dynamic Microphone",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40872,
+      "price": 57.2,
+      "timestamp": 1795875721.519427,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -37745,17 +37757,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795875535.37476,
+    "last_deal_post_time": 1795875725.5023026,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795875544.8557205,
+    "last_sweep_time": 1795875734.2265077,
     "last_sweep_times": {
-      "algeria": 1795875535.326184,
-      "france": 1795875544.8557205
+      "algeria": 1795875725.453705,
+      "france": 1795875734.2265077
     },
     "last_deal_post_times": {
-      "algeria": 1795875535.37476
+      "algeria": 1795875725.5023026
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38193,7 +38205,7 @@
     "1005011778197787": "zedstoreonline",
     "1005012839355198": "lodydeals",
     "1005010133081414": "aniscoupons",
-    "1005005373032877": "lodydeals",
+    "1005005373032877": "zedstoreonline",
     "1005007869955343": "zedstoreonline",
     "1005012644570693": "zedstoreonline",
     "1005009118633225": "lodydeals",
@@ -40104,7 +40116,8 @@
     "Anker Nano Charger, 65W": "zedstoreonline",
     "UGREEN Nexode Air 100W GaN Charger": "zedstoreonline",
     "Realme GT8 12/256": "zedstoreonline",
-    "MAONO T5 Wireless Lavalier Microphone": "zedstoreonline"
+    "MAONO T5 Wireless Lavalier Microphone": "zedstoreonline",
+    "MAONO PD200X XLR/USB Dynamic Microphone": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -43223,6 +43236,13 @@
         "channel": "zedstoreonline",
         "ts": 1795875527.3811069,
         "price": 43.9
+      }
+    ],
+    "1005005373032877": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795875718.6547725,
+        "price": 57.2
       }
     ]
   },
