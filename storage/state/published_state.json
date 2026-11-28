@@ -5797,12 +5797,12 @@
       "last_check_time": 1795897356.2492576
     },
     "aniscoupons": {
-      "last_message_id": 35941,
-      "last_check_time": 1795897357.1789927
+      "last_message_id": 35942,
+      "last_check_time": 1795897510.502797
     },
     "bnddeals": {
-      "last_message_id": 51451,
-      "last_check_time": 1795863136.0559337
+      "last_message_id": 51452,
+      "last_check_time": 1795897513.678068
     }
   },
   "published_product_prices": {
@@ -38567,10 +38567,10 @@
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795897362.8581765,
+    "last_sweep_time": 1795897518.4947798,
     "last_sweep_times": {
-      "algeria": 1795897357.8482535,
-      "france": 1795897362.8581765
+      "algeria": 1795897513.7413538,
+      "france": 1795897518.4947798
     },
     "last_deal_post_times": {
       "algeria": 1795897357.8855317
@@ -41760,8 +41760,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46599",
-    "aniscoupons:35098",
     "lodydeals:46600",
     "lodydeals:46601",
     "lodydeals:46602",
@@ -42759,7 +42757,9 @@
     "aniscoupons:35938",
     "zedstoreonline:40917",
     "aniscoupons:35940",
-    "aniscoupons:35941"
+    "aniscoupons:35941",
+    "aniscoupons:35942",
+    "bnddeals:51452"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -44578,6 +44578,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1795896800.0418718,
+        "price": 9.1
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1795897513.442005,
         "price": 9.1
       }
     ],
