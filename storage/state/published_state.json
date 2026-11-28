@@ -1093,7 +1093,7 @@
     "9998885747": 1790965747.5380507,
     "1005010129356058": 1793956183.6769423,
     "9998885993": 1790965993.3792443,
-    "1005012574108028": 1795862561.6958969,
+    "1005012574108028": 1795881954.312824,
     "1005008599340405": 1791638441.843642,
     "1005007572968437": 1790969442.7810974,
     "1005009120957437": 1790970941.2570727,
@@ -4404,7 +4404,7 @@
     "S80 Flash Drive USB 3.2 Type-A 128GB": 1794649534.468107,
     "ATK VXE Dragonfly V3 PRO": 1794733838.2777092,
     "Kingston DataTraveler USB 128GB": 1795501553.790957,
-    "Honor X80 Pro Max 8/128": 1795862561.6958969,
+    "Honor X80 Pro Max 8/128": 1795881954.312824,
     "ماوس فخم Logitech G502 Hero": 1794591008.1982286,
     "ماوس لاسلكي Delux M800 Mini Series": 1795810993.7904139,
     "Lexar V400 USB3.0 64GB": 1794593403.339319,
@@ -4725,7 +4725,6 @@
     "BOYA Mini 2 Wireless Lapel Microphone": 1795880491.1723037
   },
   "published_post_keys": [
-    "zedstoreonline:40327",
     "zedstoreonline:40328",
     "zedstoreonline:40329",
     "zedstoreonline:40335",
@@ -5724,11 +5723,12 @@
     "zedstoreonline:40882",
     "zedstoreonline:40883",
     "zedstoreonline:40884",
-    "zedstoreonline:40885"
+    "zedstoreonline:40885",
+    "zedstoreonline:40889"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795880498.4337142,
+  "last_run_time": 1795881954.312824,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5755,8 +5755,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40887,
-      "last_check_time": 1795881398.0480282
+      "last_message_id": 40889,
+      "last_check_time": 1795881956.4443896
     },
     "aniscoupons": {
       "last_message_id": 35909,
@@ -38068,6 +38068,16 @@
       "price": 231.2,
       "timestamp": 1795880498.4337142,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40889": {
+      "channel_msg_id": 4126,
+      "product_id": "1005012574108028",
+      "title": "Honor X80 Pro Max 8/128",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40889,
+      "price": 272.0,
+      "timestamp": 1795881954.312824,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38076,17 +38086,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795880503.0006378,
+    "last_deal_post_time": 1795881958.5868945,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795881769.528856,
+    "last_sweep_time": 1795881963.148521,
     "last_sweep_times": {
-      "algeria": 1795881765.055013,
-      "france": 1795881769.528856
+      "algeria": 1795881958.5280342,
+      "france": 1795881963.148521
     },
     "last_deal_post_times": {
-      "algeria": 1795880503.0006378
+      "algeria": 1795881958.5868945
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41254,7 +41264,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35063",
     "aniscoupons:35065",
     "aniscoupons:35066",
     "aniscoupons:35067",
@@ -42253,7 +42262,8 @@
     "lodydeals:47028",
     "aniscoupons:35909",
     "zedstoreonline:40886",
-    "zedstoreonline:40887"
+    "zedstoreonline:40887",
+    "zedstoreonline:40888"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -42935,6 +42945,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1795862559.138377,
+        "price": 272.0
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795881951.9507449,
         "price": 272.0
       }
     ],
@@ -43756,6 +43771,11 @@
         "channel": "lodydeals",
         "ts": 1795877724.1999094,
         "price": 25.51
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795881948.1826384,
+        "price": 25.5
       }
     ],
     "1005012927159948": [
