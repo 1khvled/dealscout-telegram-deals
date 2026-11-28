@@ -1756,7 +1756,7 @@
     "1005006807619368": 1795195549.9206557,
     "1005010653559191": 1794349536.4429784,
     "COUPON_CLAIM_zedstoreonline_39827": 1794363974.314961,
-    "1005012197291105": 1794486534.4538748,
+    "1005012197291105": 1795882685.5144928,
     "1005010179192246": 1794486542.3386803,
     "1005010457635845": 1794393509.614562,
     "1005012921754472": 1794485983.772945,
@@ -4330,7 +4330,7 @@
     "Huawei Pura 90s Pro Max 12/256GB": 1794390200.6061625,
     "OnePlus 13": 1794486549.7011836,
     "Oppo Find X10 Pro Max 12/256": 1795521910.0091946,
-    "OnePlus ACE 6 Ultra 12/256": 1794486534.4538748,
+    "OnePlus ACE 6 Ultra 12/256": 1795882685.5144928,
     "iQOO Neo 11 Ultra": 1794487267.6087227,
     "ONEPLUS 15 Global Rom 12/256": 1794393509.614562,
     "OPPO FIND X9s Pro": 1794394415.6108775,
@@ -4725,7 +4725,6 @@
     "BOYA Mini 2 Wireless Lapel Microphone": 1795880491.1723037
   },
   "published_post_keys": [
-    "zedstoreonline:40329",
     "zedstoreonline:40335",
     "zedstoreonline:40336",
     "zedstoreonline:40338",
@@ -5724,11 +5723,12 @@
     "zedstoreonline:40884",
     "zedstoreonline:40885",
     "zedstoreonline:40889",
-    "zedstoreonline:40890"
+    "zedstoreonline:40890",
+    "zedstoreonline:40891"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795882323.095919,
+  "last_run_time": 1795882685.5144928,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5755,8 +5755,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40890,
-      "last_check_time": 1795882325.2234924
+      "last_message_id": 40891,
+      "last_check_time": 1795882687.650223
     },
     "aniscoupons": {
       "last_message_id": 35910,
@@ -6398,7 +6398,7 @@
     "1005012474727998": 14.9,
     "1005006807619368": 6.55,
     "1005010653559191": 10.5,
-    "1005012197291105": 438.2,
+    "1005012197291105": 472.0,
     "1005010179192246": 609.9,
     "1005010457635845": 581.4,
     "1005012921754472": 265.11,
@@ -38088,6 +38088,16 @@
       "price": 475.0,
       "timestamp": 1795882323.095919,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40891": {
+      "channel_msg_id": 4128,
+      "product_id": "1005012197291105",
+      "title": "OnePlus ACE 6 Ultra 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40891,
+      "price": 472.0,
+      "timestamp": 1795882685.5144928,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38096,17 +38106,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795882327.4174254,
+    "last_deal_post_time": 1795882689.8080232,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795882498.1109607,
+    "last_sweep_time": 1795882694.3770053,
     "last_sweep_times": {
-      "algeria": 1795882493.7592165,
-      "france": 1795882498.1109607
+      "algeria": 1795882689.7471974,
+      "france": 1795882694.3770053
     },
     "last_deal_post_times": {
-      "algeria": 1795882327.4174254
+      "algeria": 1795882689.8080232
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -43840,6 +43850,13 @@
         "channel": "zedstoreonline",
         "ts": 1795882320.161439,
         "price": 475.0
+      }
+    ],
+    "1005012197291105": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795882682.9813173,
+        "price": 472.0
       }
     ]
   },
