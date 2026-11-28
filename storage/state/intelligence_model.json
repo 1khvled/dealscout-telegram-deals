@@ -22,14 +22,14 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 283,
-      "published": 243,
+      "seen": 284,
+      "published": 244,
       "skipped": 0,
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 654,
-      "published": 457,
+      "seen": 655,
+      "published": 458,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -60,14 +60,14 @@
       "ewma": 0.9994
     },
     "pc": {
-      "seen": 363,
-      "published": 293,
+      "seen": 364,
+      "published": 294,
       "skipped": 0,
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 680,
-      "published": 453,
+      "seen": 681,
+      "published": 454,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1995,7 +1995,8 @@
       33.3,
       34.27,
       38.94,
-      38.9
+      38.9,
+      39.8
     ],
     "1005009319376059": [
       49.5,
@@ -2099,7 +2100,8 @@
       188.71
     ],
     "1005012971094543": [
-      199.98
+      199.98,
+      206.5
     ],
     "1005012987957842": [
       272.41,
@@ -2406,31 +2408,15 @@
     ]
   },
   "counters": {
-    "scored": 2065,
-    "verdict_publish": 1988,
+    "scored": 2067,
+    "verdict_publish": 1990,
     "verdict_hold": 76,
     "verdict_skip": 1,
-    "published": 1639,
+    "published": 1641,
     "skipped": 0
   },
-  "score_sum": 151735.13,
+  "score_sum": 151868.84,
   "recent_decisions": [
-    {
-      "ts": 1795776829,
-      "channel": "zedstoreonline",
-      "category": "other",
-      "product_id": "1005010706590867",
-      "score": 63.16,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1795779583,
-      "channel": "lodydeals",
-      "category": "phones",
-      "product_id": "1005013465406234",
-      "score": 77.58,
-      "verdict": "publish"
-    },
     {
       "ts": 1795782879,
       "channel": "lodydeals",
@@ -4014,7 +4000,23 @@
       "product_id": "1005012295558664",
       "score": 77.75,
       "verdict": "publish"
+    },
+    {
+      "ts": 1795878460,
+      "channel": "lodydeals",
+      "category": "phones",
+      "product_id": "1005012971094543",
+      "score": 71.94,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1795878471,
+      "channel": "zedstoreonline",
+      "category": "pc",
+      "product_id": "1005009313079431",
+      "score": 61.77,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1795878289.1663153
+  "updated_at": 1795878473.3413389
 }
