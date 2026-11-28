@@ -40,22 +40,22 @@
       "ewma": 0.9963
     },
     "aniscoupons": {
-      "seen": 945,
-      "published": 820,
+      "seen": 947,
+      "published": 822,
       "skipped": 0,
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 77,
-      "published": 74,
+      "seen": 78,
+      "published": 75,
       "skipped": 0,
-      "ewma": 0.9989
+      "ewma": 0.999
     }
   },
   "category_stats": {
     "other": {
-      "seen": 787,
-      "published": 685,
+      "seen": 788,
+      "published": 686,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -72,16 +72,16 @@
       "ewma": 0.9994
     },
     "home": {
-      "seen": 105,
-      "published": 97,
+      "seen": 106,
+      "published": 98,
       "skipped": 0,
       "ewma": 0.9994
     },
     "accessories": {
-      "seen": 72,
-      "published": 57,
+      "seen": 73,
+      "published": 58,
       "skipped": 0,
-      "ewma": 0.9956
+      "ewma": 0.996
     },
     "audio": {
       "seen": 77,
@@ -131,7 +131,7 @@
       11.1,
       11.1,
       11.1,
-      11.1,
+      9.1,
       9.1
     ],
     "1005010369693975": [
@@ -2261,7 +2261,8 @@
     ],
     "1005007398627941": [
       10.6,
-      10.6
+      10.6,
+      9.8
     ],
     "1005006860970176": [
       18.7
@@ -2306,6 +2307,7 @@
       25.95
     ],
     "1005013406777246": [
+      96.0,
       96.0,
       96.0
     ],
@@ -2481,39 +2483,15 @@
     ]
   },
   "counters": {
-    "scored": 2111,
-    "verdict_publish": 2034,
+    "scored": 2114,
+    "verdict_publish": 2037,
     "verdict_hold": 76,
     "verdict_skip": 1,
-    "published": 1684,
+    "published": 1687,
     "skipped": 0
   },
-  "score_sum": 155102.64,
+  "score_sum": 155348.52,
   "recent_decisions": [
-    {
-      "ts": 1795804370,
-      "channel": "bnddeals",
-      "category": "other",
-      "product_id": "1005013572719987",
-      "score": 77.44,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1795805642,
-      "channel": "bnddeals",
-      "category": "audio",
-      "product_id": "1005010369693975",
-      "score": 82.26,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1795805822,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005010305059795",
-      "score": 71.5,
-      "verdict": "publish"
-    },
     {
       "ts": 1795805828,
       "channel": "bnddeals",
@@ -4089,7 +4067,31 @@
       "product_id": "1005009313079431",
       "score": 71.71,
       "verdict": "publish"
+    },
+    {
+      "ts": 1795896793,
+      "channel": "ecksdeal",
+      "category": "accessories",
+      "product_id": "1005013406777246",
+      "score": 85.91,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1795896800,
+      "channel": "aniscoupons",
+      "category": "home",
+      "product_id": "1005012285327063",
+      "score": 79.32,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1795896805,
+      "channel": "aniscoupons",
+      "category": "other",
+      "product_id": "1005007398627941",
+      "score": 80.65,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1795895340.8018336
+  "updated_at": 1795896808.0589514
 }
