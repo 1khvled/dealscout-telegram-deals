@@ -1528,7 +1528,7 @@
     "1005010158587315": 1793543677.5915465,
     "1005012790288780": 1793656271.0286891,
     "1005012345939726": 1793656202.4239671,
-    "1005010722422210": 1794997865.6657422,
+    "1005010722422210": 1795888845.641051,
     "1005012582348584": 1795799215.7546494,
     "1005012529582418": 1795863974.7843153,
     "1005008605565544": 1793543812.9442995,
@@ -3394,7 +3394,8 @@
     "SMAILWOLF M3 Gaming Mouse 12000 DPI",
     "Delux M200 24000DPI",
     "5 TIER STORAGE RACK",
-    "Attack Shark X5 Tri-mode Gaming Mouse"
+    "Attack Shark X5 Tri-mode Gaming Mouse",
+    "Honor Win RT 12/256"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4750,10 +4751,10 @@
     "SMAILWOLF M3 Gaming Mouse 12000 DPI": 1795887106.4153936,
     "Delux M200 24000DPI": 1795887502.6996443,
     "5 TIER STORAGE RACK": 1795887508.85362,
-    "Attack Shark X5 Tri-mode Gaming Mouse": 1795888245.1762803
+    "Attack Shark X5 Tri-mode Gaming Mouse": 1795888245.1762803,
+    "Honor Win RT 12/256": 1795888845.641051
   },
   "published_post_keys": [
-    "zedstoreonline:40342",
     "zedstoreonline:40344",
     "zedstoreonline:40348",
     "zedstoreonline:40350",
@@ -5752,11 +5753,12 @@
     "zedstoreonline:40905",
     "aniscoupons:35918",
     "aniscoupons:35920",
-    "aniscoupons:35922"
+    "aniscoupons:35922",
+    "zedstoreonline:40907"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795888245.1762803,
+  "last_run_time": 1795888845.641051,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5783,8 +5785,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40906,
-      "last_check_time": 1795888048.0558264
+      "last_message_id": 40907,
+      "last_check_time": 1795888847.765326
     },
     "aniscoupons": {
       "last_message_id": 35922,
@@ -6216,7 +6218,7 @@
     "1005010158587315": 141.02,
     "1005012790288780": 26.95,
     "1005012345939726": 18.62,
-    "1005010722422210": 405.99,
+    "1005010722422210": 415.0,
     "1005012582348584": 15.5,
     "1005012529582418": 12.6,
     "1005008605565544": 58.59,
@@ -38332,6 +38334,16 @@
       "price": 12.74,
       "timestamp": 1795888245.1762803,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40907": {
+      "channel_msg_id": 4150,
+      "product_id": "1005010722422210",
+      "title": "Honor Win RT 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40907,
+      "price": 415.0,
+      "timestamp": 1795888845.641051,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38340,17 +38352,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795888248.3465943,
+    "last_deal_post_time": 1795888849.7912726,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795888642.0654,
+    "last_sweep_time": 1795888854.8268077,
     "last_sweep_times": {
-      "algeria": 1795888637.262042,
-      "france": 1795888642.0654
+      "algeria": 1795888849.7373977,
+      "france": 1795888854.8268077
     },
     "last_deal_post_times": {
-      "algeria": 1795888248.3465943
+      "algeria": 1795888849.7912726
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38880,7 +38892,7 @@
     "1005010158587315": "lodydeals",
     "1005012790288780": "lodydeals",
     "1005012345939726": "lodydeals",
-    "1005010722422210": "aniscoupons",
+    "1005010722422210": "zedstoreonline",
     "1005012582348584": "aniscoupons",
     "1005012529582418": "ecksdeal",
     "1005008605565544": "ecksdeal",
@@ -40734,7 +40746,8 @@
     "SMAILWOLF M3 Gaming Mouse 12000 DPI": "zedstoreonline",
     "Delux M200 24000DPI": "zedstoreonline",
     "5 TIER STORAGE RACK": "aniscoupons",
-    "Attack Shark X5 Tri-mode Gaming Mouse": "aniscoupons"
+    "Attack Shark X5 Tri-mode Gaming Mouse": "aniscoupons",
+    "Honor Win RT 12/256": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -44232,6 +44245,13 @@
         "channel": "aniscoupons",
         "ts": 1795887692.03827,
         "price": 378.0
+      }
+    ],
+    "1005010722422210": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795888842.5993192,
+        "price": 415.0
       }
     ]
   },
