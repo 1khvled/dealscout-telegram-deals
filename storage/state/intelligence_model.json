@@ -28,8 +28,8 @@
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 658,
-      "published": 461,
+      "seen": 660,
+      "published": 463,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 682,
-      "published": 455,
+      "seen": 684,
+      "published": 457,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1669,7 +1669,8 @@
       229.6,
       231.2,
       231.2,
-      232.81
+      232.81,
+      231.2
     ],
     "1005011927267564": [
       23.68
@@ -2082,7 +2083,8 @@
     ],
     "1005010169268165": [
       21.0,
-      19.4
+      19.4,
+      17.3
     ],
     "1005013572273568": [
       76.83,
@@ -2412,31 +2414,15 @@
     ]
   },
   "counters": {
-    "scored": 2070,
-    "verdict_publish": 1993,
+    "scored": 2072,
+    "verdict_publish": 1995,
     "verdict_hold": 76,
     "verdict_skip": 1,
-    "published": 1644,
+    "published": 1646,
     "skipped": 0
   },
-  "score_sum": 152072.95,
+  "score_sum": 152227.36,
   "recent_decisions": [
-    {
-      "ts": 1795786180,
-      "channel": "zedstoreonline",
-      "category": "phones",
-      "product_id": "1005012383444183",
-      "score": 64.02,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1795788018,
-      "channel": "zedstoreonline",
-      "category": "phones",
-      "product_id": "1005012574108028",
-      "score": 65.83,
-      "verdict": "publish"
-    },
     {
       "ts": 1795789858,
       "channel": "zedstoreonline",
@@ -4020,7 +4006,23 @@
       "product_id": "1005005543641427",
       "score": 64.76,
       "verdict": "publish"
+    },
+    {
+      "ts": 1795880488,
+      "channel": "zedstoreonline",
+      "category": "phones",
+      "product_id": "1005010169268165",
+      "score": 77.57,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1795880496,
+      "channel": "zedstoreonline",
+      "category": "phones",
+      "product_id": "1005010620269829",
+      "score": 76.84,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1795879560.9007678
+  "updated_at": 1795880498.5056977
 }
