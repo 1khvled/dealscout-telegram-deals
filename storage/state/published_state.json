@@ -1401,7 +1401,7 @@
     "1005012375341506": 1793467217.893699,
     "1005010428219628": 1793467222.6979704,
     "1005012929122487": 1793361907.8596587,
-    "1005010529820402": 1793361913.4976676,
+    "1005010529820402": 1795885430.674646,
     "1005010529440901": 1793361918.107678,
     "1005010035309013": 1793554752.7954907,
     "1005010385472500": 1793448762.165183,
@@ -3793,7 +3793,7 @@
     "UGREEN EchoBuds Plus In-Ear": 1793467217.893699,
     "Soundcore Boom 3i by Anker": 1793467222.6979704,
     "Amazfit Up Open-Ear": 1793361907.8596587,
-    "Anker Soundcore Sport X10": 1793361913.4976676,
+    "Anker Soundcore Sport X10": 1795885430.674646,
     "Soundcore AeroFit 2 by Anker": 1793361918.107678,
     "Soundcore by Anker Liberty 4 Pro": 1793361922.4403923,
     "Soundcore by Anker Space A40": 1793361928.1180236,
@@ -4737,7 +4737,6 @@
     "Wired Microphone 3.5mm Plug Head": 1795884701.2310581
   },
   "published_post_keys": [
-    "aniscoupons:35140",
     "aniscoupons:35143",
     "aniscoupons:35152",
     "aniscoupons:35153",
@@ -5736,11 +5735,12 @@
     "zedstoreonline:40897",
     "aniscoupons:35915",
     "zedstoreonline:40898",
-    "zedstoreonline:40899"
+    "zedstoreonline:40899",
+    "zedstoreonline:40900"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795885061.8569057,
+  "last_run_time": 1795885430.674646,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5767,8 +5767,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40899,
-      "last_check_time": 1795885063.924617
+      "last_message_id": 40900,
+      "last_check_time": 1795885432.7600272
     },
     "aniscoupons": {
       "last_message_id": 35916,
@@ -6082,7 +6082,7 @@
     "1005012375341506": 24.7,
     "1005010428219628": 65.9,
     "1005012929122487": 22.6,
-    "1005010529820402": 48.1,
+    "1005010529820402": 47.1,
     "1005010529440901": 59.8,
     "1005010035309013": 72.89,
     "1005010385472500": 40.0,
@@ -38222,6 +38222,16 @@
       "price": 32.8,
       "timestamp": 1795885061.8569057,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40900": {
+      "channel_msg_id": 4140,
+      "product_id": "1005010529820402",
+      "title": "Anker Soundcore Sport X10",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40900,
+      "price": 47.1,
+      "timestamp": 1795885430.674646,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38230,17 +38240,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795885069.4486396,
+    "last_deal_post_time": 1795885434.2979832,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795885256.754238,
+    "last_sweep_time": 1795885439.3695407,
     "last_sweep_times": {
-      "algeria": 1795885250.5081697,
-      "france": 1795885256.754238
+      "algeria": 1795885434.2634969,
+      "france": 1795885439.3695407
     },
     "last_deal_post_times": {
-      "algeria": 1795885069.4486396
+      "algeria": 1795885434.2979832
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44063,6 +44073,13 @@
         "channel": "zedstoreonline",
         "ts": 1795885059.2519214,
         "price": 32.8
+      }
+    ],
+    "1005010529820402": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795885428.1193504,
+        "price": 47.1
       }
     ]
   },
