@@ -995,7 +995,9 @@
     "1005011568295224",
     "1005012181403436",
     "1005013103653711",
-    "1005012522970773"
+    "1005012522970773",
+    "1005010783619284",
+    "1005004128836437"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2011,7 +2013,9 @@
     "1005011568295224": 1795820013.4851985,
     "1005012181403436": 1795862509.0719414,
     "1005013103653711": 1795862514.8848965,
-    "1005012522970773": 1795872972.487995
+    "1005012522970773": 1795872972.487995,
+    "1005010783619284": 1795876265.2772284,
+    "1005004128836437": 1795876273.4199796
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -3344,7 +3348,8 @@
     "UGREEN Nexode Air 100W GaN Charger",
     "Realme GT8 12/256",
     "MAONO T5 Wireless Lavalier Microphone",
-    "MAONO PD200X XLR/USB Dynamic Microphone"
+    "MAONO PD200X XLR/USB Dynamic Microphone",
+    "RYZEN 5 5600"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -3620,7 +3625,7 @@
     "Acinaci J11 Gaming Headset": 1795814681.7777693,
     "Realme 14 Pro Global (12/256)": 1792007168.2612865,
     "Anker Soundcore Select 4 Go Bluetooth Speaker": 1792007180.6836498,
-    "OnePlus Turbo 6V  8/256": 1793380262.1330528,
+    "OnePlus Turbo 6V  8/256": 1795876265.2772284,
     "Black Shark GS3  AMOLED": 1792017728.2932706,
     "ساعة قوووووووة من BLACKSHARK🔥": 1792017733.3056524,
     "UGREEN 45W GaN Charger PD3.0 PPS QC3.0 Quick Charge": 1792017762.9428782,
@@ -4682,11 +4687,10 @@
     "UGREEN Nexode Air 100W GaN Charger": 1795874244.2251217,
     "Realme GT8 12/256": 1795874798.8590598,
     "MAONO T5 Wireless Lavalier Microphone": 1795875530.1454737,
-    "MAONO PD200X XLR/USB Dynamic Microphone": 1795875721.519427
+    "MAONO PD200X XLR/USB Dynamic Microphone": 1795875721.519427,
+    "RYZEN 5 5600": 1795876273.4199796
   },
   "published_post_keys": [
-    "aniscoupons:35101",
-    "aniscoupons:35102",
     "aniscoupons:35103",
     "aniscoupons:35104",
     "aniscoupons:35105",
@@ -5684,11 +5688,13 @@
     "zedstoreonline:40870",
     "zedstoreonline:40871",
     "zedstoreonline:40872",
-    "aniscoupons:35904"
+    "aniscoupons:35904",
+    "zedstoreonline:40874",
+    "aniscoupons:35905"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795876081.8335326,
+  "last_run_time": 1795876273.4199796,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5715,12 +5721,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40873,
-      "last_check_time": 1795876077.4515972
+      "last_message_id": 40874,
+      "last_check_time": 1795876267.4099572
     },
     "aniscoupons": {
-      "last_message_id": 35904,
-      "last_check_time": 1795876083.9124632
+      "last_message_id": 35905,
+      "last_check_time": 1795876275.5475602
     },
     "bnddeals": {
       "last_message_id": 51451,
@@ -6584,7 +6590,9 @@
     "1005011568295224": 16.1,
     "1005012181403436": 100.0,
     "1005013103653711": 80.0,
-    "1005012522970773": 362.0
+    "1005012522970773": 362.0,
+    "1005010783619284": 275.0,
+    "1005004128836437": 98.2
   },
   "channel_published_deals": {
     "aniscoupons:32590": {
@@ -37759,6 +37767,26 @@
       "price": 13.8,
       "timestamp": 1795876081.8335326,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40874": {
+      "channel_msg_id": 4100,
+      "product_id": "1005010783619284",
+      "title": "OnePlus Turbo 6V  8/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40874,
+      "price": 275.0,
+      "timestamp": 1795876265.2772284,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:35905": {
+      "channel_msg_id": 4101,
+      "product_id": "1005004128836437",
+      "title": "RYZEN 5 5600",
+      "channel": "aniscoupons",
+      "source_msg_id": 35905,
+      "price": 98.2,
+      "timestamp": 1795876273.4199796,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -37767,17 +37795,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795876084.9356186,
+    "last_deal_post_time": 1795876276.8153834,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795876096.387875,
+    "last_sweep_time": 1795876286.2939236,
     "last_sweep_times": {
-      "algeria": 1795876084.900316,
-      "france": 1795876096.387875
+      "algeria": 1795876276.75445,
+      "france": 1795876286.2939236
     },
     "last_deal_post_times": {
-      "algeria": 1795876084.9356186
+      "algeria": 1795876276.8153834
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38786,7 +38814,9 @@
     "1005011568295224": "zedstoreonline",
     "1005012181403436": "ecksdeal",
     "1005013103653711": "ecksdeal",
-    "1005012522970773": "aniscoupons"
+    "1005012522970773": "aniscoupons",
+    "1005010783619284": "zedstoreonline",
+    "1005004128836437": "aniscoupons"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -40127,7 +40157,8 @@
     "UGREEN Nexode Air 100W GaN Charger": "zedstoreonline",
     "Realme GT8 12/256": "zedstoreonline",
     "MAONO T5 Wireless Lavalier Microphone": "zedstoreonline",
-    "MAONO PD200X XLR/USB Dynamic Microphone": "zedstoreonline"
+    "MAONO PD200X XLR/USB Dynamic Microphone": "zedstoreonline",
+    "RYZEN 5 5600": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
