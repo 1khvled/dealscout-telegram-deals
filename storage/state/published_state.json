@@ -1959,7 +1959,7 @@
     "1005006995294624": 1795527391.8790212,
     "1005012899783721": 1795891664.2338977,
     "1005013423776757": 1795603012.8186684,
-    "1005012383444183": 1795862546.7561157,
+    "1005012383444183": 1795893502.4909804,
     "1005013519635614": 1795546736.9831076,
     "33061115247": 1795547454.3449724,
     "1005012374298987": 1795725779.0574965,
@@ -4646,7 +4646,7 @@
     "طابعة XL-P801 الحرارية المتنقلة: طباعة A4 فورية، قابلة لإعادة": 1795535124.479775,
     "TCL Alcatel 1023": 1795891664.2338977,
     "ULTRALIGHT TRAVEL HAMMOCK": 1795540462.4924362,
-    "OPPO Enco Buds3 True Wireless Earbuds": 1795710915.2604535,
+    "OPPO Enco Buds3 True Wireless Earbuds": 1795893502.4909804,
     "Digital weight scale": 1795546908.1570234,
     "Lefon F35 Wireless Mouse Vertical": 1795547454.3449724,
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
@@ -4763,7 +4763,6 @@
     "Anker Soundcore C50i": 1795892587.348878
   },
   "published_post_keys": [
-    "aniscoupons:35164",
     "aniscoupons:35165",
     "aniscoupons:35166",
     "aniscoupons:35167",
@@ -5762,11 +5761,12 @@
     "aniscoupons:35926",
     "zedstoreonline:40912",
     "aniscoupons:35927",
-    "zedstoreonline:40913"
+    "zedstoreonline:40913",
+    "aniscoupons:35930"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795892587.348878,
+  "last_run_time": 1795893502.4909804,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5797,8 +5797,8 @@
       "last_check_time": 1795892589.4366834
     },
     "aniscoupons": {
-      "last_message_id": 35929,
-      "last_check_time": 1795892760.2169561
+      "last_message_id": 35930,
+      "last_check_time": 1795893504.6304786
     },
     "bnddeals": {
       "last_message_id": 51451,
@@ -6619,7 +6619,7 @@
     "1005006995294624": 12.87,
     "1005012899783721": 6.84,
     "1005013423776757": 3.52,
-    "1005012383444183": 22.3,
+    "1005012383444183": 22.35,
     "1005013519635614": 273.26,
     "33061115247": 10.09,
     "1005012374298987": 26.6,
@@ -38455,6 +38455,16 @@
       "price": 38.3,
       "timestamp": 1795892587.348878,
       "status": "ACTIVE"
+    },
+    "aniscoupons:35930": {
+      "channel_msg_id": 4161,
+      "product_id": "1005012383444183",
+      "title": "OPPO Enco Buds3 True Wireless Earbuds",
+      "channel": "aniscoupons",
+      "source_msg_id": 35930,
+      "price": 22.35,
+      "timestamp": 1795893502.4909804,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38463,17 +38473,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795892591.1866808,
+    "last_deal_post_time": 1795893505.8526843,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795893331.3058233,
+    "last_sweep_time": 1795893514.2633374,
     "last_sweep_times": {
-      "algeria": 1795893321.950368,
-      "france": 1795893331.3058233
+      "algeria": 1795893505.8034337,
+      "france": 1795893514.2633374
     },
     "last_deal_post_times": {
-      "algeria": 1795892591.1866808
+      "algeria": 1795893505.8526843
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -39413,7 +39423,7 @@
     "1005006995294624": "ecksdeal",
     "1005012899783721": "aniscoupons",
     "1005013423776757": "lodydeals",
-    "1005012383444183": "zedstoreonline",
+    "1005012383444183": "aniscoupons",
     "1005013519635614": "aniscoupons",
     "33061115247": "lodydeals",
     "1005012374298987": "zedstoreonline",
@@ -43332,6 +43342,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1795893316.3693333,
+        "price": 22.35
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795893499.5123405,
         "price": 22.35
       }
     ],
