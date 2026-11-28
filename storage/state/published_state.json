@@ -1857,7 +1857,7 @@
     "1005003624789670": 1795812667.0298257,
     "1005008644346729": 1795256894.3631735,
     "1005008723396190": 1795072599.5014904,
-    "1005011729105677": 1795103808.7530327,
+    "1005011729105677": 1795876081.8335326,
     "1005010538481521": 1795088201.579061,
     "1005009354317262": 1795079588.3610423,
     "1005007721842895": 1795083426.9610174,
@@ -4332,7 +4332,7 @@
     "Kingston DataTraveler Exodia S USB Flash (128g)": 1794439539.8661358,
     "FIFINE K688W USB XLR MIC": 1794439743.6258593,
     "ATK Blazing Sky Z1 V2 Ultimate Wireless Mouse PAW3950 Ultra": 1794439916.4928079,
-    "12V CORDLESS ELECTRIC DRILL": 1795103808.7530327,
+    "12V CORDLESS ELECTRIC DRILL": 1795876081.8335326,
     "FORSINING MECHANICAL SKELETON WATCH": 1794471412.477501,
     "ميزان رقمي محمول لحقائب السفر": 1794472329.794574,
     "ميكروفون لاسلكي احترافي MAONO PD100W بمدى 50 متر مع تقليل": 1794913864.041144,
@@ -4685,7 +4685,6 @@
     "MAONO PD200X XLR/USB Dynamic Microphone": 1795875721.519427
   },
   "published_post_keys": [
-    "zedstoreonline:40310",
     "aniscoupons:35101",
     "aniscoupons:35102",
     "aniscoupons:35103",
@@ -5684,11 +5683,12 @@
     "zedstoreonline:40869",
     "zedstoreonline:40870",
     "zedstoreonline:40871",
-    "zedstoreonline:40872"
+    "zedstoreonline:40872",
+    "aniscoupons:35904"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795875721.519427,
+  "last_run_time": 1795876081.8335326,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5715,12 +5715,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40872,
-      "last_check_time": 1795875723.701354
+      "last_message_id": 40873,
+      "last_check_time": 1795876077.4515972
     },
     "aniscoupons": {
-      "last_message_id": 35903,
-      "last_check_time": 1795875534.496219
+      "last_message_id": 35904,
+      "last_check_time": 1795876083.9124632
     },
     "bnddeals": {
       "last_message_id": 51451,
@@ -6464,7 +6464,7 @@
     "1005003624789670": 16.19,
     "1005008644346729": 115.9,
     "1005008723396190": 9.2,
-    "1005011729105677": 13.7,
+    "1005011729105677": 13.8,
     "1005010538481521": 11.3,
     "1005009354317262": 6.4,
     "1005007721842895": 1.21,
@@ -37749,6 +37749,16 @@
       "price": 57.2,
       "timestamp": 1795875721.519427,
       "status": "ACTIVE"
+    },
+    "aniscoupons:35904": {
+      "channel_msg_id": 4099,
+      "product_id": "1005011729105677",
+      "title": "12V CORDLESS ELECTRIC DRILL",
+      "channel": "aniscoupons",
+      "source_msg_id": 35904,
+      "price": 13.8,
+      "timestamp": 1795876081.8335326,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -37757,17 +37767,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795875725.5023026,
+    "last_deal_post_time": 1795876084.9356186,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795875902.986872,
+    "last_sweep_time": 1795876096.387875,
     "last_sweep_times": {
-      "algeria": 1795875892.8988924,
-      "france": 1795875902.986872
+      "algeria": 1795876084.900316,
+      "france": 1795876096.387875
     },
     "last_deal_post_times": {
-      "algeria": 1795875725.5023026
+      "algeria": 1795876084.9356186
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40915,7 +40925,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35033",
     "aniscoupons:35036",
     "aniscoupons:35037",
     "aniscoupons:35038",
@@ -41914,7 +41923,8 @@
     "zedstoreonline:40864",
     "zedstoreonline:40865",
     "aniscoupons:35902",
-    "aniscoupons:35903"
+    "aniscoupons:35903",
+    "zedstoreonline:40873"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -43243,6 +43253,13 @@
         "channel": "zedstoreonline",
         "ts": 1795875718.6547725,
         "price": 57.2
+      }
+    ],
+    "1005011729105677": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795876079.0548146,
+        "price": 13.8
       }
     ]
   },
