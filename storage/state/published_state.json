@@ -1495,7 +1495,7 @@
     "1005009980316035": 1793542552.2730343,
     "1005005905462505": 1795863266.3727748,
     "1005008248133489": 1794475825.54016,
-    "1005008684239370": 1795809702.6702113,
+    "1005008684239370": 1795875169.8516784,
     "1005011583202464": 1795810080.2769432,
     "1005009921069024": 1793542597.6187797,
     "1005009916209766": 1794167239.3538153,
@@ -4170,7 +4170,7 @@
     "HONOR Pad X8a (4/64GB)": 1794683885.7547128,
     "Magcubic HY350 Max 900ANSI": 1794476813.180707,
     "Honor X9d (no charger)": 1794990160.20343,
-    "MAONO Wave T1 Mini Pro Wireless Lavalier Microphone": 1795797190.5808842,
+    "MAONO Wave T1 Mini Pro Wireless Lavalier Microphone": 1795875169.8516784,
     "ميكروفون MAONO DGM20W لاسلكي للألعاب – تقليل الضوضاء مع إضاءة RGB، مثالي للبث المباشر والتسجيل والأل": 1793976348.7503736,
     "Ulanzi A21 Wireless Lavalier Microphone": 1793977272.9654846,
     "ميكروفون Ulanzi A100 لاسلكي صغير": 1795257430.9310815,
@@ -4681,7 +4681,6 @@
     "Realme GT8 12/256": 1795874798.8590598
   },
   "published_post_keys": [
-    "lodydeals:46608",
     "lodydeals:46611",
     "zedstoreonline:40308",
     "zedstoreonline:40310",
@@ -5680,11 +5679,12 @@
     "zedstoreonline:40867",
     "aniscoupons:35901",
     "zedstoreonline:40868",
-    "zedstoreonline:40869"
+    "zedstoreonline:40869",
+    "zedstoreonline:40870"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795874798.8590598,
+  "last_run_time": 1795875169.8516784,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5711,8 +5711,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40869,
-      "last_check_time": 1795874800.994696
+      "last_message_id": 40870,
+      "last_check_time": 1795875171.9595757
     },
     "aniscoupons": {
       "last_message_id": 35902,
@@ -6127,7 +6127,7 @@
     "1005009980316035": 25.85,
     "1005005905462505": 48.4,
     "1005008248133489": 15.61,
-    "1005008684239370": 7.47,
+    "1005008684239370": 8.4,
     "1005011583202464": 57.09,
     "1005009921069024": 12.85,
     "1005009916209766": 27.14,
@@ -37715,6 +37715,16 @@
       "price": 413.7,
       "timestamp": 1795874798.8590598,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40870": {
+      "channel_msg_id": 4096,
+      "product_id": "1005008684239370",
+      "title": "MAONO Wave T1 Mini Pro Wireless Lavalier Microphone",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40870,
+      "price": 8.4,
+      "timestamp": 1795875169.8516784,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -37723,17 +37733,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795874806.6083694,
+    "last_deal_post_time": 1795875173.9767191,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795874992.3759692,
+    "last_sweep_time": 1795875184.8648632,
     "last_sweep_times": {
-      "algeria": 1795874978.6270604,
-      "france": 1795874992.3759692
+      "algeria": 1795875173.929056,
+      "france": 1795875184.8648632
     },
     "last_deal_post_times": {
-      "algeria": 1795874806.6083694
+      "algeria": 1795875173.9767191
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38246,7 +38256,7 @@
     "1005009980316035": "ecksdeal",
     "1005005905462505": "aniscoupons",
     "1005008248133489": "lodydeals",
-    "1005008684239370": "ecksdeal",
+    "1005008684239370": "zedstoreonline",
     "1005011583202464": "ecksdeal",
     "1005009921069024": "ecksdeal",
     "1005009916209766": "aniscoupons",
@@ -43181,6 +43191,13 @@
         "channel": "zedstoreonline",
         "ts": 1795874796.6407943,
         "price": 413.7
+      }
+    ],
+    "1005008684239370": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795875166.929127,
+        "price": 8.4
       }
     ]
   },
