@@ -1053,7 +1053,7 @@
     "1005009281115306": 1795866353.4462957,
     "1005011797801269": 1791203753.790013,
     "1005007168829266": 1795081619.0346873,
-    "1005012406142215": 1795823674.3432262,
+    "1005012406142215": 1795873889.7901368,
     "1005007345398413": 1790943717.3545928,
     "1005012504076921": 1791236011.4353654,
     "1005008715050858": 1791033345.3970714,
@@ -1479,7 +1479,7 @@
     "1005006968874168": 1793490102.028307,
     "1005010770983388": 1794213670.2477903,
     "1005010146801356": 1794394604.3664222,
-    "1005012536471204": 1795799761.0828497,
+    "1005012536471204": 1795873881.6287389,
     "9998881104": 1793541104.8228326,
     "9998881403": 1793541403.922986,
     "1005010243337678": 1794390388.8432028,
@@ -3695,7 +3695,7 @@
     "Honor 600s (8/255GB)": 1793270736.6516862,
     "CUSU RAM DDR4 3200MHz 8GBx2": 1794993277.79399,
     "Realme P3 (No Charger)": 1793399519.0209813,
-    "Oppo Find X9 Pro 12/256": 1795799761.0828497,
+    "Oppo Find X9 Pro 12/256": 1795873881.6287389,
     "Vivo X200S 12/256": 1793448596.0702198,
     "IQOO 15T 12/256": 1794392587.3539767,
     "Honor Power 2 12/256": 1795521894.3866673,
@@ -4243,7 +4243,7 @@
     "iQOO Z11 Turbo 12/256GB": 1795776467.35243,
     "CMF Buds 2a ANC": 1794166876.875887,
     "Ajazz NK61 Wired Mechanical Keyboard": 1794167239.3538153,
-    "Honor Win Turbo": 1794169846.8168333,
+    "Honor Win Turbo": 1795873889.7901368,
     "POCO PAD C1 4/64": 1794171698.893023,
     "Smailwolf L80 Wireless Headset": 1794171706.368645,
     "KOOTION SSD SATA3 480GB": 1794503164.1120768,
@@ -4677,8 +4677,6 @@
     "Anker Nano Charger, 65W": 1795872037.5797396
   },
   "published_post_keys": [
-    "aniscoupons:35096",
-    "ecksdeal:6070",
     "ecksdeal:6074",
     "lodydeals:46604",
     "zedstoreonline:40307",
@@ -5676,11 +5674,13 @@
     "aniscoupons:35897",
     "zedstoreonline:40861",
     "aniscoupons:35898",
-    "aniscoupons:35899"
+    "aniscoupons:35899",
+    "zedstoreonline:40866",
+    "aniscoupons:35900"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795873328.918287,
+  "last_run_time": 1795873889.7901368,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5707,12 +5707,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40865,
-      "last_check_time": 1795873687.937742
+      "last_message_id": 40866,
+      "last_check_time": 1795873883.7907152
     },
     "aniscoupons": {
-      "last_message_id": 35899,
-      "last_check_time": 1795873331.0089667
+      "last_message_id": 35900,
+      "last_check_time": 1795873891.8919811
     },
     "bnddeals": {
       "last_message_id": 51451,
@@ -37651,6 +37651,26 @@
       "price": 17.5,
       "timestamp": 1795873328.918287,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40866": {
+      "channel_msg_id": 4090,
+      "product_id": "1005012536471204",
+      "title": "Oppo Find X9 Pro 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40866,
+      "price": 631.9,
+      "timestamp": 1795873881.6287389,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:35900": {
+      "channel_msg_id": 4091,
+      "product_id": "1005012406142215",
+      "title": "Honor Win Turbo",
+      "channel": "aniscoupons",
+      "source_msg_id": 35900,
+      "price": 356.0,
+      "timestamp": 1795873889.7901368,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -37659,17 +37679,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795873331.8848293,
+    "last_deal_post_time": 1795873892.991915,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795873700.2165053,
+    "last_sweep_time": 1795873901.454998,
     "last_sweep_times": {
-      "algeria": 1795873692.1309612,
-      "france": 1795873700.2165053
+      "algeria": 1795873892.9441848,
+      "france": 1795873901.454998
     },
     "last_deal_post_times": {
-      "algeria": 1795873331.8848293
+      "algeria": 1795873892.991915
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -37706,7 +37726,7 @@
     "1005007168829266": "bnddeals",
     "1005008880082336": "zedstoreonline",
     "1005010453516983": "megaphonna",
-    "1005012406142215": "zedstoreonline",
+    "1005012406142215": "aniscoupons",
     "1005008390562391": "lodydeals",
     "1005007345398413": "bnddeals",
     "1005012504076921": "megaphonna",
@@ -43070,6 +43090,20 @@
         "channel": "aniscoupons",
         "ts": 1795873326.8030689,
         "price": 17.5
+      }
+    ],
+    "1005012536471204": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795873879.2178965,
+        "price": 631.9
+      }
+    ],
+    "1005012406142215": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795873887.5896738,
+        "price": 356.0
       }
     ]
   },
