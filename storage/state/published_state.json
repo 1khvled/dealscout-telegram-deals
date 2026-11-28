@@ -1773,7 +1773,7 @@
     "1005006257950849": 1794420680.672656,
     "1005013391950901": 1794420685.287832,
     "1005007477084001": 1794420689.8352551,
-    "1005008774483451": 1795806581.609375,
+    "1005008774483451": 1795899004.1878123,
     "1005012639349629": 1794579990.5893576,
     "1005010153422760": 1794487260.3295033,
     "1005012809141747": 1795725764.1692784,
@@ -4204,7 +4204,7 @@
     "CUSU SSD SATA3": 1793913777.3174822,
     "Haylou Solar NEO 2 Amoled": 1795897348.9224923,
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones": 1794313321.761044,
-    "HAYLOU Solar Ultra GPS": 1794735713.9376893,
+    "HAYLOU Solar Ultra GPS": 1795899004.1878123,
     "NOTHING Watch 3 Pro": 1795714410.10214,
     "مشترك كهربائي ORICO PD25W – محطة شحن مكتبية تضم منفذي Type-C ومنفذي USB-A ومقبسين AC لشحن الأجهزة وت": 1793966711.2525856,
     "Baseus Mouse Bluetooth Wireless Computer 1600DPI": 1793966716.198834,
@@ -4763,7 +4763,6 @@
     "Anker Soundcore C50i": 1795892587.348878
   },
   "published_post_keys": [
-    "ecksdeal:6082",
     "ecksdeal:6084",
     "ecksdeal:6085",
     "aniscoupons:35185",
@@ -5762,11 +5761,12 @@
     "zedstoreonline:40918",
     "zedstoreonline:40919",
     "zedstoreonline:40920",
-    "zedstoreonline:40921"
+    "zedstoreonline:40921",
+    "zedstoreonline:40925"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795898267.5972946,
+  "last_run_time": 1795899004.1878123,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6174,
@@ -5793,12 +5793,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40923,
-      "last_check_time": 1795898819.8784647
+      "last_message_id": 40925,
+      "last_check_time": 1795899006.3242245
     },
     "aniscoupons": {
-      "last_message_id": 35949,
-      "last_check_time": 1795898630.5060172
+      "last_message_id": 35951,
+      "last_check_time": 1795899007.76796
     },
     "bnddeals": {
       "last_message_id": 51452,
@@ -38575,6 +38575,16 @@
       "price": 16.0,
       "timestamp": 1795898267.5972946,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40925": {
+      "channel_msg_id": 4173,
+      "product_id": "1005008774483451",
+      "title": "HAYLOU Solar Ultra GPS",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40925,
+      "price": 39.0,
+      "timestamp": 1795899004.1878123,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38583,17 +38593,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795898271.4543273,
+    "last_deal_post_time": 1795899008.8418002,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795898828.6640842,
+    "last_sweep_time": 1795899013.9454026,
     "last_sweep_times": {
-      "algeria": 1795898822.09821,
-      "france": 1795898828.6640842
+      "algeria": 1795899008.781516,
+      "france": 1795899013.9454026
     },
     "last_deal_post_times": {
-      "algeria": 1795898271.4543273
+      "algeria": 1795899008.8418002
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -39352,7 +39362,7 @@
     "1005006257950849": "lodydeals",
     "1005013391950901": "lodydeals",
     "1005007477084001": "lodydeals",
-    "1005008774483451": "bnddeals",
+    "1005008774483451": "zedstoreonline",
     "1005012639349629": "aniscoupons",
     "1005010153422760": "zedstoreonline",
     "1005012809141747": "lodydeals",
@@ -41780,8 +41790,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46605",
-    "lodydeals:46607",
     "lodydeals:46609",
     "lodydeals:46610",
     "zedstoreonline:40309",
@@ -42779,7 +42787,9 @@
     "aniscoupons:35948",
     "zedstoreonline:40922",
     "aniscoupons:35949",
-    "zedstoreonline:40923"
+    "zedstoreonline:40923",
+    "zedstoreonline:40924",
+    "aniscoupons:35951"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -44646,6 +44656,13 @@
         "channel": "zedstoreonline",
         "ts": 1795898265.1589668,
         "price": 16.0
+      }
+    ],
+    "1005008774483451": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795899001.224276,
+        "price": 39.0
       }
     ]
   },
