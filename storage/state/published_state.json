@@ -1933,7 +1933,7 @@
     "COUPONBULLETIN_lodydeals_46823": 1795474088.8029113,
     "1005006444231276": 1795501553.790957,
     "1005012841531067": 1795521179.58605,
-    "1005012927159948": 1795521185.434005,
+    "1005012927159948": 1795877908.0324316,
     "1005012971094543": 1795521192.0364006,
     "1005012987957842": 1795801463.054808,
     "1005012172859239": 1795818169.6174827,
@@ -4594,7 +4594,7 @@
     "CUSU DDR4 16GB 3200MHz": 1795521167.1145995,
     "KOOTION SSD SATA3 256GB": 1795521172.771073,
     "iPhone 12  4/128GB": 1795521179.58605,
-    "iPhone 13  4/128GB": 1795521185.434005,
+    "iPhone 13  4/128GB": 1795877908.0324316,
     "iPhone 14  4/128GB": 1795521192.0364006,
     "iPhone 15  6/128GB": 1795801463.054808,
     "POCO Pad X1 8/512": 1795521251.4780498,
@@ -4717,7 +4717,6 @@
     "BOYA BY-V10 Wireless Lapel Microphone": 1795877180.1566963
   },
   "published_post_keys": [
-    "aniscoupons:35114",
     "lodydeals:46622",
     "aniscoupons:35115",
     "aniscoupons:35116",
@@ -5716,19 +5715,20 @@
     "lodydeals:47018",
     "zedstoreonline:40877",
     "zedstoreonline:40878",
-    "lodydeals:47022"
+    "lodydeals:47022",
+    "lodydeals:47023"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795877726.6965332,
+  "last_run_time": 1795877908.0324316,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
       "last_check_time": 1795870573.8115184
     },
     "lodydeals": {
-      "last_message_id": 47022,
-      "last_check_time": 1795877728.7792125
+      "last_message_id": 47023,
+      "last_check_time": 1795877910.1284091
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -37958,6 +37958,16 @@
       "price": 25.51,
       "timestamp": 1795877726.6965332,
       "status": "ACTIVE"
+    },
+    "lodydeals:47023": {
+      "channel_msg_id": 4116,
+      "product_id": "1005012927159948",
+      "title": "iPhone 13  4/128GB",
+      "channel": "lodydeals",
+      "source_msg_id": 47023,
+      "price": 188.71,
+      "timestamp": 1795877908.0324316,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -37966,17 +37976,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795877731.7525752,
+    "last_deal_post_time": 1795877912.9712713,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795877741.3495336,
+    "last_sweep_time": 1795877921.148141,
     "last_sweep_times": {
-      "algeria": 1795877731.6465359,
-      "france": 1795877741.3495336
+      "algeria": 1795877912.9300928,
+      "france": 1795877921.148141
     },
     "last_deal_post_times": {
-      "algeria": 1795877731.7525752
+      "algeria": 1795877912.9712713
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -43592,6 +43602,13 @@
         "channel": "lodydeals",
         "ts": 1795877724.1999094,
         "price": 25.51
+      }
+    ],
+    "1005012927159948": [
+      {
+        "channel": "lodydeals",
+        "ts": 1795877905.9679646,
+        "price": 188.71
       }
     ]
   },
