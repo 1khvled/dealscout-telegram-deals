@@ -1416,7 +1416,7 @@
     "1005011790544318": 1793448745.105644,
     "1005010266614743": 1793380310.000534,
     "1005006990064696": 1795863243.5164561,
-    "1005013254642366": 1793995361.9589899,
+    "1005013254642366": 1795877726.6965332,
     "1005012725188908": 1793467076.3852122,
     "1005013224329670": 1793380335.1434295,
     "1005010039614599": 1795868922.0552015,
@@ -4020,7 +4020,7 @@
     "iQOO Neo 11 Ultra 12/256": 1793566310.8398705,
     "ATTACK SHARK V6 25000DPI": 1795521214.580526,
     "UGREEN FitBuds Bluetooth 6.0": 1793613871.2148516,
-    "Ugreen Smart Display 45W": 1793913781.9155498,
+    "Ugreen Smart Display 45W": 1795877726.6965332,
     "Ugreen Nexode Air 100W": 1793566334.1942697,
     "SMAILWOLF RS7 PAW3311": 1793567337.0235388,
     "Redmi Buds 6 Active": 1793613510.8543386,
@@ -4717,7 +4717,6 @@
     "BOYA BY-V10 Wireless Lapel Microphone": 1795877180.1566963
   },
   "published_post_keys": [
-    "lodydeals:46621",
     "aniscoupons:35114",
     "lodydeals:46622",
     "aniscoupons:35115",
@@ -5716,19 +5715,20 @@
     "lodydeals:47017",
     "lodydeals:47018",
     "zedstoreonline:40877",
-    "zedstoreonline:40878"
+    "zedstoreonline:40878",
+    "lodydeals:47022"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795877545.524547,
+  "last_run_time": 1795877726.6965332,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
       "last_check_time": 1795870573.8115184
     },
     "lodydeals": {
-      "last_message_id": 47021,
-      "last_check_time": 1795877540.6557343
+      "last_message_id": 47022,
+      "last_check_time": 1795877728.7792125
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6082,7 +6082,7 @@
     "1005010266614743": 57.8,
     "1005012741268303": 33.7,
     "1005006990064696": 42.1,
-    "1005013254642366": 23.5,
+    "1005013254642366": 25.51,
     "1005012725188908": 35.4,
     "1005013224329670": 21.1,
     "1005010039614599": 43.24,
@@ -37948,6 +37948,16 @@
       "price": 138.0,
       "timestamp": 1795877545.524547,
       "status": "ACTIVE"
+    },
+    "lodydeals:47022": {
+      "channel_msg_id": 4115,
+      "product_id": "1005013254642366",
+      "title": "Ugreen Smart Display 45W",
+      "channel": "lodydeals",
+      "source_msg_id": 47022,
+      "price": 25.51,
+      "timestamp": 1795877726.6965332,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -37956,17 +37966,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795877549.4183834,
+    "last_deal_post_time": 1795877731.7525752,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795877558.4257696,
+    "last_sweep_time": 1795877741.3495336,
     "last_sweep_times": {
-      "algeria": 1795877549.3702939,
-      "france": 1795877558.4257696
+      "algeria": 1795877731.6465359,
+      "france": 1795877741.3495336
     },
     "last_deal_post_times": {
-      "algeria": 1795877549.4183834
+      "algeria": 1795877731.7525752
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38390,7 +38400,7 @@
     "1005010266614743": "zedstoreonline",
     "1005012741268303": "zedstoreonline",
     "1005006990064696": "aniscoupons",
-    "1005013254642366": "zedstoreonline",
+    "1005013254642366": "lodydeals",
     "1005012725188908": "zedstoreonline",
     "1005013224329670": "zedstoreonline",
     "1005010039614599": "aniscoupons",
@@ -43575,6 +43585,13 @@
         "channel": "zedstoreonline",
         "ts": 1795877177.4701335,
         "price": 12.2
+      }
+    ],
+    "1005013254642366": [
+      {
+        "channel": "lodydeals",
+        "ts": 1795877724.1999094,
+        "price": 25.51
       }
     ]
   },
