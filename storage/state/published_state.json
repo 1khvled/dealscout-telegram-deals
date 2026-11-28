@@ -1406,7 +1406,7 @@
     "1005010428219628": 1793467222.6979704,
     "1005012929122487": 1793361907.8596587,
     "1005010529820402": 1795885430.674646,
-    "1005010529440901": 1793361918.107678,
+    "1005010529440901": 1795889467.708471,
     "1005010035309013": 1793554752.7954907,
     "1005010385472500": 1793448762.165183,
     "1005011779814585": 1795868188.1951969,
@@ -3807,7 +3807,7 @@
     "Soundcore Boom 3i by Anker": 1793467222.6979704,
     "Amazfit Up Open-Ear": 1793361907.8596587,
     "Anker Soundcore Sport X10": 1795885430.674646,
-    "Soundcore AeroFit 2 by Anker": 1793361918.107678,
+    "Soundcore AeroFit 2 by Anker": 1795889467.708471,
     "Soundcore by Anker Liberty 4 Pro": 1793361922.4403923,
     "Soundcore by Anker Space A40": 1793361928.1180236,
     "Soundcore by Anker Liberty 4 NC": 1793361932.515627,
@@ -4755,7 +4755,6 @@
     "Honor Win RT 12/256": 1795888845.641051
   },
   "published_post_keys": [
-    "zedstoreonline:40350",
     "zedstoreonline:40351",
     "zedstoreonline:40352",
     "zedstoreonline:40353",
@@ -5754,11 +5753,12 @@
     "aniscoupons:35922",
     "zedstoreonline:40907",
     "aniscoupons:35923",
-    "zedstoreonline:40908"
+    "zedstoreonline:40908",
+    "zedstoreonline:40909"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795889286.407509,
+  "last_run_time": 1795889467.708471,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5785,8 +5785,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40908,
-      "last_check_time": 1795889288.5438204
+      "last_message_id": 40909,
+      "last_check_time": 1795889469.826979
     },
     "aniscoupons": {
       "last_message_id": 35923,
@@ -6101,7 +6101,7 @@
     "1005010428219628": 65.9,
     "1005012929122487": 22.6,
     "1005010529820402": 47.1,
-    "1005010529440901": 59.8,
+    "1005010529440901": 54.9,
     "1005010035309013": 72.89,
     "1005010385472500": 40.0,
     "1005011779814585": 191.7,
@@ -38364,6 +38364,16 @@
       "price": 466.0,
       "timestamp": 1795889286.407509,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40909": {
+      "channel_msg_id": 4153,
+      "product_id": "1005010529440901",
+      "title": "Soundcore AeroFit 2 by Anker",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40909,
+      "price": 54.9,
+      "timestamp": 1795889467.708471,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38372,17 +38382,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795889290.9869585,
+    "last_deal_post_time": 1795889472.1888142,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795889296.7445483,
+    "last_sweep_time": 1795889479.191247,
     "last_sweep_times": {
-      "algeria": 1795889290.9268987,
-      "france": 1795889296.7445483
+      "algeria": 1795889472.1370518,
+      "france": 1795889479.191247
     },
     "last_deal_post_times": {
-      "algeria": 1795889290.9869585
+      "algeria": 1795889472.1888142
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44284,6 +44294,13 @@
         "channel": "zedstoreonline",
         "ts": 1795889283.4982262,
         "price": 466.0
+      }
+    ],
+    "1005010529440901": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795889464.5178432,
+        "price": 54.9
       }
     ]
   },
