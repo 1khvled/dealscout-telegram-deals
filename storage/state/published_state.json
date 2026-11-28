@@ -1673,7 +1673,7 @@
     "9998887703": 1793967703.2348685,
     "1005008708333999": 1795877545.524547,
     "1005012254132930": 1795805836.1998806,
-    "1005013028124905": 1793971934.3600886,
+    "1005013028124905": 1795884516.2281737,
     "1005012691642623": 1794074230.5173922,
     "1005010266233059": 1793977272.9654846,
     "1005007469003552": 1795257430.9310815,
@@ -1808,7 +1808,7 @@
     "1005011887425776": 1794733838.2777092,
     "1005012547730772": 1795017869.777643,
     "1005012840419521": 1794591008.1982286,
-    "1005010218815499": 1795865805.108902,
+    "1005010218815499": 1795884524.5913568,
     "1005011897409757": 1794593403.339319,
     "1005013203288194": 1795725757.071366,
     "1005010305059795": 1795805824.6749244,
@@ -3860,7 +3860,7 @@
     "AMD Ryzen 7 9700X": 1795650488.5499628,
     "JUHOR DDR5 RAM 6000MHz 16GBx2": 1793441297.4632108,
     "KingSpec DDR5 RGB RAM 16GBX2 6000 MHz": 1793441302.3527575,
-    "ViVO iQOO Neo 11 Ultra 12/256": 1793971934.3600886,
+    "ViVO iQOO Neo 11 Ultra 12/256": 1795884516.2281737,
     "VIVO X200 Pro 12/256": 1793441338.6619778,
     "HONOR 600S 8/256": 1793441343.47375,
     "OnePlus Turbo 6X Pro 8/128": 1795650497.61249,
@@ -4425,7 +4425,7 @@
     "Kodak K133 USB 3.1 Flash Drive 256GB": 1794614891.9797184,
     "SOYO AMD B550M Gaming": 1795271082.5291889,
     "Delux M400 PAW3311 24000DPI 1Khz 500mAh Wireless": 1794649518.026784,
-    "Delux M800mini Wireless Gaming Mouse": 1795865805.108902,
+    "Delux M800mini Wireless Gaming Mouse": 1795884524.5913568,
     "ASROCK X570M PRO4 Motherboard": 1794660431.126332,
     "Ulanzi A100 Wireless Lavalier Mic": 1794664656.5838907,
     "سماعات لاسلكية Binnune BW06 Wireless": 1794666000.5453608,
@@ -4733,8 +4733,6 @@
     "Honor WIN Turbo 2 8/256": 1795884156.8479884
   },
   "published_post_keys": [
-    "aniscoupons:35128",
-    "aniscoupons:35129",
     "aniscoupons:35134",
     "aniscoupons:35139",
     "aniscoupons:35140",
@@ -5732,11 +5730,13 @@
     "zedstoreonline:40894",
     "zedstoreonline:40895",
     "zedstoreonline:40896",
-    "aniscoupons:35913"
+    "aniscoupons:35913",
+    "zedstoreonline:40897",
+    "aniscoupons:35915"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795884164.1202366,
+  "last_run_time": 1795884524.5913568,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5763,12 +5763,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40896,
-      "last_check_time": 1795884158.981242
+      "last_message_id": 40897,
+      "last_check_time": 1795884518.372285
     },
     "aniscoupons": {
-      "last_message_id": 35914,
-      "last_check_time": 1795884167.0752313
+      "last_message_id": 35915,
+      "last_check_time": 1795884526.7362368
     },
     "bnddeals": {
       "last_message_id": 51451,
@@ -6332,7 +6332,7 @@
     "1005008357913212": 34.8,
     "1005012254132930": 12.4,
     "1005008708333999": 138.0,
-    "1005013028124905": 438.6,
+    "1005013028124905": 445.0,
     "1005012691642623": 37.1,
     "1005010266233059": 17.1,
     "1005007469003552": 17.1,
@@ -6454,7 +6454,7 @@
     "1005011887425776": 20.48,
     "1005012547730772": 273.5,
     "1005012840419521": 31.63,
-    "1005010218815499": 12.94,
+    "1005010218815499": 12.9,
     "1005011897409757": 7.07,
     "1005013203288194": 346.22,
     "1005010305059795": 27.59,
@@ -38177,6 +38177,26 @@
       "price": 5.6,
       "timestamp": 1795884164.1202366,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40897": {
+      "channel_msg_id": 4136,
+      "product_id": "1005013028124905",
+      "title": "ViVO iQOO Neo 11 Ultra 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40897,
+      "price": 445.0,
+      "timestamp": 1795884516.2281737,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:35915": {
+      "channel_msg_id": 4137,
+      "product_id": "1005010218815499",
+      "title": "Delux M800mini Wireless Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 35915,
+      "price": 12.9,
+      "timestamp": 1795884524.5913568,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38185,17 +38205,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795884168.5607355,
+    "last_deal_post_time": 1795884527.9861462,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795884336.894615,
+    "last_sweep_time": 1795884532.5411916,
     "last_sweep_times": {
-      "algeria": 1795884331.214577,
-      "france": 1795884336.894615
+      "algeria": 1795884527.9190705,
+      "france": 1795884532.5411916
     },
     "last_deal_post_times": {
-      "algeria": 1795884168.5607355
+      "algeria": 1795884527.9861462
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -43583,6 +43603,11 @@
         "channel": "lodydeals",
         "ts": 1795876995.4020567,
         "price": 12.92
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795884522.5333645,
+        "price": 12.9
       }
     ],
     "1005012191191893": [
@@ -43992,6 +44017,13 @@
         "channel": "aniscoupons",
         "ts": 1795884166.851191,
         "price": 5.6
+      }
+    ],
+    "1005013028124905": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795884513.8468442,
+        "price": 445.0
       }
     ]
   },
