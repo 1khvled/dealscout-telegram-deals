@@ -1294,7 +1294,7 @@
     "9998882360": 1792162360.6633363,
     "9998882475": 1793282475.663889,
     "9998882568": 1792162568.078144,
-    "1005010369693975": 1795805645.0436924,
+    "1005010369693975": 1795897354.165765,
     "1005006442452857": 1792166326.0335298,
     "9998886462": 1792166462.200491,
     "1005009948598802": 1793500786.1935658,
@@ -1660,7 +1660,7 @@
     "1005008366962319": 1795863981.914286,
     "1005005058037424": 1793779907.9964287,
     "1005012946895000": 1793793714.105913,
-    "1005012150344482": 1795806213.269179,
+    "1005012150344482": 1795897348.9224923,
     "1005006972551834": 1793793774.6743867,
     "1005010169268165": 1795880491.1723037,
     "1005010702038861": 1794935200.9462438,
@@ -3717,7 +3717,7 @@
     "RYZEN 7 5700X": 1795785046.596957,
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": 1792160262.8028278,
     "Ⓜ  TCL 60 NXT PAPER 8/256📱": 1792160269.0502243,
-    "HAYLOU Mori Pro ANC": 1795806397.1514552,
+    "HAYLOU Mori Pro ANC": 1795897354.165765,
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones 43dB Adaptive Noise": 1792166326.0335298,
     "HAYLOU Watch Faro Voice Calling Smart Watch": 1792360422.5608404,
     "Redmi Note 12 5G 4/128": 1793543770.1912897,
@@ -4202,7 +4202,7 @@
     "HONOR PAD X8A 4/64GB": 1793908989.4952903,
     "Magcubic HY300 Pro Projector": 1795290161.6076646,
     "CUSU SSD SATA3": 1793913777.3174822,
-    "Haylou Solar NEO 2 Amoled": 1795078113.2768726,
+    "Haylou Solar NEO 2 Amoled": 1795897348.9224923,
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones": 1794313321.761044,
     "HAYLOU Solar Ultra GPS": 1794735713.9376893,
     "NOTHING Watch 3 Pro": 1795714410.10214,
@@ -4763,8 +4763,6 @@
     "Anker Soundcore C50i": 1795892587.348878
   },
   "published_post_keys": [
-    "aniscoupons:35183",
-    "bnddeals:51309",
     "bnddeals:51310",
     "ecksdeal:6081",
     "ecksdeal:6082",
@@ -5762,11 +5760,13 @@
     "ecksdeal:6174",
     "aniscoupons:35936",
     "aniscoupons:35937",
-    "aniscoupons:35939"
+    "aniscoupons:35939",
+    "zedstoreonline:40918",
+    "zedstoreonline:40919"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795897159.868644,
+  "last_run_time": 1795897354.165765,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6174,
@@ -5793,12 +5793,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40917,
-      "last_check_time": 1795897155.1611676
+      "last_message_id": 40919,
+      "last_check_time": 1795897356.2492576
     },
     "aniscoupons": {
-      "last_message_id": 35939,
-      "last_check_time": 1795897161.9473023
+      "last_message_id": 35941,
+      "last_check_time": 1795897357.1789927
     },
     "bnddeals": {
       "last_message_id": 51451,
@@ -6034,12 +6034,12 @@
     "1005012671337268": 4.02,
     "1005012331836106": 268.0,
     "1005007760080474": 75.0,
-    "1005010369693975": 8.7,
+    "1005010369693975": 9.9,
     "1005006442452857": 24.7,
     "1005012751475098": 2.28,
     "1005012545304504": 123.1,
     "1005012826843176": 60.1,
-    "1005012150344482": 15.2,
+    "1005012150344482": 16.8,
     "1005006678195057": 32.62,
     "1005012398164621": 325.9,
     "1005013400815566": 12.4,
@@ -38535,6 +38535,26 @@
       "price": 27.59,
       "timestamp": 1795897159.868644,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40918": {
+      "channel_msg_id": 4169,
+      "product_id": "1005012150344482",
+      "title": "Haylou Solar NEO 2 Amoled",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40918,
+      "price": 16.8,
+      "timestamp": 1795897348.9224923,
+      "status": "ACTIVE"
+    },
+    "zedstoreonline:40919": {
+      "channel_msg_id": 4170,
+      "product_id": "1005010369693975",
+      "title": "HAYLOU Mori Pro ANC",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40919,
+      "price": 9.9,
+      "timestamp": 1795897354.165765,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38543,17 +38563,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795897162.8152645,
+    "last_deal_post_time": 1795897357.8855317,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795897166.870185,
+    "last_sweep_time": 1795897362.8581765,
     "last_sweep_times": {
-      "algeria": 1795897162.780809,
-      "france": 1795897166.870185
+      "algeria": 1795897357.8482535,
+      "france": 1795897362.8581765
     },
     "last_deal_post_times": {
-      "algeria": 1795897162.8152645
+      "algeria": 1795897357.8855317
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38847,7 +38867,7 @@
     "9998882360": "test_channel",
     "9998882475": "test_channel",
     "9998882568": "test_channel",
-    "1005010369693975": "bnddeals",
+    "1005010369693975": "zedstoreonline",
     "1005006442452857": "zedstoreonline",
     "9998886462": "test_channel",
     "1005012751475098": "couponsglobal",
@@ -38867,7 +38887,7 @@
     "9998886463": "test_channel",
     "1005012826843176": "zedstoreonline",
     "1005006678195057": "couponsglobal",
-    "1005012150344482": "bnddeals",
+    "1005012150344482": "zedstoreonline",
     "1005012545304504": "lodydeals",
     "1005010385663278": "aniscoupons",
     "1005012398164621": "megaphonna",
@@ -39900,7 +39920,7 @@
     "MACHENIKE G5Pro Max SE Gaming Controller With Charging Dock": "aniscoupons",
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": "megaphonna",
     "RYZEN 7 5700X": "aniscoupons",
-    "HAYLOU Mori Pro ANC": "lodydeals",
+    "HAYLOU Mori Pro ANC": "zedstoreonline",
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones 43dB Adaptive Noise": "zedstoreonline",
     "HAYLOU Watch Faro Voice Calling Smart Watch": "couponsglobal",
     "Redmi Note 12 5G 4/128": "lodydeals",
@@ -41740,8 +41760,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35094",
-    "aniscoupons:35097",
     "lodydeals:46599",
     "aniscoupons:35098",
     "lodydeals:46600",
@@ -42739,7 +42757,9 @@
     "aniscoupons:35935",
     "zedstoreonline:40916",
     "aniscoupons:35938",
-    "zedstoreonline:40917"
+    "zedstoreonline:40917",
+    "aniscoupons:35940",
+    "aniscoupons:35941"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -44573,6 +44593,20 @@
         "channel": "aniscoupons",
         "ts": 1795897157.5603476,
         "price": 27.59
+      }
+    ],
+    "1005012150344482": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795897346.1913533,
+        "price": 16.8
+      }
+    ],
+    "1005010369693975": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795897351.7344525,
+        "price": 9.9
       }
     ]
   },
