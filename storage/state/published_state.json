@@ -1406,7 +1406,7 @@
     "1005010113590391": 1793448672.3363433,
     "1005012820826122": 1793656169.3204844,
     "1005012375341506": 1793467217.893699,
-    "1005010428219628": 1793467222.6979704,
+    "1005010428219628": 1795894592.723697,
     "1005012929122487": 1793361907.8596587,
     "1005010529820402": 1795885430.674646,
     "1005010529440901": 1795889467.708471,
@@ -3811,7 +3811,7 @@
     "VIVO Y600 pro": 1793448703.2952108,
     "ASRock X570 Phantom Gaming 4 Motherboard USED": 1793448708.2553535,
     "UGREEN EchoBuds Plus In-Ear": 1793467217.893699,
-    "Soundcore Boom 3i by Anker": 1793467222.6979704,
+    "Soundcore Boom 3i by Anker": 1795894592.723697,
     "Amazfit Up Open-Ear": 1793361907.8596587,
     "Anker Soundcore Sport X10": 1795885430.674646,
     "Soundcore AeroFit 2 by Anker": 1795889467.708471,
@@ -4763,7 +4763,6 @@
     "Anker Soundcore C50i": 1795892587.348878
   },
   "published_post_keys": [
-    "aniscoupons:35166",
     "aniscoupons:35167",
     "aniscoupons:35170",
     "aniscoupons:35171",
@@ -5762,11 +5761,12 @@
     "aniscoupons:35927",
     "zedstoreonline:40913",
     "aniscoupons:35930",
-    "aniscoupons:35931"
+    "aniscoupons:35931",
+    "zedstoreonline:40914"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795894043.2270522,
+  "last_run_time": 1795894592.723697,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5793,12 +5793,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40913,
-      "last_check_time": 1795892589.4366834
+      "last_message_id": 40914,
+      "last_check_time": 1795894594.8603835
     },
     "aniscoupons": {
-      "last_message_id": 35931,
-      "last_check_time": 1795894045.3356874
+      "last_message_id": 35932,
+      "last_check_time": 1795894596.9203303
     },
     "bnddeals": {
       "last_message_id": 51451,
@@ -6106,7 +6106,7 @@
     "1005010113590391": 61.15,
     "1005012820826122": 359.9,
     "1005012375341506": 24.7,
-    "1005010428219628": 65.9,
+    "1005010428219628": 67.9,
     "1005012929122487": 22.6,
     "1005010529820402": 47.1,
     "1005010529440901": 54.9,
@@ -38475,6 +38475,16 @@
       "price": 22.59,
       "timestamp": 1795894043.2270522,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40914": {
+      "channel_msg_id": 4163,
+      "product_id": "1005010428219628",
+      "title": "Soundcore Boom 3i by Anker",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40914,
+      "price": 67.9,
+      "timestamp": 1795894592.723697,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38483,17 +38493,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795894046.4961104,
+    "last_deal_post_time": 1795894597.8467653,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795894416.2995436,
+    "last_sweep_time": 1795894605.721478,
     "last_sweep_times": {
-      "algeria": 1795894409.7680018,
-      "france": 1795894416.2995436
+      "algeria": 1795894597.7903898,
+      "france": 1795894605.721478
     },
     "last_deal_post_times": {
-      "algeria": 1795894046.4961104
+      "algeria": 1795894597.8467653
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38895,7 +38905,7 @@
     "1005010113590391": "aniscoupons",
     "1005012820826122": "lodydeals",
     "1005012375341506": "bnddeals",
-    "1005010428219628": "bnddeals",
+    "1005010428219628": "zedstoreonline",
     "1005012929122487": "zedstoreonline",
     "1005010529820402": "zedstoreonline",
     "1005010529440901": "zedstoreonline",
@@ -39935,7 +39945,7 @@
     "VIVO Y600 pro": "aniscoupons",
     "ASRock X570 Phantom Gaming 4 Motherboard USED": "aniscoupons",
     "UGREEN EchoBuds Plus In-Ear": "bnddeals",
-    "Soundcore Boom 3i by Anker": "bnddeals",
+    "Soundcore Boom 3i by Anker": "zedstoreonline",
     "Amazfit Up Open-Ear": "zedstoreonline",
     "Anker Soundcore Sport X10": "zedstoreonline",
     "Soundcore AeroFit 2 by Anker": "zedstoreonline",
@@ -41680,7 +41690,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40295",
     "zedstoreonline:40306",
     "aniscoupons:35079",
     "aniscoupons:35080",
@@ -42679,7 +42688,8 @@
     "aniscoupons:35921",
     "aniscoupons:35925",
     "aniscoupons:35928",
-    "aniscoupons:35929"
+    "aniscoupons:35929",
+    "aniscoupons:35932"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -43292,6 +43302,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1795891113.6835034,
+        "price": 9.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795894596.7183836,
         "price": 9.7
       }
     ],
@@ -44453,6 +44468,13 @@
         "channel": "aniscoupons",
         "ts": 1795892760.0389512,
         "price": 6.84
+      }
+    ],
+    "1005010428219628": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795894590.183789,
+        "price": 67.9
       }
     ]
   },
