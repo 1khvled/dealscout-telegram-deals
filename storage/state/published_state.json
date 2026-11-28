@@ -1460,7 +1460,7 @@
     "1005010384976635": 1793448786.1863484,
     "1005012341203600": 1793448820.6517296,
     "1005011825891016": 1794130143.129755,
-    "1005013277965369": 1795790588.6953661,
+    "1005013277965369": 1795883973.1054504,
     "1005010749192036": 1793467039.5413008,
     "1005011851389082": 1793467058.6031225,
     "1005013104807077": 1793467066.6592104,
@@ -3661,7 +3661,7 @@
     "HOCO E91 Smart Airtag GPS Positioning Pet Anti-Lost": 1792017769.7299333,
     "Smart Body Fat Scale Accurate": 1792017774.247927,
     "ماوس ألعاب سلكي خفيف الوزن من GameSir GM500 مزود بمستشعر بصري يصل إلى 12000 DPI": 1792025644.3094199,
-    "Anker Nano 3 Pro 45W GaN + Cable": 1795790588.6953661,
+    "Anker Nano 3 Pro 45W GaN + Cable": 1795883973.1054504,
     "محبوبة الجماهير controller🎮": 1792025664.1703467,
     "EasySMX X05 Pro Wireless Gamepad": 1795465795.9142118,
     "MACHENIKE G5Pro Max SE Gaming Controller": 1792032611.9670143,
@@ -4731,7 +4731,6 @@
     "Anker 45W Smart Display USB-C Fast Charger": 1795883231.706101
   },
   "published_post_keys": [
-    "aniscoupons:35123",
     "aniscoupons:35125",
     "aniscoupons:35126",
     "aniscoupons:35128",
@@ -5730,11 +5729,12 @@
     "zedstoreonline:40892",
     "zedstoreonline:40893",
     "aniscoupons:35911",
-    "zedstoreonline:40894"
+    "zedstoreonline:40894",
+    "zedstoreonline:40895"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795883598.426724,
+  "last_run_time": 1795883973.1054504,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5761,8 +5761,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40894,
-      "last_check_time": 1795883600.5075338
+      "last_message_id": 40895,
+      "last_check_time": 1795883975.201711
     },
     "aniscoupons": {
       "last_message_id": 35912,
@@ -38145,6 +38145,16 @@
       "price": 407.3,
       "timestamp": 1795883598.426724,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40895": {
+      "channel_msg_id": 4133,
+      "product_id": "1005013277965369",
+      "title": "Anker Nano 3 Pro 45W GaN + Cable",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40895,
+      "price": 23.7,
+      "timestamp": 1795883973.1054504,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38153,17 +38163,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795883602.1057158,
+    "last_deal_post_time": 1795883977.1272218,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795883785.132407,
+    "last_sweep_time": 1795883987.6264691,
     "last_sweep_times": {
-      "algeria": 1795883780.2989619,
-      "france": 1795883785.132407
+      "algeria": 1795883977.086277,
+      "france": 1795883987.6264691
     },
     "last_deal_post_times": {
-      "algeria": 1795883602.1057158
+      "algeria": 1795883977.1272218
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -43933,6 +43943,13 @@
         "channel": "aniscoupons",
         "ts": 1795883414.0473318,
         "price": 11.2
+      }
+    ],
+    "1005013277965369": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795883970.1807394,
+        "price": 23.7
       }
     ]
   },
