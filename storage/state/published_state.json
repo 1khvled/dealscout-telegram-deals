@@ -1113,7 +1113,7 @@
     "1005008144855522": 1791026444.9395418,
     "1005008486721357": 1791026452.368309,
     "1005012871566388": 1791026457.7236943,
-    "1005007027334636": 1795862589.3919141,
+    "1005007027334636": 1795874251.4380105,
     "1005006727600702": 1791027043.7332833,
     "1005009916278058": 1791027049.3509357,
     "1005009719082543": 1791027355.6595695,
@@ -1586,7 +1586,7 @@
     "1005006280695304": 1793613524.8970137,
     "1005010149868688": 1793613530.8342392,
     "1005007060644375": 1794598546.8080914,
-    "1005012741268303": 1793613890.9637206,
+    "1005012741268303": 1795874244.2251217,
     "1005010285419688": 1793613895.6129942,
     "1005007805750092": 1793613900.590816,
     "1005006966360399": 1793613905.8870661,
@@ -3340,7 +3340,8 @@
     "لاتنسى تحويل دولة التطبيق الى كندا",
     "Soundcore by Anker Space One",
     "RYZEN 5 5600Xt",
-    "Anker Nano Charger, 65W"
+    "Anker Nano Charger, 65W",
+    "UGREEN Nexode Air 100W GaN Charger"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4579,7 +4580,7 @@
     "Vivo X500 12/256": 1795521926.0889337,
     "HONOR MAGIC 9 Pro Max 12/256": 1795521933.931988,
     "Oppo Find X9 Ultra 12/256": 1795521950.475793,
-    "SomnAmbulist SSD 120Gb": 1795862589.3919141,
+    "SomnAmbulist SSD 120Gb": 1795874251.4380105,
     "سماعات الاذن KZ EDX PRO X": 1795527391.8790212,
     "طابعة XL-P801 الحرارية المتنقلة: طباعة A4 فورية، قابلة لإعادة": 1795535124.479775,
     "TCL Alcatel 1023": 1795701094.6472647,
@@ -4674,11 +4675,10 @@
     "لاتنسى تحويل دولة التطبيق الى كندا": 1795863974.7843153,
     "Soundcore by Anker Space One": 1795867086.0074983,
     "RYZEN 5 5600Xt": 1795869290.2564855,
-    "Anker Nano Charger, 65W": 1795872037.5797396
+    "Anker Nano Charger, 65W": 1795872037.5797396,
+    "UGREEN Nexode Air 100W GaN Charger": 1795874244.2251217
   },
   "published_post_keys": [
-    "ecksdeal:6074",
-    "lodydeals:46604",
     "zedstoreonline:40307",
     "lodydeals:46606",
     "lodydeals:46608",
@@ -5676,11 +5676,13 @@
     "aniscoupons:35898",
     "aniscoupons:35899",
     "zedstoreonline:40866",
-    "aniscoupons:35900"
+    "aniscoupons:35900",
+    "zedstoreonline:40867",
+    "aniscoupons:35901"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795873889.7901368,
+  "last_run_time": 1795874251.4380105,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5707,12 +5709,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40866,
-      "last_check_time": 1795873883.7907152
+      "last_message_id": 40867,
+      "last_check_time": 1795874246.316487
     },
     "aniscoupons": {
-      "last_message_id": 35900,
-      "last_check_time": 1795873891.8919811
+      "last_message_id": 35901,
+      "last_check_time": 1795874253.568516
     },
     "bnddeals": {
       "last_message_id": 51451,
@@ -6040,7 +6042,7 @@
     "1005013245248248": 18.5,
     "1005011790544318": 57.85,
     "1005010266614743": 57.8,
-    "1005012741268303": 29.9,
+    "1005012741268303": 33.7,
     "1005006990064696": 42.1,
     "1005013254642366": 23.5,
     "1005012725188908": 35.4,
@@ -37671,6 +37673,26 @@
       "price": 356.0,
       "timestamp": 1795873889.7901368,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40867": {
+      "channel_msg_id": 4092,
+      "product_id": "1005012741268303",
+      "title": "UGREEN Nexode Air 100W GaN Charger",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40867,
+      "price": 33.7,
+      "timestamp": 1795874244.2251217,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:35901": {
+      "channel_msg_id": 4093,
+      "product_id": "1005007027334636",
+      "title": "SomnAmbulist SSD 120Gb",
+      "channel": "aniscoupons",
+      "source_msg_id": 35901,
+      "price": 9.7,
+      "timestamp": 1795874251.4380105,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -37679,17 +37701,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795873892.991915,
+    "last_deal_post_time": 1795874254.8092787,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795874069.645123,
+    "last_sweep_time": 1795874266.87629,
     "last_sweep_times": {
-      "algeria": 1795874060.4910154,
-      "france": 1795874069.645123
+      "algeria": 1795874254.7661695,
+      "france": 1795874266.87629
     },
     "last_deal_post_times": {
-      "algeria": 1795873892.991915
+      "algeria": 1795874254.8092787
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38111,7 +38133,7 @@
     "1005013245248248": "zedstoreonline",
     "1005011790544318": "bnddeals",
     "1005010266614743": "zedstoreonline",
-    "1005012741268303": "aniscoupons",
+    "1005012741268303": "zedstoreonline",
     "1005006990064696": "aniscoupons",
     "1005013254642366": "zedstoreonline",
     "1005012725188908": "zedstoreonline",
@@ -40035,7 +40057,8 @@
     "لاتنسى تحويل دولة التطبيق الى كندا": "ecksdeal",
     "Soundcore by Anker Space One": "aniscoupons",
     "RYZEN 5 5600Xt": "aniscoupons",
-    "Anker Nano Charger, 65W": "zedstoreonline"
+    "Anker Nano Charger, 65W": "zedstoreonline",
+    "UGREEN Nexode Air 100W GaN Charger": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -42431,6 +42454,11 @@
         "channel": "aniscoupons",
         "ts": 1795869468.7193027,
         "price": 9.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795874248.9308753,
+        "price": 9.7
       }
     ],
     "1005012925301774": [
@@ -43105,6 +43133,13 @@
         "ts": 1795873887.5896738,
         "price": 356.0
       }
+    ],
+    "1005012741268303": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795874241.4885428,
+        "price": 33.7
+      }
     ]
   },
   "hot_repost_timestamps": {
@@ -43120,7 +43155,8 @@
     "1005013097951450": 1795725734.4250946,
     "1005010369693975": 1795805645.0945106,
     "1005012285327063": 1795805830.5186098,
-    "1005008684239370": 1795809702.708236
+    "1005008684239370": 1795809702.708236,
+    "1005007027334636": 1795874251.480893
   },
   "published_tajmi3at": [
     {
