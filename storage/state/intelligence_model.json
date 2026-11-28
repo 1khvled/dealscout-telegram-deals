@@ -28,8 +28,8 @@
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 676,
-      "published": 479,
+      "seen": 677,
+      "published": 480,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -40,8 +40,8 @@
       "ewma": 0.9963
     },
     "aniscoupons": {
-      "seen": 934,
-      "published": 810,
+      "seen": 935,
+      "published": 811,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 776,
-      "published": 674,
+      "seen": 778,
+      "published": 676,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -2447,34 +2447,24 @@
     ],
     "1005012807765854": [
       6.9
+    ],
+    "1005012328141367": [
+      12.3
+    ],
+    "1005013622212545": [
+      4.9
     ]
   },
   "counters": {
-    "scored": 2091,
-    "verdict_publish": 2014,
+    "scored": 2093,
+    "verdict_publish": 2016,
     "verdict_hold": 76,
     "verdict_skip": 1,
-    "published": 1665,
+    "published": 1667,
     "skipped": 0
   },
-  "score_sum": 153631.43,
+  "score_sum": 153781.77,
   "recent_decisions": [
-    {
-      "ts": 1795795908,
-      "channel": "aniscoupons",
-      "category": "audio",
-      "product_id": "1005011559022232",
-      "score": 83.29,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1795796451,
-      "channel": "aniscoupons",
-      "category": "pc",
-      "product_id": "1005007027334636",
-      "score": 70.34,
-      "verdict": "publish"
-    },
     {
       "ts": 1795797188,
       "channel": "zedstoreonline",
@@ -4058,7 +4048,23 @@
       "product_id": "1005012807765854",
       "score": 74.23,
       "verdict": "publish"
+    },
+    {
+      "ts": 1795887500,
+      "channel": "zedstoreonline",
+      "category": "other",
+      "product_id": "1005012328141367",
+      "score": 78.14,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1795887506,
+      "channel": "aniscoupons",
+      "category": "other",
+      "product_id": "1005013622212545",
+      "score": 72.2,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1795887106.4940443
+  "updated_at": 1795887508.9329932
 }

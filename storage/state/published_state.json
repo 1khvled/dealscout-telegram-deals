@@ -1009,7 +1009,9 @@
     "1005011849981387",
     "1005013657220016",
     "1005011620304936",
-    "1005012807765854"
+    "1005012807765854",
+    "1005012328141367",
+    "1005013622212545"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2039,7 +2041,9 @@
     "1005011849981387": 1795883598.426724,
     "1005013657220016": 1795884701.2310581,
     "1005011620304936": 1795886375.5607054,
-    "1005012807765854": 1795887106.4153936
+    "1005012807765854": 1795887106.4153936,
+    "1005012328141367": 1795887502.6996443,
+    "1005013622212545": 1795887508.85362
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -3387,7 +3391,9 @@
     "Anker 45W Smart Display USB-C Fast Charger",
     "Honor WIN Turbo 2 8/256",
     "Wired Microphone 3.5mm Plug Head",
-    "SMAILWOLF M3 Gaming Mouse 12000 DPI"
+    "SMAILWOLF M3 Gaming Mouse 12000 DPI",
+    "Delux M200 24000DPI",
+    "5 TIER STORAGE RACK"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4740,11 +4746,11 @@
     "Anker 45W Smart Display USB-C Fast Charger": 1795883231.706101,
     "Honor WIN Turbo 2 8/256": 1795884156.8479884,
     "Wired Microphone 3.5mm Plug Head": 1795884701.2310581,
-    "SMAILWOLF M3 Gaming Mouse 12000 DPI": 1795887106.4153936
+    "SMAILWOLF M3 Gaming Mouse 12000 DPI": 1795887106.4153936,
+    "Delux M200 24000DPI": 1795887502.6996443,
+    "5 TIER STORAGE RACK": 1795887508.85362
   },
   "published_post_keys": [
-    "ecksdeal:6076",
-    "ecksdeal:6077",
     "ecksdeal:6078",
     "ecksdeal:6079",
     "zedstoreonline:40342",
@@ -5742,19 +5748,21 @@
     "zedstoreonline:40901",
     "zedstoreonline:40902",
     "zedstoreonline:40903",
-    "zedstoreonline:40904"
+    "zedstoreonline:40904",
+    "zedstoreonline:40905",
+    "aniscoupons:35918"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795887106.4153936,
+  "last_run_time": 1795887508.85362,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
       "last_check_time": 1795870573.8115184
     },
     "lodydeals": {
-      "last_message_id": 47034,
-      "last_check_time": 1795887100.8191047
+      "last_message_id": 47035,
+      "last_check_time": 1795887494.5957503
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -5773,12 +5781,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40904,
-      "last_check_time": 1795887108.5131235
+      "last_message_id": 40905,
+      "last_check_time": 1795887504.8114932
     },
     "aniscoupons": {
-      "last_message_id": 35917,
-      "last_check_time": 1795887110.3116674
+      "last_message_id": 35918,
+      "last_check_time": 1795887510.9571836
     },
     "bnddeals": {
       "last_message_id": 51451,
@@ -6655,7 +6663,9 @@
     "1005011849981387": 407.3,
     "1005013657220016": 1.1,
     "1005011620304936": 378.0,
-    "1005012807765854": 6.9
+    "1005012807765854": 6.9,
+    "1005012328141367": 12.3,
+    "1005013622212545": 4.9
   },
   "channel_published_deals": {
     "aniscoupons:32590": {
@@ -38280,6 +38290,26 @@
       "price": 6.9,
       "timestamp": 1795887106.4153936,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40905": {
+      "channel_msg_id": 4145,
+      "product_id": "1005012328141367",
+      "title": "Delux M200 24000DPI",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40905,
+      "price": 12.3,
+      "timestamp": 1795887502.6996443,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:35918": {
+      "channel_msg_id": 4146,
+      "product_id": "1005013622212545",
+      "title": "5 TIER STORAGE RACK",
+      "channel": "aniscoupons",
+      "source_msg_id": 35918,
+      "price": 4.9,
+      "timestamp": 1795887508.85362,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38288,17 +38318,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795887111.0192888,
+    "last_deal_post_time": 1795887512.1552112,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795887313.4573958,
+    "last_sweep_time": 1795887517.169825,
     "last_sweep_times": {
-      "algeria": 1795887309.1503408,
-      "france": 1795887313.4573958
+      "algeria": 1795887512.1033597,
+      "france": 1795887517.169825
     },
     "last_deal_post_times": {
-      "algeria": 1795887111.0192888
+      "algeria": 1795887512.1552112
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -39321,7 +39351,9 @@
     "1005011849981387": "zedstoreonline",
     "1005013657220016": "zedstoreonline",
     "1005011620304936": "zedstoreonline",
-    "1005012807765854": "zedstoreonline"
+    "1005012807765854": "zedstoreonline",
+    "1005012328141367": "zedstoreonline",
+    "1005013622212545": "aniscoupons"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -40677,7 +40709,9 @@
     "Anker 45W Smart Display USB-C Fast Charger": "zedstoreonline",
     "Honor WIN Turbo 2 8/256": "zedstoreonline",
     "Wired Microphone 3.5mm Plug Head": "zedstoreonline",
-    "SMAILWOLF M3 Gaming Mouse 12000 DPI": "zedstoreonline"
+    "SMAILWOLF M3 Gaming Mouse 12000 DPI": "zedstoreonline",
+    "Delux M200 24000DPI": "zedstoreonline",
+    "5 TIER STORAGE RACK": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
