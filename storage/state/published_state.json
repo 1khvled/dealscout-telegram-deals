@@ -1420,7 +1420,7 @@
     "1005006990064696": 1795863243.5164561,
     "1005013254642366": 1795877726.6965332,
     "1005012725188908": 1793467076.3852122,
-    "1005013224329670": 1793380335.1434295,
+    "1005013224329670": 1795883231.706101,
     "1005010039614599": 1795868922.0552015,
     "1005004828097942": 1793380362.9885337,
     "1005006495503659": 1795867635.8255944,
@@ -3375,7 +3375,8 @@
     "BOYA BY-V10 Wireless Lapel Microphone",
     "BOYA CastMic P60 Microphone",
     "BOYA Mini 2 Wireless Lapel Microphone",
-    "Anker 140W Max GaN Charger"
+    "Anker 140W Max GaN Charger",
+    "Anker 45W Smart Display USB-C Fast Charger"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4724,10 +4725,10 @@
     "BOYA BY-V10 Wireless Lapel Microphone": 1795877180.1566963,
     "BOYA CastMic P60 Microphone": 1795878289.0757008,
     "BOYA Mini 2 Wireless Lapel Microphone": 1795880491.1723037,
-    "Anker 140W Max GaN Charger": 1795882865.5789862
+    "Anker 140W Max GaN Charger": 1795882865.5789862,
+    "Anker 45W Smart Display USB-C Fast Charger": 1795883231.706101
   },
   "published_post_keys": [
-    "zedstoreonline:40336",
     "zedstoreonline:40338",
     "zedstoreonline:40341",
     "aniscoupons:35123",
@@ -5726,11 +5727,12 @@
     "zedstoreonline:40889",
     "zedstoreonline:40890",
     "zedstoreonline:40891",
-    "zedstoreonline:40892"
+    "zedstoreonline:40892",
+    "zedstoreonline:40893"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795882865.5789862,
+  "last_run_time": 1795883231.706101,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5757,8 +5759,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40892,
-      "last_check_time": 1795882867.6938412
+      "last_message_id": 40893,
+      "last_check_time": 1795883233.7990196
     },
     "aniscoupons": {
       "last_message_id": 35910,
@@ -6094,7 +6096,7 @@
     "1005006990064696": 42.1,
     "1005013254642366": 25.51,
     "1005012725188908": 35.4,
-    "1005013224329670": 21.1,
+    "1005013224329670": 22.0,
     "1005010039614599": 43.24,
     "1005004828097942": 58.4,
     "1005006495503659": 28.4,
@@ -38110,6 +38112,16 @@
       "price": 59.2,
       "timestamp": 1795882865.5789862,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40893": {
+      "channel_msg_id": 4130,
+      "product_id": "1005013224329670",
+      "title": "Anker 45W Smart Display USB-C Fast Charger",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40893,
+      "price": 22.0,
+      "timestamp": 1795883231.706101,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38118,17 +38130,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795882869.6470337,
+    "last_deal_post_time": 1795883235.325232,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795883052.0461695,
+    "last_sweep_time": 1795883240.2225008,
     "last_sweep_times": {
-      "algeria": 1795883047.4604666,
-      "france": 1795883052.0461695
+      "algeria": 1795883235.283793,
+      "france": 1795883240.2225008
     },
     "last_deal_post_times": {
-      "algeria": 1795882869.6470337
+      "algeria": 1795883235.325232
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40499,7 +40511,8 @@
     "BOYA BY-V10 Wireless Lapel Microphone": "zedstoreonline",
     "BOYA CastMic P60 Microphone": "zedstoreonline",
     "BOYA Mini 2 Wireless Lapel Microphone": "zedstoreonline",
-    "Anker 140W Max GaN Charger": "zedstoreonline"
+    "Anker 140W Max GaN Charger": "zedstoreonline",
+    "Anker 45W Smart Display USB-C Fast Charger": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -43877,6 +43890,13 @@
         "channel": "zedstoreonline",
         "ts": 1795882862.7233548,
         "price": 59.2
+      }
+    ],
+    "1005013224329670": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795883229.0396492,
+        "price": 22.0
       }
     ]
   },
