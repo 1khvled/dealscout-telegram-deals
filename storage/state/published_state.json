@@ -1463,7 +1463,7 @@
     "1005010472570391": 1793571013.3288968,
     "1005012864293264": 1793570287.0210865,
     "1005010384976635": 1793448786.1863484,
-    "1005012341203600": 1793448820.6517296,
+    "1005012341203600": 1795889286.407509,
     "1005011825891016": 1794130143.129755,
     "1005013277965369": 1795883973.1054504,
     "1005010749192036": 1793467039.5413008,
@@ -3752,7 +3752,7 @@
     "Realme P3 (No Charger)": 1793399519.0209813,
     "Oppo Find X9 Pro 12/256": 1795873881.6287389,
     "Vivo X200S 12/256": 1793448596.0702198,
-    "IQOO 15T 12/256": 1794392587.3539767,
+    "IQOO 15T 12/256": 1795889286.407509,
     "Honor Power 2 12/256": 1795886375.5607054,
     "OnePlus Turbo 6x  6/128GB": 1794662824.2051413,
     "Oneplus ACE 6 Ultra 12/256GB": 1794487833.0095515,
@@ -4755,7 +4755,6 @@
     "Honor Win RT 12/256": 1795888845.641051
   },
   "published_post_keys": [
-    "zedstoreonline:40348",
     "zedstoreonline:40350",
     "zedstoreonline:40351",
     "zedstoreonline:40352",
@@ -5754,19 +5753,20 @@
     "aniscoupons:35920",
     "aniscoupons:35922",
     "zedstoreonline:40907",
-    "aniscoupons:35923"
+    "aniscoupons:35923",
+    "zedstoreonline:40908"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795889104.944734,
+  "last_run_time": 1795889286.407509,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
       "last_check_time": 1795870573.8115184
     },
     "lodydeals": {
-      "last_message_id": 47039,
-      "last_check_time": 1795888630.543527
+      "last_message_id": 47040,
+      "last_check_time": 1795889276.7288492
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -5785,8 +5785,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40907,
-      "last_check_time": 1795888847.765326
+      "last_message_id": 40908,
+      "last_check_time": 1795889288.5438204
     },
     "aniscoupons": {
       "last_message_id": 35923,
@@ -6159,7 +6159,7 @@
     "1005010472570391": 25.77,
     "1005012864293264": 28.96,
     "1005010384976635": 30.55,
-    "1005012341203600": 478.0,
+    "1005012341203600": 466.0,
     "1005011825891016": 414.57,
     "1005013277965369": 23.7,
     "1005010749192036": 263.6,
@@ -38354,6 +38354,16 @@
       "price": 43.24,
       "timestamp": 1795889104.944734,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40908": {
+      "channel_msg_id": 4152,
+      "product_id": "1005012341203600",
+      "title": "IQOO 15T 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40908,
+      "price": 466.0,
+      "timestamp": 1795889286.407509,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38362,17 +38372,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795889108.270943,
+    "last_deal_post_time": 1795889290.9869585,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795889117.1946437,
+    "last_sweep_time": 1795889296.7445483,
     "last_sweep_times": {
-      "algeria": 1795889108.2298503,
-      "france": 1795889117.1946437
+      "algeria": 1795889290.9268987,
+      "france": 1795889296.7445483
     },
     "last_deal_post_times": {
-      "algeria": 1795889108.270943
+      "algeria": 1795889290.9869585
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38836,7 +38846,7 @@
     "1005010472570391": "lodydeals",
     "1005012864293264": "lodydeals",
     "1005010384976635": "bnddeals",
-    "1005012341203600": "megaphonna",
+    "1005012341203600": "zedstoreonline",
     "1005011825891016": "lodydeals",
     "1005013277965369": "zedstoreonline",
     "1005010749192036": "zedstoreonline",
@@ -39757,7 +39767,7 @@
     "Realme P3 (No Charger)": "aniscoupons",
     "Oppo Find X9 Pro 12/256": "zedstoreonline",
     "Vivo X200S 12/256": "zedstoreonline",
-    "IQOO 15T 12/256": "aniscoupons",
+    "IQOO 15T 12/256": "zedstoreonline",
     "Honor Power 2 12/256": "zedstoreonline",
     "OnePlus Turbo 6x  6/128GB": "aniscoupons",
     "Oneplus ACE 6 Ultra 12/256GB": "aniscoupons",
@@ -44267,6 +44277,13 @@
         "channel": "zedstoreonline",
         "ts": 1795888842.5993192,
         "price": 415.0
+      }
+    ],
+    "1005012341203600": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795889283.4982262,
+        "price": 466.0
       }
     ]
   },
