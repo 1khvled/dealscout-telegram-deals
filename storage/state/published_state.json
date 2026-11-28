@@ -1472,7 +1472,7 @@
     "1005011573078192": 1793467199.494143,
     "1005010499486523": 1793467240.7535586,
     "1005010527865473": 1793467246.4175274,
-    "1005011590197780": 1793467251.7879758,
+    "1005011590197780": 1795885061.8569057,
     "1005013502444493": 1793467300.3656638,
     "1005011743605696": 1793478685.510433,
     "1005013037972159": 1793478690.5572577,
@@ -3907,7 +3907,7 @@
     "MSI PRO X870E-P WIFI AM5 Motherboard used": 1793467230.0211325,
     "Soundcore by Anker Space One Pro": 1793467240.7535586,
     "Anker Prime Charger 100W 3-Port": 1793467246.4175274,
-    "Soundcore P31i by Anker": 1793467251.7879758,
+    "Soundcore P31i by Anker": 1795885061.8569057,
     "HONOR WIN RT2 (12/256)": 1793467300.3656638,
     "HONOR WIN TURBO 2 (8/256)": 1793467308.16315,
     "MSI PRO B650M-A WIFI": 1793478685.510433,
@@ -4737,7 +4737,6 @@
     "Wired Microphone 3.5mm Plug Head": 1795884701.2310581
   },
   "published_post_keys": [
-    "aniscoupons:35139",
     "aniscoupons:35140",
     "aniscoupons:35143",
     "aniscoupons:35152",
@@ -5736,11 +5735,12 @@
     "aniscoupons:35913",
     "zedstoreonline:40897",
     "aniscoupons:35915",
-    "zedstoreonline:40898"
+    "zedstoreonline:40898",
+    "zedstoreonline:40899"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795884701.2310581,
+  "last_run_time": 1795885061.8569057,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5767,12 +5767,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40898,
-      "last_check_time": 1795884703.3654823
+      "last_message_id": 40899,
+      "last_check_time": 1795885063.924617
     },
     "aniscoupons": {
-      "last_message_id": 35915,
-      "last_check_time": 1795884526.7362368
+      "last_message_id": 35916,
+      "last_check_time": 1795885068.9335437
     },
     "bnddeals": {
       "last_message_id": 51451,
@@ -6154,7 +6154,7 @@
     "1005011573078192": 217.5,
     "1005010499486523": 109.34,
     "1005010527865473": 41.66,
-    "1005011590197780": 34.29,
+    "1005011590197780": 32.8,
     "1005013502444493": 547.0,
     "1005011743605696": 113.98,
     "1005013037972159": 85.7,
@@ -38212,6 +38212,16 @@
       "price": 1.1,
       "timestamp": 1795884701.2310581,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40899": {
+      "channel_msg_id": 4139,
+      "product_id": "1005011590197780",
+      "title": "Soundcore P31i by Anker",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40899,
+      "price": 32.8,
+      "timestamp": 1795885061.8569057,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38220,17 +38230,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795884705.8107228,
+    "last_deal_post_time": 1795885069.4486396,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795884885.3948803,
+    "last_sweep_time": 1795885074.8509097,
     "last_sweep_times": {
-      "algeria": 1795884878.8856094,
-      "france": 1795884885.3948803
+      "algeria": 1795885069.4203565,
+      "france": 1795885074.8509097
     },
     "last_deal_post_times": {
-      "algeria": 1795884705.8107228
+      "algeria": 1795885069.4486396
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38707,7 +38717,7 @@
     "1005011573078192": "aniscoupons",
     "1005010499486523": "bnddeals",
     "1005010527865473": "bnddeals",
-    "1005011590197780": "bnddeals",
+    "1005011590197780": "zedstoreonline",
     "1005013502444493": "megaphonna",
     "1005011743605696": "lodydeals",
     "1005013037972159": "lodydeals",
@@ -39782,7 +39792,7 @@
     "MSI PRO X870E-P WIFI AM5 Motherboard used": "bnddeals",
     "Soundcore by Anker Space One Pro": "bnddeals",
     "Anker Prime Charger 100W 3-Port": "bnddeals",
-    "Soundcore P31i by Anker": "bnddeals",
+    "Soundcore P31i by Anker": "zedstoreonline",
     "HONOR WIN RT2 (12/256)": "megaphonna",
     "HONOR WIN TURBO 2 (8/256)": "megaphonna",
     "MSI PRO B650M-A WIFI": "lodydeals",
@@ -41404,7 +41414,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35073",
     "aniscoupons:35078",
     "aniscoupons:35082",
     "aniscoupons:35085",
@@ -42403,7 +42412,8 @@
     "zedstoreonline:40888",
     "aniscoupons:35910",
     "aniscoupons:35912",
-    "aniscoupons:35914"
+    "aniscoupons:35914",
+    "aniscoupons:35916"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -43356,6 +43366,11 @@
         "channel": "zedstoreonline",
         "ts": 1795878471.2375035,
         "price": 39.8
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795885068.834059,
+        "price": 38.9
       }
     ],
     "1005012325373696": [
@@ -44041,6 +44056,13 @@
         "channel": "zedstoreonline",
         "ts": 1795884513.8468442,
         "price": 445.0
+      }
+    ],
+    "1005011590197780": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795885059.2519214,
+        "price": 32.8
       }
     ]
   },
