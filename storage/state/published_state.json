@@ -1360,7 +1360,7 @@
     "1005005209037696": 1793399509.450536,
     "1005007145755647": 1794312958.7225254,
     "1005011559072337": 1795725723.7734144,
-    "1005008430504420": 1795776498.2695217,
+    "1005008430504420": 1795882323.095919,
     "1005012483491590": 1794499077.363209,
     "1005009234880101": 1793441297.4632108,
     "1005012853585903": 1793384186.0456433,
@@ -4063,7 +4063,7 @@
     "Redmi Note 17 5G 6/256GB": 1794500732.7845657,
     "Honor 600 Pro 12/256GB": 1793613121.9226618,
     "HONOR X9D  12/256": 1793613330.7911599,
-    "OnePlus 13 12/256": 1793613346.3595238,
+    "OnePlus 13 12/256": 1795882323.095919,
     "Blackview Wave 7C 4/64": 1795649593.3261847,
     "POCO X8 5G 6/128": 1793613363.4510837,
     "HONOR 600 Lite  8/256": 1793613373.547554,
@@ -4725,7 +4725,6 @@
     "BOYA Mini 2 Wireless Lapel Microphone": 1795880491.1723037
   },
   "published_post_keys": [
-    "zedstoreonline:40328",
     "zedstoreonline:40329",
     "zedstoreonline:40335",
     "zedstoreonline:40336",
@@ -5724,11 +5723,12 @@
     "zedstoreonline:40883",
     "zedstoreonline:40884",
     "zedstoreonline:40885",
-    "zedstoreonline:40889"
+    "zedstoreonline:40889",
+    "zedstoreonline:40890"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795881954.312824,
+  "last_run_time": 1795882323.095919,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5755,8 +5755,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40889,
-      "last_check_time": 1795881956.4443896
+      "last_message_id": 40890,
+      "last_check_time": 1795882325.2234924
     },
     "aniscoupons": {
       "last_message_id": 35910,
@@ -6037,7 +6037,7 @@
     "1005005209037696": 328.0,
     "1005007145755647": 356.9,
     "1005011559072337": 316.2,
-    "1005008430504420": 475.4,
+    "1005008430504420": 475.0,
     "1005012483491590": 244.8,
     "1005009234880101": 355.0,
     "1005012853585903": 119.28,
@@ -38078,6 +38078,16 @@
       "price": 272.0,
       "timestamp": 1795881954.312824,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40890": {
+      "channel_msg_id": 4127,
+      "product_id": "1005008430504420",
+      "title": "OnePlus 13 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40890,
+      "price": 475.0,
+      "timestamp": 1795882323.095919,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38086,17 +38096,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795881958.5868945,
+    "last_deal_post_time": 1795882327.4174254,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795882143.129859,
+    "last_sweep_time": 1795882333.6571462,
     "last_sweep_times": {
-      "algeria": 1795882136.924476,
-      "france": 1795882143.129859
+      "algeria": 1795882327.352945,
+      "france": 1795882333.6571462
     },
     "last_deal_post_times": {
-      "algeria": 1795881958.5868945
+      "algeria": 1795882327.4174254
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38463,7 +38473,7 @@
     "1005005209037696": "zedstoreonline",
     "1005007145755647": "aniscoupons",
     "1005011559072337": "lodydeals",
-    "1005008430504420": "lodydeals",
+    "1005008430504420": "zedstoreonline",
     "1005012483491590": "aniscoupons",
     "1005009234880101": "zedstoreonline",
     "1005012853585903": "lodydeals",
@@ -43823,6 +43833,13 @@
         "channel": "zedstoreonline",
         "ts": 1795880496.3290954,
         "price": 231.2
+      }
+    ],
+    "1005008430504420": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795882320.161439,
+        "price": 475.0
       }
     ]
   },
