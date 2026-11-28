@@ -1684,7 +1684,7 @@
     "1005010142208108": 1794753124.2973137,
     "1005008534907844": 1795875530.1454737,
     "1005009577554629": 1793987289.8200357,
-    "1005010656922924": 1795631730.9372938,
+    "1005010656922924": 1795885986.266765,
     "1005008077441711": 1795259816.8338442,
     "1005006411483066": 1794500381.7712336,
     "1005012925301774": 1795862523.7079196,
@@ -4221,7 +4221,7 @@
     "Maono Wave T5 Wireless Mic": 1793987285.4130383,
     "SAMSUNG DDR3 8GB 1600v": 1793987289.8200357,
     "Realme 15 Pro (12/256GB)": 1794508546.500024,
-    "SOUNDPEATS C30 ANC Wireless Earphones": 1794852924.3222039,
+    "SOUNDPEATS C30 ANC Wireless Earphones": 1795885986.266765,
     "UGREEN 45W GaN Smart Display Charger": 1793995361.9589899,
     "Inphic PG1 PG9 RGB Wired Gaming Mouse": 1795521964.5931118,
     "realme C100d 4/128GB": 1795877545.524547,
@@ -4737,7 +4737,6 @@
     "Wired Microphone 3.5mm Plug Head": 1795884701.2310581
   },
   "published_post_keys": [
-    "aniscoupons:35152",
     "aniscoupons:35153",
     "aniscoupons:35155",
     "ecksdeal:6076",
@@ -5736,19 +5735,20 @@
     "zedstoreonline:40898",
     "zedstoreonline:40899",
     "zedstoreonline:40900",
-    "zedstoreonline:40901"
+    "zedstoreonline:40901",
+    "zedstoreonline:40902"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795885619.924559,
+  "last_run_time": 1795885986.266765,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
       "last_check_time": 1795870573.8115184
     },
     "lodydeals": {
-      "last_message_id": 47032,
-      "last_check_time": 1795885795.9388585
+      "last_message_id": 47033,
+      "last_check_time": 1795885980.683708
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -5767,8 +5767,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40901,
-      "last_check_time": 1795885622.0465963
+      "last_message_id": 40902,
+      "last_check_time": 1795885988.3729787
     },
     "aniscoupons": {
       "last_message_id": 35916,
@@ -6346,7 +6346,7 @@
     "1005010142208108": 37.25,
     "1005008534907844": 43.9,
     "1005009577554629": 10.55,
-    "1005010656922924": 19.46,
+    "1005010656922924": 23.0,
     "1005008077441711": 8.5,
     "1005012925301774": 11.0,
     "1005012959738411": 70.0,
@@ -38242,6 +38242,16 @@
       "price": 13.6,
       "timestamp": 1795885619.924559,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40902": {
+      "channel_msg_id": 4142,
+      "product_id": "1005010656922924",
+      "title": "SOUNDPEATS C30 ANC Wireless Earphones",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40902,
+      "price": 23.0,
+      "timestamp": 1795885986.266765,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38250,17 +38260,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795885624.039523,
+    "last_deal_post_time": 1795885990.2142968,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795885806.2356145,
+    "last_sweep_time": 1795885994.9601912,
     "last_sweep_times": {
-      "algeria": 1795885799.465599,
-      "france": 1795885806.2356145
+      "algeria": 1795885990.1673048,
+      "france": 1795885994.9601912
     },
     "last_deal_post_times": {
-      "algeria": 1795885624.039523
+      "algeria": 1795885990.2142968
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38937,7 +38947,7 @@
     "1005010142208108": "lodydeals",
     "1005008534907844": "zedstoreonline",
     "1005009577554629": "lodydeals",
-    "1005010656922924": "lodydeals",
+    "1005010656922924": "zedstoreonline",
     "1005008077441711": "zedstoreonline",
     "1005006411483066": "lodydeals",
     "1005012925301774": "zedstoreonline",
@@ -44095,6 +44105,13 @@
         "channel": "zedstoreonline",
         "ts": 1795885428.1193504,
         "price": 47.1
+      }
+    ],
+    "1005010656922924": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795885983.7186089,
+        "price": 23.0
       }
     ]
   },
