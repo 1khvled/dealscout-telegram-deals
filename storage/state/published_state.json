@@ -1715,7 +1715,7 @@
     "1005012048332402": 1794136369.073103,
     "1005011665465731": 1795627464.675503,
     "1005012377459743": 1795184432.291171,
-    "1005009460475870": 1794496858.1106308,
+    "1005009460475870": 1795884164.1202366,
     "1005009649079564": 1794145536.5317988,
     "1005007038022940": 1794146648.256951,
     "1005007981362777": 1794146655.1062205,
@@ -1999,7 +1999,7 @@
     "TAJMI3AT_lodydeals_46950": 1795773003.57561,
     "1005012395059515": 1795817442.1410594,
     "1005012196932716": 1795776506.4757638,
-    "1005013416923881": 1795776529.3127697,
+    "1005013416923881": 1795884156.8479884,
     "TAJMI3AT_lodydeals_46953": 1795779486.0734122,
     "1005013465406234": 1795779586.365553,
     "COUPONBULLETIN_aniscoupons_35749": 1795785843.9353843,
@@ -3378,7 +3378,8 @@
     "BOYA CastMic P60 Microphone",
     "BOYA Mini 2 Wireless Lapel Microphone",
     "Anker 140W Max GaN Charger",
-    "Anker 45W Smart Display USB-C Fast Charger"
+    "Anker 45W Smart Display USB-C Fast Charger",
+    "Honor WIN Turbo 2 8/256"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4261,7 +4262,7 @@
     "Honor 600s CN (8/256)": 1795184432.291171,
     "ويبكام OBSBOT MEET 2 Webcam 4K": 1794140022.1412559,
     "Blackview Mega 5": 1795866169.1154215,
-    "Warvank X8 Wireless Gaming Mouse": 1794496858.1106308,
+    "Warvank X8 Wireless Gaming Mouse": 1795884164.1202366,
     "Xiaoxin Pad Pro 2025 (8/128GB)": 1794995476.4520917,
     "سماعات ONIKUMA T27 لاسلكية بوضعَي اتصال 2.4GHz وBluetooth": 1794145536.5317988,
     "Lenovo Thinkplus XT88": 1794146648.256951,
@@ -4728,11 +4729,10 @@
     "BOYA CastMic P60 Microphone": 1795878289.0757008,
     "BOYA Mini 2 Wireless Lapel Microphone": 1795880491.1723037,
     "Anker 140W Max GaN Charger": 1795882865.5789862,
-    "Anker 45W Smart Display USB-C Fast Charger": 1795883231.706101
+    "Anker 45W Smart Display USB-C Fast Charger": 1795883231.706101,
+    "Honor WIN Turbo 2 8/256": 1795884156.8479884
   },
   "published_post_keys": [
-    "aniscoupons:35125",
-    "aniscoupons:35126",
     "aniscoupons:35128",
     "aniscoupons:35129",
     "aniscoupons:35134",
@@ -5730,11 +5730,13 @@
     "zedstoreonline:40893",
     "aniscoupons:35911",
     "zedstoreonline:40894",
-    "zedstoreonline:40895"
+    "zedstoreonline:40895",
+    "zedstoreonline:40896",
+    "aniscoupons:35913"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795883973.1054504,
+  "last_run_time": 1795884164.1202366,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5761,12 +5763,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40895,
-      "last_check_time": 1795883975.201711
+      "last_message_id": 40896,
+      "last_check_time": 1795884158.981242
     },
     "aniscoupons": {
-      "last_message_id": 35912,
-      "last_check_time": 1795883779.3884788
+      "last_message_id": 35914,
+      "last_check_time": 1795884167.0752313
     },
     "bnddeals": {
       "last_message_id": 51451,
@@ -6365,7 +6367,7 @@
     "1005012048332402": 193.1,
     "1005011665465731": 2.9,
     "1005012377459743": 313.59,
-    "1005009460475870": 6.7,
+    "1005009460475870": 5.6,
     "1005009649079564": 19.4,
     "1005007038022940": 5.49,
     "1005007981362777": 5.69,
@@ -38155,6 +38157,26 @@
       "price": 23.7,
       "timestamp": 1795883973.1054504,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40896": {
+      "channel_msg_id": 4134,
+      "product_id": "1005013416923881",
+      "title": "Honor WIN Turbo 2 8/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40896,
+      "price": 380.0,
+      "timestamp": 1795884156.8479884,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:35913": {
+      "channel_msg_id": 4135,
+      "product_id": "1005009460475870",
+      "title": "Warvank X8 Wireless Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 35913,
+      "price": 5.6,
+      "timestamp": 1795884164.1202366,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38163,17 +38185,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795883977.1272218,
+    "last_deal_post_time": 1795884168.5607355,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795883987.6264691,
+    "last_sweep_time": 1795884175.4760492,
     "last_sweep_times": {
-      "algeria": 1795883977.086277,
-      "france": 1795883987.6264691
+      "algeria": 1795884168.5005388,
+      "france": 1795884175.4760492
     },
     "last_deal_post_times": {
-      "algeria": 1795883977.1272218
+      "algeria": 1795884168.5607355
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40546,7 +40568,8 @@
     "BOYA CastMic P60 Microphone": "zedstoreonline",
     "BOYA Mini 2 Wireless Lapel Microphone": "zedstoreonline",
     "Anker 140W Max GaN Charger": "zedstoreonline",
-    "Anker 45W Smart Display USB-C Fast Charger": "zedstoreonline"
+    "Anker 45W Smart Display USB-C Fast Charger": "zedstoreonline",
+    "Honor WIN Turbo 2 8/256": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -41344,7 +41367,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35067",
     "aniscoupons:35073",
     "aniscoupons:35078",
     "aniscoupons:35082",
@@ -42343,7 +42365,8 @@
     "zedstoreonline:40887",
     "zedstoreonline:40888",
     "aniscoupons:35910",
-    "aniscoupons:35912"
+    "aniscoupons:35912",
+    "aniscoupons:35914"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -43950,6 +43973,25 @@
         "channel": "zedstoreonline",
         "ts": 1795883970.1807394,
         "price": 23.7
+      }
+    ],
+    "1005013416923881": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795884153.7510931,
+        "price": 380.0
+      }
+    ],
+    "1005009460475870": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795884161.386211,
+        "price": 5.6
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795884166.851191,
+        "price": 5.6
       }
     ]
   },
