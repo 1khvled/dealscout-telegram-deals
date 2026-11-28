@@ -1718,7 +1718,7 @@
     "1005007038022940": 1794146648.256951,
     "1005007981362777": 1794146655.1062205,
     "1005007097302001": 1795290134.3000894,
-    "1005013361453762": 1795862621.4177294,
+    "1005013361453762": 1795878648.140761,
     "1005013240296031": 1794216974.0881407,
     "1005012670472055": 1795023369.0864155,
     "1005013476568095": 1794169846.8168333,
@@ -3911,7 +3911,7 @@
     "Realme 15T 8/256GB": 1793543739.1061752,
     "Blackview MEGA 12  12/256": 1793478769.6023057,
     "Lenovo Xiaoxin Pad Pro 2025 12.7  inch": 1793478774.2399445,
-    "HONOR Pad V9  8/256": 1794996034.6024883,
+    "HONOR Pad V9  8/256": 1795878648.140761,
     "Blackview LINK 1 Kids": 1794771014.8038359,
     "realme Watch S5 – Stunning AMOLED Display, 20-Day Battery Life & 110 Sports Modes": 1793490079.2945042,
     "COLMI i28 Ultra AI Smartwatch – AMOLED Display,": 1793490090.28376,
@@ -4721,7 +4721,6 @@
     "BOYA CastMic P60 Microphone": 1795878289.0757008
   },
   "published_post_keys": [
-    "lodydeals:46629",
     "zedstoreonline:40317",
     "zedstoreonline:40320",
     "zedstoreonline:40321",
@@ -5720,11 +5719,12 @@
     "lodydeals:47024",
     "zedstoreonline:40879",
     "lodydeals:47025",
-    "zedstoreonline:40880"
+    "zedstoreonline:40880",
+    "zedstoreonline:40881"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795878473.2623482,
+  "last_run_time": 1795878648.140761,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6173,
@@ -5751,8 +5751,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40880,
-      "last_check_time": 1795878475.3667953
+      "last_message_id": 40881,
+      "last_check_time": 1795878650.274334
     },
     "aniscoupons": {
       "last_message_id": 35905,
@@ -38013,6 +38013,16 @@
       "price": 39.8,
       "timestamp": 1795878473.2623482,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40881": {
+      "channel_msg_id": 4121,
+      "product_id": "1005013361453762",
+      "title": "HONOR Pad V9  8/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40881,
+      "price": 280.0,
+      "timestamp": 1795878648.140761,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -38021,17 +38031,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795878477.1291258,
+    "last_deal_post_time": 1795878652.3717456,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795878488.6326895,
+    "last_sweep_time": 1795878667.6013815,
     "last_sweep_times": {
-      "algeria": 1795878477.0799267,
-      "france": 1795878488.6326895
+      "algeria": 1795878652.3112655,
+      "france": 1795878667.6013815
     },
     "last_deal_post_times": {
-      "algeria": 1795878477.1291258
+      "algeria": 1795878652.3717456
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -38745,7 +38755,7 @@
     "1005007038022940": "lodydeals",
     "1005007981362777": "lodydeals",
     "1005007097302001": "lodydeals",
-    "1005013361453762": "aniscoupons",
+    "1005013361453762": "zedstoreonline",
     "1005013240296031": "lodydeals",
     "1005012670472055": "lodydeals",
     "1005010062128237": "lodydeals",
@@ -42989,6 +42999,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1795862618.60379,
+        "price": 280.0
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795878645.832177,
         "price": 280.0
       }
     ],
