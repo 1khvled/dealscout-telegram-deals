@@ -1447,7 +1447,7 @@
     "1005012839355198": 1794822570.4027405,
     "1005010133081414": 1793467151.9364934,
     "1005005373032877": 1795950813.30705,
-    "1005007869955343": 1795863051.4933047,
+    "1005007869955343": 1795958657.8023152,
     "1005012644570693": 1793441338.6619778,
     "1005003949106838": 1795876851.8979256,
     "1005012436082838": 1793733101.535615,
@@ -3907,7 +3907,7 @@
     "OnePlus Turbo 6X Pro 8/128": 1795650497.61249,
     "Soundcore by Anker Life Q30 Hybrid Active Noise Cancelling Headphones": 1793448587.6507976,
     "بروجكتور Magcubic HY300 max – أوتو فوكس، Android 14، إضاءة 400 ANSI": 1793448612.7938895,
-    "MAONO PD100X Dynamic Microphone": 1795863051.4933047,
+    "MAONO PD100X Dynamic Microphone": 1795958657.8023152,
     "Soundcore by Anker P20i": 1795949485.0844226,
     "CUSU Memory DDR5  32GB(16GBX2) 5600MHz": 1793448632.7055113,
     "OPPO FIND X9 Pro": 1794486542.3386803,
@@ -4789,7 +4789,6 @@
     "Digital Weight Scale": 1795954437.2204785
   },
   "published_post_keys": [
-    "aniscoupons:35256",
     "aniscoupons:35259",
     "ecksdeal:6091",
     "ecksdeal:6092",
@@ -5788,11 +5787,12 @@
     "aniscoupons:36009",
     "zedstoreonline:40972",
     "aniscoupons:36010",
-    "aniscoupons:36012"
+    "aniscoupons:36012",
+    "zedstoreonline:40976"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795957383.6015134,
+  "last_run_time": 1795958657.8023152,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5819,12 +5819,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40975,
-      "last_check_time": 1795957559.1428173
+      "last_message_id": 40976,
+      "last_check_time": 1795958659.9374
     },
     "aniscoupons": {
-      "last_message_id": 36013,
-      "last_check_time": 1795958475.7595177
+      "last_message_id": 36014,
+      "last_check_time": 1795958662.3308656
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -39375,6 +39375,16 @@
       "price": 67.7,
       "timestamp": 1795957383.6015134,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40976": {
+      "channel_msg_id": 4250,
+      "product_id": "1005007869955343",
+      "title": "MAONO PD100X Dynamic Microphone",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40976,
+      "price": 35.9,
+      "timestamp": 1795958657.8023152,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39383,17 +39393,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795957387.176357,
+    "last_deal_post_time": 1795958663.44455,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795958481.4758193,
+    "last_sweep_time": 1795958667.9805784,
     "last_sweep_times": {
-      "algeria": 1795958476.7175112,
-      "france": 1795958481.4758193
+      "algeria": 1795958663.3841116,
+      "france": 1795958667.9805784
     },
     "last_deal_post_times": {
-      "algeria": 1795957387.176357
+      "algeria": 1795958663.44455
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -42593,7 +42603,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35157",
     "aniscoupons:35158",
     "aniscoupons:35168",
     "aniscoupons:35169",
@@ -43592,7 +43601,8 @@
     "aniscoupons:36011",
     "zedstoreonline:40974",
     "zedstoreonline:40975",
-    "aniscoupons:36013"
+    "aniscoupons:36013",
+    "aniscoupons:36014"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -44802,6 +44812,11 @@
         "channel": "aniscoupons",
         "ts": 1795958475.538521,
         "price": 6.8
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795958662.1098704,
+        "price": 6.8
       }
     ],
     "1005013399086495": [
@@ -44816,6 +44831,13 @@
         "channel": "aniscoupons",
         "ts": 1795957380.2684941,
         "price": 67.7
+      }
+    ],
+    "1005007869955343": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795958655.3114922,
+        "price": 35.9
       }
     ]
   },
