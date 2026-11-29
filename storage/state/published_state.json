@@ -1432,7 +1432,7 @@
     "1005011790544318": 1795882865.5789862,
     "1005010266614743": 1793380310.000534,
     "1005006990064696": 1795950409.0604548,
-    "1005013254642366": 1795877726.6965332,
+    "1005013254642366": 1795960311.8729954,
     "1005012725188908": 1793467076.3852122,
     "1005013224329670": 1795883231.706101,
     "1005010039614599": 1795948024.8952954,
@@ -1662,7 +1662,7 @@
     "1005008429979494": 1793741666.9686077,
     "1005004795387201": 1793742770.1634803,
     "1005010702983351": 1794998780.0409262,
-    "1005008366962319": 1795863981.914286,
+    "1005008366962319": 1795960317.5543334,
     "1005005058037424": 1793779907.9964287,
     "1005012946895000": 1793793714.105913,
     "1005012150344482": 1795943398.4710503,
@@ -4260,7 +4260,7 @@
     "SAMSUNG DDR3 8GB 1600v": 1793987289.8200357,
     "Realme 15 Pro (12/256GB)": 1794508546.500024,
     "SOUNDPEATS C30 ANC Wireless Earphones": 1795885986.266765,
-    "UGREEN 45W GaN Smart Display Charger": 1793995361.9589899,
+    "UGREEN 45W GaN Smart Display Charger": 1795960311.8729954,
     "Inphic PG1 PG9 RGB Wired Gaming Mouse": 1795521964.5931118,
     "realme C100d 4/128GB": 1795943434.5406528,
     "Zeblaze GTS 3 Pro AMOLED": 1794500381.7712336,
@@ -4383,7 +4383,7 @@
     "Vivo X300  12/256GB": 1794394604.3664222,
     "CMF Buds 2a Bluetooth 5.4 Up to 31H of playback 12.4mm Driver 42dB ANC 4HD": 1794396619.5833008,
     "Electronic Body Scale": 1794400568.4819298,
-    "Kootiion X15 M.2 SSD NVMe 256GB": 1795863981.914286,
+    "Kootiion X15 M.2 SSD NVMe 256GB": 1795960317.5543334,
     "SoundPEATS C30 Hybrid ANC -52dB": 1794407013.7230165,
     "Somnambulist SSD 120GB": 1794524556.2538168,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 M.2 1TB": 1794492627.75024,
@@ -4789,8 +4789,6 @@
     "Digital Weight Scale": 1795954437.2204785
   },
   "published_post_keys": [
-    "ecksdeal:6091",
-    "ecksdeal:6092",
     "ecksdeal:6093",
     "aniscoupons:35260",
     "lodydeals:46645",
@@ -5788,11 +5786,13 @@
     "aniscoupons:36010",
     "aniscoupons:36012",
     "zedstoreonline:40976",
-    "zedstoreonline:40977"
+    "zedstoreonline:40977",
+    "zedstoreonline:40980",
+    "aniscoupons:36018"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795958841.1492333,
+  "last_run_time": 1795960317.5543334,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5819,12 +5819,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40979,
-      "last_check_time": 1795960122.2057998
+      "last_message_id": 40980,
+      "last_check_time": 1795960313.9705763
     },
     "aniscoupons": {
-      "last_message_id": 36017,
-      "last_check_time": 1795959763.2549133
+      "last_message_id": 36018,
+      "last_check_time": 1795960319.6493087
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -6154,7 +6154,7 @@
     "1005010266614743": 57.8,
     "1005012741268303": 33.7,
     "1005006990064696": 42.1,
-    "1005013254642366": 25.51,
+    "1005013254642366": 25.5,
     "1005012725188908": 35.4,
     "1005013224329670": 22.0,
     "1005010039614599": 43.24,
@@ -39395,6 +39395,26 @@
       "price": 20.2,
       "timestamp": 1795958841.1492333,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40980": {
+      "channel_msg_id": 4252,
+      "product_id": "1005013254642366",
+      "title": "UGREEN 45W GaN Smart Display Charger",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40980,
+      "price": 25.5,
+      "timestamp": 1795960311.8729954,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36018": {
+      "channel_msg_id": 4253,
+      "product_id": "1005008366962319",
+      "title": "Kootiion X15 M.2 SSD NVMe 256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36018,
+      "price": 30.0,
+      "timestamp": 1795960317.5543334,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39403,17 +39423,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795958845.0103114,
+    "last_deal_post_time": 1795960320.6630597,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795960128.3931887,
+    "last_sweep_time": 1795960324.4967577,
     "last_sweep_times": {
-      "algeria": 1795960123.7380307,
-      "france": 1795960128.3931887
+      "algeria": 1795960320.6196685,
+      "france": 1795960324.4967577
     },
     "last_deal_post_times": {
-      "algeria": 1795958845.0103114
+      "algeria": 1795960320.6630597
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -39837,7 +39857,7 @@
     "1005010266614743": "zedstoreonline",
     "1005012741268303": "zedstoreonline",
     "1005006990064696": "aniscoupons",
-    "1005013254642366": "lodydeals",
+    "1005013254642366": "zedstoreonline",
     "1005012725188908": "zedstoreonline",
     "1005013224329670": "zedstoreonline",
     "1005010039614599": "aniscoupons",
@@ -44875,6 +44895,20 @@
         "channel": "zedstoreonline",
         "ts": 1795958838.7049701,
         "price": 20.2
+      }
+    ],
+    "1005013254642366": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795960309.8178332,
+        "price": 25.5
+      }
+    ],
+    "1005008366962319": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795960315.492842,
+        "price": 30.0
       }
     ]
   },
