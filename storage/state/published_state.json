@@ -1964,7 +1964,7 @@
     "1005006995294624": 1795527391.8790212,
     "1005012899783721": 1795891664.2338977,
     "1005013423776757": 1795603012.8186684,
-    "1005012383444183": 1795893502.4909804,
+    "1005012383444183": 1795954249.963055,
     "1005013519635614": 1795546736.9831076,
     "33061115247": 1795547454.3449724,
     "1005012374298987": 1795725779.0574965,
@@ -4663,7 +4663,7 @@
     "طابعة XL-P801 الحرارية المتنقلة: طباعة A4 فورية، قابلة لإعادة": 1795535124.479775,
     "TCL Alcatel 1023": 1795891664.2338977,
     "ULTRALIGHT TRAVEL HAMMOCK": 1795540462.4924362,
-    "OPPO Enco Buds3 True Wireless Earbuds": 1795893502.4909804,
+    "OPPO Enco Buds3 True Wireless Earbuds": 1795954249.963055,
     "Digital weight scale": 1795546908.1570234,
     "Lefon F35 Wireless Mouse Vertical": 1795547454.3449724,
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
@@ -4787,7 +4787,6 @@
     "MAONO T5 Wireless Mic": 1795950803.8092916
   },
   "published_post_keys": [
-    "zedstoreonline:40387",
     "aniscoupons:35250",
     "aniscoupons:35251",
     "aniscoupons:35252",
@@ -5786,11 +5785,12 @@
     "zedstoreonline:40966",
     "aniscoupons:36001",
     "zedstoreonline:40968",
-    "aniscoupons:36003"
+    "aniscoupons:36003",
+    "aniscoupons:36006"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795953149.2483115,
+  "last_run_time": 1795954249.963055,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5821,8 +5821,8 @@
       "last_check_time": 1795953144.8025675
     },
     "aniscoupons": {
-      "last_message_id": 36005,
-      "last_check_time": 1795953879.2479882
+      "last_message_id": 36006,
+      "last_check_time": 1795954252.0699408
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -39293,6 +39293,16 @@
       "price": 22.49,
       "timestamp": 1795953149.2483115,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36006": {
+      "channel_msg_id": 4242,
+      "product_id": "1005012383444183",
+      "title": "OPPO Enco Buds3 True Wireless Earbuds",
+      "channel": "aniscoupons",
+      "source_msg_id": 36006,
+      "price": 22.35,
+      "timestamp": 1795954249.963055,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39301,17 +39311,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795953153.7117174,
+    "last_deal_post_time": 1795954253.3042257,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795954080.9756224,
+    "last_sweep_time": 1795954257.4094625,
     "last_sweep_times": {
-      "algeria": 1795954074.2246594,
-      "france": 1795954080.9756224
+      "algeria": 1795954253.256028,
+      "france": 1795954257.4094625
     },
     "last_deal_post_times": {
-      "algeria": 1795953153.7117174
+      "algeria": 1795954253.3042257
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44652,6 +44662,13 @@
         "channel": "aniscoupons",
         "ts": 1795953146.4947686,
         "price": 22.49
+      }
+    ],
+    "1005012383444183": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795954247.666142,
+        "price": 22.35
       }
     ]
   },
