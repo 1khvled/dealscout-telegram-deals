@@ -1428,14 +1428,14 @@
     "1005007375332966": 1793467173.1692383,
     "1005012543970886": 1793467209.762414,
     "1005013222073946": 1794492985.70064,
-    "1005010485068924": 1795947670.7644725,
+    "1005010485068924": 1795970044.5952551,
     "1005013245248248": 1793467100.7719579,
     "1005011790544318": 1795882865.5789862,
     "1005010266614743": 1793380310.000534,
     "1005006990064696": 1795950409.0604548,
     "1005013254642366": 1795960311.8729954,
     "1005012725188908": 1793467076.3852122,
-    "1005013224329670": 1795883231.706101,
+    "1005013224329670": 1795970037.6672728,
     "1005010039614599": 1795948024.8952954,
     "1005004828097942": 1793380362.9885337,
     "1005006495503659": 1795969668.9571762,
@@ -3945,7 +3945,7 @@
     "TicWatch Pro 5 Wear OS Smartwatch NFC 5ATM (Refurbished)": 1793467173.1692383,
     "Redmi Pad 2 Pro (8/256GB)": 1793467181.5819678,
     "Poco Pad M1 (8/256GB)": 1793467199.494143,
-    "Soundcore P30i by Anker": 1795947670.7644725,
+    "Soundcore P30i by Anker": 1795970044.5952551,
     "Black Shark Neo2": 1793467209.762414,
     "MSI PRO X870E-P WIFI AM5 Motherboard used": 1793467230.0211325,
     "Soundcore by Anker Space One Pro": 1793467240.7535586,
@@ -4775,7 +4775,7 @@
     "BOYA CastMic P60 Microphone": 1795878289.0757008,
     "BOYA Mini 2 Wireless Lapel Microphone": 1795880491.1723037,
     "Anker 140W Max GaN Charger": 1795882865.5789862,
-    "Anker 45W Smart Display USB-C Fast Charger": 1795883231.706101,
+    "Anker 45W Smart Display USB-C Fast Charger": 1795970037.6672728,
     "Honor WIN Turbo 2 8/256": 1795947494.3452861,
     "Wired Microphone 3.5mm Plug Head": 1795884701.2310581,
     "SMAILWOLF M3 Gaming Mouse 12000 DPI": 1795887106.4153936,
@@ -4797,8 +4797,6 @@
     "Adapter Type C to A": 1795969125.1059716
   },
   "published_post_keys": [
-    "bnddeals:51317",
-    "aniscoupons:35278",
     "aniscoupons:35280",
     "bnddeals:51321",
     "ecksdeal:6108",
@@ -5796,11 +5794,13 @@
     "zedstoreonline:40997",
     "aniscoupons:36033",
     "ecksdeal:6180",
-    "ecksdeal:6182"
+    "ecksdeal:6182",
+    "zedstoreonline:40998",
+    "aniscoupons:36035"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795969677.7255073,
+  "last_run_time": 1795970044.5952551,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6182,
@@ -5827,12 +5827,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40997,
-      "last_check_time": 1795969318.2320845
+      "last_message_id": 40998,
+      "last_check_time": 1795970039.7557118
     },
     "aniscoupons": {
-      "last_message_id": 36034,
-      "last_check_time": 1795969491.8656352
+      "last_message_id": 36035,
+      "last_check_time": 1795970046.682502
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -39684,6 +39684,26 @@
       "price": 57.09,
       "timestamp": 1795969677.7255073,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40998": {
+      "channel_msg_id": 4280,
+      "product_id": "1005013224329670",
+      "title": "Anker 45W Smart Display USB-C Fast Charger",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40998,
+      "price": 22.0,
+      "timestamp": 1795970037.6672728,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36035": {
+      "channel_msg_id": 4281,
+      "product_id": "1005010485068924",
+      "title": "Soundcore P30i by Anker",
+      "channel": "aniscoupons",
+      "source_msg_id": 36035,
+      "price": 22.4,
+      "timestamp": 1795970044.5952551,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39692,17 +39712,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795969682.664115,
+    "last_deal_post_time": 1795970047.489588,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795969860.8042653,
+    "last_sweep_time": 1795970052.438485,
     "last_sweep_times": {
-      "algeria": 1795969854.216579,
-      "france": 1795969860.8042653
+      "algeria": 1795970047.4499755,
+      "france": 1795970052.438485
     },
     "last_deal_post_times": {
-      "algeria": 1795969682.664115
+      "algeria": 1795970047.489588
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44929,6 +44949,11 @@
         "channel": "zedstoreonline",
         "ts": 1795952601.0156043,
         "price": 21.4
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795970042.678737,
+        "price": 22.4
       }
     ],
     "1005008645323478": [
@@ -45393,6 +45418,13 @@
         "channel": "ecksdeal",
         "ts": 1795969675.170711,
         "price": 57.09
+      }
+    ],
+    "1005013224329670": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795970035.3154197,
+        "price": 22.0
       }
     ]
   },
