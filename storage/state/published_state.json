@@ -1614,7 +1614,7 @@
     "1005010285419688": 1793613895.6129942,
     "1005007805750092": 1793613900.590816,
     "1005006966360399": 1793613905.8870661,
-    "1005010706590867": 1795862575.6018698,
+    "1005010706590867": 1795962511.414631,
     "1005010428947440": 1795601370.637946,
     "1005010585654037": 1795088190.1400514,
     "1005013137304827": 1793613926.9213502,
@@ -4137,7 +4137,7 @@
     "MEN SQUARE QUARTZ WATCH": 1793613895.6129942,
     "ONEPLUS 80W CHARGER": 1793613900.590816,
     "GAMINJA WIRELESS CONTROLLER": 1793613905.8870661,
-    "ATTACK SHARK R1": 1795862575.6018698,
+    "ATTACK SHARK R1": 1795962511.414631,
     "Soundcore Select 4 Go": 1795601370.637946,
     "Mortal Android TV Box": 1793613921.841963,
     "HONOR 600s 8/256GB": 1793613926.9213502,
@@ -4791,7 +4791,6 @@
     "SounPeats Space": 1795961787.0742278
   },
   "published_post_keys": [
-    "lodydeals:46648",
     "lodydeals:46652",
     "lodydeals:46653",
     "ecksdeal:6094",
@@ -5790,11 +5789,12 @@
     "zedstoreonline:40985",
     "aniscoupons:36021",
     "zedstoreonline:40986",
-    "aniscoupons:36022"
+    "aniscoupons:36022",
+    "zedstoreonline:40987"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795962162.7871814,
+  "last_run_time": 1795962511.414631,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5821,8 +5821,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40986,
-      "last_check_time": 1795962154.4397624
+      "last_message_id": 40987,
+      "last_check_time": 1795962513.517328
     },
     "aniscoupons": {
       "last_message_id": 36022,
@@ -39477,6 +39477,16 @@
       "price": 338.2,
       "timestamp": 1795962162.7871814,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40987": {
+      "channel_msg_id": 4260,
+      "product_id": "1005010706590867",
+      "title": "ATTACK SHARK R1",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40987,
+      "price": 16.1,
+      "timestamp": 1795962511.414631,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39485,17 +39495,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795962166.220169,
+    "last_deal_post_time": 1795962515.3541563,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795962331.1578352,
+    "last_sweep_time": 1795962520.1764412,
     "last_sweep_times": {
-      "algeria": 1795962326.5556874,
-      "france": 1795962331.1578352
+      "algeria": 1795962515.3097181,
+      "france": 1795962520.1764412
     },
     "last_deal_post_times": {
-      "algeria": 1795962166.220169
+      "algeria": 1795962515.3541563
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -45032,6 +45042,13 @@
         "channel": "aniscoupons",
         "ts": 1795962159.9453318,
         "price": 338.2
+      }
+    ],
+    "1005010706590867": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795962508.9377942,
+        "price": 16.1
       }
     ]
   },
