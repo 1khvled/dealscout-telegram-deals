@@ -1945,7 +1945,7 @@
     "1005013572353302": 1795947319.4810688,
     "1005012172081619": 1795863252.839756,
     "1005007869625249": 1795794071.5091987,
-    "1005013572273568": 1795633212.2650673,
+    "1005013572273568": 1795951502.8143306,
     "COUPONBULLETIN_lodydeals_46823": 1795474088.8029113,
     "1005006444231276": 1795501553.790957,
     "1005012841531067": 1795521179.58605,
@@ -4639,7 +4639,7 @@
     "CUSU RAM DDR4 3200MHz 16GB": 1795794071.5091987,
     "BOYA Mini 2 Wireless Lavalier Microphone": 1795466729.299068,
     "عودة المايك الأسطوري ما تراطيش": 1795467282.6052318,
-    "ADATA XPG DDR4 8GBx2 3200Mhz": 1795633212.2650673,
+    "ADATA XPG DDR4 8GBx2 3200Mhz": 1795951502.8143306,
     "أفضل مايك لصناعة المحتوى": 1795474088.8029113,
     "ADATA XPG DDR4 Ram  8GB×2 3200MHZ": 1795476463.9675937,
     "CUSU DDR4 16GB 3200MHz": 1795521167.1145995,
@@ -4787,7 +4787,6 @@
     "MAONO T5 Wireless Mic": 1795950803.8092916
   },
   "published_post_keys": [
-    "aniscoupons:35245",
     "zedstoreonline:40384",
     "zedstoreonline:40385",
     "aniscoupons:35248",
@@ -5786,19 +5785,20 @@
     "lodydeals:47042",
     "aniscoupons:35999",
     "lodydeals:47044",
-    "aniscoupons:36000"
+    "aniscoupons:36000",
+    "lodydeals:47045"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795951320.789797,
+  "last_run_time": 1795951502.8143306,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
       "last_check_time": 1795902110.541887
     },
     "lodydeals": {
-      "last_message_id": 47044,
-      "last_check_time": 1795950956.9941359
+      "last_message_id": 47045,
+      "last_check_time": 1795951504.9102058
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6627,7 +6627,7 @@
     "1005013572353302": 13.2,
     "1005012172081619": 22.49,
     "1005007869625249": 82.7,
-    "1005013572273568": 71.99,
+    "1005013572273568": 74.18,
     "1005006444231276": 6.8,
     "1005012841531067": 171.97,
     "1005012927159948": 188.71,
@@ -39243,6 +39243,16 @@
       "price": 48.4,
       "timestamp": 1795951320.789797,
       "status": "ACTIVE"
+    },
+    "lodydeals:47045": {
+      "channel_msg_id": 4237,
+      "product_id": "1005013572273568",
+      "title": "ADATA XPG DDR4 8GBx2 3200Mhz",
+      "channel": "lodydeals",
+      "source_msg_id": 47045,
+      "price": 74.18,
+      "timestamp": 1795951502.8143306,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39251,17 +39261,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795951323.9446187,
+    "last_deal_post_time": 1795951510.304352,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795951328.5557485,
+    "last_sweep_time": 1795951514.143597,
     "last_sweep_times": {
-      "algeria": 1795951323.8887815,
-      "france": 1795951328.5557485
+      "algeria": 1795951510.260049,
+      "france": 1795951514.143597
     },
     "last_deal_post_times": {
-      "algeria": 1795951323.9446187
+      "algeria": 1795951510.304352
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44542,6 +44552,13 @@
         "channel": "aniscoupons",
         "ts": 1795951317.9258163,
         "price": 48.4
+      }
+    ],
+    "1005013572273568": [
+      {
+        "channel": "lodydeals",
+        "ts": 1795951500.6902356,
+        "price": 74.18
       }
     ]
   },
