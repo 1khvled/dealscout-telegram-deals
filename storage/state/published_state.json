@@ -1669,7 +1669,7 @@
     "1005006972551834": 1793793774.6743867,
     "1005010169268165": 1795880491.1723037,
     "1005010702038861": 1794935200.9462438,
-    "1005009313079431": 1795947286.696935,
+    "1005009313079431": 1795965444.377303,
     "1005010702511858": 1795011758.367623,
     "1005008554218453": 1793908979.1776278,
     "1005012499433797": 1794683885.7547128,
@@ -4628,7 +4628,7 @@
     "Oneplus Turbo 6V 8/256GB": 1795376024.6586418,
     "Walram SSD 480GB": 1795381174.309368,
     "Walram SSD 500GB": 1795801457.3102763,
-    "WALRAM SSD SATA 512GB": 1795947286.696935,
+    "WALRAM SSD SATA 512GB": 1795965444.377303,
     "KOOTION SATA3 SSD 256GB": 1795424517.998026,
     "KOOTION SATA 3 SSD": 1795501558.4890077,
     "OPPO A7 Pro Max 8/128": 1795603047.258251,
@@ -4791,7 +4791,6 @@
     "SounPeats Space": 1795961787.0742278
   },
   "published_post_keys": [
-    "ecksdeal:6094",
     "ecksdeal:6096",
     "ecksdeal:6097",
     "zedstoreonline:40398",
@@ -5790,11 +5789,12 @@
     "aniscoupons:36022",
     "zedstoreonline:40987",
     "zedstoreonline:40989",
-    "aniscoupons:36025"
+    "aniscoupons:36025",
+    "zedstoreonline:40991"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795964904.6367548,
+  "last_run_time": 1795965444.377303,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5822,7 +5822,7 @@
     },
     "zedstoreonline": {
       "last_message_id": 40992,
-      "last_check_time": 1795965263.0210695
+      "last_check_time": 1795965444.377303
     },
     "aniscoupons": {
       "last_message_id": 36025,
@@ -39507,6 +39507,16 @@
       "price": 6.8,
       "timestamp": 1795964904.6367548,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40991": {
+      "channel_msg_id": 4263,
+      "product_id": "1005009313079431",
+      "title": "WALRAM SSD SATA 512GB",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40991,
+      "price": 38.9,
+      "timestamp": 1795965444.377303,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39515,17 +39525,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795964908.0171196,
+    "last_deal_post_time": 1795965448.1040277,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795965270.503413,
+    "last_sweep_time": 1795965454.2072675,
     "last_sweep_times": {
-      "algeria": 1795965265.0902443,
-      "france": 1795965270.503413
+      "algeria": 1795965448.0680552,
+      "france": 1795965454.2072675
     },
     "last_deal_post_times": {
-      "algeria": 1795964908.0171196
+      "algeria": 1795965448.1040277
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44482,6 +44492,11 @@
         "channel": "lodydeals",
         "ts": 1795950809.9158401,
         "price": 38.94
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795965441.960765,
+        "price": 38.9
       }
     ],
     "1005012574108028": [
