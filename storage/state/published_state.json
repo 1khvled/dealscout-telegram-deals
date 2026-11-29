@@ -1041,7 +1041,7 @@
     "9998887952": 1790887952.6119926,
     "9998887972": 1790887972.157133,
     "100500777666555": 1793956903.3513582,
-    "1005011778621042": 1795943423.395106,
+    "1005011778621042": 1795976859.8716965,
     "9998888080": 1790888080.3099577,
     "1005009234854371": 1793543664.66204,
     "1005006533038973": 1791104468.758226,
@@ -3819,7 +3819,7 @@
     "Realme GT8": 1794996403.594225,
     "Realme C100  6/128GB": 1793448628.3734028,
     "معالج Ryzen 5 5600XT": 1793299476.5930903,
-    "معالج Ryzen 7 5700X": 1795728341.4401183,
+    "معالج Ryzen 7 5700X": 1795976859.8716965,
     "ASRock B550 Phantom Gaming 4 Motherboard": 1793467234.8425448,
     "الوحش الأكبر من": 1793299528.9348502,
     "نسخة صينية": 1793299536.9978156,
@@ -4809,7 +4809,6 @@
     "QCY buds Wireless Earphone": 1795976499.5153053
   },
   "published_post_keys": [
-    "zedstoreonline:40423",
     "ecksdeal:6110",
     "zedstoreonline:40424",
     "aniscoupons:35291",
@@ -5808,15 +5807,16 @@
     "zedstoreonline:41002",
     "ecksdeal:6183",
     "ecksdeal:6184",
-    "ecksdeal:6185"
+    "ecksdeal:6185",
+    "ecksdeal:6186"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795976683.538166,
+  "last_run_time": 1795976859.8716965,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6185,
-      "last_check_time": 1795976685.6464741
+      "last_message_id": 6187,
+      "last_check_time": 1795976863.312269
     },
     "lodydeals": {
       "last_message_id": 47053,
@@ -5865,7 +5865,7 @@
     "1005007279793099": 13.7,
     "1005008829227075": 24.76,
     "100500777666555": 20.0,
-    "1005011778621042": 119.5,
+    "1005011778621042": 119.59,
     "1005012312990781": 92.31,
     "1005009234854371": 13.3,
     "1005006533038973": 21.81,
@@ -39849,6 +39849,16 @@
       "price": 338.24,
       "timestamp": 1795976683.538166,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6186": {
+      "channel_msg_id": 4296,
+      "product_id": "1005011778621042",
+      "title": "معالج Ryzen 7 5700X",
+      "channel": "ecksdeal",
+      "source_msg_id": 6186,
+      "price": 119.59,
+      "timestamp": 1795976859.8716965,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39857,17 +39867,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795976688.3504994,
+    "last_deal_post_time": 1795976866.7688265,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795976693.3956892,
+    "last_sweep_time": 1795976878.637384,
     "last_sweep_times": {
-      "algeria": 1795976688.3016236,
-      "france": 1795976693.3956892
+      "algeria": 1795976866.7075324,
+      "france": 1795976878.637384
     },
     "last_deal_post_times": {
-      "algeria": 1795976688.3504994
+      "algeria": 1795976866.7688265
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40020,7 +40030,7 @@
     "1005007345108759": "ecksdeal",
     "1005007394028808": "aniscoupons",
     "1005007394197021": "lodydeals",
-    "1005011778621042": "zedstoreonline",
+    "1005011778621042": "ecksdeal",
     "1005012571601398": "aniscoupons",
     "1005013290515237": "aniscoupons",
     "1005012264415744": "megaphonna",
@@ -43077,7 +43087,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35201",
     "aniscoupons:35205",
     "aniscoupons:35218",
     "aniscoupons:35220",
@@ -44076,7 +44085,8 @@
     "zedstoreonline:41001",
     "aniscoupons:36042",
     "lodydeals:47050",
-    "lodydeals:47051"
+    "lodydeals:47051",
+    "ecksdeal:6187"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -44725,6 +44735,11 @@
         "channel": "aniscoupons",
         "ts": 1795952605.2312834,
         "price": 119.5
+      },
+      {
+        "channel": "ecksdeal",
+        "ts": 1795976857.1808884,
+        "price": 119.59
       }
     ],
     "1005013482874428": [
@@ -45544,6 +45559,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1795962508.9377942,
+        "price": 16.1
+      },
+      {
+        "channel": "ecksdeal",
+        "ts": 1795976863.0809243,
         "price": 16.1
       }
     ],
