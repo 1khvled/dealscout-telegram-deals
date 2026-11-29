@@ -1517,7 +1517,7 @@
     "1005011550075220": 1794847073.6855137,
     "1005009806856302": 1794779736.0691626,
     "1005009980316035": 1793542552.2730343,
-    "1005005905462505": 1795863266.3727748,
+    "1005005905462505": 1795951320.789797,
     "1005008248133489": 1794475825.54016,
     "1005008684239370": 1795875169.8516784,
     "1005011583202464": 1795810080.2769432,
@@ -3858,7 +3858,7 @@
     "Anker 45W Smart Display USB-C Fast Charger – PD Quick Charge": 1793380335.1434295,
     "IQOO 15T": 1793380343.534803,
     "Soundcore by Anker Life Q30": 1795948024.8952954,
-    "FIFINE AM8 USB/XLR Dynamic Microphone": 1795863266.3727748,
+    "FIFINE AM8 USB/XLR Dynamic Microphone": 1795951320.789797,
     "MAONO DGM20 USB Gaming Microphone": 1795867635.8255944,
     "MAONO PD100W USB Wireless Dynamic Microphone Cardioid Mic 50m Range": 1793380404.996831,
     "CUSU RAM DDR4 RGB 8x2 3200Mhz": 1793380414.784201,
@@ -4787,7 +4787,6 @@
     "MAONO T5 Wireless Mic": 1795950803.8092916
   },
   "published_post_keys": [
-    "aniscoupons:35244",
     "aniscoupons:35245",
     "zedstoreonline:40384",
     "zedstoreonline:40385",
@@ -5786,11 +5785,12 @@
     "lodydeals:47040",
     "lodydeals:47042",
     "aniscoupons:35999",
-    "lodydeals:47044"
+    "lodydeals:47044",
+    "aniscoupons:36000"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795950954.8752778,
+  "last_run_time": 1795951320.789797,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5821,8 +5821,8 @@
       "last_check_time": 1795950960.0579708
     },
     "aniscoupons": {
-      "last_message_id": 35999,
-      "last_check_time": 1795950823.540095
+      "last_message_id": 36000,
+      "last_check_time": 1795951322.9153216
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -39233,6 +39233,16 @@
       "price": 31.17,
       "timestamp": 1795950954.8752778,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36000": {
+      "channel_msg_id": 4236,
+      "product_id": "1005005905462505",
+      "title": "FIFINE AM8 USB/XLR Dynamic Microphone",
+      "channel": "aniscoupons",
+      "source_msg_id": 36000,
+      "price": 48.4,
+      "timestamp": 1795951320.789797,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39241,17 +39251,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795950961.6685493,
+    "last_deal_post_time": 1795951323.9446187,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795951144.1676118,
+    "last_sweep_time": 1795951328.5557485,
     "last_sweep_times": {
-      "algeria": 1795951139.7633235,
-      "france": 1795951144.1676118
+      "algeria": 1795951323.8887815,
+      "france": 1795951328.5557485
     },
     "last_deal_post_times": {
-      "algeria": 1795950961.6685493
+      "algeria": 1795951323.9446187
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44525,6 +44535,13 @@
         "channel": "lodydeals",
         "ts": 1795950952.2164886,
         "price": 31.17
+      }
+    ],
+    "1005005905462505": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795951317.9258163,
+        "price": 48.4
       }
     ]
   },
