@@ -1891,7 +1891,7 @@
     "1005013270397194": 1795948018.4065475,
     "1005013611971758": 1795097142.4984226,
     "1005013614035166": 1795097149.7422955,
-    "1005012047232780": 1795863602.0019739,
+    "1005012047232780": 1795955729.825725,
     "1005013474374644": 1795098824.3191414,
     "1005013304766961": 1795521933.931988,
     "1005013268493740": 1795101781.0547688,
@@ -1968,7 +1968,7 @@
     "1005013519635614": 1795546736.9831076,
     "33061115247": 1795547454.3449724,
     "1005012374298987": 1795725779.0574965,
-    "1005013583987856": 1795894043.2270522,
+    "1005013583987856": 1795955720.9758224,
     "1005013621783525": 1795863448.9318726,
     "1005010637751071": 1795791144.906784,
     "COUPONBULLETIN_zedstoreonline_40658": 1795561391.491517,
@@ -4563,7 +4563,7 @@
     "VIVO X500 PRO MAX": 1795096787.4537058,
     "iPhone 15 Pro Max 256GB": 1795097142.4984226,
     "iPhone 16 Pro  256GB": 1795097149.7422955,
-    "Oppo Find X9 Ultra": 1795863602.0019739,
+    "Oppo Find X9 Ultra": 1795955729.825725,
     "VIVO X300 Ultra": 1795863609.9368694,
     "HONOR MAGIC 9 Pro Max": 1795182132.0040085,
     "Oppo Find X10 Pro max": 1795101781.0547688,
@@ -4669,7 +4669,7 @@
     "Lefon F35 Wireless Mouse Vertical": 1795547454.3449724,
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
     "Velec Tv Box 4/32GB": 1795725779.0574965,
-    "HONOR Watch X5 Play": 1795894043.2270522,
+    "HONOR Watch X5 Play": 1795955720.9758224,
     "HONOR CHOICE Watch 6i": 1795863448.9318726,
     "Godox C01 Kit 2 Microphone Lavalier": 1795791144.906784,
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": 1795718888.2253578,
@@ -4789,8 +4789,6 @@
     "Digital Weight Scale": 1795954437.2204785
   },
   "published_post_keys": [
-    "aniscoupons:35251",
-    "aniscoupons:35252",
     "aniscoupons:35254",
     "aniscoupons:35255",
     "zedstoreonline:40394",
@@ -5788,11 +5786,13 @@
     "zedstoreonline:40968",
     "aniscoupons:36003",
     "aniscoupons:36006",
-    "lodydeals:47046"
+    "lodydeals:47046",
+    "zedstoreonline:40971",
+    "aniscoupons:36008"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795954437.2204785,
+  "last_run_time": 1795955729.825725,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5819,12 +5819,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40970,
-      "last_check_time": 1795953144.8025675
+      "last_message_id": 40971,
+      "last_check_time": 1795955723.06416
     },
     "aniscoupons": {
-      "last_message_id": 36007,
-      "last_check_time": 1795955175.7821796
+      "last_message_id": 36008,
+      "last_check_time": 1795955731.9094055
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -6649,7 +6649,7 @@
     "1005013519635614": 273.26,
     "33061115247": 10.09,
     "1005012374298987": 26.6,
-    "1005013583987856": 22.59,
+    "1005013583987856": 22.6,
     "1005013621783525": 29.9,
     "1005010637751071": 25.3,
     "1005006678271047": 6.09,
@@ -39315,6 +39315,26 @@
       "price": 2.34,
       "timestamp": 1795954437.2204785,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40971": {
+      "channel_msg_id": 4244,
+      "product_id": "1005013583987856",
+      "title": "HONOR Watch X5 Play",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40971,
+      "price": 22.6,
+      "timestamp": 1795955720.9758224,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36008": {
+      "channel_msg_id": 4245,
+      "product_id": "1005012047232780",
+      "title": "Oppo Find X9 Ultra",
+      "channel": "aniscoupons",
+      "source_msg_id": 36008,
+      "price": 885.78,
+      "timestamp": 1795955729.825725,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39323,17 +39343,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795954443.8481843,
+    "last_deal_post_time": 1795955732.8831277,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795955545.726091,
+    "last_sweep_time": 1795955737.5613859,
     "last_sweep_times": {
-      "algeria": 1795955541.9623327,
-      "france": 1795955545.726091
+      "algeria": 1795955732.8445973,
+      "france": 1795955737.5613859
     },
     "last_deal_post_times": {
-      "algeria": 1795954443.8481843
+      "algeria": 1795955732.8831277
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40277,7 +40297,7 @@
     "1005013519635614": "aniscoupons",
     "33061115247": "lodydeals",
     "1005012374298987": "zedstoreonline",
-    "1005013583987856": "aniscoupons",
+    "1005013583987856": "zedstoreonline",
     "1005013621783525": "aniscoupons",
     "1005010637751071": "zedstoreonline",
     "COUPONBULLETIN_zedstoreonline_40658": "zedstoreonline",
@@ -41616,7 +41636,7 @@
     "Lefon F35 Wireless Mouse Vertical": "lodydeals",
     "SoundPEATS Space Hybrid ANC": "lodydeals",
     "Velec Tv Box 4/32GB": "zedstoreonline",
-    "HONOR Watch X5 Play": "aniscoupons",
+    "HONOR Watch X5 Play": "zedstoreonline",
     "HONOR CHOICE Watch 6i": "aniscoupons",
     "Godox C01 Kit 2 Microphone Lavalier": "zedstoreonline",
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": "zedstoreonline",
@@ -44694,6 +44714,20 @@
         "channel": "lodydeals",
         "ts": 1795954434.2784243,
         "price": 2.34
+      }
+    ],
+    "1005013583987856": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795955718.5834565,
+        "price": 22.6
+      }
+    ],
+    "1005012047232780": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795955727.6105819,
+        "price": 885.78
       }
     ]
   },
