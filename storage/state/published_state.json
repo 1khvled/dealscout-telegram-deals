@@ -1599,7 +1599,7 @@
     "1005011867856141": 1793599912.232469,
     "1005006515379868": 1793600128.145566,
     "1005007792223934": 1795815236.3676462,
-    "1005010707075064": 1793600466.7601562,
+    "1005010707075064": 1795979063.5523255,
     "1005007010692093": 1793601389.0047116,
     "1005006994466968": 1793601744.1664062,
     "1005011927267564": 1795022269.6440833,
@@ -3436,7 +3436,8 @@
     "Adapter Type C to A",
     "Redmi Note 17 4G (8/256GB)",
     "Baseus 45W GaN Charger + Cable type C",
-    "QCY buds Wireless Earphone"
+    "QCY buds Wireless Earphone",
+    "QCY Buds ANC 45dB Adaptive Noise Cancelling Wireless Bluetooth 5.4 Earbuds"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4808,10 +4809,10 @@
     "Adapter Type C to A": 1795969125.1059716,
     "Redmi Note 17 4G (8/256GB)": 1795970225.8141196,
     "Baseus 45W GaN Charger + Cable type C": 1795975394.3712883,
-    "QCY buds Wireless Earphone": 1795976499.5153053
+    "QCY buds Wireless Earphone": 1795976499.5153053,
+    "QCY Buds ANC 45dB Adaptive Noise Cancelling Wireless Bluetooth 5.4 Earbuds": 1795979063.5523255
   },
   "published_post_keys": [
-    "lodydeals:46669",
     "zedstoreonline:40430",
     "bnddeals:51334",
     "aniscoupons:35294",
@@ -5810,11 +5811,12 @@
     "ecksdeal:6186",
     "ecksdeal:6190",
     "lodydeals:47054",
-    "ecksdeal:6191"
+    "ecksdeal:6191",
+    "zedstoreonline:41003"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795978884.2303874,
+  "last_run_time": 1795979063.5523255,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6191,
@@ -5841,8 +5843,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41002,
-      "last_check_time": 1795976501.6539528
+      "last_message_id": 41003,
+      "last_check_time": 1795979065.6528525
     },
     "aniscoupons": {
       "last_message_id": 36044,
@@ -6333,7 +6335,7 @@
     "1005011867856141": 7.82,
     "1005006515379868": 9.37,
     "1005007792223934": 7.85,
-    "1005010707075064": 10.3,
+    "1005010707075064": 10.5,
     "1005007010692093": 2.88,
     "1005006994466968": 4.99,
     "1005011927267564": 23.68,
@@ -39891,6 +39893,16 @@
       "price": 6.54,
       "timestamp": 1795978884.2303874,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41003": {
+      "channel_msg_id": 4300,
+      "product_id": "1005010707075064",
+      "title": "QCY Buds ANC 45dB Adaptive Noise Cancelling Wireless Bluetooth 5.4 Earbuds",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41003,
+      "price": 10.5,
+      "timestamp": 1795979063.5523255,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39899,17 +39911,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795978889.7916093,
+    "last_deal_post_time": 1795979067.3260367,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795978896.406264,
+    "last_sweep_time": 1795979071.2229786,
     "last_sweep_times": {
-      "algeria": 1795978889.7312474,
-      "france": 1795978896.406264
+      "algeria": 1795979067.2813168,
+      "france": 1795979071.2229786
     },
     "last_deal_post_times": {
-      "algeria": 1795978889.7916093
+      "algeria": 1795979067.3260367
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40500,7 +40512,7 @@
     "1005011867856141": "lodydeals",
     "1005006515379868": "ecksdeal",
     "1005007792223934": "lodydeals",
-    "1005010707075064": "lodydeals",
+    "1005010707075064": "zedstoreonline",
     "1005007010692093": "lodydeals",
     "1005006994466968": "lodydeals",
     "1005011927267564": "ecksdeal",
@@ -42322,7 +42334,8 @@
     "Adapter Type C to A": "ecksdeal",
     "Redmi Note 17 4G (8/256GB)": "aniscoupons",
     "Baseus 45W GaN Charger + Cable type C": "aniscoupons",
-    "QCY buds Wireless Earphone": "zedstoreonline"
+    "QCY buds Wireless Earphone": "zedstoreonline",
+    "QCY Buds ANC 45dB Adaptive Noise Cancelling Wireless Bluetooth 5.4 Earbuds": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -45757,6 +45770,13 @@
         "channel": "ecksdeal",
         "ts": 1795978881.3072157,
         "price": 6.54
+      }
+    ],
+    "1005010707075064": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795979061.5576859,
+        "price": 10.5
       }
     ]
   },
