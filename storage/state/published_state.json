@@ -1972,7 +1972,7 @@
     "1005012374298987": 1795725779.0574965,
     "1005013583987856": 1795955720.9758224,
     "1005013621783525": 1795863448.9318726,
-    "1005010637751071": 1795791144.906784,
+    "1005010637751071": 1795970777.3197114,
     "COUPONBULLETIN_zedstoreonline_40658": 1795561391.491517,
     "1005006678271047": 1795603024.1222618,
     "1005008660082872": 1795603029.6819038,
@@ -4679,7 +4679,7 @@
     "Velec Tv Box 4/32GB": 1795725779.0574965,
     "HONOR Watch X5 Play": 1795955720.9758224,
     "HONOR CHOICE Watch 6i": 1795863448.9318726,
-    "Godox C01 Kit 2 Microphone Lavalier": 1795791144.906784,
+    "Godox C01 Kit 2 Microphone Lavalier": 1795970777.3197114,
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": 1795718888.2253578,
     "سماعات SOUNDPEATS C30": 1795558896.5588944,
     "OPPO Enco Buds 3": 1795862546.7561157,
@@ -4801,7 +4801,6 @@
     "Redmi Note 17 4G (8/256GB)": 1795970225.8141196
   },
   "published_post_keys": [
-    "bnddeals:51321",
     "ecksdeal:6108",
     "zedstoreonline:40419",
     "bnddeals:51323",
@@ -5800,11 +5799,12 @@
     "ecksdeal:6182",
     "zedstoreonline:40998",
     "aniscoupons:36035",
-    "aniscoupons:36036"
+    "aniscoupons:36036",
+    "zedstoreonline:40999"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795970225.8141196,
+  "last_run_time": 1795970777.3197114,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6182,
@@ -5831,12 +5831,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40998,
-      "last_check_time": 1795970039.7557118
+      "last_message_id": 40999,
+      "last_check_time": 1795970779.4323046
     },
     "aniscoupons": {
-      "last_message_id": 36036,
-      "last_check_time": 1795970228.001393
+      "last_message_id": 36037,
+      "last_check_time": 1795970785.0939317
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -6663,7 +6663,7 @@
     "1005012374298987": 26.6,
     "1005013583987856": 22.6,
     "1005013621783525": 29.9,
-    "1005010637751071": 25.3,
+    "1005010637751071": 24.1,
     "1005006678271047": 6.09,
     "1005008660082872": 3.49,
     "1005006994616533": 3.89,
@@ -39719,6 +39719,16 @@
       "price": 206.16,
       "timestamp": 1795970225.8141196,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40999": {
+      "channel_msg_id": 4283,
+      "product_id": "1005010637751071",
+      "title": "Godox C01 Kit 2 Microphone Lavalier",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40999,
+      "price": 24.1,
+      "timestamp": 1795970777.3197114,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39727,17 +39737,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795970229.3482332,
+    "last_deal_post_time": 1795970786.5231683,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795970605.92595,
+    "last_sweep_time": 1795970793.3848622,
     "last_sweep_times": {
-      "algeria": 1795970599.4101465,
-      "france": 1795970605.92595
+      "algeria": 1795970786.4388368,
+      "france": 1795970793.3848622
     },
     "last_deal_post_times": {
-      "algeria": 1795970229.3482332
+      "algeria": 1795970786.5231683
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -42943,7 +42953,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "ecksdeal:6090",
     "lodydeals:46635",
     "lodydeals:46636",
     "lodydeals:46637",
@@ -43942,7 +43951,8 @@
     "lodydeals:47047",
     "aniscoupons:36032",
     "aniscoupons:36034",
-    "ecksdeal:6181"
+    "ecksdeal:6181",
+    "aniscoupons:36037"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -44729,6 +44739,11 @@
         "channel": "zedstoreonline",
         "ts": 1795965441.960765,
         "price": 38.9
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795970784.2734258,
+        "price": 38.9
       }
     ],
     "1005012574108028": [
@@ -45442,6 +45457,13 @@
         "channel": "zedstoreonline",
         "ts": 1795970035.3154197,
         "price": 22.0
+      }
+    ],
+    "1005010637751071": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795970774.161119,
+        "price": 24.1
       }
     ]
   },
