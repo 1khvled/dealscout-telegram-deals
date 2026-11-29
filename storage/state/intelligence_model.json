@@ -28,8 +28,8 @@
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 726,
-      "published": 529,
+      "seen": 727,
+      "published": 530,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -40,8 +40,8 @@
       "ewma": 0.9963
     },
     "aniscoupons": {
-      "seen": 981,
-      "published": 856,
+      "seen": 982,
+      "published": 857,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -60,14 +60,14 @@
       "ewma": 0.9994
     },
     "pc": {
-      "seen": 380,
-      "published": 310,
+      "seen": 381,
+      "published": 311,
       "skipped": 0,
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 726,
-      "published": 498,
+      "seen": 727,
+      "published": 499,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -568,11 +568,11 @@
       177.3,
       177.3,
       177.3,
-      177.3,
       177.6,
       177.7,
       177.7,
-      177.0
+      177.0,
+      177.7
     ],
     "1005009104334975": [
       10.7,
@@ -600,12 +600,12 @@
     ],
     "1005008708333999": [
       138.0,
-      138.0,
       138.7,
       138.0,
       138.7,
       138.0,
       138.7,
+      138.0,
       138.0,
       138.0,
       138.0
@@ -2552,31 +2552,15 @@
     ]
   },
   "counters": {
-    "scored": 2199,
-    "verdict_publish": 2112,
+    "scored": 2201,
+    "verdict_publish": 2114,
     "verdict_hold": 86,
     "verdict_skip": 1,
-    "published": 1772,
+    "published": 1774,
     "skipped": 0
   },
-  "score_sum": 161378.46,
+  "score_sum": 161521.53,
   "recent_decisions": [
-    {
-      "ts": 1795863417,
-      "channel": "ecksdeal",
-      "category": "audio",
-      "product_id": "1005004905380908",
-      "score": 85.71,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1795863424,
-      "channel": "zedstoreonline",
-      "category": "phones",
-      "product_id": "1005013583987856",
-      "score": 64.35,
-      "verdict": "publish"
-    },
     {
       "ts": 1795863440,
       "channel": "aniscoupons",
@@ -4160,7 +4144,23 @@
       "product_id": "1005008366962319",
       "score": 84.39,
       "verdict": "publish"
+    },
+    {
+      "ts": 1795961594,
+      "channel": "zedstoreonline",
+      "category": "phones",
+      "product_id": "1005008708333999",
+      "score": 64.47,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1795961601,
+      "channel": "aniscoupons",
+      "category": "pc",
+      "product_id": "1005008518280704",
+      "score": 78.6,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1795960317.6249487
+  "updated_at": 1795961603.7421312
 }

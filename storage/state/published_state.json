@@ -1493,7 +1493,7 @@
     "COUPONS_d131dda7a0e3": 1793478717.5768087,
     "COUPONS_d131dda7": 1793478717.5923967,
     "COUPONS_11.11 Global Shopping Festival Warm-Up": 1793478717.5923967,
-    "1005008518280704": 1795863056.4042194,
+    "1005008518280704": 1795961603.6431549,
     "1005010527736444": 1793478769.6023057,
     "1005013450996845": 1794995476.4520917,
     "1005013144753309": 1794771014.8038359,
@@ -1684,7 +1684,7 @@
     "9998887107": 1793967108.0014687,
     "9998887678": 1793967678.8184059,
     "9998887703": 1793967703.2348685,
-    "1005008708333999": 1795943434.5406528,
+    "1005008708333999": 1795961596.6855378,
     "1005012254132930": 1795805836.1998806,
     "1005013028124905": 1795950782.327283,
     "1005012691642623": 1794074230.5173922,
@@ -4262,7 +4262,7 @@
     "SOUNDPEATS C30 ANC Wireless Earphones": 1795885986.266765,
     "UGREEN 45W GaN Smart Display Charger": 1795960311.8729954,
     "Inphic PG1 PG9 RGB Wired Gaming Mouse": 1795521964.5931118,
-    "realme C100d 4/128GB": 1795943434.5406528,
+    "realme C100d 4/128GB": 1795961596.6855378,
     "Zeblaze GTS 3 Pro AMOLED": 1794500381.7712336,
     "شاحن سيارة ORICO بقوة 45W": 1795862523.7079196,
     "Hollyland LARK M2 DUO 2-Person": 1794658966.3702009,
@@ -4369,7 +4369,7 @@
     "Kootion SSD SATA": 1795799215.7546494,
     "KOOTION SATA SSD 128GB": 1795768795.3843074,
     "Kingston DataTraveler 128GB": 1795249207.7202265,
-    "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795815243.9016066,
+    "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
     "Kootion X15 M.2 NVMe 256GB": 1794346230.0535362,
     "Baseus BS2 Lite": 1794349536.4429784,
     "حجز وتجدد كوبونات 11.11": 1794363974.314961,
@@ -4789,8 +4789,6 @@
     "Digital Weight Scale": 1795954437.2204785
   },
   "published_post_keys": [
-    "ecksdeal:6093",
-    "aniscoupons:35260",
     "lodydeals:46645",
     "lodydeals:46646",
     "lodydeals:46649",
@@ -5788,11 +5786,13 @@
     "zedstoreonline:40976",
     "zedstoreonline:40977",
     "zedstoreonline:40980",
-    "aniscoupons:36018"
+    "aniscoupons:36018",
+    "zedstoreonline:40984",
+    "aniscoupons:36020"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795960317.5543334,
+  "last_run_time": 1795961603.6431549,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5819,12 +5819,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40983,
-      "last_check_time": 1795961233.5499754
+      "last_message_id": 40984,
+      "last_check_time": 1795961598.8252423
     },
     "aniscoupons": {
-      "last_message_id": 36019,
-      "last_check_time": 1795961051.5327227
+      "last_message_id": 36020,
+      "last_check_time": 1795961605.7740388
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -6212,7 +6212,7 @@
     "1005013037972159": 85.7,
     "1005013081860728": 111.1,
     "1005013045114640": 100.4,
-    "1005008518280704": 177.0,
+    "1005008518280704": 177.7,
     "1005010527736444": 298.0,
     "1005013450996845": 212.48,
     "1005012171521680": 277.26,
@@ -39415,6 +39415,26 @@
       "price": 30.0,
       "timestamp": 1795960317.5543334,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40984": {
+      "channel_msg_id": 4254,
+      "product_id": "1005008708333999",
+      "title": "realme C100d 4/128GB",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40984,
+      "price": 138.0,
+      "timestamp": 1795961596.6855378,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36020": {
+      "channel_msg_id": 4255,
+      "product_id": "1005008518280704",
+      "title": "CUSU CV3500  M.2 NVMe SSD (1tb)",
+      "channel": "aniscoupons",
+      "source_msg_id": 36020,
+      "price": 177.7,
+      "timestamp": 1795961603.6431549,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39423,17 +39443,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795960320.6630597,
+    "last_deal_post_time": 1795961607.0871792,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795961415.6612432,
+    "last_sweep_time": 1795961612.8692465,
     "last_sweep_times": {
-      "algeria": 1795961410.7383552,
-      "france": 1795961415.6612432
+      "algeria": 1795961607.0289674,
+      "france": 1795961612.8692465
     },
     "last_deal_post_times": {
-      "algeria": 1795960320.6630597
+      "algeria": 1795961607.0871792
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -39917,7 +39937,7 @@
     "1005013081860728": "aniscoupons",
     "1005013045114640": "aniscoupons",
     "COUPONS_d131dda7a0e3": "lodydeals",
-    "1005008518280704": "zedstoreonline",
+    "1005008518280704": "aniscoupons",
     "1005010527736444": "zedstoreonline",
     "1005013450996845": "aniscoupons",
     "1005012171521680": "lodydeals",
@@ -44300,6 +44320,11 @@
         "channel": "aniscoupons",
         "ts": 1795949665.4394176,
         "price": 138.7
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795961593.958274,
+        "price": 138.0
       }
     ],
     "1005007398627941": [
@@ -44929,6 +44954,13 @@
         "channel": "aniscoupons",
         "ts": 1795960315.492842,
         "price": 30.0
+      }
+    ],
+    "1005008518280704": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795961601.0882611,
+        "price": 177.7
       }
     ]
   },
