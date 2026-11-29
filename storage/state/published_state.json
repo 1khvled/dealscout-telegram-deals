@@ -1943,7 +1943,7 @@
     "1005007893508418": 1795381174.309368,
     "1005004433755802": 1795382836.9089916,
     "1005013572353302": 1795947319.4810688,
-    "1005012172081619": 1795863252.839756,
+    "1005012172081619": 1795953149.2483115,
     "1005007869625249": 1795794071.5091987,
     "1005013572273568": 1795951502.8143306,
     "COUPONBULLETIN_lodydeals_46823": 1795474088.8029113,
@@ -4634,7 +4634,7 @@
     "WALRAM 2.5  sata 512GB": 1795895340.701128,
     "Zeblaze Btalk 4 Pro": 1795446097.3435004,
     "HONOR Earbuds X10 Play": 1795947319.4810688,
-    "OPPO Enco Buds3 Pro True Wireless Earbuds": 1795863252.839756,
+    "OPPO Enco Buds3 Pro True Wireless Earbuds": 1795953149.2483115,
     "Zeblaze Btalk 4 Pro Voice Calling Amoled": 1795463758.3094215,
     "CUSU RAM DDR4 3200MHz 16GB": 1795794071.5091987,
     "BOYA Mini 2 Wireless Lavalier Microphone": 1795466729.299068,
@@ -4787,7 +4787,6 @@
     "MAONO T5 Wireless Mic": 1795950803.8092916
   },
   "published_post_keys": [
-    "lodydeals:46641",
     "zedstoreonline:40387",
     "aniscoupons:35250",
     "aniscoupons:35251",
@@ -5786,11 +5785,12 @@
     "lodydeals:47045",
     "zedstoreonline:40966",
     "aniscoupons:36001",
-    "zedstoreonline:40968"
+    "zedstoreonline:40968",
+    "aniscoupons:36003"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795952240.3391898,
+  "last_run_time": 1795953149.2483115,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5817,12 +5817,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40969,
-      "last_check_time": 1795952601.2043266
+      "last_message_id": 40970,
+      "last_check_time": 1795953144.8025675
     },
     "aniscoupons": {
-      "last_message_id": 36002,
-      "last_check_time": 1795952605.4263675
+      "last_message_id": 36004,
+      "last_check_time": 1795953152.5885448
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -39283,6 +39283,16 @@
       "price": 473.0,
       "timestamp": 1795952240.3391898,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36003": {
+      "channel_msg_id": 4241,
+      "product_id": "1005012172081619",
+      "title": "OPPO Enco Buds3 Pro True Wireless Earbuds",
+      "channel": "aniscoupons",
+      "source_msg_id": 36003,
+      "price": 22.49,
+      "timestamp": 1795953149.2483115,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39291,17 +39301,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795952244.248832,
+    "last_deal_post_time": 1795953153.7117174,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795952964.8659518,
+    "last_sweep_time": 1795953158.9710393,
     "last_sweep_times": {
-      "algeria": 1795952959.8773575,
-      "france": 1795952964.8659518
+      "algeria": 1795953153.6645107,
+      "france": 1795953158.9710393
     },
     "last_deal_post_times": {
-      "algeria": 1795952244.248832
+      "algeria": 1795953153.7117174
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -42500,8 +42510,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "bnddeals:51308",
-    "lodydeals:46634",
     "ecksdeal:6080",
     "zedstoreonline:40345",
     "zedstoreonline:40346",
@@ -43499,7 +43507,9 @@
     "zedstoreonline:40965",
     "zedstoreonline:40967",
     "zedstoreonline:40969",
-    "aniscoupons:36002"
+    "aniscoupons:36002",
+    "zedstoreonline:40970",
+    "aniscoupons:36004"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -44174,6 +44184,11 @@
         "channel": "aniscoupons",
         "ts": 1795947363.0573978,
         "price": 9.8
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795953152.4127061,
+        "price": 9.8
       }
     ],
     "1005012285327063": [
@@ -44625,6 +44640,13 @@
         "channel": "zedstoreonline",
         "ts": 1795952237.5906103,
         "price": 473.0
+      }
+    ],
+    "1005012172081619": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795953146.4947686,
+        "price": 22.49
       }
     ]
   },
