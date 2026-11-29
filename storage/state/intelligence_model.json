@@ -40,8 +40,8 @@
       "ewma": 0.9963
     },
     "aniscoupons": {
-      "seen": 968,
-      "published": 843,
+      "seen": 969,
+      "published": 844,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -78,10 +78,10 @@
       "ewma": 0.9994
     },
     "accessories": {
-      "seen": 76,
-      "published": 61,
+      "seen": 77,
+      "published": 62,
       "skipped": 0,
-      "ewma": 0.9969
+      "ewma": 0.9971
     },
     "audio": {
       "seen": 77,
@@ -1321,6 +1321,7 @@
       51.15,
       51.15,
       51.11,
+      51.15,
       51.15
     ],
     "1005006782790827": [
@@ -2519,23 +2520,15 @@
     ]
   },
   "counters": {
-    "scored": 2167,
-    "verdict_publish": 2087,
+    "scored": 2168,
+    "verdict_publish": 2088,
     "verdict_hold": 79,
     "verdict_skip": 1,
-    "published": 1740,
+    "published": 1741,
     "skipped": 0
   },
-  "score_sum": 159188.52,
+  "score_sum": 159270.66,
   "recent_decisions": [
-    {
-      "ts": 1795862573,
-      "channel": "zedstoreonline",
-      "category": "other",
-      "product_id": "1005010706590867",
-      "score": 64.61,
-      "verdict": "publish"
-    },
     {
       "ts": 1795862578,
       "channel": "zedstoreonline",
@@ -4127,7 +4120,15 @@
       "product_id": "1005010033441204",
       "score": 68.57,
       "verdict": "publish"
+    },
+    {
+      "ts": 1795949853,
+      "channel": "aniscoupons",
+      "category": "accessories",
+      "product_id": "1005010498953493",
+      "score": 82.14,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1795949485.176964
+  "updated_at": 1795949856.9483325
 }

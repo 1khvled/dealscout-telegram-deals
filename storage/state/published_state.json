@@ -1464,7 +1464,7 @@
     "1005010033441204": 1795949485.0844226,
     "1005008356663932": 1793707052.9762022,
     "1005010074161953": 1793543659.5887568,
-    "1005010498953493": 1795864883.7060971,
+    "1005010498953493": 1795949856.8528087,
     "1005010535660141": 1795947486.2427254,
     "1005010472570391": 1793571013.3288968,
     "1005012864293264": 1793570287.0210865,
@@ -3905,7 +3905,7 @@
     "OPPO A7 Pro Max CN": 1795943472.6658368,
     "Poco Pad X1 512GB": 1794990167.2493267,
     "Redmi Pad 2 9.7\"": 1793448729.1572442,
-    "Anker 100W Max USB C Charger 3-Port": 1795864883.7060971,
+    "Anker 100W Max USB C Charger 3-Port": 1795949856.8528087,
     "Anker Laptop Charger, 140W Max 4-Port GaN": 1793448745.105644,
     "Anker Nano Charger, Ultra-Fast 70W Output 3-Port": 1793448757.527367,
     "Anker Space A40 Adaptive": 1793448762.165183,
@@ -4775,7 +4775,6 @@
     "ESSAGER 45W Car Charger PD Fast Charging": 1795948930.8511684
   },
   "published_post_keys": [
-    "aniscoupons:35230",
     "aniscoupons:35231",
     "zedstoreonline:40374",
     "aniscoupons:35232",
@@ -5774,11 +5773,12 @@
     "aniscoupons:35992",
     "zedstoreonline:40960",
     "aniscoupons:35993",
-    "aniscoupons:35994"
+    "aniscoupons:35994",
+    "aniscoupons:35996"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795949485.0844226,
+  "last_run_time": 1795949856.8528087,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5809,8 +5809,8 @@
       "last_check_time": 1795949481.1581254
     },
     "aniscoupons": {
-      "last_message_id": 35995,
-      "last_check_time": 1795949665.6636035
+      "last_message_id": 35996,
+      "last_check_time": 1795949858.9738522
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -39079,6 +39079,16 @@
       "price": 14.6,
       "timestamp": 1795949485.0844226,
       "status": "ACTIVE"
+    },
+    "aniscoupons:35996": {
+      "channel_msg_id": 4222,
+      "product_id": "1005010498953493",
+      "title": "Anker 100W Max USB C Charger 3-Port",
+      "channel": "aniscoupons",
+      "source_msg_id": 35996,
+      "price": 51.15,
+      "timestamp": 1795949856.8528087,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39087,17 +39097,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795949488.197129,
+    "last_deal_post_time": 1795949860.1447804,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795949673.0266562,
+    "last_sweep_time": 1795949866.3442407,
     "last_sweep_times": {
-      "algeria": 1795949666.8156168,
-      "france": 1795949673.0266562
+      "algeria": 1795949860.0909736,
+      "france": 1795949866.3442407
     },
     "last_deal_post_times": {
-      "algeria": 1795949488.197129
+      "algeria": 1795949860.1447804
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44261,6 +44271,13 @@
         "channel": "aniscoupons",
         "ts": 1795949482.7312288,
         "price": 14.6
+      }
+    ],
+    "1005010498953493": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795949853.8818505,
+        "price": 51.15
       }
     ]
   },
