@@ -1992,7 +1992,7 @@
     "1005006860970176": 1795687649.9178689,
     "1005011859459973": 1795688271.3921025,
     "TAJMI3AT_aniscoupons_35676": 1795689543.3716838,
-    "1005004504846008": 1795776536.3979676,
+    "1005004504846008": 1795972064.7172148,
     "1005006150092990": 1795690577.381119,
     "1005005099575844": 1795808964.2742283,
     "1005010099024201": 1795862535.9189916,
@@ -4703,7 +4703,7 @@
     "خوذة حماية للأطفال مصممة للدراجات": 1795687649.9178689,
     "Anker Life Q30": 1795688028.1630735,
     "سارع بحجزه من هنا": 1795688271.3921025,
-    "WALRAM SSD M2 512GB": 1795776536.3979676,
+    "WALRAM SSD M2 512GB": 1795972064.7172148,
     "SomnAmbulist HDD 2.5Inch Portable External Hard Drive 320Gb": 1795690577.381119,
     "لووووووووووووز HTC": 1795690585.1949098,
     "Ulanzi MA35 MagSafe Smartphone Camera": 1795808969.6852784,
@@ -4801,7 +4801,6 @@
     "Redmi Note 17 4G (8/256GB)": 1795970225.8141196
   },
   "published_post_keys": [
-    "bnddeals:51323",
     "aniscoupons:35284",
     "bnddeals:51326",
     "aniscoupons:35285",
@@ -5800,11 +5799,12 @@
     "aniscoupons:36036",
     "zedstoreonline:40999",
     "aniscoupons:36039",
-    "aniscoupons:36040"
+    "aniscoupons:36040",
+    "zedstoreonline:41000"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795971701.3105104,
+  "last_run_time": 1795972064.7172148,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6182,
@@ -5831,8 +5831,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40999,
-      "last_check_time": 1795970779.4323046
+      "last_message_id": 41000,
+      "last_check_time": 1795972066.8572905
     },
     "aniscoupons": {
       "last_message_id": 36040,
@@ -39749,6 +39749,16 @@
       "price": 12.9,
       "timestamp": 1795971701.3105104,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41000": {
+      "channel_msg_id": 4286,
+      "product_id": "1005004504846008",
+      "title": "WALRAM SSD M2 512GB",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41000,
+      "price": 49.0,
+      "timestamp": 1795972064.7172148,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39757,17 +39767,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795971704.5990067,
+    "last_deal_post_time": 1795972069.3311038,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795971882.298933,
+    "last_sweep_time": 1795972075.360363,
     "last_sweep_times": {
-      "algeria": 1795971877.2132266,
-      "france": 1795971882.298933
+      "algeria": 1795972069.26847,
+      "france": 1795972075.360363
     },
     "last_deal_post_times": {
-      "algeria": 1795971704.5990067
+      "algeria": 1795972069.3311038
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -45498,6 +45508,13 @@
         "channel": "aniscoupons",
         "ts": 1795971698.274479,
         "price": 12.9
+      }
+    ],
+    "1005004504846008": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795972061.6992884,
+        "price": 49.0
       }
     ]
   },
