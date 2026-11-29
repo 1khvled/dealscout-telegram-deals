@@ -40,8 +40,8 @@
       "ewma": 0.9963
     },
     "aniscoupons": {
-      "seen": 984,
-      "published": 859,
+      "seen": 985,
+      "published": 860,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 826,
-      "published": 724,
+      "seen": 827,
+      "published": 725,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -2208,6 +2208,7 @@
       6.84,
       6.85,
       6.84,
+      6.8,
       6.8
     ],
     "1005013423776757": [
@@ -2555,23 +2556,15 @@
     ]
   },
   "counters": {
-    "scored": 2207,
-    "verdict_publish": 2120,
+    "scored": 2208,
+    "verdict_publish": 2121,
     "verdict_hold": 86,
     "verdict_skip": 1,
-    "published": 1780,
+    "published": 1781,
     "skipped": 0
   },
-  "score_sum": 161967.93,
+  "score_sum": 162034.0,
   "recent_decisions": [
-    {
-      "ts": 1795863615,
-      "channel": "aniscoupons",
-      "category": "pc",
-      "product_id": "1005009319376059",
-      "score": 71.96,
-      "verdict": "publish"
-    },
     {
       "ts": 1795863776,
       "channel": "ecksdeal",
@@ -4163,7 +4156,15 @@
       "product_id": "1005012536471204",
       "score": 75.22,
       "verdict": "publish"
+    },
+    {
+      "ts": 1795964901,
+      "channel": "aniscoupons",
+      "category": "other",
+      "product_id": "1005012899783721",
+      "score": 66.07,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1795963433.8885767
+  "updated_at": 1795964904.755762
 }

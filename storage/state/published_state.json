@@ -1962,7 +1962,7 @@
     "COUPONBULLETIN_zedstoreonline_40639": 1795525562.3674622,
     "1005008304362437": 1795526475.8421245,
     "1005006995294624": 1795527391.8790212,
-    "1005012899783721": 1795956824.4937346,
+    "1005012899783721": 1795964904.6367548,
     "1005013423776757": 1795603012.8186684,
     "1005012383444183": 1795954249.963055,
     "1005013519635614": 1795546736.9831076,
@@ -4663,7 +4663,7 @@
     "SomnAmbulist SSD 120Gb": 1795891116.2684255,
     "سماعات الاذن KZ EDX PRO X": 1795527391.8790212,
     "طابعة XL-P801 الحرارية المتنقلة: طباعة A4 فورية، قابلة لإعادة": 1795535124.479775,
-    "TCL Alcatel 1023": 1795891664.2338977,
+    "TCL Alcatel 1023": 1795964904.6367548,
     "ULTRALIGHT TRAVEL HAMMOCK": 1795540462.4924362,
     "OPPO Enco Buds3 True Wireless Earbuds": 1795954249.963055,
     "Digital weight scale": 1795546908.1570234,
@@ -4791,7 +4791,6 @@
     "SounPeats Space": 1795961787.0742278
   },
   "published_post_keys": [
-    "lodydeals:46653",
     "ecksdeal:6094",
     "ecksdeal:6096",
     "ecksdeal:6097",
@@ -5790,11 +5789,12 @@
     "zedstoreonline:40986",
     "aniscoupons:36022",
     "zedstoreonline:40987",
-    "zedstoreonline:40989"
+    "zedstoreonline:40989",
+    "aniscoupons:36025"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795963433.7948806,
+  "last_run_time": 1795964904.6367548,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5825,8 +5825,8 @@
       "last_check_time": 1795963437.4336104
     },
     "aniscoupons": {
-      "last_message_id": 36024,
-      "last_check_time": 1795963795.6935797
+      "last_message_id": 36025,
+      "last_check_time": 1795964906.7810628
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -39497,6 +39497,16 @@
       "price": 631.9,
       "timestamp": 1795963433.7948806,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36025": {
+      "channel_msg_id": 4262,
+      "product_id": "1005012899783721",
+      "title": "TCL Alcatel 1023",
+      "channel": "aniscoupons",
+      "source_msg_id": 36025,
+      "price": 6.8,
+      "timestamp": 1795964904.6367548,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39505,17 +39515,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795963439.6198018,
+    "last_deal_post_time": 1795964908.0171196,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795964709.4707084,
+    "last_sweep_time": 1795964914.7370188,
     "last_sweep_times": {
-      "algeria": 1795964705.1511927,
-      "france": 1795964709.4707084
+      "algeria": 1795964907.972174,
+      "france": 1795964914.7370188
     },
     "last_deal_post_times": {
-      "algeria": 1795963439.6198018
+      "algeria": 1795964908.0171196
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40453,7 +40463,7 @@
     "COUPONBULLETIN_zedstoreonline_40639": "zedstoreonline",
     "1005008304362437": "ecksdeal",
     "1005006995294624": "ecksdeal",
-    "1005012899783721": "zedstoreonline",
+    "1005012899783721": "aniscoupons",
     "1005013423776757": "lodydeals",
     "1005012383444183": "aniscoupons",
     "1005013519635614": "aniscoupons",
@@ -44970,6 +44980,11 @@
         "channel": "aniscoupons",
         "ts": 1795959763.0764,
         "price": 6.8
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795964901.8228061,
+        "price": 6.8
       }
     ],
     "1005013399086495": [
@@ -45093,7 +45108,8 @@
     "1005010369693975": 1795805645.0945106,
     "1005012285327063": 1795805830.5186098,
     "1005008684239370": 1795809702.708236,
-    "1005007027334636": 1795874251.480893
+    "1005007027334636": 1795874251.480893,
+    "1005012899783721": 1795964904.6820848
   },
   "published_tajmi3at": [
     {
