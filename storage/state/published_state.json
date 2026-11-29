@@ -1954,7 +1954,7 @@
     "1005012987957842": 1795878281.7411761,
     "1005012172859239": 1795818169.6174827,
     "1005006648408257": 1795521718.768218,
-    "1005005543641427": 1795879560.8045096,
+    "1005005543641427": 1795956097.548226,
     "COUPONBULLETIN_zedstoreonline_40618": 1795521740.997882,
     "1005013266074956": 1795521910.0091946,
     "1005013281520484": 1795521926.0889337,
@@ -4652,7 +4652,7 @@
     "POCO Pad X1 8/512": 1795521251.4780498,
     "Fifine H6 Dynamic RGB Gaming": 1795521330.5345721,
     "ميكسر صوت احترافي FIFINE AmpliGame SC3W مع 4 قنوات ومدخل XLR": 1795521718.768218,
-    "FIFINE H3 Gaming Headset": 1795879560.8045096,
+    "FIFINE H3 Gaming Headset": 1795956097.548226,
     "🔥": 1795785843.9353843,
     "vivo x500 pro max 12/256": 1795948018.4065475,
     "HUAWEI Pura 90s Pro 12/256": 1795521917.9575388,
@@ -4789,7 +4789,6 @@
     "Digital Weight Scale": 1795954437.2204785
   },
   "published_post_keys": [
-    "aniscoupons:35254",
     "aniscoupons:35255",
     "zedstoreonline:40394",
     "lodydeals:46643",
@@ -5788,11 +5787,12 @@
     "aniscoupons:36006",
     "lodydeals:47046",
     "zedstoreonline:40971",
-    "aniscoupons:36008"
+    "aniscoupons:36008",
+    "aniscoupons:36009"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795955729.825725,
+  "last_run_time": 1795956097.548226,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5823,8 +5823,8 @@
       "last_check_time": 1795955723.06416
     },
     "aniscoupons": {
-      "last_message_id": 36008,
-      "last_check_time": 1795955731.9094055
+      "last_message_id": 36009,
+      "last_check_time": 1795956099.64334
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -39335,6 +39335,16 @@
       "price": 885.78,
       "timestamp": 1795955729.825725,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36009": {
+      "channel_msg_id": 4246,
+      "product_id": "1005005543641427",
+      "title": "FIFINE H3 Gaming Headset",
+      "channel": "aniscoupons",
+      "source_msg_id": 36009,
+      "price": 29.0,
+      "timestamp": 1795956097.548226,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39343,17 +39353,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795955732.8831277,
+    "last_deal_post_time": 1795956100.749374,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795955926.6311803,
+    "last_sweep_time": 1795956107.4028022,
     "last_sweep_times": {
-      "algeria": 1795955914.2417095,
-      "france": 1795955926.6311803
+      "algeria": 1795956100.7075229,
+      "france": 1795956107.4028022
     },
     "last_deal_post_times": {
-      "algeria": 1795955732.8831277
+      "algeria": 1795956100.749374
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40283,7 +40293,7 @@
     "1005012987957842": "lodydeals",
     "1005012172859239": "zedstoreonline",
     "1005006648408257": "zedstoreonline",
-    "1005005543641427": "zedstoreonline",
+    "1005005543641427": "aniscoupons",
     "COUPONBULLETIN_zedstoreonline_40618": "zedstoreonline",
     "1005013266074956": "zedstoreonline",
     "1005013281520484": "zedstoreonline",
@@ -41619,7 +41629,7 @@
     "POCO Pad X1 8/512": "zedstoreonline",
     "Fifine H6 Dynamic RGB Gaming": "bnddeals",
     "ميكسر صوت احترافي FIFINE AmpliGame SC3W مع 4 قنوات ومدخل XLR": "zedstoreonline",
-    "FIFINE H3 Gaming Headset": "zedstoreonline",
+    "FIFINE H3 Gaming Headset": "aniscoupons",
     "🔥": "aniscoupons",
     "vivo x500 pro max 12/256": "zedstoreonline",
     "HUAWEI Pura 90s Pro 12/256": "zedstoreonline",
@@ -44728,6 +44738,13 @@
         "channel": "aniscoupons",
         "ts": 1795955727.6105819,
         "price": 885.78
+      }
+    ],
+    "1005005543641427": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795956094.0796692,
+        "price": 29.0
       }
     ]
   },
