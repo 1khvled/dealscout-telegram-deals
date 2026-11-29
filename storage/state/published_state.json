@@ -1901,7 +1901,7 @@
     "1005012274502051": 1795948564.2013948,
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1795344822.4527907,
-    "1005013497504096": 1795546908.1570234,
+    "1005013497504096": 1795954437.2204785,
     "1005013482874428": 1795943428.5853095,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
@@ -3419,7 +3419,8 @@
     "ViVO iQOO neo 12  12/256",
     "KUULAA 35W Mini GaN Charger",
     "Realme GT8 5G 12/256GB",
-    "MAONO T5 Wireless Mic"
+    "MAONO T5 Wireless Mic",
+    "Digital Weight Scale"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4784,10 +4785,10 @@
     "ViVO iQOO neo 12  12/256": 1795950243.5708447,
     "KUULAA 35W Mini GaN Charger": 1795950765.0202482,
     "Realme GT8 5G 12/256GB": 1795950774.140443,
-    "MAONO T5 Wireless Mic": 1795950803.8092916
+    "MAONO T5 Wireless Mic": 1795950803.8092916,
+    "Digital Weight Scale": 1795954437.2204785
   },
   "published_post_keys": [
-    "aniscoupons:35250",
     "aniscoupons:35251",
     "aniscoupons:35252",
     "aniscoupons:35254",
@@ -5786,19 +5787,20 @@
     "aniscoupons:36001",
     "zedstoreonline:40968",
     "aniscoupons:36003",
-    "aniscoupons:36006"
+    "aniscoupons:36006",
+    "lodydeals:47046"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795954249.963055,
+  "last_run_time": 1795954437.2204785,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
       "last_check_time": 1795902110.541887
     },
     "lodydeals": {
-      "last_message_id": 47045,
-      "last_check_time": 1795951504.9102058
+      "last_message_id": 47046,
+      "last_check_time": 1795954439.3604834
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6586,7 +6588,7 @@
     "1005012274502051": 20.9,
     "1005013603023857": 42.14,
     "1005009693337727": 113.1,
-    "1005013497504096": 3.5,
+    "1005013497504096": 2.34,
     "1005013482874428": 79.6,
     "1005013354356242": 11.8,
     "1005013117620640": 61.51,
@@ -39303,6 +39305,16 @@
       "price": 22.35,
       "timestamp": 1795954249.963055,
       "status": "ACTIVE"
+    },
+    "lodydeals:47046": {
+      "channel_msg_id": 4243,
+      "product_id": "1005013497504096",
+      "title": "Digital Weight Scale",
+      "channel": "lodydeals",
+      "source_msg_id": 47046,
+      "price": 2.34,
+      "timestamp": 1795954437.2204785,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39311,17 +39323,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795954253.3042257,
+    "last_deal_post_time": 1795954443.8481843,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795954257.4094625,
+    "last_sweep_time": 1795954450.1349213,
     "last_sweep_times": {
-      "algeria": 1795954253.256028,
-      "france": 1795954257.4094625
+      "algeria": 1795954443.787312,
+      "france": 1795954450.1349213
     },
     "last_deal_post_times": {
-      "algeria": 1795954253.3042257
+      "algeria": 1795954443.8481843
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40200,7 +40212,7 @@
     "1005012274502051": "aniscoupons",
     "1005013603023857": "lodydeals",
     "1005009693337727": "lodydeals",
-    "1005013497504096": "zedstoreonline",
+    "1005013497504096": "lodydeals",
     "1005013482874428": "zedstoreonline",
     "1005013354356242": "zedstoreonline",
     "1005013117620640": "ecksdeal",
@@ -41722,7 +41734,8 @@
     "ViVO iQOO neo 12  12/256": "zedstoreonline",
     "KUULAA 35W Mini GaN Charger": "lodydeals",
     "Realme GT8 5G 12/256GB": "lodydeals",
-    "MAONO T5 Wireless Mic": "lodydeals"
+    "MAONO T5 Wireless Mic": "lodydeals",
+    "Digital Weight Scale": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -44669,6 +44682,13 @@
         "channel": "aniscoupons",
         "ts": 1795954247.666142,
         "price": 22.35
+      }
+    ],
+    "1005013497504096": [
+      {
+        "channel": "lodydeals",
+        "ts": 1795954434.2784243,
+        "price": 2.34
       }
     ]
   },
