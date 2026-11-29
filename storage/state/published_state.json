@@ -1961,7 +1961,7 @@
     "1005007035077896": 1795521964.5931118,
     "COUPONBULLETIN_zedstoreonline_40639": 1795525562.3674622,
     "1005008304362437": 1795526475.8421245,
-    "1005006995294624": 1795527391.8790212,
+    "1005006995294624": 1795967650.0644734,
     "1005012899783721": 1795964904.6367548,
     "1005013423776757": 1795603012.8186684,
     "1005012383444183": 1795954249.963055,
@@ -4661,7 +4661,7 @@
     "HONOR MAGIC 9 Pro Max 12/256": 1795521933.931988,
     "Oppo Find X9 Ultra 12/256": 1795521950.475793,
     "SomnAmbulist SSD 120Gb": 1795891116.2684255,
-    "سماعات الاذن KZ EDX PRO X": 1795527391.8790212,
+    "سماعات الاذن KZ EDX PRO X": 1795967650.0644734,
     "طابعة XL-P801 الحرارية المتنقلة: طباعة A4 فورية، قابلة لإعادة": 1795535124.479775,
     "TCL Alcatel 1023": 1795964904.6367548,
     "ULTRALIGHT TRAVEL HAMMOCK": 1795540462.4924362,
@@ -4791,7 +4791,6 @@
     "SounPeats Space": 1795961787.0742278
   },
   "published_post_keys": [
-    "zedstoreonline:40403",
     "lodydeals:46654",
     "lodydeals:46655",
     "aniscoupons:35266",
@@ -5790,15 +5789,16 @@
     "zedstoreonline:40993",
     "aniscoupons:36028",
     "aniscoupons:36029",
-    "aniscoupons:36030"
+    "aniscoupons:36030",
+    "ecksdeal:6177"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795967467.577499,
+  "last_run_time": 1795967650.0644734,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6176,
-      "last_check_time": 1795967461.9889646
+      "last_message_id": 6177,
+      "last_check_time": 1795967652.189807
     },
     "lodydeals": {
       "last_message_id": 47046,
@@ -6644,7 +6644,7 @@
     "1005013281520484": 694.3,
     "1005007035077896": 8.4,
     "1005008304362437": 26.26,
-    "1005006995294624": 12.87,
+    "1005006995294624": 12.27,
     "1005012899783721": 6.8,
     "1005013423776757": 3.52,
     "1005012383444183": 22.35,
@@ -39567,6 +39567,16 @@
       "price": 11.75,
       "timestamp": 1795967467.577499,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6177": {
+      "channel_msg_id": 4269,
+      "product_id": "1005006995294624",
+      "title": "سماعات الاذن KZ EDX PRO X",
+      "channel": "ecksdeal",
+      "source_msg_id": 6177,
+      "price": 12.27,
+      "timestamp": 1795967650.0644734,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39575,17 +39585,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795967470.707754,
+    "last_deal_post_time": 1795967655.5418084,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795967476.418468,
+    "last_sweep_time": 1795967662.3680348,
     "last_sweep_times": {
-      "algeria": 1795967470.6655424,
-      "france": 1795967476.418468
+      "algeria": 1795967655.487006,
+      "france": 1795967662.3680348
     },
     "last_deal_post_times": {
-      "algeria": 1795967470.707754
+      "algeria": 1795967655.5418084
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -45191,6 +45201,13 @@
         "channel": "aniscoupons",
         "ts": 1795963795.4714007,
         "price": 631.9
+      }
+    ],
+    "1005006995294624": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1795967647.3583112,
+        "price": 12.27
       }
     ]
   },
