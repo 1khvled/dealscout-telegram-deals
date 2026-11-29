@@ -1542,7 +1542,7 @@
     "1005012790288780": 1793656271.0286891,
     "1005012345939726": 1793656202.4239671,
     "1005010722422210": 1795888845.641051,
-    "1005012582348584": 1795799215.7546494,
+    "1005012582348584": 1795979434.8416593,
     "1005012529582418": 1795863974.7843153,
     "1005008605565544": 1793543812.9442995,
     "1005009508910625": 1793543817.982839,
@@ -4383,7 +4383,7 @@
     "KOOTION SATA3 SSD 128GB": 1794585682.0605152,
     "Inphic YuanChuang Cyber Gaming Mouse": 1794320674.833981,
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": 1794331533.1223195,
-    "Kootion SSD SATA": 1795799215.7546494,
+    "Kootion SSD SATA": 1795979434.8416593,
     "KOOTION SATA SSD 128GB": 1795768795.3843074,
     "Kingston DataTraveler 128GB": 1795249207.7202265,
     "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
@@ -4813,7 +4813,6 @@
     "QCY Buds ANC 45dB Adaptive Noise Cancelling Wireless Bluetooth 5.4 Earbuds": 1795979063.5523255
   },
   "published_post_keys": [
-    "zedstoreonline:40430",
     "bnddeals:51334",
     "aniscoupons:35294",
     "aniscoupons:35296",
@@ -5812,11 +5811,12 @@
     "ecksdeal:6190",
     "lodydeals:47054",
     "ecksdeal:6191",
-    "zedstoreonline:41003"
+    "zedstoreonline:41003",
+    "aniscoupons:36045"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795979063.5523255,
+  "last_run_time": 1795979434.8416593,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6191,
@@ -5847,12 +5847,12 @@
       "last_check_time": 1795979253.8395061
     },
     "aniscoupons": {
-      "last_message_id": 36044,
-      "last_check_time": 1795977040.1877809
+      "last_message_id": 36045,
+      "last_check_time": 1795979436.9512248
     },
     "bnddeals": {
-      "last_message_id": 51455,
-      "last_check_time": 1795978692.008547
+      "last_message_id": 51456,
+      "last_check_time": 1795979439.1998029
     }
   },
   "published_product_prices": {
@@ -39903,6 +39903,16 @@
       "price": 10.5,
       "timestamp": 1795979063.5523255,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36045": {
+      "channel_msg_id": 4301,
+      "product_id": "1005012582348584",
+      "title": "Kootion SSD SATA",
+      "channel": "aniscoupons",
+      "source_msg_id": 36045,
+      "price": 15.5,
+      "timestamp": 1795979434.8416593,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39911,17 +39921,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795979067.3260367,
+    "last_deal_post_time": 1795979439.2970233,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795979261.4107635,
+    "last_sweep_time": 1795979444.1544342,
     "last_sweep_times": {
-      "algeria": 1795979255.8942606,
-      "france": 1795979261.4107635
+      "algeria": 1795979439.2483964,
+      "france": 1795979444.1544342
     },
     "last_deal_post_times": {
-      "algeria": 1795979067.3260367
+      "algeria": 1795979439.2970233
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -43133,7 +43143,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40365",
     "zedstoreonline:40368",
     "aniscoupons:35226",
     "zedstoreonline:40369",
@@ -44132,7 +44141,8 @@
     "lodydeals:47054",
     "bnddeals:51454",
     "bnddeals:51455",
-    "zedstoreonline:41004"
+    "zedstoreonline:41004",
+    "bnddeals:51456"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -45782,6 +45792,18 @@
         "channel": "zedstoreonline",
         "ts": 1795979061.5576859,
         "price": 10.5
+      }
+    ],
+    "1005012582348584": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795979432.5107343,
+        "price": 15.5
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1795979439.0195346,
+        "price": 15.5
       }
     ]
   },
