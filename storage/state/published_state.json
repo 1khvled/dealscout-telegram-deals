@@ -2053,7 +2053,7 @@
     "1005012328141367": 1795887502.6996443,
     "1005013622212545": 1795887508.85362,
     "1005011648649269": 1795889840.5986712,
-    "1005012370985425": 1795891301.0748463,
+    "1005012370985425": 1795952240.3391898,
     "1005011796602981": 1795892587.348878,
     "TAJMI3AT_aniscoupons_35952": 1795899555.7929502,
     "1005011824838108": 1795943393.4806952,
@@ -4243,7 +4243,7 @@
     "MAONO PD100X USB/XL": 1793969903.1419857,
     "Realme C100D 4G 4/128GB": 1794913830.7898324,
     "HAYLOU Flowbuds N50 ANC": 1795601364.2609103,
-    "Honor 600 Pro 12/256": 1795891301.0748463,
+    "Honor 600 Pro 12/256": 1795952240.3391898,
     "HONOR Pad X8a (4/64GB)": 1794683885.7547128,
     "Magcubic HY350 Max 900ANSI": 1794476813.180707,
     "Honor X9d (no charger)": 1794990160.20343,
@@ -4787,7 +4787,6 @@
     "MAONO T5 Wireless Mic": 1795950803.8092916
   },
   "published_post_keys": [
-    "aniscoupons:35248",
     "lodydeals:46641",
     "zedstoreonline:40387",
     "aniscoupons:35250",
@@ -5786,11 +5785,12 @@
     "aniscoupons:36000",
     "lodydeals:47045",
     "zedstoreonline:40966",
-    "aniscoupons:36001"
+    "aniscoupons:36001",
+    "zedstoreonline:40968"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795952064.0569677,
+  "last_run_time": 1795952240.3391898,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5817,8 +5817,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40967,
-      "last_check_time": 1795952057.2305782
+      "last_message_id": 40968,
+      "last_check_time": 1795952242.4264064
     },
     "aniscoupons": {
       "last_message_id": 36001,
@@ -39273,6 +39273,16 @@
       "price": 30.9,
       "timestamp": 1795952064.0569677,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40968": {
+      "channel_msg_id": 4240,
+      "product_id": "1005012370985425",
+      "title": "Honor 600 Pro 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40968,
+      "price": 473.0,
+      "timestamp": 1795952240.3391898,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39281,17 +39291,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795952067.3527672,
+    "last_deal_post_time": 1795952244.248832,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795952072.9899542,
+    "last_sweep_time": 1795952249.792831,
     "last_sweep_times": {
-      "algeria": 1795952067.3046353,
-      "france": 1795952072.9899542
+      "algeria": 1795952244.2110484,
+      "france": 1795952249.792831
     },
     "last_deal_post_times": {
-      "algeria": 1795952067.3527672
+      "algeria": 1795952244.248832
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44598,6 +44608,13 @@
         "channel": "aniscoupons",
         "ts": 1795952061.5113552,
         "price": 30.9
+      }
+    ],
+    "1005012370985425": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795952237.5906103,
+        "price": 473.0
       }
     ]
   },
