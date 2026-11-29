@@ -1691,7 +1691,7 @@
     "9998887107": 1793967108.0014687,
     "9998887678": 1793967678.8184059,
     "9998887703": 1793967703.2348685,
-    "1005008708333999": 1795961596.6855378,
+    "1005008708333999": 1795989827.6837096,
     "1005012254132930": 1795805836.1998806,
     "1005013028124905": 1795950782.327283,
     "1005012691642623": 1794074230.5173922,
@@ -2003,7 +2003,7 @@
     "1005010099024201": 1795862535.9189916,
     "1005009566266039": 1795714790.201703,
     "TAJMI3AT_lodydeals_46917": 1795714990.9149463,
-    "1005013097951450": 1795873328.918287,
+    "1005013097951450": 1795989820.979494,
     "1005008413359329": 1795717019.2725039,
     "1005013406777246": 1795976674.8546913,
     "TAJMI3AT_lodydeals_46922": 1795723341.8747523,
@@ -4548,7 +4548,7 @@
     "realme P4 Power 8/256GB": 1795862553.1112862,
     "HONGTOP H20PRO TV Box 2/16GB": 1794845239.5606787,
     "Xiaomi Redmi Note 17 5G Global Version 6/256GB": 1794914021.5924346,
-    "Realme C100d": 1795801960.9411502,
+    "Realme C100d": 1795989827.6837096,
     "AMD Ryzen 5 5600X": 1794852895.9711866,
     "FIFINE K688 USB/XLR Dynamic": 1794852901.0609643,
     "NEW AMD R5 9600X CPU RYZNE 5 9600X Desktop Game Processor No Fan": 1794852909.5572178,
@@ -4725,7 +4725,7 @@
     "Ulanzi MA35 MagSafe Smartphone Camera": 1795808969.6852784,
     "NETUM L5 / NT-L8": 1795808964.2742283,
     "العرض الأكثر طلباً": 1795714990.9149463,
-    "16.8V Cordless Drill Driver": 1795792055.4432795,
+    "16.8V Cordless Drill Driver": 1795989820.979494,
     "يد تحكم   Flydigi Dune Wireless Hall Effect": 1795717019.2725039,
     "Realme Adapter SUPERVOOC Charger": 1795722522.4327238,
     "يد تحكم لاسلكية مع شاحن GameSir G7 PRO 8K Global Version": 1795976674.8546913,
@@ -4823,8 +4823,6 @@
     "QCY T43 Ai NC 35h Buds": 1795988150.7930803
   },
   "published_post_keys": [
-    "bnddeals:51337",
-    "lodydeals:46674",
     "zedstoreonline:40433",
     "aniscoupons:35298",
     "aniscoupons:35300",
@@ -5822,11 +5820,13 @@
     "lodydeals:47056",
     "lodydeals:47057",
     "lodydeals:47058",
-    "aniscoupons:36053"
+    "aniscoupons:36053",
+    "zedstoreonline:41011",
+    "aniscoupons:36054"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795989262.2103376,
+  "last_run_time": 1795989827.6837096,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6192,
@@ -5853,12 +5853,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41010,
-      "last_check_time": 1795988520.0649552
+      "last_message_id": 41011,
+      "last_check_time": 1795989823.1503692
     },
     "aniscoupons": {
-      "last_message_id": 36053,
-      "last_check_time": 1795989264.3213239
+      "last_message_id": 36054,
+      "last_check_time": 1795989829.8533878
     },
     "bnddeals": {
       "last_message_id": 51458,
@@ -6421,7 +6421,7 @@
     "1005012593794312": 241.5,
     "1005008357913212": 34.8,
     "1005012254132930": 12.4,
-    "1005008708333999": 138.0,
+    "1005008708333999": 138.7,
     "1005013028124905": 444.54,
     "1005012691642623": 37.1,
     "1005010266233059": 17.1,
@@ -39975,6 +39975,26 @@
       "price": 289.79,
       "timestamp": 1795989262.2103376,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41011": {
+      "channel_msg_id": 4307,
+      "product_id": "1005013097951450",
+      "title": "16.8V Cordless Drill Driver",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41011,
+      "price": 17.5,
+      "timestamp": 1795989820.979494,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36054": {
+      "channel_msg_id": 4308,
+      "product_id": "1005008708333999",
+      "title": "Realme C100d",
+      "channel": "aniscoupons",
+      "source_msg_id": 36054,
+      "price": 138.7,
+      "timestamp": 1795989827.6837096,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39983,17 +40003,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795989265.5091953,
+    "last_deal_post_time": 1795989831.2764537,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795989643.0569584,
+    "last_sweep_time": 1795989837.223088,
     "last_sweep_times": {
-      "algeria": 1795989637.1071033,
-      "france": 1795989643.0569584
+      "algeria": 1795989831.224862,
+      "france": 1795989837.223088
     },
     "last_deal_post_times": {
-      "algeria": 1795989265.5091953
+      "algeria": 1795989831.2764537
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40658,7 +40678,7 @@
     "9998887107": "test_channel",
     "9998887678": "test_channel",
     "9998887703": "test_channel",
-    "1005008708333999": "zedstoreonline",
+    "1005008708333999": "aniscoupons",
     "1005012254132930": "bnddeals",
     "1005013028124905": "lodydeals",
     "1005012691642623": "zedstoreonline",
@@ -40965,7 +40985,7 @@
     "1005010099024201": "zedstoreonline",
     "1005009566266039": "zedstoreonline",
     "TAJMI3AT_lodydeals_46917": "lodydeals",
-    "1005013097951450": "aniscoupons",
+    "1005013097951450": "zedstoreonline",
     "1005008413359329": "ecksdeal",
     "1005013406777246": "ecksdeal",
     "TAJMI3AT_lodydeals_46922": "lodydeals",
@@ -44851,6 +44871,11 @@
         "channel": "aniscoupons",
         "ts": 1795968749.8503664,
         "price": 138.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795989825.1420975,
+        "price": 138.7
       }
     ],
     "1005007398627941": [
@@ -45835,6 +45860,13 @@
         "channel": "bnddeals",
         "ts": 1795987775.5423393,
         "price": 13.4
+      }
+    ],
+    "1005013097951450": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795989817.9180408,
+        "price": 17.5
       }
     ]
   },
