@@ -1041,7 +1041,7 @@
     "9998888080": 1790888080.3099577,
     "1005009234854371": 1793543664.66204,
     "1005006533038973": 1791104468.758226,
-    "1005007394028808": 1795947665.5562816,
+    "1005007394028808": 1795968213.7797163,
     "1005012899224314": 1791943825.002781,
     "1005012923660718": 1790888191.2162998,
     "1005012881256093": 1791941229.2882626,
@@ -2056,7 +2056,7 @@
     "1005012370985425": 1795952240.3391898,
     "1005011796602981": 1795892587.348878,
     "TAJMI3AT_aniscoupons_35952": 1795899555.7929502,
-    "1005011824838108": 1795943393.4806952,
+    "1005011824838108": 1795968202.9523904,
     "1005013649231202": 1795948749.2091415,
     "1005013511170381": 1795950243.5708447,
     "1005013566265068": 1795950765.0202482
@@ -3421,7 +3421,8 @@
     "Realme GT8 5G 12/256GB",
     "MAONO T5 Wireless Mic",
     "Digital Weight Scale",
-    "SounPeats Space"
+    "SounPeats Space",
+    "Ajazz NJ08 PAW3311  12800DPI"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4777,7 +4778,7 @@
     "SMAILWOLF M3 Gaming Mouse 12000 DPI": 1795887106.4153936,
     "Delux M200 24000DPI": 1795887502.6996443,
     "5 TIER STORAGE RACK": 1795887508.85362,
-    "Attack Shark X5 Tri-mode Gaming Mouse": 1795947665.5562816,
+    "Attack Shark X5 Tri-mode Gaming Mouse": 1795968213.7797163,
     "Honor Win RT 12/256": 1795888845.641051,
     "Anker Soundcore C50i": 1795892587.348878,
     "Ajazz NJ08 RGB PAW3311 DPI12800 Wireless Gaming Mouse": 1795943393.4806952,
@@ -4788,11 +4789,10 @@
     "Realme GT8 5G 12/256GB": 1795950774.140443,
     "MAONO T5 Wireless Mic": 1795950803.8092916,
     "Digital Weight Scale": 1795954437.2204785,
-    "SounPeats Space": 1795961787.0742278
+    "SounPeats Space": 1795961787.0742278,
+    "Ajazz NJ08 PAW3311  12800DPI": 1795968202.9523904
   },
   "published_post_keys": [
-    "aniscoupons:35266",
-    "aniscoupons:35267",
     "aniscoupons:35269",
     "zedstoreonline:40407",
     "aniscoupons:35273",
@@ -5790,19 +5790,21 @@
     "aniscoupons:36030",
     "ecksdeal:6177",
     "ecksdeal:6178",
-    "zedstoreonline:40995"
+    "zedstoreonline:40995",
+    "lodydeals:47048",
+    "aniscoupons:36031"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795968014.2409863,
+  "last_run_time": 1795968213.7797163,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6178,
       "last_check_time": 1795967835.505308
     },
     "lodydeals": {
-      "last_message_id": 47047,
-      "last_check_time": 1795967829.1318178
+      "last_message_id": 47048,
+      "last_check_time": 1795968205.0629647
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -5825,8 +5827,8 @@
       "last_check_time": 1795968016.328133
     },
     "aniscoupons": {
-      "last_message_id": 36030,
-      "last_check_time": 1795967469.6711586
+      "last_message_id": 36031,
+      "last_check_time": 1795968215.8941398
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -6709,7 +6711,7 @@
     "1005011648649269": 668.0,
     "1005012370985425": 473.0,
     "1005011796602981": 38.3,
-    "1005011824838108": 9.4,
+    "1005011824838108": 9.46,
     "1005013649231202": 1.5,
     "1005013511170381": 549.0,
     "1005013566265068": 1.44
@@ -39597,6 +39599,26 @@
       "price": 12.2,
       "timestamp": 1795968014.2409863,
       "status": "ACTIVE"
+    },
+    "lodydeals:47048": {
+      "channel_msg_id": 4272,
+      "product_id": "1005011824838108",
+      "title": "Ajazz NJ08 PAW3311  12800DPI",
+      "channel": "lodydeals",
+      "source_msg_id": 47048,
+      "price": 9.46,
+      "timestamp": 1795968202.9523904,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36031": {
+      "channel_msg_id": 4273,
+      "product_id": "1005007394028808",
+      "title": "Attack Shark X5 Tri-mode Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 36031,
+      "price": 12.74,
+      "timestamp": 1795968213.7797163,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39605,17 +39627,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795968017.7013211,
+    "last_deal_post_time": 1795968216.9219546,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795968021.6228044,
+    "last_sweep_time": 1795968222.5708787,
     "last_sweep_times": {
-      "algeria": 1795968017.6635706,
-      "france": 1795968021.6228044
+      "algeria": 1795968216.873555,
+      "france": 1795968222.5708787
     },
     "last_deal_post_times": {
-      "algeria": 1795968017.7013211
+      "algeria": 1795968216.9219546
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40645,7 +40667,7 @@
     "1005012370985425": "zedstoreonline",
     "1005011796602981": "zedstoreonline",
     "TAJMI3AT_aniscoupons_35952": "aniscoupons",
-    "1005011824838108": "zedstoreonline",
+    "1005011824838108": "lodydeals",
     "1005013649231202": "zedstoreonline",
     "1005013511170381": "zedstoreonline",
     "1005013566265068": "lodydeals"
@@ -42018,7 +42040,8 @@
     "Realme GT8 5G 12/256GB": "lodydeals",
     "MAONO T5 Wireless Mic": "lodydeals",
     "Digital Weight Scale": "lodydeals",
-    "SounPeats Space": "aniscoupons"
+    "SounPeats Space": "aniscoupons",
+    "Ajazz NJ08 PAW3311  12800DPI": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -44812,6 +44835,11 @@
         "channel": "zedstoreonline",
         "ts": 1795950959.8688219,
         "price": 12.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795968208.5256972,
+        "price": 12.74
       }
     ],
     "1005010485068924": [
@@ -45245,6 +45273,13 @@
         "channel": "zedstoreonline",
         "ts": 1795968011.8349898,
         "price": 12.2
+      }
+    ],
+    "1005011824838108": [
+      {
+        "channel": "lodydeals",
+        "ts": 1795968200.2820137,
+        "price": 9.46
       }
     ]
   },
