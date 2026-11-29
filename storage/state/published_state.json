@@ -1774,7 +1774,7 @@
     "1005010179192246": 1794486542.3386803,
     "1005010457635845": 1794393509.614562,
     "1005012921754472": 1794485983.772945,
-    "1005013399086495": 1795863286.9074082,
+    "1005013399086495": 1795956833.660346,
     "1005006257950849": 1794420680.672656,
     "1005013391950901": 1794420685.287832,
     "1005007477084001": 1794420689.8352551,
@@ -1962,7 +1962,7 @@
     "COUPONBULLETIN_zedstoreonline_40639": 1795525562.3674622,
     "1005008304362437": 1795526475.8421245,
     "1005006995294624": 1795527391.8790212,
-    "1005012899783721": 1795891664.2338977,
+    "1005012899783721": 1795956824.4937346,
     "1005013423776757": 1795603012.8186684,
     "1005012383444183": 1795954249.963055,
     "1005013519635614": 1795546736.9831076,
@@ -4162,7 +4162,7 @@
     "كيبورد مغناطيسي فخم Epomaker HE68 Lite Magnetic 8K": 1793650772.8370051,
     "كيبورد مغناطيسي لاسلكي فخم Epomaker HE108 Wireless Magnetic 8K": 1794845615.4252245,
     "ماوسباد زجاجي Epomaker GP1 Tempered Glass": 1795870571.7183485,
-    "TCL Alcatel 3023": 1793656103.0944026,
+    "TCL Alcatel 3023": 1795956824.4937346,
     "Toocki PD Cable 100W": 1793656107.995781,
     "Toocki 60W Car Charger": 1793656112.890115,
     "Baseus USB C Charger 25W": 1793656134.827825,
@@ -4390,7 +4390,7 @@
     "Realme P4 Power 8/256GB": 1795943456.916187,
     "ASROCK X570M PRO4 MOTHERBOARD": 1794562340.4789197,
     "EASYSMX X05 PRO Controller": 1795799582.844073,
-    "ONEPLUS 16 12/256GB": 1795863286.9074082,
+    "ONEPLUS 16 12/256GB": 1795956833.660346,
     "Fifine H9 USB Gaming Headset": 1795601351.5019817,
     "Honor 600 5G Global 8/256GB": 1794993460.3042686,
     "Baseus GoTrip VA1 Wireless Air Pump": 1794420675.7412696,
@@ -4789,8 +4789,6 @@
     "Digital Weight Scale": 1795954437.2204785
   },
   "published_post_keys": [
-    "aniscoupons:35255",
-    "zedstoreonline:40394",
     "lodydeals:46643",
     "aniscoupons:35256",
     "aniscoupons:35259",
@@ -5788,11 +5786,13 @@
     "lodydeals:47046",
     "zedstoreonline:40971",
     "aniscoupons:36008",
-    "aniscoupons:36009"
+    "aniscoupons:36009",
+    "zedstoreonline:40972",
+    "aniscoupons:36010"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795956097.548226,
+  "last_run_time": 1795956833.660346,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5819,12 +5819,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40971,
-      "last_check_time": 1795955723.06416
+      "last_message_id": 40972,
+      "last_check_time": 1795956826.5765123
     },
     "aniscoupons": {
-      "last_message_id": 36009,
-      "last_check_time": 1795956099.64334
+      "last_message_id": 36010,
+      "last_check_time": 1795956835.8251855
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -6643,7 +6643,7 @@
     "1005007035077896": 8.4,
     "1005008304362437": 26.26,
     "1005006995294624": 12.87,
-    "1005012899783721": 6.84,
+    "1005012899783721": 6.8,
     "1005013423776757": 3.52,
     "1005012383444183": 22.35,
     "1005013519635614": 273.26,
@@ -39345,6 +39345,26 @@
       "price": 29.0,
       "timestamp": 1795956097.548226,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40972": {
+      "channel_msg_id": 4247,
+      "product_id": "1005012899783721",
+      "title": "TCL Alcatel 3023",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40972,
+      "price": 6.8,
+      "timestamp": 1795956824.4937346,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36010": {
+      "channel_msg_id": 4248,
+      "product_id": "1005013399086495",
+      "title": "ONEPLUS 16 12/256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36010,
+      "price": 791.0,
+      "timestamp": 1795956833.660346,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39353,17 +39373,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795956100.749374,
+    "last_deal_post_time": 1795956836.8959353,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795956648.8219073,
+    "last_sweep_time": 1795956841.9133937,
     "last_sweep_times": {
-      "algeria": 1795956642.7092092,
-      "france": 1795956648.8219073
+      "algeria": 1795956836.857027,
+      "france": 1795956841.9133937
     },
     "last_deal_post_times": {
-      "algeria": 1795956100.749374
+      "algeria": 1795956836.8959353
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40301,7 +40321,7 @@
     "COUPONBULLETIN_zedstoreonline_40639": "zedstoreonline",
     "1005008304362437": "ecksdeal",
     "1005006995294624": "ecksdeal",
-    "1005012899783721": "aniscoupons",
+    "1005012899783721": "zedstoreonline",
     "1005013423776757": "lodydeals",
     "1005012383444183": "aniscoupons",
     "1005013519635614": "aniscoupons",
@@ -41139,7 +41159,7 @@
     "كيبورد مغناطيسي فخم Epomaker HE68 Lite Magnetic 8K": "ecksdeal",
     "كيبورد مغناطيسي لاسلكي فخم Epomaker HE108 Wireless Magnetic 8K": "ecksdeal",
     "ماوسباد زجاجي Epomaker GP1 Tempered Glass": "ecksdeal",
-    "TCL Alcatel 3023": "lodydeals",
+    "TCL Alcatel 3023": "zedstoreonline",
     "Toocki PD Cable 100W": "lodydeals",
     "Toocki 60W Car Charger": "lodydeals",
     "Baseus USB C Charger 25W": "lodydeals",
@@ -44745,6 +44765,20 @@
         "channel": "aniscoupons",
         "ts": 1795956094.0796692,
         "price": 29.0
+      }
+    ],
+    "1005012899783721": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795956821.878806,
+        "price": 6.8
+      }
+    ],
+    "1005013399086495": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795956831.3043206,
+        "price": 791.0
       }
     ]
   },
