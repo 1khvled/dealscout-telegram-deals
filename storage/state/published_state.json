@@ -1078,7 +1078,7 @@
     "9998883531": 1790943531.551938,
     "1005010111014453": 1790943633.9774187,
     "1005009828161174": 1791031550.2120771,
-    "1005009281115306": 1795967467.577499,
+    "1005009281115306": 1795977588.6701221,
     "1005011797801269": 1791203753.790013,
     "1005007168829266": 1795081619.0346873,
     "1005012406142215": 1795947307.7182465,
@@ -4594,7 +4594,7 @@
     "لي يحوس على حاجة أصلية ومضمونة": 1795175430.73419,
     "Soundcore by Anker Q20i": 1795180451.4710355,
     "HUAWEI Pura 90s Pro": 1795261651.3173792,
-    "ماوس لاسلكي Attack Shark X11SE Wireless": 1795640366.561605,
+    "ماوس لاسلكي Attack Shark X11SE Wireless": 1795977588.6701221,
     "ميزان ذكي يعمل بالبلوتوث لقياس الوزن": 1795182504.6024845,
     "TCL 60 NXTPAPER 8/256": 1795182900.2959979,
     "ماوس لاسلكي بألياف الكربون Attack Shark RS6 Ultra 8K Carbon": 1795183540.495267,
@@ -4809,7 +4809,6 @@
     "QCY buds Wireless Earphone": 1795976499.5153053
   },
   "published_post_keys": [
-    "ecksdeal:6110",
     "zedstoreonline:40424",
     "aniscoupons:35291",
     "lodydeals:46669",
@@ -5808,15 +5807,16 @@
     "ecksdeal:6183",
     "ecksdeal:6184",
     "ecksdeal:6185",
-    "ecksdeal:6186"
+    "ecksdeal:6186",
+    "ecksdeal:6190"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795976859.8716965,
+  "last_run_time": 1795977588.6701221,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6188,
-      "last_check_time": 1795977401.3592513
+      "last_message_id": 6190,
+      "last_check_time": 1795977590.8461826
     },
     "lodydeals": {
       "last_message_id": 47053,
@@ -5902,7 +5902,7 @@
     "1005012968221708": 20.2,
     "1005010111014453": 6.09,
     "1005009828161174": 7.62,
-    "1005009281115306": 11.75,
+    "1005009281115306": 10.84,
     "1005011797801269": 55.78,
     "1005007168829266": 16.5,
     "1005012406142215": 356.0,
@@ -39859,6 +39859,16 @@
       "price": 119.59,
       "timestamp": 1795976859.8716965,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6190": {
+      "channel_msg_id": 4297,
+      "product_id": "1005009281115306",
+      "title": "ماوس لاسلكي Attack Shark X11SE Wireless",
+      "channel": "ecksdeal",
+      "source_msg_id": 6190,
+      "price": 10.84,
+      "timestamp": 1795977588.6701221,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39867,17 +39877,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795976866.7688265,
+    "last_deal_post_time": 1795977593.472025,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795977411.1502059,
+    "last_sweep_time": 1795977600.4106038,
     "last_sweep_times": {
-      "algeria": 1795977404.5704587,
-      "france": 1795977411.1502059
+      "algeria": 1795977593.4177332,
+      "france": 1795977600.4106038
     },
     "last_deal_post_times": {
-      "algeria": 1795976866.7688265
+      "algeria": 1795977593.472025
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -39908,7 +39918,7 @@
     "9998883531": "test_channel",
     "1005010111014453": "lodydeals",
     "1005009828161174": "couponsglobal",
-    "1005009281115306": "aniscoupons",
+    "1005009281115306": "ecksdeal",
     "1005011797801269": "couponsglobal",
     "1005012973772517": "lodydeals",
     "1005007168829266": "bnddeals",
@@ -43087,7 +43097,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35220",
     "zedstoreonline:40362",
     "zedstoreonline:40363",
     "aniscoupons:35221",
@@ -44086,7 +44095,8 @@
     "lodydeals:47051",
     "ecksdeal:6187",
     "aniscoupons:36044",
-    "ecksdeal:6188"
+    "ecksdeal:6188",
+    "ecksdeal:6189"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -44946,6 +44956,11 @@
         "channel": "ecksdeal",
         "ts": 1795977401.1177168,
         "price": 10.84
+      },
+      {
+        "channel": "ecksdeal",
+        "ts": 1795977582.5781631,
+        "price": 10.84
       }
     ],
     "1005013572353302": [
@@ -45720,7 +45735,8 @@
     "1005012285327063": 1795805830.5186098,
     "1005008684239370": 1795809702.708236,
     "1005007027334636": 1795874251.480893,
-    "1005012899783721": 1795964904.6820848
+    "1005012899783721": 1795964904.6820848,
+    "1005009281115306": 1795977588.7237794
   },
   "published_tajmi3at": [
     {
