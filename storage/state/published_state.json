@@ -1617,7 +1617,7 @@
     "1005006280695304": 1793613524.8970137,
     "1005010149868688": 1793613530.8342392,
     "1005007060644375": 1794598546.8080914,
-    "1005012741268303": 1795874244.2251217,
+    "1005012741268303": 1795987223.6942928,
     "1005010285419688": 1793613895.6129942,
     "1005007805750092": 1793613900.590816,
     "1005006966360399": 1793613905.8870661,
@@ -4096,7 +4096,7 @@
     "ATTACK SHARK V6 25000DPI": 1795521214.580526,
     "UGREEN FitBuds Bluetooth 6.0": 1793613871.2148516,
     "Ugreen Smart Display 45W": 1795877726.6965332,
-    "Ugreen Nexode Air 100W": 1793566334.1942697,
+    "Ugreen Nexode Air 100W": 1795987223.6942928,
     "SMAILWOLF RS7 PAW3311": 1793567337.0235388,
     "Redmi Buds 6 Active": 1793613510.8543386,
     "Lexar D400 USB3.1 USB-C 128G": 1793567901.942504,
@@ -4821,7 +4821,6 @@
     "46PCS Metric Socket Set": 1795986676.67957
   },
   "published_post_keys": [
-    "aniscoupons:35296",
     "bnddeals:51336",
     "zedstoreonline:40432",
     "bnddeals:51337",
@@ -5820,19 +5819,20 @@
     "zedstoreonline:41003",
     "aniscoupons:36045",
     "zedstoreonline:41008",
-    "lodydeals:47056"
+    "lodydeals:47056",
+    "lodydeals:47057"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795986676.67957,
+  "last_run_time": 1795987223.6942928,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6192,
       "last_check_time": 1795981663.4100037
     },
     "lodydeals": {
-      "last_message_id": 47056,
-      "last_check_time": 1795986678.767288
+      "last_message_id": 47057,
+      "last_check_time": 1795987225.7991838
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6184,7 +6184,7 @@
     "1005013245248248": 18.5,
     "1005011790544318": 59.2,
     "1005010266614743": 57.8,
-    "1005012741268303": 33.7,
+    "1005012741268303": 33.75,
     "1005006990064696": 42.11,
     "1005013254642366": 25.5,
     "1005012725188908": 35.4,
@@ -39943,6 +39943,16 @@
       "price": 4.31,
       "timestamp": 1795986676.67957,
       "status": "ACTIVE"
+    },
+    "lodydeals:47057": {
+      "channel_msg_id": 4304,
+      "product_id": "1005012741268303",
+      "title": "Ugreen Nexode Air 100W",
+      "channel": "lodydeals",
+      "source_msg_id": 47057,
+      "price": 33.75,
+      "timestamp": 1795987223.6942928,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39951,17 +39961,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795986681.2674108,
+    "last_deal_post_time": 1795987229.3159916,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795987042.9277134,
+    "last_sweep_time": 1795987235.2556028,
     "last_sweep_times": {
-      "algeria": 1795987038.0615866,
-      "france": 1795987042.9277134
+      "algeria": 1795987229.2698915,
+      "france": 1795987235.2556028
     },
     "last_deal_post_times": {
-      "algeria": 1795986681.2674108
+      "algeria": 1795987229.3159916
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40383,7 +40393,7 @@
     "1005013245248248": "zedstoreonline",
     "1005011790544318": "zedstoreonline",
     "1005010266614743": "zedstoreonline",
-    "1005012741268303": "zedstoreonline",
+    "1005012741268303": "lodydeals",
     "1005006990064696": "lodydeals",
     "1005013254642366": "zedstoreonline",
     "1005012725188908": "zedstoreonline",
@@ -44762,29 +44772,12 @@
   "competitor_product_sightings": {
     "1005009834132291": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1795943385.4196057,
-        "price": 20.0
-      },
-      {
         "channel": "ecksdeal",
         "ts": 1795967830.9334457,
         "price": 20.04
       }
     ],
-    "1005012150344482": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795943396.1759367,
-        "price": 16.8
-      }
-    ],
     "1005010369693975": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795943401.601497,
-        "price": 9.9
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1795947482.5360034,
@@ -44796,31 +44789,7 @@
         "price": 9.9
       }
     ],
-    "1005010305059795": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795943406.9744413,
-        "price": 27.5
-      }
-    ],
-    "1005007916078341": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795943412.8581855,
-        "price": 49.3
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1795943444.556076,
-        "price": 48.99
-      }
-    ],
     "1005011778621042": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795943420.9572644,
-        "price": 119.5
-      },
       {
         "channel": "aniscoupons",
         "ts": 1795952605.2312834,
@@ -44834,22 +44803,12 @@
     ],
     "1005013482874428": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1795943426.4100544,
-        "price": 79.6
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1795953879.056467,
         "price": 79.6
       }
     ],
     "1005008708333999": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795943432.0130816,
-        "price": 138.0
-      },
       {
         "channel": "aniscoupons",
         "ts": 1795947352.4945064,
@@ -44874,11 +44833,6 @@
     "1005007398627941": [
       {
         "channel": "aniscoupons",
-        "ts": 1795943438.6484234,
-        "price": 9.8
-      },
-      {
-        "channel": "aniscoupons",
         "ts": 1795947363.0573978,
         "price": 9.8
       },
@@ -44896,11 +44850,6 @@
     "1005012285327063": [
       {
         "channel": "aniscoupons",
-        "ts": 1795943439.458908,
-        "price": 9.1
-      },
-      {
-        "channel": "aniscoupons",
         "ts": 1795947361.9807863,
         "price": 9.1
       },
@@ -44912,22 +44861,12 @@
     ],
     "1005013516945692": [
       {
-        "channel": "aniscoupons",
-        "ts": 1795943449.613248,
-        "price": 487.7
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1795950234.8618233,
         "price": 487.7
       }
     ],
     "1005011557016158": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1795943454.495424,
-        "price": 289.79
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1795947315.8806622,
@@ -44937,20 +44876,6 @@
         "channel": "aniscoupons",
         "ts": 1795972433.2443287,
         "price": 289.79
-      }
-    ],
-    "1005012577991043": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1795943462.183544,
-        "price": 273.7
-      }
-    ],
-    "1005012931209980": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1795943470.3176413,
-        "price": 275.0
       }
     ],
     "1005009313079431": [
@@ -45858,6 +45783,13 @@
         "channel": "aniscoupons",
         "ts": 1795979624.698653,
         "price": 15.5
+      }
+    ],
+    "1005012741268303": [
+      {
+        "channel": "lodydeals",
+        "ts": 1795987220.7348607,
+        "price": 33.75
       }
     ]
   },
