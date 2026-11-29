@@ -1299,7 +1299,7 @@
     "9998882360": 1792162360.6633363,
     "9998882475": 1793282475.663889,
     "9998882568": 1792162568.078144,
-    "1005010369693975": 1795943403.9488597,
+    "1005010369693975": 1795966001.1558914,
     "1005006442452857": 1792166326.0335298,
     "9998886462": 1792166462.200491,
     "1005009948598802": 1793500786.1935658,
@@ -3736,7 +3736,7 @@
     "RYZEN 7 5700X": 1795785046.596957,
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": 1792160262.8028278,
     "Ⓜ  TCL 60 NXT PAPER 8/256📱": 1792160269.0502243,
-    "HAYLOU Mori Pro ANC": 1795943403.9488597,
+    "HAYLOU Mori Pro ANC": 1795966001.1558914,
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones 43dB Adaptive Noise": 1792166326.0335298,
     "HAYLOU Watch Faro Voice Calling Smart Watch": 1792360422.5608404,
     "Redmi Note 12 5G 4/128": 1793543770.1912897,
@@ -4791,7 +4791,6 @@
     "SounPeats Space": 1795961787.0742278
   },
   "published_post_keys": [
-    "ecksdeal:6097",
     "zedstoreonline:40398",
     "zedstoreonline:40399",
     "aniscoupons:35262",
@@ -5790,11 +5789,12 @@
     "zedstoreonline:40989",
     "aniscoupons:36025",
     "zedstoreonline:40991",
-    "aniscoupons:36027"
+    "aniscoupons:36027",
+    "zedstoreonline:40993"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795965815.2694798,
+  "last_run_time": 1795966001.1558914,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5821,8 +5821,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40992,
-      "last_check_time": 1795965444.377303
+      "last_message_id": 40993,
+      "last_check_time": 1795966003.256515
     },
     "aniscoupons": {
       "last_message_id": 36027,
@@ -39527,6 +39527,16 @@
       "price": 9.1,
       "timestamp": 1795965815.2694798,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40993": {
+      "channel_msg_id": 4265,
+      "product_id": "1005010369693975",
+      "title": "HAYLOU Mori Pro ANC",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40993,
+      "price": 9.9,
+      "timestamp": 1795966001.1558914,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39535,17 +39545,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795965818.793375,
+    "last_deal_post_time": 1795966005.205356,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795965823.654996,
+    "last_sweep_time": 1795966011.345647,
     "last_sweep_times": {
-      "algeria": 1795965818.727544,
-      "france": 1795965823.654996
+      "algeria": 1795966005.161489,
+      "france": 1795966011.345647
     },
     "last_deal_post_times": {
-      "algeria": 1795965818.793375
+      "algeria": 1795966005.205356
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44352,6 +44362,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1795947482.5360034,
+        "price": 9.9
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795965997.8570404,
         "price": 9.9
       }
     ],
