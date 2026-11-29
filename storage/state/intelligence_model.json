@@ -46,10 +46,10 @@
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 81,
-      "published": 78,
+      "seen": 83,
+      "published": 80,
       "skipped": 0,
-      "ewma": 0.9993
+      "ewma": 0.9994
     }
   },
   "category_stats": {
@@ -84,10 +84,10 @@
       "ewma": 0.9977
     },
     "audio": {
-      "seen": 82,
-      "published": 78,
+      "seen": 84,
+      "published": 80,
       "skipped": 0,
-      "ewma": 0.9993
+      "ewma": 0.9994
     }
   },
   "product_prices": {
@@ -860,6 +860,7 @@
       58.4,
       58.4,
       58.4,
+      57.09,
       57.09
     ],
     "1005008513502995": [
@@ -1156,7 +1157,8 @@
     "1005006495503659": [
       29.4,
       27.41,
-      28.4
+      28.4,
+      27.41
     ],
     "1005012644923854": [
       0.95
@@ -2567,31 +2569,15 @@
     ]
   },
   "counters": {
-    "scored": 2223,
-    "verdict_publish": 2135,
+    "scored": 2225,
+    "verdict_publish": 2137,
     "verdict_hold": 87,
     "verdict_skip": 1,
-    "published": 1796,
+    "published": 1798,
     "skipped": 0
   },
-  "score_sum": 163078.45,
+  "score_sum": 163245.27,
   "recent_decisions": [
-    {
-      "ts": 1795868002,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005012292809645",
-      "score": 79.65,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1795868185,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005011779814585",
-      "score": 80.56,
-      "verdict": "publish"
-    },
     {
       "ts": 1795868653,
       "channel": "aniscoupons",
@@ -4175,7 +4161,23 @@
       "product_id": "1005010033441204",
       "score": 70.85,
       "verdict": "publish"
+    },
+    {
+      "ts": 1795969665,
+      "channel": "ecksdeal",
+      "category": "audio",
+      "product_id": "1005006495503659",
+      "score": 83.91,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1795969675,
+      "channel": "ecksdeal",
+      "category": "audio",
+      "product_id": "1005011583202464",
+      "score": 82.91,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1795969323.0218558
+  "updated_at": 1795969677.80728
 }
