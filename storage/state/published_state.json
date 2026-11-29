@@ -1893,7 +1893,7 @@
     "1005010538481521": 1795088201.579061,
     "1005009354317262": 1795079588.3610423,
     "1005007721842895": 1795083426.9610174,
-    "1005012325373696": 1795947325.016372,
+    "1005012325373696": 1795991299.4544127,
     "1005012929627900": 1795283256.2680137,
     "1005009465190932": 1795095306.94495,
     "1005013270397194": 1795948018.4065475,
@@ -4582,7 +4582,7 @@
     "CUSU DDR4 8GBx2 3200MHz": 1795081588.9428203,
     "لأكثر طلباً شاحن": 1795081619.0346873,
     "HOCO CS25A 20W PD": 1795083426.9610174,
-    "Realme P4 (8/256GB)": 1795863106.8067033,
+    "Realme P4 (8/256GB)": 1795991299.4544127,
     "Ulanzi ST-06S ✅": 1795085808.5784442,
     "ESSAGER 45W Car Charger PD Fast Charging with Retractable": 1795086173.3845732,
     "Wireless Car Air Pump": 1795283256.2680137,
@@ -4827,7 +4827,6 @@
     "حامل عملي للحاسوب المحمول بتصميم ثلاثي الأبعاد": 1795990559.0113108
   },
   "published_post_keys": [
-    "aniscoupons:35300",
     "aniscoupons:35303",
     "zedstoreonline:40434",
     "bnddeals:51341",
@@ -5826,11 +5825,12 @@
     "zedstoreonline:41011",
     "aniscoupons:36054",
     "zedstoreonline:41012",
-    "aniscoupons:36055"
+    "aniscoupons:36055",
+    "aniscoupons:36056"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795990564.4449975,
+  "last_run_time": 1795991299.4544127,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6192,
@@ -5861,8 +5861,8 @@
       "last_check_time": 1795990561.1124268
     },
     "aniscoupons": {
-      "last_message_id": 36055,
-      "last_check_time": 1795990566.5425472
+      "last_message_id": 36056,
+      "last_check_time": 1795991301.593826
     },
     "bnddeals": {
       "last_message_id": 51458,
@@ -40020,6 +40020,16 @@
       "price": 133.8,
       "timestamp": 1795990564.4449975,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36056": {
+      "channel_msg_id": 4311,
+      "product_id": "1005012325373696",
+      "title": "Realme P4 (8/256GB)",
+      "channel": "aniscoupons",
+      "source_msg_id": 36056,
+      "price": 203.3,
+      "timestamp": 1795991299.4544127,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40028,17 +40038,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795990567.5681963,
+    "last_deal_post_time": 1795991302.987698,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795991122.09627,
+    "last_sweep_time": 1795991307.288631,
     "last_sweep_times": {
-      "algeria": 1795991117.981917,
-      "france": 1795991122.09627
+      "algeria": 1795991302.9241943,
+      "france": 1795991307.288631
     },
     "last_deal_post_times": {
-      "algeria": 1795990567.5681963
+      "algeria": 1795991302.987698
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40901,7 +40911,7 @@
     "1005010538481521": "aniscoupons",
     "1005009354317262": "bnddeals",
     "1005007721842895": "lodydeals",
-    "1005012325373696": "zedstoreonline",
+    "1005012325373696": "aniscoupons",
     "1005012929627900": "lodydeals",
     "1005009465190932": "lodydeals",
     "1005013270397194": "zedstoreonline",
@@ -44850,11 +44860,6 @@
     "1005010369693975": [
       {
         "channel": "zedstoreonline",
-        "ts": 1795947482.5360034,
-        "price": 9.9
-      },
-      {
-        "channel": "zedstoreonline",
         "ts": 1795965997.8570404,
         "price": 9.9
       }
@@ -44901,11 +44906,6 @@
       }
     ],
     "1005007398627941": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1795947363.0573978,
-        "price": 9.8
-      },
       {
         "channel": "aniscoupons",
         "ts": 1795953152.4127061,
@@ -44975,11 +44975,6 @@
     "1005009281115306": [
       {
         "channel": "aniscoupons",
-        "ts": 1795947661.9227812,
-        "price": 11.75
-      },
-      {
-        "channel": "aniscoupons",
         "ts": 1795967465.0128338,
         "price": 11.75
       },
@@ -45016,68 +45011,18 @@
     "1005013361453762": [
       {
         "channel": "zedstoreonline",
-        "ts": 1795947497.3794427,
-        "price": 280.0
-      },
-      {
-        "channel": "zedstoreonline",
         "ts": 1795969313.4847574,
         "price": 280.0
       }
     ],
-    "1005009460475870": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795947465.9298325,
-        "price": 5.6
-      }
-    ],
-    "1005011779814585": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795947475.0600026,
-        "price": 191.0
-      }
-    ],
     "1005010535660141": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795947483.4083574,
-        "price": 19.9
-      },
       {
         "channel": "aniscoupons",
         "ts": 1795948753.1618412,
         "price": 20.8
       }
     ],
-    "1005013416923881": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795947491.585662,
-        "price": 380.0
-      }
-    ],
-    "1005009390995992": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1795947499.760232,
-        "price": 27.59
-      }
-    ],
-    "1005009231510301": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1795947506.155222,
-        "price": 262.7
-      }
-    ],
     "1005007805497968": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1795947512.5202153,
-        "price": 19.0
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1795951683.0422547,
@@ -45091,11 +45036,6 @@
     ],
     "1005012524603100": [
       {
-        "channel": "aniscoupons",
-        "ts": 1795947519.9387078,
-        "price": 271.59
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1795949480.932774,
         "price": 271.5
@@ -45103,22 +45043,12 @@
     ],
     "1005011974295002": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1795947652.8483014,
-        "price": 876.6
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1795955175.5482535,
         "price": 877.6
       }
     ],
     "1005007394028808": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1795947662.7463226,
-        "price": 12.74
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1795950959.8688219,
@@ -45131,11 +45061,6 @@
       }
     ],
     "1005010485068924": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1795947668.232275,
-        "price": 22.4
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1795952601.0156043,
@@ -45154,28 +45079,9 @@
     ],
     "1005008645323478": [
       {
-        "channel": "aniscoupons",
-        "ts": 1795947674.2215877,
-        "price": 41.8
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1795961229.912371,
         "price": 41.8
-      }
-    ],
-    "1005013270397194": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795948015.9175503,
-        "price": 920.0
-      }
-    ],
-    "1005010039614599": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1795948022.828602,
-        "price": 43.24
       }
     ],
     "1005012274502051": [
@@ -45799,6 +45705,13 @@
         "channel": "zedstoreonline",
         "ts": 1795989817.9180408,
         "price": 17.5
+      }
+    ],
+    "1005012325373696": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795991297.3004868,
+        "price": 203.3
       }
     ]
   },
