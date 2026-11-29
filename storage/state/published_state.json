@@ -1855,7 +1855,7 @@
     "1005010043969798": 1794679093.780596,
     "1005010376374580": 1794935234.6883996,
     "1005010239860751": 1794689616.7178488,
-    "1005009278862695": 1795535124.479775,
+    "1005009278862695": 1795950954.8752778,
     "1005013005786079": 1795771379.9658713,
     "1005008627811107": 1795863778.4593413,
     "1005012892577195": 1794732862.0085351,
@@ -4496,7 +4496,7 @@
     "Blackview WAVE 7C 4/64GB": 1794682395.5974634,
     "FIFINE Wireless Lavalier Recording Microphone": 1795883416.4245892,
     "MCHOSE A7 V2 Ultra Gaming Mouse": 1794684619.3058665,
-    "NETUM XL-P801 Thermal A4 Printer": 1794687391.0146728,
+    "NETUM XL-P801 Thermal A4 Printer": 1795950954.8752778,
     "Nothing Buds 2 Neo": 1795771379.9658713,
     "مقبس SONOFF ذكي بقوة 16A يتيح تشغيل وإيقاف الأجهزة الكهربائية عن": 1794689616.7178488,
     "Anker Soundcore P30i ANC": 1795249198.9372864,
@@ -4787,7 +4787,6 @@
     "MAONO T5 Wireless Mic": 1795950803.8092916
   },
   "published_post_keys": [
-    "zedstoreonline:40383",
     "aniscoupons:35244",
     "aniscoupons:35245",
     "zedstoreonline:40384",
@@ -5786,19 +5785,20 @@
     "lodydeals:47039",
     "lodydeals:47040",
     "lodydeals:47042",
-    "aniscoupons:35999"
+    "aniscoupons:35999",
+    "lodydeals:47044"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795950821.4055922,
+  "last_run_time": 1795950954.8752778,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
       "last_check_time": 1795902110.541887
     },
     "lodydeals": {
-      "last_message_id": 47043,
-      "last_check_time": 1795950813.30705
+      "last_message_id": 47044,
+      "last_check_time": 1795950956.9941359
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -5817,8 +5817,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40964,
-      "last_check_time": 1795950404.9237862
+      "last_message_id": 40965,
+      "last_check_time": 1795950960.0579708
     },
     "aniscoupons": {
       "last_message_id": 35999,
@@ -6542,7 +6542,7 @@
     "1005010043969798": 2.4,
     "1005010376374580": 20.4,
     "1005010239860751": 4.8,
-    "1005009278862695": 32.9,
+    "1005009278862695": 31.17,
     "1005013005786079": 18.29,
     "1005008627811107": 8.52,
     "1005012892577195": 16.27,
@@ -39223,6 +39223,16 @@
       "price": 212.0,
       "timestamp": 1795950821.4055922,
       "status": "ACTIVE"
+    },
+    "lodydeals:47044": {
+      "channel_msg_id": 4235,
+      "product_id": "1005009278862695",
+      "title": "NETUM XL-P801 Thermal A4 Printer",
+      "channel": "lodydeals",
+      "source_msg_id": 47044,
+      "price": 31.17,
+      "timestamp": 1795950954.8752778,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39231,17 +39241,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795950824.7959213,
+    "last_deal_post_time": 1795950961.6685493,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795950829.288217,
+    "last_sweep_time": 1795950967.5458865,
     "last_sweep_times": {
-      "algeria": 1795950824.7354598,
-      "france": 1795950829.288217
+      "algeria": 1795950961.6152472,
+      "france": 1795950967.5458865
     },
     "last_deal_post_times": {
-      "algeria": 1795950824.7959213
+      "algeria": 1795950961.6685493
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40075,7 +40085,7 @@
     "1005010043969798": "zedstoreonline",
     "1005010376374580": "zedstoreonline",
     "1005010239860751": "zedstoreonline",
-    "1005009278862695": "zedstoreonline",
+    "1005009278862695": "lodydeals",
     "1005013005786079": "aniscoupons",
     "1005008627811107": "ecksdeal",
     "1005012892577195": "lodydeals",
@@ -42440,7 +42450,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35136",
     "aniscoupons:35142",
     "aniscoupons:35154",
     "aniscoupons:35156",
@@ -43439,7 +43448,8 @@
     "lodydeals:47033",
     "lodydeals:47035",
     "lodydeals:47041",
-    "lodydeals:47043"
+    "lodydeals:47043",
+    "zedstoreonline:40965"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -44356,6 +44366,11 @@
         "channel": "aniscoupons",
         "ts": 1795947662.7463226,
         "price": 12.74
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795950959.8688219,
+        "price": 12.7
       }
     ],
     "1005010485068924": [
@@ -44503,6 +44518,13 @@
         "channel": "aniscoupons",
         "ts": 1795950819.033115,
         "price": 212.0
+      }
+    ],
+    "1005009278862695": [
+      {
+        "channel": "lodydeals",
+        "ts": 1795950952.2164886,
+        "price": 31.17
       }
     ]
   },
