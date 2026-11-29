@@ -5817,12 +5817,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40968,
-      "last_check_time": 1795952242.4264064
+      "last_message_id": 40969,
+      "last_check_time": 1795952601.2043266
     },
     "aniscoupons": {
-      "last_message_id": 36001,
-      "last_check_time": 1795952066.163584
+      "last_message_id": 36002,
+      "last_check_time": 1795952605.4263675
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -39295,10 +39295,10 @@
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795952418.2847736,
+    "last_sweep_time": 1795952612.092679,
     "last_sweep_times": {
-      "algeria": 1795952413.993475,
-      "france": 1795952418.2847736
+      "algeria": 1795952606.3129036,
+      "france": 1795952612.092679
     },
     "last_deal_post_times": {
       "algeria": 1795952244.248832
@@ -42500,8 +42500,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35154",
-    "aniscoupons:35156",
     "bnddeals:51308",
     "lodydeals:46634",
     "ecksdeal:6080",
@@ -43499,7 +43497,9 @@
     "lodydeals:47041",
     "lodydeals:47043",
     "zedstoreonline:40965",
-    "zedstoreonline:40967"
+    "zedstoreonline:40967",
+    "zedstoreonline:40969",
+    "aniscoupons:36002"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -44133,6 +44133,11 @@
         "channel": "zedstoreonline",
         "ts": 1795943420.9572644,
         "price": 119.5
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795952605.2312834,
+        "price": 119.5
       }
     ],
     "1005013482874428": [
@@ -44433,6 +44438,11 @@
         "channel": "aniscoupons",
         "ts": 1795947668.232275,
         "price": 22.4
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795952601.0156043,
+        "price": 21.4
       }
     ],
     "1005008645323478": [
