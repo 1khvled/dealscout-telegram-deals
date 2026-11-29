@@ -1580,7 +1580,7 @@
     "1005012823102793": 1793569904.419889,
     "1005012773302941": 1795521209.4715214,
     "1005008430147176": 1795085991.192385,
-    "1005011742851856": 1795815229.3219752,
+    "1005011742851856": 1795948930.8511684,
     "1005006304425302": 1793656107.995781,
     "1005010487426245": 1793573558.2913802,
     "1005012865939059": 1793573742.8007863,
@@ -1933,7 +1933,7 @@
     "1005007805749110": 1795290738.086464,
     "1005009319376059": 1795863618.2339473,
     "1005011974295002": 1795947655.8589745,
-    "1005010063967666": 1795863122.882956,
+    "1005010063967666": 1795948936.8244889,
     "1005009873824892": 1795346646.0617936,
     "1005008248024782": 1795353977.3759387,
     "1005002292884528": 1795354738.6784947,
@@ -3410,7 +3410,8 @@
     "Honor Win RT 12/256",
     "Anker Soundcore C50i",
     "Ajazz NJ08 RGB PAW3311 DPI12800 Wireless Gaming Mouse",
-    "حامل قارورة ماء للدراجة الهوائية TOSUOD"
+    "حامل قارورة ماء للدراجة الهوائية TOSUOD",
+    "ESSAGER 45W Car Charger PD Fast Charging"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4609,7 +4610,7 @@
     "WALRAM 2.5  sata 480GB": 1795381363.7169378,
     "Blackview MEGA 5 8/256GB 4G": 1795344827.810419,
     "ViVO X300 Ultra 12/256GB": 1795344836.3762915,
-    "JGINYUE B650M PRO V2": 1795863122.882956,
+    "JGINYUE B650M PRO V2": 1795948936.8244889,
     "لوووووووووووووووووووز MOTHERBOARD": 1795346646.0617936,
     "كابل USB Type C Coiled Cable 3M For Keyboard": 1795353977.3759387,
     "KingSpec DDR4 8GB 16GB Memoria Ram 2666Mhz 3200 Memory Module 8GBX2 16GBX2": 1795354738.6784947,
@@ -4770,11 +4771,10 @@
     "Honor Win RT 12/256": 1795888845.641051,
     "Anker Soundcore C50i": 1795892587.348878,
     "Ajazz NJ08 RGB PAW3311 DPI12800 Wireless Gaming Mouse": 1795943393.4806952,
-    "حامل قارورة ماء للدراجة الهوائية TOSUOD": 1795948749.2091415
+    "حامل قارورة ماء للدراجة الهوائية TOSUOD": 1795948749.2091415,
+    "ESSAGER 45W Car Charger PD Fast Charging": 1795948930.8511684
   },
   "published_post_keys": [
-    "aniscoupons:35225",
-    "aniscoupons:35227",
     "aniscoupons:35228",
     "zedstoreonline:40370",
     "zedstoreonline:40371",
@@ -5772,11 +5772,13 @@
     "zedstoreonline:40956",
     "aniscoupons:35989",
     "aniscoupons:35990",
-    "zedstoreonline:40958"
+    "zedstoreonline:40958",
+    "zedstoreonline:40959",
+    "aniscoupons:35992"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795948749.2091415,
+  "last_run_time": 1795948936.8244889,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5803,12 +5805,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40958,
-      "last_check_time": 1795948751.3291793
+      "last_message_id": 40959,
+      "last_check_time": 1795948932.9604607
     },
     "aniscoupons": {
-      "last_message_id": 35991,
-      "last_check_time": 1795948753.3442385
+      "last_message_id": 35992,
+      "last_check_time": 1795948938.9310446
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -6284,7 +6286,7 @@
     "1005012823102793": 226.25,
     "1005012773302941": 17.3,
     "1005008430147176": 22.6,
-    "1005011742851856": 5.25,
+    "1005011742851856": 5.2,
     "1005006304425302": 2.24,
     "1005010487426245": 7.74,
     "1005012865939059": 14.89,
@@ -39027,6 +39029,26 @@
       "price": 1.5,
       "timestamp": 1795948749.2091415,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40959": {
+      "channel_msg_id": 4217,
+      "product_id": "1005011742851856",
+      "title": "ESSAGER 45W Car Charger PD Fast Charging",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40959,
+      "price": 5.2,
+      "timestamp": 1795948930.8511684,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:35992": {
+      "channel_msg_id": 4218,
+      "product_id": "1005010063967666",
+      "title": "JGINYUE B650M PRO V2",
+      "channel": "aniscoupons",
+      "source_msg_id": 35992,
+      "price": 111.9,
+      "timestamp": 1795948936.8244889,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39035,17 +39057,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795948754.1480334,
+    "last_deal_post_time": 1795948940.0067222,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795948758.4668808,
+    "last_sweep_time": 1795948944.1924572,
     "last_sweep_times": {
-      "algeria": 1795948754.0962322,
-      "france": 1795948758.4668808
+      "algeria": 1795948939.9575577,
+      "france": 1795948944.1924572
     },
     "last_deal_post_times": {
-      "algeria": 1795948754.1480334
+      "algeria": 1795948940.0067222
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -39623,7 +39645,7 @@
     "1005012823102793": "lodydeals",
     "1005012773302941": "lodydeals",
     "1005008430147176": "zedstoreonline",
-    "1005011742851856": "lodydeals",
+    "1005011742851856": "zedstoreonline",
     "1005006304425302": "lodydeals",
     "1005010487426245": "lodydeals",
     "1005012865939059": "lodydeals",
@@ -41439,7 +41461,8 @@
     "Honor Win RT 12/256": "zedstoreonline",
     "Anker Soundcore C50i": "zedstoreonline",
     "Ajazz NJ08 RGB PAW3311 DPI12800 Wireless Gaming Mouse": "zedstoreonline",
-    "حامل قارورة ماء للدراجة الهوائية TOSUOD": "zedstoreonline"
+    "حامل قارورة ماء للدراجة الهوائية TOSUOD": "zedstoreonline",
+    "ESSAGER 45W Car Charger PD Fast Charging": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -44163,6 +44186,20 @@
         "channel": "aniscoupons",
         "ts": 1795948561.2541642,
         "price": 20.9
+      }
+    ],
+    "1005011742851856": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795948928.3599536,
+        "price": 5.2
+      }
+    ],
+    "1005010063967666": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795948934.6256335,
+        "price": 111.9
       }
     ]
   },
