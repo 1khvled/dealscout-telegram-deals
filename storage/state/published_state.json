@@ -1623,7 +1623,7 @@
     "1005012171521680": 1794246148.3838613,
     "1005010758512904": 1793613961.7877593,
     "1005012871436251": 1793707168.1519766,
-    "1005010385663278": 1795867086.0074983,
+    "1005010385663278": 1795949308.6434443,
     "1005009504965110": 1795265573.5780053,
     "1005008913425060": 1794936466.9727015,
     "1005013359761139": 1793649073.112849,
@@ -1844,7 +1844,7 @@
     "1005010444603559": 1794675044.3030443,
     "1005012781081420": 1794675219.0916212,
     "1005009806804463": 1794845311.5281317,
-    "1005007096763939": 1794913915.9826968,
+    "1005007096763939": 1795949301.9310791,
     "1005008341428946": 1795023205.68955,
     "1005007173814545": 1794676695.2288063,
     "1005008077424799": 1794748963.317494,
@@ -4475,7 +4475,7 @@
     "Vention Elf E07": 1794675044.3030443,
     "مكبر صوت Awei المغناطيسي اللاسلكي": 1794675219.0916212,
     "HONGTOP P30 PRO Smart Projector": 1794845311.5281317,
-    "H20PRO TV Box 2/16GB": 1794913915.9826968,
+    "H20PRO TV Box 2/16GB": 1795949301.9310791,
     "DOOV R77 4G Touch (3/32GB)": 1794676338.751973,
     "Picun G1 Casque Gaming Sans Fil": 1794676695.2288063,
     "Baseus GH02 Gaming Headphones": 1795116404.8944776,
@@ -4743,7 +4743,7 @@
     "Lenovo Xiaoxin Pro 13  8/256": 1795863081.6204703,
     "سماعات الاذن  TANGZU WAN'ER S.G IEM": 1795863420.683032,
     "لاتنسى تحويل دولة التطبيق الى كندا": 1795863974.7843153,
-    "Soundcore by Anker Space One": 1795867086.0074983,
+    "Soundcore by Anker Space One": 1795949308.6434443,
     "RYZEN 5 5600Xt": 1795869290.2564855,
     "Anker Nano Charger, 65W": 1795947486.2427254,
     "UGREEN Nexode Air 100W GaN Charger": 1795874244.2251217,
@@ -4775,8 +4775,6 @@
     "ESSAGER 45W Car Charger PD Fast Charging": 1795948930.8511684
   },
   "published_post_keys": [
-    "aniscoupons:35228",
-    "zedstoreonline:40370",
     "zedstoreonline:40371",
     "aniscoupons:35230",
     "aniscoupons:35231",
@@ -5774,11 +5772,13 @@
     "aniscoupons:35990",
     "zedstoreonline:40958",
     "zedstoreonline:40959",
-    "aniscoupons:35992"
+    "aniscoupons:35992",
+    "zedstoreonline:40960",
+    "aniscoupons:35993"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795948936.8244889,
+  "last_run_time": 1795949308.6434443,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5805,12 +5805,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40959,
-      "last_check_time": 1795948932.9604607
+      "last_message_id": 40960,
+      "last_check_time": 1795949304.0303378
     },
     "aniscoupons": {
-      "last_message_id": 35992,
-      "last_check_time": 1795948938.9310446
+      "last_message_id": 35993,
+      "last_check_time": 1795949310.733712
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -6521,7 +6521,7 @@
     "1005010444603559": 7.53,
     "1005012781081420": 11.3,
     "1005009806804463": 42.7,
-    "1005007096763939": 19.7,
+    "1005007096763939": 20.2,
     "1005008341428946": 63.4,
     "1005007173814545": 34.9,
     "1005008077424799": 19.5,
@@ -39049,6 +39049,26 @@
       "price": 111.9,
       "timestamp": 1795948936.8244889,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40960": {
+      "channel_msg_id": 4219,
+      "product_id": "1005007096763939",
+      "title": "H20PRO TV Box 2/16GB",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40960,
+      "price": 20.2,
+      "timestamp": 1795949301.9310791,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:35993": {
+      "channel_msg_id": 4220,
+      "product_id": "1005010385663278",
+      "title": "Soundcore by Anker Space One",
+      "channel": "aniscoupons",
+      "source_msg_id": 35993,
+      "price": 54.55,
+      "timestamp": 1795949308.6434443,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39057,17 +39077,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795948940.0067222,
+    "last_deal_post_time": 1795949311.80038,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795949117.3380349,
+    "last_sweep_time": 1795949318.4068587,
     "last_sweep_times": {
-      "algeria": 1795949112.4572413,
-      "france": 1795949117.3380349
+      "algeria": 1795949311.7581475,
+      "france": 1795949318.4068587
     },
     "last_deal_post_times": {
-      "algeria": 1795948940.0067222
+      "algeria": 1795949311.80038
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44200,6 +44220,20 @@
         "channel": "aniscoupons",
         "ts": 1795948934.6256335,
         "price": 111.9
+      }
+    ],
+    "1005007096763939": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795949298.987197,
+        "price": 20.2
+      }
+    ],
+    "1005010385663278": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795949305.9177625,
+        "price": 54.55
       }
     ]
   },
