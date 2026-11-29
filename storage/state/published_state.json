@@ -1389,7 +1389,7 @@
     "999888261": 1793280261.0669627,
     "1005008785149427": 1793281845.5693822,
     "1005012766583284": 1793448708.2553535,
-    "1005011557016158": 1795972435.9486835,
+    "1005011557016158": 1795989262.2103376,
     "1005013451224718": 1793281883.4004252,
     "1005009120899585": 1793613389.897003,
     "1005010620332784": 1793467334.18714,
@@ -4411,7 +4411,7 @@
     "SoundPEATS C30 Hybrid ANC -52dB": 1794407013.7230165,
     "Somnambulist SSD 120GB": 1794524556.2538168,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 M.2 1TB": 1794492627.75024,
-    "Realme P4 Power 8/256GB": 1795972435.9486835,
+    "Realme P4 Power 8/256GB": 1795989262.2103376,
     "ASROCK X570M PRO4 MOTHERBOARD": 1794562340.4789197,
     "EASYSMX X05 PRO Controller": 1795799582.844073,
     "ONEPLUS 16 12/256GB": 1795956833.660346,
@@ -4823,7 +4823,6 @@
     "QCY T43 Ai NC 35h Buds": 1795988150.7930803
   },
   "published_post_keys": [
-    "zedstoreonline:40432",
     "bnddeals:51337",
     "lodydeals:46674",
     "zedstoreonline:40433",
@@ -5822,11 +5821,12 @@
     "zedstoreonline:41008",
     "lodydeals:47056",
     "lodydeals:47057",
-    "lodydeals:47058"
+    "lodydeals:47058",
+    "aniscoupons:36053"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795988150.7930803,
+  "last_run_time": 1795989262.2103376,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6192,
@@ -5857,8 +5857,8 @@
       "last_check_time": 1795988520.0649552
     },
     "aniscoupons": {
-      "last_message_id": 36052,
-      "last_check_time": 1795988155.6750143
+      "last_message_id": 36053,
+      "last_check_time": 1795989264.3213239
     },
     "bnddeals": {
       "last_message_id": 51458,
@@ -39965,6 +39965,16 @@
       "price": 6.76,
       "timestamp": 1795988150.7930803,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36053": {
+      "channel_msg_id": 4306,
+      "product_id": "1005011557016158",
+      "title": "Realme P4 Power 8/256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36053,
+      "price": 289.79,
+      "timestamp": 1795989262.2103376,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39973,17 +39983,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795988156.6415071,
+    "last_deal_post_time": 1795989265.5091953,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795989085.8603911,
+    "last_sweep_time": 1795989269.7449493,
     "last_sweep_times": {
-      "algeria": 1795989080.1403382,
-      "france": 1795989085.8603911
+      "algeria": 1795989265.459871,
+      "france": 1795989269.7449493
     },
     "last_deal_post_times": {
-      "algeria": 1795988156.6415071
+      "algeria": 1795989265.5091953
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44888,6 +44898,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1795972433.2443287,
+        "price": 289.79
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795989260.0879385,
         "price": 289.79
       }
     ],
