@@ -1261,7 +1261,7 @@
     "1005012933967378": 1792103193.622027,
     "1005010812635861": 1795713798.525022,
     "1005008500550817": 1792025664.1703467,
-    "1005009834132291": 1795943387.9646018,
+    "1005009834132291": 1795967833.398126,
     "1005008077568655": 1794999150.7012253,
     "1005009774318553": 1793543777.6383033,
     "1005012585389764": 1792061322.5579543,
@@ -3999,7 +3999,7 @@
     "مايكروفون لاسلكي Maono T1 Mini Wireless": 1795809702.6702113,
     "مايكروفون ديناميكي لاسلكي Maono PD100W Dynamic Wireless USB Mic": 1795810080.2769432,
     "مايكروفون لاسلكي BOYA BM V10": 1793542597.6187797,
-    "يد تحكم لاسلكية EasySMX X05 PRO RGB Wireless Hall Effect Ultimate": 1793542602.1938312,
+    "يد تحكم لاسلكية EasySMX X05 PRO RGB Wireless Hall Effect Ultimate": 1795967833.398126,
     "كيبورد ميكانيكي Ajazz NK61 Red Switch": 1793542607.3688066,
     "كيبورد ميكانيكي لاسلكي فخم بشاشة Aula F75 Max Wireless": 1793542611.8880281,
     "كيبورد مغناطيسي AULA Win68 HE 8K Magnetic Switch": 1795526475.8421245,
@@ -4791,7 +4791,6 @@
     "SounPeats Space": 1795961787.0742278
   },
   "published_post_keys": [
-    "lodydeals:46654",
     "lodydeals:46655",
     "aniscoupons:35266",
     "aniscoupons:35267",
@@ -5790,19 +5789,20 @@
     "aniscoupons:36028",
     "aniscoupons:36029",
     "aniscoupons:36030",
-    "ecksdeal:6177"
+    "ecksdeal:6177",
+    "ecksdeal:6178"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795967650.0644734,
+  "last_run_time": 1795967833.398126,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6177,
-      "last_check_time": 1795967652.189807
+      "last_message_id": 6178,
+      "last_check_time": 1795967835.505308
     },
     "lodydeals": {
-      "last_message_id": 47046,
-      "last_check_time": 1795954439.3604834
+      "last_message_id": 47047,
+      "last_check_time": 1795967829.1318178
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -5919,7 +5919,7 @@
     "1005012285327063": 9.1,
     "1005006581583862": 18.4,
     "1005012816171978": 274.46,
-    "1005009834132291": 20.0,
+    "1005009834132291": 20.04,
     "1005010585654037": 22.78,
     "1005006248571160": 16.8,
     "1005009390995992": 27.59,
@@ -39577,6 +39577,16 @@
       "price": 12.27,
       "timestamp": 1795967650.0644734,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6178": {
+      "channel_msg_id": 4270,
+      "product_id": "1005009834132291",
+      "title": "يد تحكم لاسلكية EasySMX X05 PRO RGB Wireless Hall Effect Ultimate",
+      "channel": "ecksdeal",
+      "source_msg_id": 6178,
+      "price": 20.04,
+      "timestamp": 1795967833.398126,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39585,17 +39595,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795967655.5418084,
+    "last_deal_post_time": 1795967838.18882,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795967662.3680348,
+    "last_sweep_time": 1795967848.0547721,
     "last_sweep_times": {
-      "algeria": 1795967655.487006,
-      "france": 1795967662.3680348
+      "algeria": 1795967838.1441624,
+      "france": 1795967848.0547721
     },
     "last_deal_post_times": {
-      "algeria": 1795967655.5418084
+      "algeria": 1795967838.18882
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -39689,7 +39699,7 @@
     "1005012285327063": "aniscoupons",
     "1005006581583862": "aniscoupons",
     "1005012816171978": "lodydeals",
-    "1005009834132291": "zedstoreonline",
+    "1005009834132291": "ecksdeal",
     "1005010585654037": "lodydeals",
     "1005006248571160": "bnddeals",
     "1005009390995992": "aniscoupons",
@@ -42796,7 +42806,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40357",
     "ecksdeal:6086",
     "aniscoupons:35194",
     "zedstoreonline:40359",
@@ -43795,7 +43804,8 @@
     "zedstoreonline:40992",
     "aniscoupons:36026",
     "zedstoreonline:40994",
-    "ecksdeal:6176"
+    "ecksdeal:6176",
+    "lodydeals:47047"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -44384,6 +44394,11 @@
         "channel": "zedstoreonline",
         "ts": 1795943385.4196057,
         "price": 20.0
+      },
+      {
+        "channel": "ecksdeal",
+        "ts": 1795967830.9334457,
+        "price": 20.04
       }
     ],
     "1005012150344482": [
@@ -44614,6 +44629,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1795967465.0128338,
+        "price": 11.75
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1795967828.959356,
         "price": 11.75
       }
     ],
