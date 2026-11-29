@@ -1952,7 +1952,7 @@
     "1005012927159948": 1795877908.0324316,
     "1005012971094543": 1795878463.1390111,
     "1005012987957842": 1795878281.7411761,
-    "1005012172859239": 1795818169.6174827,
+    "1005012172859239": 1795958841.1492333,
     "1005006648408257": 1795521718.768218,
     "1005005543641427": 1795956097.548226,
     "COUPONBULLETIN_zedstoreonline_40618": 1795521740.997882,
@@ -4676,7 +4676,7 @@
     "سماعات SOUNDPEATS C30": 1795558896.5588944,
     "OPPO Enco Buds 3": 1795862546.7561157,
     "realme P4  8/256": 1795947325.016372,
-    "ATTACK SHARK V6": 1795818169.6174827,
+    "ATTACK SHARK V6": 1795958841.1492333,
     "Outdoor Camping Hammock": 1795603012.8186684,
     "HOMEFISH Vertical Mouse": 1795603024.1222618,
     "2.4G 300Mbps WiFi Repeater": 1795603029.6819038,
@@ -4789,7 +4789,6 @@
     "Digital Weight Scale": 1795954437.2204785
   },
   "published_post_keys": [
-    "aniscoupons:35259",
     "ecksdeal:6091",
     "ecksdeal:6092",
     "ecksdeal:6093",
@@ -5788,11 +5787,12 @@
     "zedstoreonline:40972",
     "aniscoupons:36010",
     "aniscoupons:36012",
-    "zedstoreonline:40976"
+    "zedstoreonline:40976",
+    "zedstoreonline:40977"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795958657.8023152,
+  "last_run_time": 1795958841.1492333,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5819,8 +5819,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40976,
-      "last_check_time": 1795958659.9374
+      "last_message_id": 40977,
+      "last_check_time": 1795958843.2684784
     },
     "aniscoupons": {
       "last_message_id": 36014,
@@ -39385,6 +39385,16 @@
       "price": 35.9,
       "timestamp": 1795958657.8023152,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40977": {
+      "channel_msg_id": 4251,
+      "product_id": "1005012172859239",
+      "title": "ATTACK SHARK V6",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40977,
+      "price": 20.2,
+      "timestamp": 1795958841.1492333,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39393,17 +39403,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795958663.44455,
+    "last_deal_post_time": 1795958845.0103114,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795958667.9805784,
+    "last_sweep_time": 1795958849.341949,
     "last_sweep_times": {
-      "algeria": 1795958663.3841116,
-      "france": 1795958667.9805784
+      "algeria": 1795958844.9570124,
+      "france": 1795958849.341949
     },
     "last_deal_post_times": {
-      "algeria": 1795958663.44455
+      "algeria": 1795958845.0103114
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44838,6 +44848,13 @@
         "channel": "zedstoreonline",
         "ts": 1795958655.3114922,
         "price": 35.9
+      }
+    ],
+    "1005012172859239": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795958838.7049701,
+        "price": 20.2
       }
     ]
   },
