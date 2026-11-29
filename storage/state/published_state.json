@@ -5815,8 +5815,8 @@
   "last_run_time": 1795976859.8716965,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6187,
-      "last_check_time": 1795976863.312269
+      "last_message_id": 6188,
+      "last_check_time": 1795977401.3592513
     },
     "lodydeals": {
       "last_message_id": 47053,
@@ -39871,10 +39871,10 @@
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795977230.5207984,
+    "last_sweep_time": 1795977411.1502059,
     "last_sweep_times": {
-      "algeria": 1795977217.842724,
-      "france": 1795977230.5207984
+      "algeria": 1795977404.5704587,
+      "france": 1795977411.1502059
     },
     "last_deal_post_times": {
       "algeria": 1795976866.7688265
@@ -43087,7 +43087,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35218",
     "aniscoupons:35220",
     "zedstoreonline:40362",
     "zedstoreonline:40363",
@@ -44086,7 +44085,8 @@
     "lodydeals:47050",
     "lodydeals:47051",
     "ecksdeal:6187",
-    "aniscoupons:36044"
+    "aniscoupons:36044",
+    "ecksdeal:6188"
   ],
   "last_france_cross_promo_time": 1795757211.9224837,
   "next_france_cross_promo_interval_seconds": 197705,
@@ -44941,6 +44941,11 @@
         "channel": "lodydeals",
         "ts": 1795967828.959356,
         "price": 11.75
+      },
+      {
+        "channel": "ecksdeal",
+        "ts": 1795977401.1177168,
+        "price": 10.84
       }
     ],
     "1005013572353302": [
