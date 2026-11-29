@@ -1521,7 +1521,7 @@
     "1005008248133489": 1794475825.54016,
     "1005008684239370": 1795875169.8516784,
     "1005011583202464": 1795810080.2769432,
-    "1005009921069024": 1795877180.1566963,
+    "1005009921069024": 1795968014.2409863,
     "1005009916209766": 1794167239.3538153,
     "1005012537594921": 1793542611.8880281,
     "1005009963377960": 1794312953.1830955,
@@ -4767,7 +4767,7 @@
     "Baseus 70W QC PD Charger": 1795877015.2598355,
     "HOCO W63 ANC HiFi Music": 1795877020.2551324,
     "تجمييعة أفضل عروض الـ Mouse": 1795877034.6407444,
-    "BOYA BY-V10 Wireless Lapel Microphone": 1795877180.1566963,
+    "BOYA BY-V10 Wireless Lapel Microphone": 1795968014.2409863,
     "BOYA CastMic P60 Microphone": 1795878289.0757008,
     "BOYA Mini 2 Wireless Lapel Microphone": 1795880491.1723037,
     "Anker 140W Max GaN Charger": 1795882865.5789862,
@@ -4791,7 +4791,6 @@
     "SounPeats Space": 1795961787.0742278
   },
   "published_post_keys": [
-    "lodydeals:46655",
     "aniscoupons:35266",
     "aniscoupons:35267",
     "aniscoupons:35269",
@@ -5790,11 +5789,12 @@
     "aniscoupons:36029",
     "aniscoupons:36030",
     "ecksdeal:6177",
-    "ecksdeal:6178"
+    "ecksdeal:6178",
+    "zedstoreonline:40995"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795967833.398126,
+  "last_run_time": 1795968014.2409863,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6178,
@@ -5821,8 +5821,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40994,
-      "last_check_time": 1795966538.1273558
+      "last_message_id": 40995,
+      "last_check_time": 1795968016.328133
     },
     "aniscoupons": {
       "last_message_id": 36030,
@@ -39587,6 +39587,16 @@
       "price": 20.04,
       "timestamp": 1795967833.398126,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40995": {
+      "channel_msg_id": 4271,
+      "product_id": "1005009921069024",
+      "title": "BOYA BY-V10 Wireless Lapel Microphone",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40995,
+      "price": 12.2,
+      "timestamp": 1795968014.2409863,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39595,17 +39605,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795967838.18882,
+    "last_deal_post_time": 1795968017.7013211,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795967848.0547721,
+    "last_sweep_time": 1795968021.6228044,
     "last_sweep_times": {
-      "algeria": 1795967838.1441624,
-      "france": 1795967848.0547721
+      "algeria": 1795968017.6635706,
+      "france": 1795968021.6228044
     },
     "last_deal_post_times": {
-      "algeria": 1795967838.18882
+      "algeria": 1795968017.7013211
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -45228,6 +45238,13 @@
         "channel": "ecksdeal",
         "ts": 1795967647.3583112,
         "price": 12.27
+      }
+    ],
+    "1005009921069024": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795968011.8349898,
+        "price": 12.2
       }
     ]
   },
