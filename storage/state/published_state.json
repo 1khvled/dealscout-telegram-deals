@@ -1273,7 +1273,7 @@
     "9998883549": 1792073549.4615705,
     "9998883836": 1792073836.8176863,
     "9998883963": 1792073963.7339156,
-    "1005010620269829": 1795880498.4337142,
+    "1005010620269829": 1795961780.2947338,
     "9998886219": 1792086219.2668676,
     "1005005875379717": 1795116404.8944776,
     "9998887185": 1792087185.8637784,
@@ -1422,7 +1422,7 @@
     "1005012382148199": 1793500800.6950834,
     "1005010158485058": 1793543612.279949,
     "1005012910719451": 1795184387.5053294,
-    "1005006307798542": 1795547826.6655538,
+    "1005006307798542": 1795961787.0742278,
     "1005011787296177": 1795615767.5098379,
     "1005007375332966": 1793467173.1692383,
     "1005012543970886": 1793467209.762414,
@@ -3420,7 +3420,8 @@
     "KUULAA 35W Mini GaN Charger",
     "Realme GT8 5G 12/256GB",
     "MAONO T5 Wireless Mic",
-    "Digital Weight Scale"
+    "Digital Weight Scale",
+    "SounPeats Space"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -3476,7 +3477,7 @@
     "QCY T13 True Wireless Earbuds Bluetooth 5.1 Earphones 7.2mm Drivers with": 1790941202.9035249,
     "Blackview Zeno 10 5G  8/128": 1790941207.5310047,
     "Honor Power 2  12/256": 1790941214.6756065,
-    "Honor X70 5G 8/128": 1795880498.4337142,
+    "Honor X70 5G 8/128": 1795961780.2947338,
     "Blackview MEGA 5  8/256": 1795947330.1274557,
     "سماعات اذن فخمة  Moondrop Chu 3 IEM": 1795864338.4983184,
     "4G LTE Wireless USB 150Mbps": 1794057675.8729835,
@@ -4786,11 +4787,10 @@
     "KUULAA 35W Mini GaN Charger": 1795950765.0202482,
     "Realme GT8 5G 12/256GB": 1795950774.140443,
     "MAONO T5 Wireless Mic": 1795950803.8092916,
-    "Digital Weight Scale": 1795954437.2204785
+    "Digital Weight Scale": 1795954437.2204785,
+    "SounPeats Space": 1795961787.0742278
   },
   "published_post_keys": [
-    "lodydeals:46645",
-    "lodydeals:46646",
     "lodydeals:46649",
     "lodydeals:46644",
     "lodydeals:46648",
@@ -5788,11 +5788,13 @@
     "zedstoreonline:40980",
     "aniscoupons:36018",
     "zedstoreonline:40984",
-    "aniscoupons:36020"
+    "aniscoupons:36020",
+    "zedstoreonline:40985",
+    "aniscoupons:36021"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795961603.6431549,
+  "last_run_time": 1795961787.0742278,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6175,
@@ -5819,12 +5821,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 40984,
-      "last_check_time": 1795961598.8252423
+      "last_message_id": 40985,
+      "last_check_time": 1795961782.4306288
     },
     "aniscoupons": {
-      "last_message_id": 36020,
-      "last_check_time": 1795961605.7740388
+      "last_message_id": 36021,
+      "last_check_time": 1795961789.2098262
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -6143,7 +6145,7 @@
     "1005012382148199": 469.0,
     "1005010158485058": 66.5,
     "1005012910719451": 278.44,
-    "1005006307798542": 31.71,
+    "1005006307798542": 35.0,
     "1005011787296177": 28.7,
     "1005007375332966": 52.8,
     "1005012543970886": 12.3,
@@ -39435,6 +39437,26 @@
       "price": 177.7,
       "timestamp": 1795961603.6431549,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:40985": {
+      "channel_msg_id": 4256,
+      "product_id": "1005010620269829",
+      "title": "Honor X70 5G 8/128",
+      "channel": "zedstoreonline",
+      "source_msg_id": 40985,
+      "price": 231.2,
+      "timestamp": 1795961780.2947338,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36021": {
+      "channel_msg_id": 4257,
+      "product_id": "1005006307798542",
+      "title": "SounPeats Space",
+      "channel": "aniscoupons",
+      "source_msg_id": 36021,
+      "price": 35.0,
+      "timestamp": 1795961787.0742278,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39443,17 +39465,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795961607.0871792,
+    "last_deal_post_time": 1795961790.4919984,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795961612.8692465,
+    "last_sweep_time": 1795961795.066734,
     "last_sweep_times": {
-      "algeria": 1795961607.0289674,
-      "france": 1795961612.8692465
+      "algeria": 1795961790.42959,
+      "france": 1795961795.066734
     },
     "last_deal_post_times": {
-      "algeria": 1795961607.0871792
+      "algeria": 1795961790.4919984
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -39866,7 +39888,7 @@
     "1005012382148199": "megaphonna",
     "1005010158485058": "lodydeals",
     "1005012910719451": "lodydeals",
-    "1005006307798542": "lodydeals",
+    "1005006307798542": "aniscoupons",
     "1005011787296177": "zedstoreonline",
     "1005007375332966": "aniscoupons",
     "1005012543970886": "aniscoupons",
@@ -41855,7 +41877,8 @@
     "KUULAA 35W Mini GaN Charger": "lodydeals",
     "Realme GT8 5G 12/256GB": "lodydeals",
     "MAONO T5 Wireless Mic": "lodydeals",
-    "Digital Weight Scale": "lodydeals"
+    "Digital Weight Scale": "lodydeals",
+    "SounPeats Space": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -44961,6 +44984,20 @@
         "channel": "aniscoupons",
         "ts": 1795961601.0882611,
         "price": 177.7
+      }
+    ],
+    "1005010620269829": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1795961778.0734923,
+        "price": 231.2
+      }
+    ],
+    "1005006307798542": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1795961784.8892405,
+        "price": 35.0
       }
     ]
   },
