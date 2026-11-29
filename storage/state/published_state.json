@@ -1384,7 +1384,7 @@
     "999888261": 1793280261.0669627,
     "1005008785149427": 1793281845.5693822,
     "1005012766583284": 1793448708.2553535,
-    "1005011557016158": 1795943456.916187,
+    "1005011557016158": 1795972435.9486835,
     "1005013451224718": 1793281883.4004252,
     "1005009120899585": 1793613389.897003,
     "1005010620332784": 1793467334.18714,
@@ -4395,7 +4395,7 @@
     "SoundPEATS C30 Hybrid ANC -52dB": 1794407013.7230165,
     "Somnambulist SSD 120GB": 1794524556.2538168,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 M.2 1TB": 1794492627.75024,
-    "Realme P4 Power 8/256GB": 1795943456.916187,
+    "Realme P4 Power 8/256GB": 1795972435.9486835,
     "ASROCK X570M PRO4 MOTHERBOARD": 1794562340.4789197,
     "EASYSMX X05 PRO Controller": 1795799582.844073,
     "ONEPLUS 16 12/256GB": 1795956833.660346,
@@ -4801,7 +4801,6 @@
     "Redmi Note 17 4G (8/256GB)": 1795970225.8141196
   },
   "published_post_keys": [
-    "aniscoupons:35284",
     "bnddeals:51326",
     "aniscoupons:35285",
     "bnddeals:51327",
@@ -5800,11 +5799,12 @@
     "zedstoreonline:40999",
     "aniscoupons:36039",
     "aniscoupons:36040",
-    "zedstoreonline:41000"
+    "zedstoreonline:41000",
+    "aniscoupons:36041"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795972064.7172148,
+  "last_run_time": 1795972435.9486835,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6182,
@@ -5835,8 +5835,8 @@
       "last_check_time": 1795972066.8572905
     },
     "aniscoupons": {
-      "last_message_id": 36040,
-      "last_check_time": 1795971703.4079273
+      "last_message_id": 36041,
+      "last_check_time": 1795972438.0591586
     },
     "bnddeals": {
       "last_message_id": 51453,
@@ -39759,6 +39759,16 @@
       "price": 49.0,
       "timestamp": 1795972064.7172148,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36041": {
+      "channel_msg_id": 4287,
+      "product_id": "1005011557016158",
+      "title": "Realme P4 Power 8/256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36041,
+      "price": 289.79,
+      "timestamp": 1795972435.9486835,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39767,17 +39777,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795972069.3311038,
+    "last_deal_post_time": 1795972439.4669945,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795972256.8542666,
+    "last_sweep_time": 1795972445.5086665,
     "last_sweep_times": {
-      "algeria": 1795972250.7574668,
-      "france": 1795972256.8542666
+      "algeria": 1795972439.3696835,
+      "france": 1795972445.5086665
     },
     "last_deal_post_times": {
-      "algeria": 1795972069.3311038
+      "algeria": 1795972439.4669945
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44733,6 +44743,11 @@
         "channel": "zedstoreonline",
         "ts": 1795947315.8806622,
         "price": 289.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1795972433.2443287,
+        "price": 289.79
       }
     ],
     "1005012577991043": [
