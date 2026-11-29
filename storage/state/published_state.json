@@ -1814,7 +1814,7 @@
     "1005013485724377": 1795863465.6979449,
     "1005012783197164": 1794606646.2896297,
     "1005012993724126": 1794515920.3397443,
-    "1005012726037568": 1795813581.6281943,
+    "1005012726037568": 1795978884.2303874,
     "1005011940143389": 1795291139.3742876,
     "1005010374799328": 1794524370.7043138,
     "1005010487219975": 1794524381.8060858,
@@ -4455,7 +4455,7 @@
     "Portable Magnetic Phone": 1795291139.3742876,
     "QCY T13 ENC Earphone": 1794524375.306614,
     "Retro Bronze Embossed": 1794524381.8060858,
-    "تخزين Kootion X12 Sata SSD": 1795813581.6281943,
+    "تخزين Kootion X12 Sata SSD": 1795978884.2303874,
     "XUNYOU-LINK 4G Modem": 1794562333.914511,
     "HOCO W40 Bluetooth 5.3 Wireless Headphone Music Headset 40mm Drivers": 1794563997.9172754,
     "HOCO E201 ENC Calling": 1794568023.9427352,
@@ -4811,7 +4811,6 @@
     "QCY buds Wireless Earphone": 1795976499.5153053
   },
   "published_post_keys": [
-    "aniscoupons:35291",
     "lodydeals:46669",
     "zedstoreonline:40430",
     "bnddeals:51334",
@@ -5810,15 +5809,16 @@
     "ecksdeal:6185",
     "ecksdeal:6186",
     "ecksdeal:6190",
-    "lodydeals:47054"
+    "lodydeals:47054",
+    "ecksdeal:6191"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1795978136.5399933,
+  "last_run_time": 1795978884.2303874,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6190,
-      "last_check_time": 1795977590.8461826
+      "last_message_id": 6191,
+      "last_check_time": 1795978886.3684752
     },
     "lodydeals": {
       "last_message_id": 47054,
@@ -39881,6 +39881,16 @@
       "price": null,
       "timestamp": 1795978136.5399933,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6191": {
+      "channel_msg_id": 4299,
+      "product_id": "1005012726037568",
+      "title": "تخزين Kootion X12 Sata SSD",
+      "channel": "ecksdeal",
+      "source_msg_id": 6191,
+      "price": 6.54,
+      "timestamp": 1795978884.2303874,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -39889,17 +39899,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1795978140.9583306,
+    "last_deal_post_time": 1795978889.7916093,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1795978696.8029397,
+    "last_sweep_time": 1795978896.406264,
     "last_sweep_times": {
-      "algeria": 1795978692.071019,
-      "france": 1795978696.8029397
+      "algeria": 1795978889.7312474,
+      "france": 1795978896.406264
     },
     "last_deal_post_times": {
-      "algeria": 1795978140.9583306
+      "algeria": 1795978889.7916093
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -45740,6 +45750,13 @@
         "channel": "aniscoupons",
         "ts": 1795977039.9428136,
         "price": 6.76
+      }
+    ],
+    "1005012726037568": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1795978881.3072157,
+        "price": 6.54
       }
     ]
   },

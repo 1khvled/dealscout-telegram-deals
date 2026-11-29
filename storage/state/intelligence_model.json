@@ -46,8 +46,8 @@
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 88,
-      "published": 85,
+      "seen": 89,
+      "published": 86,
       "skipped": 0,
       "ewma": 0.9994
     }
@@ -60,8 +60,8 @@
       "ewma": 0.9994
     },
     "pc": {
-      "seen": 386,
-      "published": 316,
+      "seen": 387,
+      "published": 317,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1111,13 +1111,13 @@
     "1005012726037568": [
       7.5,
       7.5,
-      7.5,
       7.56,
       7.5,
       7.54,
       7.5,
       7.5,
       6.5,
+      6.54,
       6.54
     ],
     "1005011940143389": [
@@ -2586,23 +2586,15 @@
     ]
   },
   "counters": {
-    "scored": 2242,
-    "verdict_publish": 2153,
+    "scored": 2243,
+    "verdict_publish": 2154,
     "verdict_hold": 88,
     "verdict_skip": 1,
-    "published": 1815,
+    "published": 1816,
     "skipped": 0
   },
-  "score_sum": 164521.66,
+  "score_sum": 164598.82,
   "recent_decisions": [
-    {
-      "ts": 1795874796,
-      "channel": "zedstoreonline",
-      "category": "phones",
-      "product_id": "1005013438245033",
-      "score": 75.22,
-      "verdict": "publish"
-    },
     {
       "ts": 1795875166,
       "channel": "zedstoreonline",
@@ -4194,7 +4186,15 @@
       "product_id": "1005009281115306",
       "score": 77.74,
       "verdict": "publish"
+    },
+    {
+      "ts": 1795978881,
+      "channel": "ecksdeal",
+      "category": "pc",
+      "product_id": "1005012726037568",
+      "score": 77.16,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1795977588.8210382
+  "updated_at": 1795978884.3348138
 }
