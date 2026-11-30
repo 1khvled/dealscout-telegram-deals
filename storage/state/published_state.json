@@ -1544,7 +1544,7 @@
     "9998881955": 1793541955.4874578,
     "9998882236": 1793542236.891774,
     "1005012401488201": 1793542360.268408,
-    "1005012135177627": 1795865251.506595,
+    "1005012135177627": 1796062186.752605,
     "1005013455514231": 1793542445.2859337,
     "1005009578274758": 1793542479.8362749,
     "1005010413332383": 1795976683.538166,
@@ -4580,7 +4580,7 @@
     "ماوس لاسلكي Delux M800 Mini Series": 1795810993.7904139,
     "Lexar V400 USB3.0 64GB": 1794593403.339319,
     "HAYLOU S40 ANC Wireless": 1796043263.4379387,
-    "CUSU Memory DDR5 (16GB) 6000MHz": 1795865251.506595,
+    "CUSU Memory DDR5 (16GB) 6000MHz": 1796062186.752605,
     "Realme 15 Pro (12/512GB)": 1794998227.2322433,
     "MAONO T1 Plus Dual-Capsule Wireless Lavalier Microphone Lapel Microphone": 1794599278.9506347,
     "Blackview OSCAL PILOT 5  8/256": 1794604060.7762444,
@@ -4971,7 +4971,6 @@
     "MACHENIKE G1 Wireless": 1796059977.573832
   },
   "published_post_keys": [
-    "aniscoupons:35405",
     "aniscoupons:35406",
     "aniscoupons:35407",
     "aniscoupons:35408",
@@ -5970,11 +5969,12 @@
     "zedstoreonline:41116",
     "aniscoupons:36146",
     "aniscoupons:36147",
-    "zedstoreonline:41118"
+    "zedstoreonline:41118",
+    "aniscoupons:36148"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796061445.316898,
+  "last_run_time": 1796062186.752605,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -6005,8 +6005,8 @@
       "last_check_time": 1796061447.4610188
     },
     "aniscoupons": {
-      "last_message_id": 36147,
-      "last_check_time": 1796061086.4028509
+      "last_message_id": 36148,
+      "last_check_time": 1796062188.8822937
     },
     "bnddeals": {
       "last_message_id": 51472,
@@ -41519,6 +41519,16 @@
       "price": 466.0,
       "timestamp": 1796061445.316898,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36148": {
+      "channel_msg_id": 4447,
+      "product_id": "1005012135177627",
+      "title": "CUSU Memory DDR5 (16GB) 6000MHz",
+      "channel": "aniscoupons",
+      "source_msg_id": 36148,
+      "price": 177.9,
+      "timestamp": 1796062186.752605,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41527,17 +41537,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796061450.0547562,
+    "last_deal_post_time": 1796062190.464445,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796062002.0765595,
+    "last_sweep_time": 1796062196.9562771,
     "last_sweep_times": {
-      "algeria": 1796061994.1340022,
-      "france": 1796062002.0765595
+      "algeria": 1796062190.410179,
+      "france": 1796062196.9562771
     },
     "last_deal_post_times": {
-      "algeria": 1796061450.0547562
+      "algeria": 1796062190.464445
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47440,6 +47450,13 @@
         "channel": "zedstoreonline",
         "ts": 1796061442.4650035,
         "price": 466.0
+      }
+    ],
+    "1005012135177627": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796062182.2134902,
+        "price": 177.9
       }
     ]
   },
