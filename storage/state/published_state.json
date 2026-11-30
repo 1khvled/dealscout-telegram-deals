@@ -1993,7 +1993,7 @@
     "COUPONBULLETIN_zedstoreonline_40639": 1795525562.3674622,
     "1005008304362437": 1795526475.8421245,
     "1005006995294624": 1795967650.0644734,
-    "1005012899783721": 1796045272.5017996,
+    "1005012899783721": 1796051526.2848911,
     "1005013423776757": 1795603012.8186684,
     "1005012383444183": 1795954249.963055,
     "1005013519635614": 1795546736.9831076,
@@ -4274,7 +4274,7 @@
     "كيبورد مغناطيسي فخم Epomaker HE68 Lite Magnetic 8K": 1793650772.8370051,
     "كيبورد مغناطيسي لاسلكي فخم Epomaker HE108 Wireless Magnetic 8K": 1794845615.4252245,
     "ماوسباد زجاجي Epomaker GP1 Tempered Glass": 1795870571.7183485,
-    "TCL Alcatel 3023": 1795956824.4937346,
+    "TCL Alcatel 3023": 1796051526.2848911,
     "Toocki PD Cable 100W": 1793656107.995781,
     "Toocki 60W Car Charger": 1793656112.890115,
     "Baseus USB C Charger 25W": 1793656134.827825,
@@ -4951,7 +4951,6 @@
     "Zeblaze Btalk 4 Pro AMOLED": 1796050788.5719788
   },
   "published_post_keys": [
-    "bnddeals:51376",
     "aniscoupons:35391",
     "aniscoupons:35392",
     "aniscoupons:35393",
@@ -5950,11 +5949,12 @@
     "lodydeals:47073",
     "zedstoreonline:41084",
     "zedstoreonline:41085",
-    "aniscoupons:36127"
+    "aniscoupons:36127",
+    "zedstoreonline:41086"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796051173.4856715,
+  "last_run_time": 1796051526.2848911,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5981,12 +5981,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41085,
-      "last_check_time": 1796051168.6498017
+      "last_message_id": 41086,
+      "last_check_time": 1796051528.4197326
     },
     "aniscoupons": {
-      "last_message_id": 36127,
-      "last_check_time": 1796051175.6702309
+      "last_message_id": 36129,
+      "last_check_time": 1796051532.681135
     },
     "bnddeals": {
       "last_message_id": 51471,
@@ -6805,7 +6805,7 @@
     "1005007035077896": 8.4,
     "1005008304362437": 26.26,
     "1005006995294624": 12.27,
-    "1005012899783721": 6.85,
+    "1005012899783721": 6.8,
     "1005013423776757": 3.52,
     "1005012383444183": 22.35,
     "1005013519635614": 273.26,
@@ -41176,6 +41176,16 @@
       "price": 33.64,
       "timestamp": 1796051173.4856715,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41086": {
+      "channel_msg_id": 4413,
+      "product_id": "1005012899783721",
+      "title": "TCL Alcatel 3023",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41086,
+      "price": 6.8,
+      "timestamp": 1796051526.2848911,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41184,17 +41194,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796051176.826186,
+    "last_deal_post_time": 1796051533.556703,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796051344.3879938,
+    "last_sweep_time": 1796051538.4972107,
     "last_sweep_times": {
-      "algeria": 1796051338.7280207,
-      "france": 1796051344.3879938
+      "algeria": 1796051533.5171952,
+      "france": 1796051538.4972107
     },
     "last_deal_post_times": {
-      "algeria": 1796051176.826186
+      "algeria": 1796051533.556703
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -42132,7 +42142,7 @@
     "COUPONBULLETIN_zedstoreonline_40639": "zedstoreonline",
     "1005008304362437": "ecksdeal",
     "1005006995294624": "ecksdeal",
-    "1005012899783721": "lodydeals",
+    "1005012899783721": "zedstoreonline",
     "1005013423776757": "lodydeals",
     "1005012383444183": "aniscoupons",
     "1005013519635614": "aniscoupons",
@@ -44475,8 +44485,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40417",
-    "zedstoreonline:40418",
     "bnddeals:51322",
     "aniscoupons:35281",
     "lodydeals:46663",
@@ -45474,7 +45482,9 @@
     "lodydeals:47071",
     "zedstoreonline:41081",
     "zedstoreonline:41082",
-    "aniscoupons:36125"
+    "aniscoupons:36125",
+    "aniscoupons:36128",
+    "aniscoupons:36129"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -46717,6 +46727,21 @@
         "channel": "aniscoupons",
         "ts": 1796045821.322273,
         "price": 6.8
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796051523.821052,
+        "price": 6.8
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796051531.7452042,
+        "price": 6.8
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796051532.5268602,
+        "price": 6.8
       }
     ],
     "1005012209011239": [
@@ -46857,7 +46882,7 @@
     "1005012285327063": 1795805830.5186098,
     "1005008684239370": 1795809702.708236,
     "1005007027334636": 1795874251.480893,
-    "1005012899783721": 1795964904.6820848,
+    "1005012899783721": 1796051526.326526,
     "1005009281115306": 1795977588.7237794,
     "1005010759680003": 1795988150.8381045,
     "1005007010638019": 1796030229.6741412,
