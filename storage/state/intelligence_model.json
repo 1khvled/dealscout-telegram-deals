@@ -28,8 +28,8 @@
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 795,
-      "published": 597,
+      "seen": 796,
+      "published": 598,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -40,8 +40,8 @@
       "ewma": 0.9971
     },
     "aniscoupons": {
-      "seen": 1045,
-      "published": 920,
+      "seen": 1046,
+      "published": 921,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 765,
-      "published": 536,
+      "seen": 767,
+      "published": 538,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -2622,6 +2622,7 @@
       1.67
     ],
     "1005012801344678": [
+      206.16,
       206.16
     ],
     "1005006022670718": [
@@ -2730,31 +2731,15 @@
     ]
   },
   "counters": {
-    "scored": 2360,
-    "verdict_publish": 2268,
+    "scored": 2362,
+    "verdict_publish": 2270,
     "verdict_hold": 91,
     "verdict_skip": 1,
-    "published": 1932,
+    "published": 1934,
     "skipped": 0
   },
-  "score_sum": 173381.27,
+  "score_sum": 173530.54,
   "recent_decisions": [
-    {
-      "ts": 1795948561,
-      "channel": "aniscoupons",
-      "category": "accessories",
-      "product_id": "1005012274502051",
-      "score": 76.84,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1795948746,
-      "channel": "zedstoreonline",
-      "category": "other",
-      "product_id": "1005013649231202",
-      "score": 75.41,
-      "verdict": "publish"
-    },
     {
       "ts": 1795948928,
       "channel": "zedstoreonline",
@@ -4338,7 +4323,23 @@
       "product_id": "1005008703989845",
       "score": 63.69,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796053355,
+      "channel": "zedstoreonline",
+      "category": "phones",
+      "product_id": "1005010210432531",
+      "score": 65.17,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796053364,
+      "channel": "aniscoupons",
+      "category": "phones",
+      "product_id": "1005012801344678",
+      "score": 84.1,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796052995.1201916
+  "updated_at": 1796053367.6900985
 }
