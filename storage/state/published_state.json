@@ -1504,7 +1504,7 @@
     "1005012938359476": 1793448722.5382965,
     "1005012931209980": 1796056672.3244514,
     "1005011820893973": 1793540051.7895243,
-    "1005009073904302": 1796032977.9372227,
+    "1005009073904302": 1796073400.178569,
     "1005009916208760": 1795791500.987218,
     "1005010033441204": 1795969322.928394,
     "1005008356663932": 1793707052.9762022,
@@ -4453,7 +4453,7 @@
     "Lenovo LE257 Headphones": 1795627464.675503,
     "Honor 600s CN (8/256)": 1795184432.291171,
     "ويبكام OBSBOT MEET 2 Webcam 4K": 1794140022.1412559,
-    "Blackview Mega 5": 1795866169.1154215,
+    "Blackview Mega 5": 1796073400.178569,
     "Warvank X8 Wireless Gaming Mouse": 1795947469.200164,
     "Xiaoxin Pad Pro 2025 (8/128GB)": 1794995476.4520917,
     "سماعات ONIKUMA T27 لاسلكية بوضعَي اتصال 2.4GHz وBluetooth": 1794145536.5317988,
@@ -5005,7 +5005,6 @@
     "Magcubic HY350 580ANSI": 1796072111.8803346
   },
   "published_post_keys": [
-    "lodydeals:46768",
     "aniscoupons:35433",
     "lodydeals:46770",
     "ecksdeal:6117",
@@ -6004,11 +6003,12 @@
     "zedstoreonline:41142",
     "zedstoreonline:41143",
     "zedstoreonline:41144",
-    "zedstoreonline:41145"
+    "zedstoreonline:41145",
+    "aniscoupons:36167"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796072666.2904255,
+  "last_run_time": 1796073400.178569,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6039,8 +6039,8 @@
       "last_check_time": 1796073208.494923
     },
     "aniscoupons": {
-      "last_message_id": 36166,
-      "last_check_time": 1796072115.589281
+      "last_message_id": 36167,
+      "last_check_time": 1796073402.3264065
     },
     "bnddeals": {
       "last_message_id": 51473,
@@ -41890,6 +41890,16 @@
       "price": 8.9,
       "timestamp": 1796072666.2904255,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36167": {
+      "channel_msg_id": 4480,
+      "product_id": "1005009073904302",
+      "title": "Blackview Mega 5",
+      "channel": "aniscoupons",
+      "source_msg_id": 36167,
+      "price": 228.3,
+      "timestamp": 1796073400.178569,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41898,17 +41908,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796072671.2229857,
+    "last_deal_post_time": 1796073403.901985,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796073216.0562298,
+    "last_sweep_time": 1796073408.6250715,
     "last_sweep_times": {
-      "algeria": 1796073210.338792,
-      "france": 1796073216.0562298
+      "algeria": 1796073403.827827,
+      "france": 1796073408.6250715
     },
     "last_deal_post_times": {
-      "algeria": 1796072671.2229857
+      "algeria": 1796073403.901985
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -42362,7 +42372,7 @@
     "1005012938359476": "aniscoupons",
     "1005012931209980": "aniscoupons",
     "1005011820893973": "megaphonna",
-    "1005009073904302": "zedstoreonline",
+    "1005009073904302": "aniscoupons",
     "1005009916208760": "zedstoreonline",
     "1005010033441204": "aniscoupons",
     "1005008356663932": "lodydeals",
@@ -46852,11 +46862,6 @@
     ],
     "1005006022670718": [
       {
-        "channel": "aniscoupons",
-        "ts": 1796029676.4125175,
-        "price": 13.98
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1796035912.5849695,
         "price": 13.9
@@ -47029,11 +47034,6 @@
     ],
     "1005013566265068": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1796029669.3973372,
-        "price": 1.4
-      },
-      {
         "channel": "lodydeals",
         "ts": 1796031134.1190982,
         "price": 1.44
@@ -47045,11 +47045,6 @@
       }
     ],
     "1005006411483066": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796029855.3637977,
-        "price": 11.8
-      },
       {
         "channel": "bnddeals",
         "ts": 1796032422.401818,
@@ -47133,6 +47128,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1796032975.6466243,
+        "price": 228.3
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796073397.8280308,
         "price": 228.3
       }
     ],
