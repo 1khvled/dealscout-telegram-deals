@@ -1327,7 +1327,7 @@
     "9998882360": 1792162360.6633363,
     "9998882475": 1793282475.663889,
     "9998882568": 1792162568.078144,
-    "1005010369693975": 1796029123.9461877,
+    "1005010369693975": 1796048223.1272147,
     "1005006442452857": 1792166326.0335298,
     "9998886462": 1792166462.200491,
     "1005009948598802": 1793500786.1935658,
@@ -3836,7 +3836,7 @@
     "RYZEN 7 5700X": 1795785046.596957,
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": 1792160262.8028278,
     "Ⓜ  TCL 60 NXT PAPER 8/256📱": 1792160269.0502243,
-    "HAYLOU Mori Pro ANC": 1796029123.9461877,
+    "HAYLOU Mori Pro ANC": 1796048223.1272147,
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones 43dB Adaptive Noise": 1792166326.0335298,
     "HAYLOU Watch Faro Voice Calling Smart Watch": 1792360422.5608404,
     "Redmi Note 12 5G 4/128": 1793543770.1912897,
@@ -4935,7 +4935,6 @@
     "Kemei KM-RS7098 Professional Hair Trimmer Electric Hair Clipper": 1796048035.989662
   },
   "published_post_keys": [
-    "aniscoupons:35377",
     "aniscoupons:35378",
     "lodydeals:46721",
     "zedstoreonline:40492",
@@ -5934,11 +5933,12 @@
     "zedstoreonline:41075",
     "aniscoupons:36117",
     "zedstoreonline:41076",
-    "aniscoupons:36119"
+    "aniscoupons:36119",
+    "zedstoreonline:41077"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796048045.4104652,
+  "last_run_time": 1796048223.1272147,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5965,8 +5965,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41076,
-      "last_check_time": 1796048038.1023412
+      "last_message_id": 41077,
+      "last_check_time": 1796048225.216391
     },
     "aniscoupons": {
       "last_message_id": 36119,
@@ -41007,6 +41007,16 @@
       "price": 878.9,
       "timestamp": 1796048045.4104652,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41077": {
+      "channel_msg_id": 4398,
+      "product_id": "1005010369693975",
+      "title": "HAYLOU Mori Pro ANC",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41077,
+      "price": 9.9,
+      "timestamp": 1796048223.1272147,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41015,17 +41025,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796048048.9082344,
+    "last_deal_post_time": 1796048226.6534736,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796048054.2056615,
+    "last_sweep_time": 1796048233.08508,
     "last_sweep_times": {
-      "algeria": 1796048048.857907,
-      "france": 1796048054.2056615
+      "algeria": 1796048226.6153808,
+      "france": 1796048233.08508
     },
     "last_deal_post_times": {
-      "algeria": 1796048048.9082344
+      "algeria": 1796048226.6534736
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -46184,6 +46194,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1796040127.624096,
+        "price": 9.9
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796048221.064948,
         "price": 9.9
       }
     ],
