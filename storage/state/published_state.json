@@ -2025,7 +2025,7 @@
     "1005011859459973": 1795688271.3921025,
     "TAJMI3AT_aniscoupons_35676": 1795689543.3716838,
     "1005004504846008": 1795972064.7172148,
-    "1005006150092990": 1795690577.381119,
+    "1005006150092990": 1796060530.946581,
     "1005005099575844": 1795808964.2742283,
     "1005010099024201": 1795862535.9189916,
     "1005009566266039": 1795714790.201703,
@@ -4821,7 +4821,7 @@
     "Anker Life Q30": 1795688028.1630735,
     "سارع بحجزه من هنا": 1795688271.3921025,
     "WALRAM SSD M2 512GB": 1795972064.7172148,
-    "SomnAmbulist HDD 2.5Inch Portable External Hard Drive 320Gb": 1795690577.381119,
+    "SomnAmbulist HDD 2.5Inch Portable External Hard Drive 320Gb": 1796060530.946581,
     "لووووووووووووز HTC": 1795690585.1949098,
     "Ulanzi MA35 MagSafe Smartphone Camera": 1795808969.6852784,
     "NETUM L5 / NT-L8": 1795808964.2742283,
@@ -4971,7 +4971,6 @@
     "MACHENIKE G1 Wireless": 1796059977.573832
   },
   "published_post_keys": [
-    "lodydeals:46752",
     "aniscoupons:35404",
     "lodydeals:46753",
     "aniscoupons:35405",
@@ -5970,11 +5969,12 @@
     "zedstoreonline:41109",
     "zedstoreonline:41114",
     "aniscoupons:36145",
-    "zedstoreonline:41116"
+    "zedstoreonline:41116",
+    "aniscoupons:36146"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796060154.283731,
+  "last_run_time": 1796060530.946581,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -6005,8 +6005,8 @@
       "last_check_time": 1796060156.3823128
     },
     "aniscoupons": {
-      "last_message_id": 36145,
-      "last_check_time": 1796059979.7739894
+      "last_message_id": 36146,
+      "last_check_time": 1796060533.0919461
     },
     "bnddeals": {
       "last_message_id": 51472,
@@ -6846,7 +6846,7 @@
     "1005006860970176": 18.7,
     "1005011859459973": 30.0,
     "1005004504846008": 49.0,
-    "1005006150092990": 11.55,
+    "1005006150092990": 11.15,
     "1005005099575844": 3.1,
     "1005010099024201": 256.8,
     "1005009566266039": 115.6,
@@ -41489,6 +41489,16 @@
       "price": 10.5,
       "timestamp": 1796060154.283731,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36146": {
+      "channel_msg_id": 4444,
+      "product_id": "1005006150092990",
+      "title": "SomnAmbulist HDD 2.5Inch Portable External Hard Drive 320Gb",
+      "channel": "aniscoupons",
+      "source_msg_id": 36146,
+      "price": 11.15,
+      "timestamp": 1796060530.946581,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41497,17 +41507,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796060158.4694865,
+    "last_deal_post_time": 1796060534.5716155,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796060348.736354,
+    "last_sweep_time": 1796060539.4193869,
     "last_sweep_times": {
-      "algeria": 1796060342.4709268,
-      "france": 1796060348.736354
+      "algeria": 1796060534.5070264,
+      "france": 1796060539.4193869
     },
     "last_deal_post_times": {
-      "algeria": 1796060158.4694865
+      "algeria": 1796060534.5716155
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -44792,8 +44802,8 @@
     "END_ALERT_11.11_202611",
     "LAUNCH_ALERT_black_friday_and_cyber_monday_202611"
   ],
-  "last_card_affiliate_time_dz": 1795974091.9432702,
-  "card_affiliate_variant_idx_dz": 1,
+  "last_card_affiliate_time_dz": 1796060521.4825008,
+  "card_affiliate_variant_idx_dz": 2,
   "last_tajmi3at_published_time": 1793910650.2404215,
   "published_deals_history": {},
   "settings": {},
@@ -47389,6 +47399,13 @@
         "channel": "zedstoreonline",
         "ts": 1796060151.6956077,
         "price": 10.5
+      }
+    ],
+    "1005006150092990": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796060528.3353086,
+        "price": 11.15
       }
     ]
   },
