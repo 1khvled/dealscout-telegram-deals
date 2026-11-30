@@ -1844,7 +1844,7 @@
     "1005010519693722": 1794680859.9419408,
     "1005010788149535": 1795776467.35243,
     "1005007857182319": 1794666000.5453608,
-    "1005010706574985": 1794731908.1908314,
+    "1005010706574985": 1796025646.460036,
     "1005006904640542": 1794672105.0502174,
     "1005010155229810": 1794672468.775835,
     "1005011774259648": 1795863443.399246,
@@ -3454,7 +3454,8 @@
     "حامل عملي للحاسوب المحمول بتصميم ثلاثي الأبعاد",
     "ميزان الكتروني Electronic Body Scale",
     "ACEFAST B1795W Car Charger With Cable 70cm",
-    "Baseus Bass E19s ENC"
+    "Baseus Bass E19s ENC",
+    "Baseus Bass EP10 ANC"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4834,10 +4835,10 @@
     "حامل عملي للحاسوب المحمول بتصميم ثلاثي الأبعاد": 1795990559.0113108,
     "ميزان الكتروني Electronic Body Scale": 1796021969.3145278,
     "ACEFAST B1795W Car Charger With Cable 70cm": 1796024350.7084665,
-    "Baseus Bass E19s ENC": 1796025453.3679974
+    "Baseus Bass E19s ENC": 1796025453.3679974,
+    "Baseus Bass EP10 ANC": 1796025646.460036
   },
   "published_post_keys": [
-    "lodydeals:46687",
     "lodydeals:46690",
     "aniscoupons:35306",
     "aniscoupons:35307",
@@ -5836,11 +5837,12 @@
     "zedstoreonline:41015",
     "zedstoreonline:41016",
     "aniscoupons:36059",
-    "zedstoreonline:41017"
+    "zedstoreonline:41017",
+    "zedstoreonline:41018"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796025453.3679974,
+  "last_run_time": 1796025646.460036,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6192,
@@ -5867,8 +5869,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41017,
-      "last_check_time": 1796025455.4616253
+      "last_message_id": 41018,
+      "last_check_time": 1796025648.600133
     },
     "aniscoupons": {
       "last_message_id": 36060,
@@ -6571,7 +6573,7 @@
     "1005010519693722": 13.42,
     "1005010788149535": 356.59,
     "1005007857182319": 23.88,
-    "1005010706574985": 11.16,
+    "1005010706574985": 9.6,
     "1005006904640542": 6.9,
     "1005010155229810": 6.1,
     "1005011774259648": 18.88,
@@ -40102,6 +40104,16 @@
       "price": 8.5,
       "timestamp": 1796025453.3679974,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41018": {
+      "channel_msg_id": 4319,
+      "product_id": "1005010706574985",
+      "title": "Baseus Bass EP10 ANC",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41018,
+      "price": 9.6,
+      "timestamp": 1796025646.460036,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40110,17 +40122,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796025458.4395268,
+    "last_deal_post_time": 1796025651.238191,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796025463.1095746,
+    "last_sweep_time": 1796025657.7051625,
     "last_sweep_times": {
-      "algeria": 1796025458.3981698,
-      "france": 1796025463.1095746
+      "algeria": 1796025651.1775246,
+      "france": 1796025657.7051625
     },
     "last_deal_post_times": {
-      "algeria": 1796025458.4395268
+      "algeria": 1796025651.238191
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40933,7 +40945,7 @@
     "1005010519693722": "lodydeals",
     "1005010788149535": "lodydeals",
     "1005007857182319": "ecksdeal",
-    "1005010706574985": "aniscoupons",
+    "1005010706574985": "zedstoreonline",
     "1005006904640542": "zedstoreonline",
     "1005010155229810": "zedstoreonline",
     "1005011774259648": "aniscoupons",
@@ -42546,7 +42558,8 @@
     "حامل عملي للحاسوب المحمول بتصميم ثلاثي الأبعاد": "zedstoreonline",
     "ميزان الكتروني Electronic Body Scale": "bnddeals",
     "ACEFAST B1795W Car Charger With Cable 70cm": "zedstoreonline",
-    "Baseus Bass E19s ENC": "zedstoreonline"
+    "Baseus Bass E19s ENC": "zedstoreonline",
+    "Baseus Bass EP10 ANC": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -45039,6 +45052,13 @@
         "channel": "bnddeals",
         "ts": 1796025091.7852993,
         "price": 9.4
+      }
+    ],
+    "1005010706574985": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796025643.4878612,
+        "price": 9.6
       }
     ]
   },
