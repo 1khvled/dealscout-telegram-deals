@@ -1946,7 +1946,7 @@
     "1005008358599837": 1795249218.8314788,
     "1005010679290254": 1795200031.7838972,
     "1005013063780292": 1795200037.561095,
-    "1005012577991043": 1796029311.257881,
+    "1005012577991043": 1796055741.8949187,
     "1005005430153846": 1795249207.7202265,
     "1005012663205752": 1795877000.9977648,
     "1005013383203760": 1795338775.7608411,
@@ -4514,7 +4514,7 @@
     "Essager 2in1 USB Type C  60W": 1794420685.287832,
     "GOOJPRT Portable Thermal Printer": 1794420689.8352551,
     "KOOTION M.2 512GB 7200Mbs": 1794430852.2821708,
-    "HONOR X80 PRO MAX": 1796029311.257881,
+    "HONOR X80 PRO MAX": 1796055741.8949187,
     "DJI Osmo mobile": 1794487260.3295033,
     "OPPO K15 12/256GB": 1795186207.2341003,
     "Lenovo Legion Y70 2026 Gamin(12/512GB)": 1795872411.0429587,
@@ -4957,7 +4957,6 @@
     "سيارة سباق صغيرة وتحكم عن بُعد": 1796053641.5934675
   },
   "published_post_keys": [
-    "aniscoupons:35398",
     "zedstoreonline:40511",
     "aniscoupons:35399",
     "aniscoupons:35400",
@@ -5956,11 +5955,12 @@
     "aniscoupons:36136",
     "zedstoreonline:41096",
     "aniscoupons:36137",
-    "zedstoreonline:41098"
+    "zedstoreonline:41098",
+    "aniscoupons:36139"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796055370.4905193,
+  "last_run_time": 1796055741.8949187,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5987,12 +5987,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41098,
-      "last_check_time": 1796055372.636544
+      "last_message_id": 41099,
+      "last_check_time": 1796055734.8150897
     },
     "aniscoupons": {
-      "last_message_id": 36138,
-      "last_check_time": 1796055194.0304072
+      "last_message_id": 36139,
+      "last_check_time": 1796055743.98635
     },
     "bnddeals": {
       "last_message_id": 51471,
@@ -41323,6 +41323,16 @@
       "price": 22.3,
       "timestamp": 1796055370.4905193,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36139": {
+      "channel_msg_id": 4427,
+      "product_id": "1005012577991043",
+      "title": "HONOR X80 PRO MAX",
+      "channel": "aniscoupons",
+      "source_msg_id": 36139,
+      "price": 273.7,
+      "timestamp": 1796055741.8949187,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41331,17 +41341,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796055375.4614456,
+    "last_deal_post_time": 1796055745.2150369,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796055562.9545324,
+    "last_sweep_time": 1796055750.4205868,
     "last_sweep_times": {
-      "algeria": 1796055556.3143234,
-      "france": 1796055562.9545324
+      "algeria": 1796055745.175936,
+      "france": 1796055750.4205868
     },
     "last_deal_post_times": {
-      "algeria": 1796055375.4614456
+      "algeria": 1796055745.2150369
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44625,7 +44635,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40420",
     "bnddeals:51329",
     "zedstoreonline:40422",
     "aniscoupons:35287",
@@ -45624,7 +45633,8 @@
     "zedstoreonline:41093",
     "aniscoupons:36135",
     "zedstoreonline:41097",
-    "aniscoupons:36138"
+    "aniscoupons:36138",
+    "zedstoreonline:41099"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -46559,6 +46569,11 @@
         "channel": "aniscoupons",
         "ts": 1796029308.9066503,
         "price": 273.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796055739.358534,
+        "price": 273.7
       }
     ],
     "1005013566265068": [
@@ -47039,6 +47054,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1796049690.3887541,
+        "price": 119.5
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796055734.66563,
         "price": 119.5
       }
     ],
