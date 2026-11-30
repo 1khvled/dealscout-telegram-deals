@@ -1073,7 +1073,7 @@
     "9998888080": 1790888080.3099577,
     "1005009234854371": 1793543664.66204,
     "1005006533038973": 1791104468.758226,
-    "1005007394028808": 1796038861.4668255,
+    "1005007394028808": 1796054262.4503481,
     "1005012899224314": 1791943825.002781,
     "1005012923660718": 1790888191.2162998,
     "1005012881256093": 1791941229.2882626,
@@ -3560,7 +3560,7 @@
     "SomnAmbulist SSD  128GB": 1790888129.0606623,
     "UGREEN  1080P Webcam 8MP for PC": 1791104748.6212523,
     "EasySMX X15 Wireless PC Gamepad Hall Effect": 1791104468.758226,
-    "Attack Shark X5": 1795862530.0966396,
+    "Attack Shark X5": 1796054262.4503481,
     "Honor Choice Watch 2i": 1794306871.9339762,
     "HONOR CHOICE Earbuds X7e Active": 1790888191.2162998,
     "Honor Watch X5i": 1790973641.950298,
@@ -4957,7 +4957,6 @@
     "سيارة سباق صغيرة وتحكم عن بُعد": 1796053641.5934675
   },
   "published_post_keys": [
-    "zedstoreonline:40506",
     "zedstoreonline:40507",
     "bnddeals:51380",
     "zedstoreonline:40508",
@@ -5956,11 +5955,12 @@
     "aniscoupons:36133",
     "zedstoreonline:41091",
     "aniscoupons:36134",
-    "zedstoreonline:41092"
+    "zedstoreonline:41092",
+    "zedstoreonline:41094"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796053641.5934675,
+  "last_run_time": 1796054262.4503481,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5987,8 +5987,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41093,
-      "last_check_time": 1796053901.9946349
+      "last_message_id": 41094,
+      "last_check_time": 1796054264.530925
     },
     "aniscoupons": {
       "last_message_id": 36135,
@@ -6017,7 +6017,7 @@
     "1005012312990781": 92.31,
     "1005009234854371": 13.3,
     "1005006533038973": 21.81,
-    "1005007394028808": 12.74,
+    "1005007394028808": 12.7,
     "1005012899224314": 26.38,
     "1005012923660718": 15.17,
     "1005012881256093": 27.52,
@@ -41263,6 +41263,16 @@
       "price": 6.0,
       "timestamp": 1796053641.5934675,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41094": {
+      "channel_msg_id": 4421,
+      "product_id": "1005007394028808",
+      "title": "Attack Shark X5",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41094,
+      "price": 12.7,
+      "timestamp": 1796054262.4503481,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41271,17 +41281,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796053645.5807939,
+    "last_deal_post_time": 1796054265.8800933,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796054085.8654122,
+    "last_sweep_time": 1796054270.9119148,
     "last_sweep_times": {
-      "algeria": 1796054080.978463,
-      "france": 1796054085.8654122
+      "algeria": 1796054265.8464596,
+      "france": 1796054270.9119148
     },
     "last_deal_post_times": {
-      "algeria": 1796053645.5807939
+      "algeria": 1796054265.8800933
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41432,7 +41442,7 @@
     "1005012743092233": "pcgamingpart",
     "1005007805497968": "aniscoupons",
     "1005007345108759": "ecksdeal",
-    "1005007394028808": "aniscoupons",
+    "1005007394028808": "zedstoreonline",
     "1005007394197021": "lodydeals",
     "1005011778621042": "aniscoupons",
     "1005012571601398": "aniscoupons",
@@ -46681,6 +46691,11 @@
         "channel": "aniscoupons",
         "ts": 1796038858.8830779,
         "price": 12.74
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796054259.9334233,
+        "price": 12.7
       }
     ],
     "1005010485068924": [
