@@ -2071,7 +2071,7 @@
     "ADHOC_aniscoupons_35818": 1795811369.389761,
     "TAJMI3AT_lodydeals_46985": 1795814491.8646457,
     "1005005429986681": 1795815415.2610617,
-    "1005013516945692": 1796043990.5041685,
+    "1005013516945692": 1796071006.6666367,
     "1005007792189142": 1795818897.6959238,
     "1005010572861466": 1795819829.0642247,
     "1005011568295224": 1795820013.4851985,
@@ -4975,7 +4975,7 @@
     "Hagibis Retractable 70W GaN Charger": 1796041597.5991735,
     "Unihertz SHARK  12/256GB": 1796041966.5252275,
     "Baseus 70W Fast Charger": 1796043076.2178516,
-    "OnePlus ACE 7 12/256": 1796043990.5041685,
+    "OnePlus ACE 7 12/256": 1796071006.6666367,
     "لعبة مصغرة بتصميم شاحنة ورافعة  مصنوعة من المعدن": 1796045092.0195217,
     "Kemei KM-418 Professional Hair Trimmer Electric Hair Clipper": 1796046740.3111641,
     "كنبة هوائية قابلة للنفخ والطي": 1796047303.2768807,
@@ -5001,7 +5001,6 @@
     "Baseus BF1 Lite Open-Ear Sport Wireless Earphones": 1796070638.6784825
   },
   "published_post_keys": [
-    "aniscoupons:35430",
     "lodydeals:46765",
     "zedstoreonline:40542",
     "lodydeals:46767",
@@ -6000,11 +5999,12 @@
     "aniscoupons:36159",
     "zedstoreonline:41140",
     "aniscoupons:36164",
-    "zedstoreonline:41141"
+    "zedstoreonline:41141",
+    "zedstoreonline:41142"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796070638.6784825,
+  "last_run_time": 1796071006.6666367,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6196,
@@ -6031,12 +6031,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41141,
-      "last_check_time": 1796070640.8303082
+      "last_message_id": 41142,
+      "last_check_time": 1796071008.7833357
     },
     "aniscoupons": {
-      "last_message_id": 36164,
-      "last_check_time": 1796070462.0567405
+      "last_message_id": 36165,
+      "last_check_time": 1796071011.0302825
     },
     "bnddeals": {
       "last_message_id": 51473,
@@ -41845,6 +41845,16 @@
       "price": 17.2,
       "timestamp": 1796070638.6784825,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41142": {
+      "channel_msg_id": 4476,
+      "product_id": "1005013516945692",
+      "title": "OnePlus ACE 7 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41142,
+      "price": 487.7,
+      "timestamp": 1796071006.6666367,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41853,17 +41863,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796070643.606858,
+    "last_deal_post_time": 1796071012.1657627,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796070825.521823,
+    "last_sweep_time": 1796071017.8853204,
     "last_sweep_times": {
-      "algeria": 1796070818.578988,
-      "france": 1796070825.521823
+      "algeria": 1796071012.1117487,
+      "france": 1796071017.8853204
     },
     "last_deal_post_times": {
-      "algeria": 1796070643.606858
+      "algeria": 1796071012.1657627
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -45169,7 +45179,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46672",
     "lodydeals:46673",
     "aniscoupons:35299",
     "bnddeals:51338",
@@ -46168,7 +46177,8 @@
     "aniscoupons:36162",
     "zedstoreonline:41138",
     "aniscoupons:36163",
-    "zedstoreonline:41139"
+    "zedstoreonline:41139",
+    "aniscoupons:36165"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -46788,11 +46798,6 @@
     ],
     "1005010759680003": [
       {
-        "channel": "aniscoupons",
-        "ts": 1796027291.0578063,
-        "price": 6.76
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1796039396.5336907,
         "price": 6.7
@@ -46877,11 +46882,6 @@
     ],
     "1005012726037568": [
       {
-        "channel": "lodydeals",
-        "ts": 1796027479.185491,
-        "price": 6.5
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1796028759.3463235,
         "price": 6.5
@@ -46921,11 +46921,6 @@
     ],
     "1005007010638019": [
       {
-        "channel": "lodydeals",
-        "ts": 1796027287.7746947,
-        "price": 5.4
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1796030227.0069926,
         "price": 5.45
@@ -46948,24 +46943,7 @@
         "price": 38.9
       }
     ],
-    "1005012971094543": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796027282.1643488,
-        "price": 206.5
-      }
-    ],
     "1005012654322816": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796027478.3820524,
-        "price": 22.0
-      },
-      {
-        "channel": "bnddeals",
-        "ts": 1796027660.4804764,
-        "price": 22.0
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1796027834.523424,
@@ -46978,11 +46956,6 @@
       }
     ],
     "1005006408136075": [
-      {
-        "channel": "bnddeals",
-        "ts": 1796027483.6105936,
-        "price": 9.9
-      },
       {
         "channel": "aniscoupons",
         "ts": 1796032608.0985081,
@@ -47010,6 +46983,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1796043988.0377784,
+        "price": 487.7
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796071004.0005674,
         "price": 487.7
       }
     ],
@@ -47112,6 +47090,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1796070078.6765296,
+        "price": 20.5
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796071010.7546575,
         "price": 20.5
       }
     ],
