@@ -34,10 +34,10 @@
       "ewma": 0.9994
     },
     "bnddeals": {
-      "seen": 125,
-      "published": 63,
+      "seen": 126,
+      "published": 64,
       "skipped": 0,
-      "ewma": 0.9973
+      "ewma": 0.9975
     },
     "aniscoupons": {
       "seen": 1066,
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 915,
-      "published": 813,
+      "seen": 916,
+      "published": 814,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,9 +91,6 @@
     }
   },
   "product_prices": {
-    "1005013205365677": [
-      883.6
-    ],
     "1005012197291105": [
       438.2,
       438.2,
@@ -2714,26 +2711,21 @@
     ],
     "1005012427640634": [
       79.4
+    ],
+    "1005011782515000": [
+      10.3
     ]
   },
   "counters": {
-    "scored": 2419,
-    "verdict_publish": 2326,
+    "scored": 2420,
+    "verdict_publish": 2327,
     "verdict_hold": 92,
     "verdict_skip": 1,
-    "published": 1991,
+    "published": 1992,
     "skipped": 0
   },
-  "score_sum": 177867.22,
+  "score_sum": 177940.79,
   "recent_decisions": [
-    {
-      "ts": 1795969121,
-      "channel": "ecksdeal",
-      "category": "accessories",
-      "product_id": "1005007987894212",
-      "score": 77.45,
-      "verdict": "publish"
-    },
     {
       "ts": 1795969306,
       "channel": "zedstoreonline",
@@ -4325,7 +4317,15 @@
       "product_id": "1005009073904302",
       "score": 80.9,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796073572,
+      "channel": "bnddeals",
+      "category": "other",
+      "product_id": "1005011782515000",
+      "score": 73.57,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796073400.2927058
+  "updated_at": 1796073574.62978
 }
