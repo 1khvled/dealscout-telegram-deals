@@ -1589,7 +1589,7 @@
     "1005009569642817": 1794004758.429218,
     "1005013438789813": 1793569553.2022223,
     "1005012823102793": 1793569904.419889,
-    "1005012773302941": 1796019046.6932592,
+    "1005012773302941": 1796025274.7540545,
     "1005008430147176": 1795085991.192385,
     "1005011742851856": 1795948930.8511684,
     "1005006304425302": 1793656107.995781,
@@ -4393,7 +4393,7 @@
     "AULA WIN68 HE Gaming Mechanical Keyboard": 1794312953.1830955,
     "CMF Buds 2a ANC -42dB  السعر: 11.7": 1794312964.1163073,
     "MACHENIKE G1 Wireless Gaming Controller": 1795085991.192385,
-    "HAYLOU Mori Pro": 1795966543.7568688,
+    "HAYLOU Mori Pro": 1796025274.7540545,
     "KOOTION SATA3 SSD 128GB": 1794585682.0605152,
     "Inphic YuanChuang Cyber Gaming Mouse": 1794320674.833981,
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": 1794331533.1223195,
@@ -4833,7 +4833,6 @@
     "ACEFAST B1795W Car Charger With Cable 70cm": 1796024350.7084665
   },
   "published_post_keys": [
-    "bnddeals:51342",
     "aniscoupons:35305",
     "lodydeals:46687",
     "lodydeals:46690",
@@ -5832,11 +5831,12 @@
     "bnddeals:51459",
     "bnddeals:51460",
     "zedstoreonline:41015",
-    "zedstoreonline:41016"
+    "zedstoreonline:41016",
+    "aniscoupons:36059"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796024543.299596,
+  "last_run_time": 1796025274.7540545,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6192,
@@ -5867,12 +5867,12 @@
       "last_check_time": 1796024545.4141417
     },
     "aniscoupons": {
-      "last_message_id": 36058,
-      "last_check_time": 1795993685.0542812
+      "last_message_id": 36059,
+      "last_check_time": 1796025276.8518364
     },
     "bnddeals": {
-      "last_message_id": 51461,
-      "last_check_time": 1796025092.0650828
+      "last_message_id": 51462,
+      "last_check_time": 1796025279.316265
     }
   },
   "published_product_prices": {
@@ -6342,7 +6342,7 @@
     "1005009569642817": 28.43,
     "1005013438789813": 408.02,
     "1005012823102793": 226.25,
-    "1005012773302941": 15.3,
+    "1005012773302941": 9.8,
     "1005008430147176": 22.6,
     "1005011742851856": 5.2,
     "1005006304425302": 2.24,
@@ -40077,6 +40077,16 @@
       "price": 8.4,
       "timestamp": 1796024543.299596,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36059": {
+      "channel_msg_id": 4317,
+      "product_id": "1005012773302941",
+      "title": "HAYLOU Mori Pro",
+      "channel": "aniscoupons",
+      "source_msg_id": 36059,
+      "price": 9.8,
+      "timestamp": 1796025274.7540545,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40085,17 +40095,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796024547.6084518,
+    "last_deal_post_time": 1796025279.4015572,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796025097.887296,
+    "last_sweep_time": 1796025285.887398,
     "last_sweep_times": {
-      "algeria": 1796025092.1176107,
-      "france": 1796025097.887296
+      "algeria": 1796025279.3596628,
+      "france": 1796025285.887398
     },
     "last_deal_post_times": {
-      "algeria": 1796024547.6084518
+      "algeria": 1796025279.4015572
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40671,7 +40681,7 @@
     "1005009569642817": "lodydeals",
     "1005013438789813": "lodydeals",
     "1005012823102793": "lodydeals",
-    "1005012773302941": "bnddeals",
+    "1005012773302941": "aniscoupons",
     "1005008430147176": "zedstoreonline",
     "1005011742851856": "zedstoreonline",
     "1005006304425302": "lodydeals",
@@ -43317,7 +43327,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40386",
     "aniscoupons:35249",
     "zedstoreonline:40388",
     "zedstoreonline:40389",
@@ -44316,7 +44325,8 @@
     "zedstoreonline:41013",
     "aniscoupons:36058",
     "zedstoreonline:41014",
-    "bnddeals:51461"
+    "bnddeals:51461",
+    "bnddeals:51462"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -44976,6 +44986,11 @@
         "channel": "bnddeals",
         "ts": 1796019043.7629929,
         "price": 15.3
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796025271.952447,
+        "price": 9.8
       }
     ],
     "1005013497504096": [
@@ -44989,6 +45004,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1796024540.3152094,
+        "price": 8.4
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1796025279.157102,
         "price": 8.4
       }
     ],
