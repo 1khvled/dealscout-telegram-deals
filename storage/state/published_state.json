@@ -1700,7 +1700,7 @@
     "1005006972551834": 1793793774.6743867,
     "1005010169268165": 1795880491.1723037,
     "1005010702038861": 1794935200.9462438,
-    "1005009313079431": 1796027115.7893193,
+    "1005009313079431": 1796052801.2091622,
     "1005010702511858": 1795011758.367623,
     "1005008554218453": 1793908979.1776278,
     "1005012499433797": 1794683885.7547128,
@@ -4739,7 +4739,7 @@
     "Oneplus Turbo 6V 8/256GB": 1795376024.6586418,
     "Walram SSD 480GB": 1795381174.309368,
     "Walram SSD 500GB": 1795801457.3102763,
-    "WALRAM SSD SATA 512GB": 1795965444.377303,
+    "WALRAM SSD SATA 512GB": 1796052801.2091622,
     "KOOTION SATA3 SSD 256GB": 1795424517.998026,
     "KOOTION SATA 3 SSD": 1795501558.4890077,
     "OPPO A7 Pro Max 8/128": 1795603047.258251,
@@ -4951,7 +4951,6 @@
     "Zeblaze Btalk 4 Pro AMOLED": 1796050788.5719788
   },
   "published_post_keys": [
-    "aniscoupons:35392",
     "aniscoupons:35393",
     "aniscoupons:35394",
     "aniscoupons:35395",
@@ -5950,11 +5949,12 @@
     "zedstoreonline:41085",
     "aniscoupons:36127",
     "zedstoreonline:41086",
-    "aniscoupons:36131"
+    "aniscoupons:36131",
+    "zedstoreonline:41089"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796052071.2874804,
+  "last_run_time": 1796052801.2091622,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5981,8 +5981,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41088,
-      "last_check_time": 1796052066.0022342
+      "last_message_id": 41089,
+      "last_check_time": 1796052803.3479512
     },
     "aniscoupons": {
       "last_message_id": 36132,
@@ -41196,6 +41196,16 @@
       "price": 12.9,
       "timestamp": 1796052071.2874804,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41089": {
+      "channel_msg_id": 4415,
+      "product_id": "1005009313079431",
+      "title": "WALRAM SSD SATA 512GB",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41089,
+      "price": 38.9,
+      "timestamp": 1796052801.2091622,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41204,17 +41214,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796052074.9362774,
+    "last_deal_post_time": 1796052805.5457137,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796052621.8640952,
+    "last_sweep_time": 1796052810.7100892,
     "last_sweep_times": {
-      "algeria": 1796052618.004108,
-      "france": 1796052621.8640952
+      "algeria": 1796052805.4806228,
+      "france": 1796052810.7100892
     },
     "last_deal_post_times": {
-      "algeria": 1796052074.9362774
+      "algeria": 1796052805.5457137
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41864,7 +41874,7 @@
     "1005006972551834": "lodydeals",
     "1005010169268165": "zedstoreonline",
     "1005010702038861": "ecksdeal",
-    "1005009313079431": "aniscoupons",
+    "1005009313079431": "zedstoreonline",
     "1005010702511858": "lodydeals",
     "1005008554218453": "lodydeals",
     "1005012499433797": "aniscoupons",
@@ -46319,6 +46329,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1796032073.8904943,
+        "price": 38.9
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796052798.692344,
         "price": 38.9
       }
     ],
