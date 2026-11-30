@@ -1038,7 +1038,8 @@
     "1005013399580025",
     "1005010594033210",
     "1005012158916140",
-    "1005011745709080"
+    "1005011745709080",
+    "1005009403864217"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -1512,7 +1513,7 @@
     "COUPONS_d131dda7a0e3": 1793478717.5768087,
     "COUPONS_d131dda7": 1793478717.5923967,
     "COUPONS_11.11 Global Shopping Festival Warm-Up": 1793478717.5923967,
-    "1005008518280704": 1795961603.6431549,
+    "1005008518280704": 1796037937.0255778,
     "1005010527736444": 1793478769.6023057,
     "1005013450996845": 1794995476.4520917,
     "1005013144753309": 1794771014.8038359,
@@ -2097,7 +2098,8 @@
     "1005013399580025": 1796033167.829848,
     "1005010594033210": 1796036829.3169985,
     "1005012158916140": 1796037015.0221882,
-    "1005011745709080": 1796037200.507306
+    "1005011745709080": 1796037200.507306,
+    "1005009403864217": 1796037944.0143335
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -3489,7 +3491,9 @@
     "OnePlus Ace 7 Pro 12/256",
     "Cubot KingKong ACE 5 8/256",
     "Blackview ROCK 5  6/256",
-    "Ulefone RugKing 5 Pro  8/256"
+    "Ulefone RugKing 5 Pro  8/256",
+    "تخزين Cusu CV3500Q 256GB M.2 Gen3",
+    "Ulefone Armor 33 Pro 512GB"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4886,11 +4890,11 @@
     "OnePlus Ace 7 Pro 12/256": 1796035729.217162,
     "Cubot KingKong ACE 5 8/256": 1796036829.3169985,
     "Blackview ROCK 5  6/256": 1796037015.0221882,
-    "Ulefone RugKing 5 Pro  8/256": 1796037200.507306
+    "Ulefone RugKing 5 Pro  8/256": 1796037200.507306,
+    "تخزين Cusu CV3500Q 256GB M.2 Gen3": 1796037937.0255778,
+    "Ulefone Armor 33 Pro 512GB": 1796037944.0143335
   },
   "published_post_keys": [
-    "aniscoupons:35348",
-    "zedstoreonline:40471",
     "aniscoupons:35349",
     "zedstoreonline:40472",
     "aniscoupons:35350",
@@ -5888,15 +5892,17 @@
     "zedstoreonline:41046",
     "aniscoupons:36093",
     "zedstoreonline:41048",
-    "aniscoupons:36094"
+    "aniscoupons:36094",
+    "ecksdeal:6195",
+    "zedstoreonline:41049"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796037761.964228,
+  "last_run_time": 1796037944.0143335,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6194,
-      "last_check_time": 1796032602.3622732
+      "last_message_id": 6195,
+      "last_check_time": 1796037939.1703427
     },
     "lodydeals": {
       "last_message_id": 47066,
@@ -5919,8 +5925,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41048,
-      "last_check_time": 1796037756.8035185
+      "last_message_id": 41049,
+      "last_check_time": 1796037946.156268
     },
     "aniscoupons": {
       "last_message_id": 36094,
@@ -6312,7 +6318,7 @@
     "1005013037972159": 85.7,
     "1005013081860728": 111.1,
     "1005013045114640": 100.4,
-    "1005008518280704": 177.7,
+    "1005008518280704": 29.95,
     "1005010527736444": 298.0,
     "1005013450996845": 212.48,
     "1005012171521680": 277.26,
@@ -6827,7 +6833,8 @@
     "1005013399580025": 26.0,
     "1005010594033210": 163.6,
     "1005012158916140": 229.0,
-    "1005011745709080": 218.7
+    "1005011745709080": 218.7,
+    "1005009403864217": 352.0
   },
   "channel_published_deals": {
     "aniscoupons:32590": {
@@ -40592,6 +40599,26 @@
       "price": 271.59,
       "timestamp": 1796037761.964228,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6195": {
+      "channel_msg_id": 4362,
+      "product_id": "1005008518280704",
+      "title": "تخزين Cusu CV3500Q 256GB M.2 Gen3",
+      "channel": "ecksdeal",
+      "source_msg_id": 6195,
+      "price": 29.95,
+      "timestamp": 1796037937.0255778,
+      "status": "ACTIVE"
+    },
+    "zedstoreonline:41049": {
+      "channel_msg_id": 4363,
+      "product_id": "1005009403864217",
+      "title": "Ulefone Armor 33 Pro 512GB",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41049,
+      "price": 352.0,
+      "timestamp": 1796037944.0143335,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40600,17 +40627,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796037765.35016,
+    "last_deal_post_time": 1796037948.9212673,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796037771.8356633,
+    "last_sweep_time": 1796037955.0532205,
     "last_sweep_times": {
-      "algeria": 1796037765.305655,
-      "france": 1796037771.8356633
+      "algeria": 1796037948.8584418,
+      "france": 1796037955.0532205
     },
     "last_deal_post_times": {
-      "algeria": 1796037765.35016
+      "algeria": 1796037948.9212673
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41094,7 +41121,7 @@
     "1005013081860728": "aniscoupons",
     "1005013045114640": "aniscoupons",
     "COUPONS_d131dda7a0e3": "lodydeals",
-    "1005008518280704": "aniscoupons",
+    "1005008518280704": "ecksdeal",
     "1005010527736444": "zedstoreonline",
     "1005013450996845": "aniscoupons",
     "1005012171521680": "lodydeals",
@@ -41662,7 +41689,8 @@
     "1005013399580025": "bnddeals",
     "1005010594033210": "zedstoreonline",
     "1005012158916140": "zedstoreonline",
-    "1005011745709080": "zedstoreonline"
+    "1005011745709080": "zedstoreonline",
+    "1005009403864217": "zedstoreonline"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -43062,7 +43090,9 @@
     "OnePlus Ace 7 Pro 12/256": "zedstoreonline",
     "Cubot KingKong ACE 5 8/256": "zedstoreonline",
     "Blackview ROCK 5  6/256": "zedstoreonline",
-    "Ulefone RugKing 5 Pro  8/256": "zedstoreonline"
+    "Ulefone RugKing 5 Pro  8/256": "zedstoreonline",
+    "تخزين Cusu CV3500Q 256GB M.2 Gen3": "ecksdeal",
+    "Ulefone Armor 33 Pro 512GB": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -45856,6 +45886,13 @@
         "channel": "aniscoupons",
         "ts": 1796037759.132485,
         "price": 271.59
+      }
+    ],
+    "1005008518280704": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1796037934.1202135,
+        "price": 29.95
       }
     ]
   },
