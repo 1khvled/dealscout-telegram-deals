@@ -1423,7 +1423,7 @@
     "9998882843": 1793282843.2823777,
     "9998883032": 1793283032.609285,
     "1005011638526553": 1793543747.3776598,
-    "1005010266487244": 1795971701.3105104,
+    "1005010266487244": 1796052071.2874804,
     "1005010207075594": 1793299454.8390412,
     "1005013351519067": 1793448628.3734028,
     "1005012484784752": 1795869290.2564855,
@@ -3913,7 +3913,7 @@
     "Honor Win RT2 12/256": 1795874619.5761664,
     "ViVO X300E 12/256": 1793282624.5538614,
     "Oneplus 13T 12/256GB": 1795883598.426724,
-    "Anker USB C GaN Charger 30W": 1795971701.3105104,
+    "Anker USB C GaN Charger 30W": 1796052071.2874804,
     "Realme GT8": 1794996403.594225,
     "Realme C100  6/128GB": 1793448628.3734028,
     "معالج Ryzen 5 5600XT": 1793299476.5930903,
@@ -4951,7 +4951,6 @@
     "Zeblaze Btalk 4 Pro AMOLED": 1796050788.5719788
   },
   "published_post_keys": [
-    "aniscoupons:35391",
     "aniscoupons:35392",
     "aniscoupons:35393",
     "aniscoupons:35394",
@@ -5950,11 +5949,12 @@
     "zedstoreonline:41084",
     "zedstoreonline:41085",
     "aniscoupons:36127",
-    "zedstoreonline:41086"
+    "zedstoreonline:41086",
+    "aniscoupons:36131"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796051526.2848911,
+  "last_run_time": 1796052071.2874804,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5981,12 +5981,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41086,
-      "last_check_time": 1796051528.4197326
+      "last_message_id": 41088,
+      "last_check_time": 1796052066.0022342
     },
     "aniscoupons": {
-      "last_message_id": 36129,
-      "last_check_time": 1796051532.681135
+      "last_message_id": 36131,
+      "last_check_time": 1796052073.4317007
     },
     "bnddeals": {
       "last_message_id": 51471,
@@ -41186,6 +41186,16 @@
       "price": 6.8,
       "timestamp": 1796051526.2848911,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36131": {
+      "channel_msg_id": 4414,
+      "product_id": "1005010266487244",
+      "title": "Anker USB C GaN Charger 30W",
+      "channel": "aniscoupons",
+      "source_msg_id": 36131,
+      "price": 12.9,
+      "timestamp": 1796052071.2874804,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41194,17 +41204,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796051533.556703,
+    "last_deal_post_time": 1796052074.9362774,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796051538.4972107,
+    "last_sweep_time": 1796052079.6721363,
     "last_sweep_times": {
-      "algeria": 1796051533.5171952,
-      "france": 1796051538.4972107
+      "algeria": 1796052074.8705587,
+      "france": 1796052079.6721363
     },
     "last_deal_post_times": {
-      "algeria": 1796051533.556703
+      "algeria": 1796052074.9362774
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44485,9 +44495,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "bnddeals:51322",
-    "aniscoupons:35281",
-    "lodydeals:46663",
     "aniscoupons:35282",
     "aniscoupons:35283",
     "bnddeals:51324",
@@ -45484,7 +45491,10 @@
     "zedstoreonline:41082",
     "aniscoupons:36125",
     "aniscoupons:36128",
-    "aniscoupons:36129"
+    "aniscoupons:36129",
+    "zedstoreonline:41087",
+    "zedstoreonline:41088",
+    "aniscoupons:36130"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -46742,6 +46752,16 @@
         "channel": "aniscoupons",
         "ts": 1796051532.5268602,
         "price": 6.8
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796052065.757342,
+        "price": 6.8
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796052067.7156138,
+        "price": 6.8
       }
     ],
     "1005012209011239": [
@@ -46836,6 +46856,11 @@
         "channel": "aniscoupons",
         "ts": 1796049331.2531805,
         "price": 2.5
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796052064.8482294,
+        "price": 2.5
       }
     ],
     "1005011824838108": [
@@ -46864,6 +46889,13 @@
         "channel": "aniscoupons",
         "ts": 1796051170.9085407,
         "price": 33.64
+      }
+    ],
+    "1005010266487244": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796052068.9362342,
+        "price": 12.9
       }
     ]
   },
