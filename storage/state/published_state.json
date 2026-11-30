@@ -1629,7 +1629,7 @@
     "1005010285419688": 1793613895.6129942,
     "1005007805750092": 1793613900.590816,
     "1005006966360399": 1793613905.8870661,
-    "1005010706590867": 1795962511.414631,
+    "1005010706590867": 1796032066.4572191,
     "1005010428947440": 1795601370.637946,
     "1005010585654037": 1795088190.1400514,
     "1005013137304827": 1793613926.9213502,
@@ -4191,7 +4191,7 @@
     "MEN SQUARE QUARTZ WATCH": 1793613895.6129942,
     "ONEPLUS 80W CHARGER": 1793613900.590816,
     "GAMINJA WIRELESS CONTROLLER": 1793613905.8870661,
-    "ATTACK SHARK R1": 1795962511.414631,
+    "ATTACK SHARK R1": 1796032066.4572191,
     "Soundcore Select 4 Go": 1795601370.637946,
     "Mortal Android TV Box": 1793613921.841963,
     "HONOR 600s 8/256GB": 1793613926.9213502,
@@ -4869,7 +4869,6 @@
     "Toocki 2PCS 3A cable 1M and 2M": 1796030590.2229488
   },
   "published_post_keys": [
-    "zedstoreonline:40458",
     "zedstoreonline:40459",
     "aniscoupons:35328",
     "aniscoupons:35329",
@@ -5868,11 +5867,12 @@
     "lodydeals:47065",
     "zedstoreonline:41034",
     "zedstoreonline:41035",
-    "aniscoupons:36079"
+    "aniscoupons:36079",
+    "zedstoreonline:41036"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796031693.1887207,
+  "last_run_time": 1796032066.4572191,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6193,
@@ -5899,12 +5899,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41035,
-      "last_check_time": 1796031334.5529783
+      "last_message_id": 41036,
+      "last_check_time": 1796032068.599569
     },
     "aniscoupons": {
-      "last_message_id": 36079,
-      "last_check_time": 1796031695.32789
+      "last_message_id": 36080,
+      "last_check_time": 1796032075.598027
     },
     "bnddeals": {
       "last_message_id": 51469,
@@ -40388,6 +40388,16 @@
       "price": 203.3,
       "timestamp": 1796031693.1887207,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41036": {
+      "channel_msg_id": 4344,
+      "product_id": "1005010706590867",
+      "title": "ATTACK SHARK R1",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41036,
+      "price": 16.1,
+      "timestamp": 1796032066.4572191,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40396,17 +40406,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796031696.6705606,
+    "last_deal_post_time": 1796032077.08892,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796031883.2622688,
+    "last_sweep_time": 1796032082.2238748,
     "last_sweep_times": {
-      "algeria": 1796031879.2429357,
-      "france": 1796031883.2622688
+      "algeria": 1796032077.0272593,
+      "france": 1796032082.2238748
     },
     "last_deal_post_times": {
-      "algeria": 1796031696.6705606
+      "algeria": 1796032077.08892
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -43646,8 +43656,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "ecksdeal:6100",
-    "ecksdeal:6101",
     "ecksdeal:6102",
     "ecksdeal:6103",
     "lodydeals:46656",
@@ -44645,7 +44653,9 @@
     "aniscoupons:36075",
     "aniscoupons:36076",
     "lodydeals:47066",
-    "aniscoupons:36078"
+    "aniscoupons:36078",
+    "aniscoupons:36077",
+    "aniscoupons:36080"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -45390,6 +45400,11 @@
         "channel": "bnddeals",
         "ts": 1796027837.3349295,
         "price": 8.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796032075.3647275,
+        "price": 8.91
       }
     ],
     "1005012726037568": [
@@ -45454,6 +45469,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1796028390.0258236,
+        "price": 38.9
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796032073.8904943,
         "price": 38.9
       }
     ],
@@ -45547,6 +45567,13 @@
         "channel": "zedstoreonline",
         "ts": 1796031329.4230762,
         "price": 20.5
+      }
+    ],
+    "1005010706590867": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796032064.112846,
+        "price": 16.1
       }
     ]
   },
