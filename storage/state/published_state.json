@@ -1659,7 +1659,7 @@
     "1005013154935332": 1795870571.7183485,
     "1005012774075728": 1793656103.0944026,
     "1005006783028347": 1794771190.3471751,
-    "1005007010104970": 1793656134.827825,
+    "1005007010104970": 1796040497.8671563,
     "1005008637113849": 1793656145.7068295,
     "1005010419207841": 1795640920.748973,
     "1005011891052345": 1793706864.9165008,
@@ -3497,7 +3497,8 @@
     "تخزين Cusu CV3500Q 256GB M.2 Gen3",
     "Ulefone Armor 33 Pro 512GB",
     "Blackview  OSCAL TANK 1  12/256GB",
-    "Cubot King Kong ES 3  6/256gb"
+    "Cubot King Kong ES 3  6/256gb",
+    "Baseus Charger 25W With Cable"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4898,10 +4899,10 @@
     "تخزين Cusu CV3500Q 256GB M.2 Gen3": 1796037937.0255778,
     "Ulefone Armor 33 Pro 512GB": 1796037944.0143335,
     "Blackview  OSCAL TANK 1  12/256GB": 1796038854.4420907,
-    "Cubot King Kong ES 3  6/256gb": 1796039947.875236
+    "Cubot King Kong ES 3  6/256gb": 1796039947.875236,
+    "Baseus Charger 25W With Cable": 1796040497.8671563
   },
   "published_post_keys": [
-    "aniscoupons:35355",
     "aniscoupons:35356",
     "aniscoupons:35357",
     "aniscoupons:35358",
@@ -5900,11 +5901,12 @@
     "aniscoupons:36096",
     "aniscoupons:36097",
     "zedstoreonline:41054",
-    "aniscoupons:36098"
+    "aniscoupons:36098",
+    "zedstoreonline:41056"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796040318.5740793,
+  "last_run_time": 1796040497.8671563,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5931,8 +5933,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41055,
-      "last_check_time": 1796040127.833791
+      "last_message_id": 41056,
+      "last_check_time": 1796040499.9472353
     },
     "aniscoupons": {
       "last_message_id": 36098,
@@ -6455,7 +6457,7 @@
     "1005013154935332": 30.4,
     "1005012774075728": 6.81,
     "1005006783028347": 2.7,
-    "1005007010104970": 6.81,
+    "1005007010104970": 7.4,
     "1005008637113849": 52.5,
     "1005010419207841": 28.53,
     "1005011891052345": 50.64,
@@ -40696,6 +40698,16 @@
       "price": 41.8,
       "timestamp": 1796040318.5740793,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41056": {
+      "channel_msg_id": 4371,
+      "product_id": "1005007010104970",
+      "title": "Baseus Charger 25W With Cable",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41056,
+      "price": 7.4,
+      "timestamp": 1796040497.8671563,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40704,17 +40716,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796040322.0376387,
+    "last_deal_post_time": 1796040501.7325256,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796040328.3817751,
+    "last_sweep_time": 1796040506.4449975,
     "last_sweep_times": {
-      "algeria": 1796040321.9873576,
-      "france": 1796040328.3817751
+      "algeria": 1796040501.6965876,
+      "france": 1796040506.4449975
     },
     "last_deal_post_times": {
-      "algeria": 1796040322.0376387
+      "algeria": 1796040501.7325256
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41336,7 +41348,7 @@
     "1005013154935332": "ecksdeal",
     "1005012774075728": "lodydeals",
     "1005006783028347": "zedstoreonline",
-    "1005007010104970": "lodydeals",
+    "1005007010104970": "zedstoreonline",
     "1005008637113849": "lodydeals",
     "1005010419207841": "ecksdeal",
     "1005011891052345": "ecksdeal",
@@ -43172,7 +43184,8 @@
     "تخزين Cusu CV3500Q 256GB M.2 Gen3": "ecksdeal",
     "Ulefone Armor 33 Pro 512GB": "zedstoreonline",
     "Blackview  OSCAL TANK 1  12/256GB": "zedstoreonline",
-    "Cubot King Kong ES 3  6/256gb": "zedstoreonline"
+    "Cubot King Kong ES 3  6/256gb": "zedstoreonline",
+    "Baseus Charger 25W With Cable": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -46030,6 +46043,13 @@
         "channel": "aniscoupons",
         "ts": 1796040315.8784328,
         "price": 41.8
+      }
+    ],
+    "1005007010104970": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796040495.5235317,
+        "price": 7.4
       }
     ]
   },
