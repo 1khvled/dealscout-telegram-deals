@@ -1749,7 +1749,7 @@
     "1005007038022940": 1794146648.256951,
     "1005007981362777": 1794146655.1062205,
     "1005007097302001": 1795290134.3000894,
-    "1005013361453762": 1795969316.0972288,
+    "1005013361453762": 1796034080.2584784,
     "1005013240296031": 1794216974.0881407,
     "1005012670472055": 1795023369.0864155,
     "1005013476568095": 1794169846.8168333,
@@ -4203,7 +4203,7 @@
     "Oppo Find X8s+": 1793613942.3770478,
     "Xiaoxin Pad Pro 13 (8/128)": 1795947522.6674592,
     "Lenovo Legion Y900 11 Tablet CN Version MediaTek Dimensity 9500S CPU 11.1\" 4K 144Hz LCD Display 1100": 1793613951.963987,
-    "Honor Pad V9 (8/256)": 1795947357.369293,
+    "Honor Pad V9 (8/256)": 1796034080.2584784,
     "HONOR Pad X8b (LTE 6/128GB)": 1794136369.073103,
     "[Clearance] realme 14T 5G Smartphone NFC Dimensity 6300 5G Processor": 1793613966.8608465,
     "RYZEN 5 9600X": 1793613978.6202738,
@@ -4875,7 +4875,6 @@
     "NEW Zeblaze VIBE 8 Voice Calling Smart Watch 1.43\" AMOLED Display Built-in": 1796033167.829848
   },
   "published_post_keys": [
-    "zedstoreonline:40465",
     "aniscoupons:35337",
     "zedstoreonline:40468",
     "aniscoupons:35342",
@@ -5874,11 +5873,12 @@
     "aniscoupons:36083",
     "aniscoupons:36084",
     "bnddeals:51471",
-    "aniscoupons:36085"
+    "aniscoupons:36085",
+    "aniscoupons:36087"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796033538.7899938,
+  "last_run_time": 1796034080.2584784,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6194,
@@ -5909,8 +5909,8 @@
       "last_check_time": 1796033534.0715706
     },
     "aniscoupons": {
-      "last_message_id": 36086,
-      "last_check_time": 1796033893.972273
+      "last_message_id": 36087,
+      "last_check_time": 1796034082.3529718
     },
     "bnddeals": {
       "last_message_id": 51471,
@@ -40475,6 +40475,16 @@
       "price": 138.7,
       "timestamp": 1796033538.7899938,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36087": {
+      "channel_msg_id": 4352,
+      "product_id": "1005013361453762",
+      "title": "Honor Pad V9 (8/256)",
+      "channel": "aniscoupons",
+      "source_msg_id": 36087,
+      "price": 280.0,
+      "timestamp": 1796034080.2584784,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40483,17 +40493,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796033542.1832817,
+    "last_deal_post_time": 1796034083.6742377,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796033901.3316183,
+    "last_sweep_time": 1796034090.4548488,
     "last_sweep_times": {
-      "algeria": 1796033895.1992104,
-      "france": 1796033901.3316183
+      "algeria": 1796034083.6313558,
+      "france": 1796034090.4548488
     },
     "last_deal_post_times": {
-      "algeria": 1796033542.1832817
+      "algeria": 1796034083.6742377
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41207,7 +41217,7 @@
     "1005007038022940": "lodydeals",
     "1005007981362777": "lodydeals",
     "1005007097302001": "lodydeals",
-    "1005013361453762": "zedstoreonline",
+    "1005013361453762": "aniscoupons",
     "1005013240296031": "lodydeals",
     "1005012670472055": "lodydeals",
     "1005010062128237": "lodydeals",
@@ -45333,11 +45343,6 @@
     ],
     "1005010210432531": [
       {
-        "channel": "aniscoupons",
-        "ts": 1795990562.6224067,
-        "price": 133.8
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1796032235.123949,
         "price": 133.8
@@ -45690,6 +45695,13 @@
         "channel": "aniscoupons",
         "ts": 1796033535.8398356,
         "price": 138.7
+      }
+    ],
+    "1005013361453762": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796034077.2825003,
+        "price": 280.0
       }
     ]
   },
