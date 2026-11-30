@@ -2101,7 +2101,7 @@
     "1005007987894212": 1795969125.1059716,
     "1005012801344678": 1796053367.6015704,
     "1005006022670718": 1796029678.7978413,
-    "1005010759680003": 1796027293.0734067,
+    "1005010759680003": 1796067516.722594,
     "TAJMI3AT_lodydeals_47054": 1795978136.5399933,
     "1005009354854606": 1795985945.5023303,
     "1005013687327842": 1795986676.67957,
@@ -4928,7 +4928,7 @@
     "Adapter Type C to A": 1795969125.1059716,
     "Redmi Note 17 4G (8/256GB)": 1795970225.8141196,
     "Baseus 45W GaN Charger + Cable type C": 1796029678.7978413,
-    "QCY buds Wireless Earphone": 1795976499.5153053,
+    "QCY buds Wireless Earphone": 1796067516.722594,
     "QCY Buds ANC 45dB Adaptive Noise Cancelling Wireless Bluetooth 5.4 Earbuds": 1796060154.283731,
     "ACEFAST 4 Mics 40dB ANC+ENC": 1795985945.5023303,
     "46PCS Metric Socket Set": 1795986676.67957,
@@ -4985,7 +4985,6 @@
     "POEDAGAR 785    5.4": 1796066787.1772182
   },
   "published_post_keys": [
-    "aniscoupons:35421",
     "aniscoupons:35422",
     "aniscoupons:35423",
     "zedstoreonline:40536",
@@ -5984,11 +5983,12 @@
     "zedstoreonline:41130",
     "zedstoreonline:41131",
     "aniscoupons:36156",
-    "zedstoreonline:41132"
+    "zedstoreonline:41132",
+    "zedstoreonline:41133"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796067334.1210828,
+  "last_run_time": 1796067516.722594,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -6015,8 +6015,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41132,
-      "last_check_time": 1796067336.260318
+      "last_message_id": 41133,
+      "last_check_time": 1796067518.826433
     },
     "aniscoupons": {
       "last_message_id": 36157,
@@ -6910,7 +6910,7 @@
     "1005007987894212": 1.67,
     "1005012801344678": 206.16,
     "1005006022670718": 13.98,
-    "1005010759680003": 6.76,
+    "1005010759680003": 6.7,
     "1005009354854606": 9.7,
     "1005013687327842": 4.31,
     "1005010487249904": 3.2,
@@ -41737,6 +41737,16 @@
       "price": 7.2,
       "timestamp": 1796067334.1210828,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41133": {
+      "channel_msg_id": 4467,
+      "product_id": "1005010759680003",
+      "title": "QCY buds Wireless Earphone",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41133,
+      "price": 6.7,
+      "timestamp": 1796067516.722594,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41745,17 +41755,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796067338.5643556,
+    "last_deal_post_time": 1796067520.8688183,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796067345.4460766,
+    "last_sweep_time": 1796067527.4529486,
     "last_sweep_times": {
-      "algeria": 1796067338.502814,
-      "france": 1796067345.4460766
+      "algeria": 1796067520.825029,
+      "france": 1796067527.4529486
     },
     "last_deal_post_times": {
-      "algeria": 1796067338.5643556
+      "algeria": 1796067520.8688183
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -42792,7 +42802,7 @@
     "1005007987894212": "ecksdeal",
     "1005012801344678": "aniscoupons",
     "1005006022670718": "aniscoupons",
-    "1005010759680003": "aniscoupons",
+    "1005010759680003": "zedstoreonline",
     "TAJMI3AT_lodydeals_47054": "lodydeals",
     "1005009354854606": "zedstoreonline",
     "1005013687327842": "lodydeals",
@@ -46679,6 +46689,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1796039396.5336907,
+        "price": 6.7
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796067514.0121617,
         "price": 6.7
       }
     ],
