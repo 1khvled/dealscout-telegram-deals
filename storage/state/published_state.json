@@ -5869,8 +5869,8 @@
       "last_check_time": 1796026000.7019536
     },
     "lodydeals": {
-      "last_message_id": 47062,
-      "last_check_time": 1796027287.923123
+      "last_message_id": 47064,
+      "last_check_time": 1796027479.3409681
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -5897,8 +5897,8 @@
       "last_check_time": 1796027295.163532
     },
     "bnddeals": {
-      "last_message_id": 51465,
-      "last_check_time": 1796026577.0527704
+      "last_message_id": 51466,
+      "last_check_time": 1796027483.763858
     }
   },
   "published_product_prices": {
@@ -40259,10 +40259,10 @@
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796027300.2504458,
+    "last_sweep_time": 1796027490.2398632,
     "last_sweep_times": {
-      "algeria": 1796027296.1592197,
-      "france": 1796027300.2504458
+      "algeria": 1796027483.8057525,
+      "france": 1796027490.2398632
     },
     "last_deal_post_times": {
       "algeria": 1796027296.1971166
@@ -43500,9 +43500,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35257",
-    "zedstoreonline:40395",
-    "aniscoupons:35258",
     "zedstoreonline:40396",
     "zedstoreonline:40397",
     "lodydeals:46647",
@@ -44499,7 +44496,10 @@
     "lodydeals:47059",
     "zedstoreonline:41022",
     "bnddeals:51465",
-    "lodydeals:47062"
+    "lodydeals:47062",
+    "lodydeals:47063",
+    "lodydeals:47064",
+    "bnddeals:51466"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -45238,6 +45238,11 @@
         "channel": "aniscoupons",
         "ts": 1796026380.6445446,
         "price": 6.5
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796027479.185491,
+        "price": 6.5
       }
     ],
     "1005012927159948": [
@@ -45278,6 +45283,20 @@
         "channel": "lodydeals",
         "ts": 1796027282.1643488,
         "price": 206.5
+      }
+    ],
+    "1005012654322816": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796027478.3820524,
+        "price": 22.0
+      }
+    ],
+    "1005006408136075": [
+      {
+        "channel": "bnddeals",
+        "ts": 1796027483.6105936,
+        "price": 9.9
       }
     ]
   },
