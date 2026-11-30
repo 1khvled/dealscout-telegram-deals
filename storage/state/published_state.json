@@ -1889,7 +1889,7 @@
     "1005011551333926": 1794735719.2115917,
     "1005007336232520": 1794732848.3286283,
     "1005010043969798": 1794679093.780596,
-    "1005010376374580": 1794935234.6883996,
+    "1005010376374580": 1796064382.4929078,
     "1005010239860751": 1794689616.7178488,
     "1005009278862695": 1795950954.8752778,
     "1005013005786079": 1795771379.9658713,
@@ -4623,7 +4623,7 @@
     "Ajazz AHW10 Head-mounted Wired Gaming": 1794735719.2115917,
     "AJAZZ AJ179 PRO PAW3395 Wireless Gaming Mouse with RGB Charging Base": 1794677812.6238942,
     "ميزان حرارة طبي رقمي صغير لقياس درجة حرارة الجسم": 1794679093.780596,
-    "Tribit PocketGo Portable Bluetooth Speaker": 1794935234.6883996,
+    "Tribit PocketGo Portable Bluetooth Speaker": 1796064382.4929078,
     "Delux M400 PAW3311 24000DPI 1Khz": 1794680859.9419408,
     "Blackview WAVE 7C 4/64GB": 1794682395.5974634,
     "FIFINE Wireless Lavalier Recording Microphone": 1795883416.4245892,
@@ -4979,7 +4979,6 @@
     "سماعات احترافية مخصصة للاستماع الدقيق ومراقبة الصوت أثناء": 1796064199.4946666
   },
   "published_post_keys": [
-    "aniscoupons:35412",
     "aniscoupons:35414",
     "aniscoupons:35415",
     "aniscoupons:35416",
@@ -5978,11 +5977,12 @@
     "aniscoupons:36151",
     "zedstoreonline:41123",
     "zedstoreonline:41124",
-    "aniscoupons:36152"
+    "aniscoupons:36152",
+    "zedstoreonline:41125"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796064213.5230587,
+  "last_run_time": 1796064382.4929078,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -6009,8 +6009,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41124,
-      "last_check_time": 1796064201.588732
+      "last_message_id": 41125,
+      "last_check_time": 1796064384.6095111
     },
     "aniscoupons": {
       "last_message_id": 36152,
@@ -6732,7 +6732,7 @@
     "1005011551333926": 41.26,
     "1005007336232520": 20.8,
     "1005010043969798": 2.4,
-    "1005010376374580": 20.4,
+    "1005010376374580": 21.1,
     "1005010239860751": 4.8,
     "1005009278862695": 31.17,
     "1005013005786079": 18.29,
@@ -41629,6 +41629,16 @@
       "price": 18.92,
       "timestamp": 1796064213.5230587,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41125": {
+      "channel_msg_id": 4457,
+      "product_id": "1005010376374580",
+      "title": "Tribit PocketGo Portable Bluetooth Speaker",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41125,
+      "price": 21.1,
+      "timestamp": 1796064382.4929078,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41637,17 +41647,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796064216.8970685,
+    "last_deal_post_time": 1796064386.6006806,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796064224.3497756,
+    "last_sweep_time": 1796064391.7578187,
     "last_sweep_times": {
-      "algeria": 1796064216.8551924,
-      "france": 1796064224.3497756
+      "algeria": 1796064386.5492263,
+      "france": 1796064391.7578187
     },
     "last_deal_post_times": {
-      "algeria": 1796064216.8970685
+      "algeria": 1796064386.6006806
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47602,6 +47612,13 @@
         "channel": "aniscoupons",
         "ts": 1796064203.8152485,
         "price": 18.92
+      }
+    ],
+    "1005010376374580": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796064374.8504214,
+        "price": 21.1
       }
     ]
   },
