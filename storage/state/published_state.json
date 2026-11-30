@@ -1252,7 +1252,7 @@
     "1005011557896041": 1795868655.3809178,
     "1005011754993234": 1795612289.48763,
     "1005011735727412": 1791943783.9162278,
-    "1005007916078341": 1795943415.1311107,
+    "1005007916078341": 1796028204.6990075,
     "1005006506862816": 1791947519.5815504,
     "1005008072923842": 1791968144.109348,
     "1005013336240375": 1791968149.7952893,
@@ -3650,7 +3650,7 @@
     "ATTACK SHARK L80PRO Ultralight": 1791107750.295487,
     "AMD Ryzen 7 5700X": 1795943423.395106,
     "هاتف ينسيك في شارجور🤣🤣": 1791109857.5190113,
-    "CMF Smart Watch 3 pro AMOLED": 1795862595.0792384,
+    "CMF Smart Watch 3 pro AMOLED": 1796028204.6990075,
     "ATTACK SHARK V6 Tri-Mode": 1791110751.0808105,
     "POCO M7 (6/128)": 1791114651.412541,
     "OPPO A6 Pro 8/256GB": 1794340346.0747576,
@@ -4859,7 +4859,6 @@
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796027293.0734067
   },
   "published_post_keys": [
-    "aniscoupons:35314",
     "aniscoupons:35315",
     "aniscoupons:35316",
     "aniscoupons:35318",
@@ -5858,11 +5857,12 @@
     "zedstoreonline:41024",
     "aniscoupons:36064",
     "lodydeals:47061",
-    "aniscoupons:36065"
+    "aniscoupons:36065",
+    "aniscoupons:36068"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796027293.0734067,
+  "last_run_time": 1796028204.6990075,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6193,
@@ -5893,8 +5893,8 @@
       "last_check_time": 1796027834.70357
     },
     "aniscoupons": {
-      "last_message_id": 36067,
-      "last_check_time": 1796027835.733633
+      "last_message_id": 36068,
+      "last_check_time": 1796028206.779633
     },
     "bnddeals": {
       "last_message_id": 51468,
@@ -6092,7 +6092,7 @@
     "1005011754993234": 82.5,
     "1005011735727412": 26.6,
     "1005013039644752": 265.7,
-    "1005007916078341": 49.3,
+    "1005007916078341": 48.99,
     "1005006506862816": 11.86,
     "1005008072923842": 2.21,
     "1005013336240375": 4.18,
@@ -40247,6 +40247,16 @@
       "price": 6.76,
       "timestamp": 1796027293.0734067,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36068": {
+      "channel_msg_id": 4331,
+      "product_id": "1005007916078341",
+      "title": "CMF Smart Watch 3 pro AMOLED",
+      "channel": "aniscoupons",
+      "source_msg_id": 36068,
+      "price": 48.99,
+      "timestamp": 1796028204.6990075,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40255,17 +40265,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796027296.1971166,
+    "last_deal_post_time": 1796028207.916261,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796028024.275566,
+    "last_sweep_time": 1796028212.5158873,
     "last_sweep_times": {
-      "algeria": 1796028019.54743,
-      "france": 1796028024.275566
+      "algeria": 1796028207.8758502,
+      "france": 1796028212.5158873
     },
     "last_deal_post_times": {
-      "algeria": 1796027296.1971166
+      "algeria": 1796028207.916261
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40495,7 +40505,7 @@
     "1005011754993234": "zedstoreonline",
     "1005011735727412": "bnddeals",
     "1005013039644752": "aniscoupons",
-    "1005007916078341": "zedstoreonline",
+    "1005007916078341": "aniscoupons",
     "1005006506862816": "couponsglobal",
     "1005008072923842": "pcgamingpart",
     "1005013336240375": "pcgamingpart",
@@ -45312,6 +45322,13 @@
         "channel": "bnddeals",
         "ts": 1796027483.6105936,
         "price": 9.9
+      }
+    ],
+    "1005007916078341": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796028202.2402463,
+        "price": 48.99
       }
     ]
   },
