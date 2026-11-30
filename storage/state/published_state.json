@@ -1712,7 +1712,7 @@
     "1005009577554629": 1793987289.8200357,
     "1005010656922924": 1795885986.266765,
     "1005008077441711": 1795259816.8338442,
-    "1005006411483066": 1794500381.7712336,
+    "1005006411483066": 1796029858.2489738,
     "1005012925301774": 1795862523.7079196,
     "1005012959738411": 1795467282.6052318,
     "1005008357913212": 1795471879.4752672,
@@ -4313,7 +4313,7 @@
     "UGREEN 45W GaN Smart Display Charger": 1795960311.8729954,
     "Inphic PG1 PG9 RGB Wired Gaming Mouse": 1795521964.5931118,
     "realme C100d 4/128GB": 1795961596.6855378,
-    "Zeblaze GTS 3 Pro AMOLED": 1794500381.7712336,
+    "Zeblaze GTS 3 Pro AMOLED": 1796029858.2489738,
     "شاحن سيارة ORICO بقوة 45W": 1795862523.7079196,
     "Hollyland LARK M2 DUO 2-Person": 1794658966.3702009,
     "[New Launch] realme C100d 4G Smartphone 8000mAh Battery 45W Charge 50MP AI": 1794647085.3020031,
@@ -4861,7 +4861,6 @@
     "KUULAA 35W Mini GaN": 1796029672.266442
   },
   "published_post_keys": [
-    "aniscoupons:35323",
     "aniscoupons:35325",
     "zedstoreonline:40452",
     "zedstoreonline:40456",
@@ -5860,11 +5859,12 @@
     "zedstoreonline:41029",
     "aniscoupons:36071",
     "zedstoreonline:41031",
-    "aniscoupons:36072"
+    "aniscoupons:36072",
+    "zedstoreonline:41032"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796029678.7978413,
+  "last_run_time": 1796029858.2489738,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6193,
@@ -5891,12 +5891,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41031,
-      "last_check_time": 1796029674.39077
+      "last_message_id": 41032,
+      "last_check_time": 1796029860.365679
     },
     "aniscoupons": {
-      "last_message_id": 36072,
-      "last_check_time": 1796029680.9649634
+      "last_message_id": 36073,
+      "last_check_time": 1796029861.5629408
     },
     "bnddeals": {
       "last_message_id": 51469,
@@ -6450,7 +6450,7 @@
     "1005008774483451": 39.0,
     "1005010635850450": 21.1,
     "1005006782986446": 6.7,
-    "1005006411483066": 13.24,
+    "1005006411483066": 11.8,
     "1005009738356108": 17.2,
     "1005008636930795": 31.5,
     "1005013083645836": 304.4,
@@ -40319,6 +40319,16 @@
       "price": 13.98,
       "timestamp": 1796029678.7978413,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41032": {
+      "channel_msg_id": 4338,
+      "product_id": "1005006411483066",
+      "title": "Zeblaze GTS 3 Pro AMOLED",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41032,
+      "price": 11.8,
+      "timestamp": 1796029858.2489738,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40327,17 +40337,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796029682.3660915,
+    "last_deal_post_time": 1796029862.6979513,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796029687.5433664,
+    "last_sweep_time": 1796029868.4205887,
     "last_sweep_times": {
-      "algeria": 1796029682.3073995,
-      "france": 1796029687.5433664
+      "algeria": 1796029862.566659,
+      "france": 1796029868.4205887
     },
     "last_deal_post_times": {
-      "algeria": 1796029682.3660915
+      "algeria": 1796029862.6979513
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41016,7 +41026,7 @@
     "1005009577554629": "lodydeals",
     "1005010656922924": "zedstoreonline",
     "1005008077441711": "zedstoreonline",
-    "1005006411483066": "lodydeals",
+    "1005006411483066": "zedstoreonline",
     "1005012925301774": "zedstoreonline",
     "1005012959738411": "bnddeals",
     "1005008357913212": "aniscoupons",
@@ -42227,7 +42237,7 @@
     "UGREEN 45W GaN Smart Display Charger": "zedstoreonline",
     "Inphic PG1 PG9 RGB Wired Gaming Mouse": "zedstoreonline",
     "realme C100d 4/128GB": "zedstoreonline",
-    "Zeblaze GTS 3 Pro AMOLED": "lodydeals",
+    "Zeblaze GTS 3 Pro AMOLED": "zedstoreonline",
     "شاحن سيارة ORICO بقوة 45W": "zedstoreonline",
     "Hollyland LARK M2 DUO 2-Person": "aniscoupons",
     "[New Launch] realme C100d 4G Smartphone 8000mAh Battery 45W Charge 50MP AI": "aniscoupons",
@@ -43573,7 +43583,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40401",
     "aniscoupons:35263",
     "zedstoreonline:40402",
     "ecksdeal:6099",
@@ -44572,7 +44581,8 @@
     "zedstoreonline:41026",
     "zedstoreonline:41027",
     "bnddeals:51469",
-    "zedstoreonline:41030"
+    "zedstoreonline:41030",
+    "aniscoupons:36073"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -45450,6 +45460,13 @@
         "channel": "zedstoreonline",
         "ts": 1796029669.3973372,
         "price": 1.4
+      }
+    ],
+    "1005006411483066": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796029855.3637977,
+        "price": 11.8
       }
     ]
   },
