@@ -1928,7 +1928,7 @@
     "1005008358599837": 1795249218.8314788,
     "1005010679290254": 1795200031.7838972,
     "1005013063780292": 1795200037.561095,
-    "1005012577991043": 1795943464.5041275,
+    "1005012577991043": 1796029311.257881,
     "1005005430153846": 1795249207.7202265,
     "1005012663205752": 1795877000.9977648,
     "1005013383203760": 1795338775.7608411,
@@ -4447,7 +4447,7 @@
     "Essager 2in1 USB Type C  60W": 1794420685.287832,
     "GOOJPRT Portable Thermal Printer": 1794420689.8352551,
     "KOOTION M.2 512GB 7200Mbs": 1794430852.2821708,
-    "HONOR X80 PRO MAX": 1795943464.5041275,
+    "HONOR X80 PRO MAX": 1796029311.257881,
     "DJI Osmo mobile": 1794487260.3295033,
     "OPPO K15 12/256GB": 1795186207.2341003,
     "Lenovo Legion Y70 2026 Gamin(12/512GB)": 1795872411.0429587,
@@ -4859,7 +4859,6 @@
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796027293.0734067
   },
   "published_post_keys": [
-    "aniscoupons:35319",
     "aniscoupons:35320",
     "aniscoupons:35321",
     "aniscoupons:35323",
@@ -5858,11 +5857,12 @@
     "aniscoupons:36068",
     "aniscoupons:36069",
     "aniscoupons:36070",
-    "zedstoreonline:41029"
+    "zedstoreonline:41029",
+    "aniscoupons:36071"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796029123.9461877,
+  "last_run_time": 1796029311.257881,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6193,
@@ -5893,8 +5893,8 @@
       "last_check_time": 1796029126.076233
     },
     "aniscoupons": {
-      "last_message_id": 36070,
-      "last_check_time": 1796028946.6307416
+      "last_message_id": 36071,
+      "last_check_time": 1796029313.3678622
     },
     "bnddeals": {
       "last_message_id": 51469,
@@ -40287,6 +40287,16 @@
       "price": 9.9,
       "timestamp": 1796029123.9461877,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36071": {
+      "channel_msg_id": 4335,
+      "product_id": "1005012577991043",
+      "title": "HONOR X80 PRO MAX",
+      "channel": "aniscoupons",
+      "source_msg_id": 36071,
+      "price": 273.7,
+      "timestamp": 1796029311.257881,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40295,17 +40305,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796029127.9643397,
+    "last_deal_post_time": 1796029314.7280307,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796029132.8791282,
+    "last_sweep_time": 1796029319.8620987,
     "last_sweep_times": {
-      "algeria": 1796029127.9085276,
-      "france": 1796029132.8791282
+      "algeria": 1796029314.6753936,
+      "france": 1796029319.8620987
     },
     "last_deal_post_times": {
-      "algeria": 1796029127.9643397
+      "algeria": 1796029314.7280307
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -45393,6 +45403,13 @@
         "channel": "zedstoreonline",
         "ts": 1796029121.135431,
         "price": 9.9
+      }
+    ],
+    "1005012577991043": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796029308.9066503,
+        "price": 273.7
       }
     ]
   },
