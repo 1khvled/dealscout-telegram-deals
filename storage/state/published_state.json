@@ -1778,7 +1778,7 @@
     "1005009104334975": 1795806397.1514552,
     "1005012474727998": 1794320674.833981,
     "1005006807619368": 1795195549.9206557,
-    "1005010653559191": 1794349536.4429784,
+    "1005010653559191": 1796026004.4027581,
     "COUPON_CLAIM_zedstoreonline_39827": 1794363974.314961,
     "1005012197291105": 1795969309.4015992,
     "1005010179192246": 1794486542.3386803,
@@ -4406,7 +4406,7 @@
     "Kingston DataTraveler 128GB": 1795249207.7202265,
     "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
     "Kootion X15 M.2 NVMe 256GB": 1794346230.0535362,
-    "Baseus BS2 Lite": 1794349536.4429784,
+    "Baseus BS2 Lite": 1796026004.4027581,
     "حجز وتجدد كوبونات 11.11": 1794363974.314961,
     "Huawei Pura 90s Pro Max 12/256GB": 1794390200.6061625,
     "OnePlus 13": 1794486549.7011836,
@@ -4839,7 +4839,6 @@
     "Baseus Bass EP10 ANC": 1796025646.460036
   },
   "published_post_keys": [
-    "lodydeals:46690",
     "aniscoupons:35306",
     "aniscoupons:35307",
     "lodydeals:46696",
@@ -5838,15 +5837,16 @@
     "zedstoreonline:41016",
     "aniscoupons:36059",
     "zedstoreonline:41017",
-    "zedstoreonline:41018"
+    "zedstoreonline:41018",
+    "zedstoreonline:41019"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796025646.460036,
+  "last_run_time": 1796026004.4027581,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6192,
-      "last_check_time": 1795981663.4100037
+      "last_message_id": 6193,
+      "last_check_time": 1796026000.7019536
     },
     "lodydeals": {
       "last_message_id": 47058,
@@ -5869,12 +5869,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41018,
-      "last_check_time": 1796025648.600133
+      "last_message_id": 41019,
+      "last_check_time": 1796026006.4998736
     },
     "aniscoupons": {
-      "last_message_id": 36060,
-      "last_check_time": 1796025457.558367
+      "last_message_id": 36061,
+      "last_check_time": 1796026008.9243615
     },
     "bnddeals": {
       "last_message_id": 51464,
@@ -6511,7 +6511,7 @@
     "1005009104334975": 8.7,
     "1005012474727998": 14.9,
     "1005006807619368": 6.55,
-    "1005010653559191": 10.5,
+    "1005010653559191": 8.9,
     "1005012197291105": 472.0,
     "1005010179192246": 609.9,
     "1005010457635845": 581.4,
@@ -40114,6 +40114,16 @@
       "price": 9.6,
       "timestamp": 1796025646.460036,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41019": {
+      "channel_msg_id": 4320,
+      "product_id": "1005010653559191",
+      "title": "Baseus BS2 Lite",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41019,
+      "price": 8.9,
+      "timestamp": 1796026004.4027581,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40122,17 +40132,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796025651.238191,
+    "last_deal_post_time": 1796026009.7792728,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796025828.5642128,
+    "last_sweep_time": 1796026013.6294646,
     "last_sweep_times": {
-      "algeria": 1796025822.777472,
-      "france": 1796025828.5642128
+      "algeria": 1796026009.7368002,
+      "france": 1796026013.6294646
     },
     "last_deal_post_times": {
-      "algeria": 1796025651.238191
+      "algeria": 1796026009.7792728
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -43357,8 +43367,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40390",
-    "zedstoreonline:40391",
     "zedstoreonline:40392",
     "aniscoupons:35253",
     "lodydeals:46642",
@@ -44356,7 +44364,9 @@
     "bnddeals:51462",
     "aniscoupons:36060",
     "bnddeals:51463",
-    "bnddeals:51464"
+    "bnddeals:51464",
+    "ecksdeal:6193",
+    "aniscoupons:36061"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -45026,6 +45036,11 @@
         "channel": "aniscoupons",
         "ts": 1796025457.4123187,
         "price": 15.5
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796026008.7677379,
+        "price": 10.62
       }
     ],
     "1005013497504096": [
@@ -45071,6 +45086,13 @@
         "channel": "bnddeals",
         "ts": 1796025821.263144,
         "price": 8.5
+      }
+    ],
+    "1005010653559191": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796026002.152371,
+        "price": 8.9
       }
     ]
   },
