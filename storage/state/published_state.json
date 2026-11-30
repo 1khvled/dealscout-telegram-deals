@@ -2086,7 +2086,7 @@
     "1005013604778071": 1796025453.3679974,
     "ADHOC_lodydeals_47059": 1796026372.2066145,
     "1005006408136075": 1796026376.9178624,
-    "1005007010638019": 1796026563.9407992,
+    "1005007010638019": 1796030229.6012912,
     "1005012654322816": 1796027107.1956697
   },
   "published_titles": [
@@ -3470,7 +3470,8 @@
     "Baseus 30W GaN Charger PD",
     "Baseus 100W Fast Charge With Cable",
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind",
-    "KUULAA 35W Mini GaN"
+    "KUULAA 35W Mini GaN",
+    "Baseus 30W GaN PD"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4858,10 +4859,10 @@
     "Baseus 30W GaN Charger PD": 1796026563.9407992,
     "Baseus 100W Fast Charge With Cable": 1796027107.1956697,
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796027293.0734067,
-    "KUULAA 35W Mini GaN": 1796029672.266442
+    "KUULAA 35W Mini GaN": 1796029672.266442,
+    "Baseus 30W GaN PD": 1796030229.6012912
   },
   "published_post_keys": [
-    "aniscoupons:35325",
     "zedstoreonline:40452",
     "zedstoreonline:40456",
     "lodydeals:46711",
@@ -5860,11 +5861,12 @@
     "aniscoupons:36071",
     "zedstoreonline:41031",
     "aniscoupons:36072",
-    "zedstoreonline:41032"
+    "zedstoreonline:41032",
+    "aniscoupons:36074"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796029858.2489738,
+  "last_run_time": 1796030229.6012912,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6193,
@@ -5891,12 +5893,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41032,
-      "last_check_time": 1796029860.365679
+      "last_message_id": 41033,
+      "last_check_time": 1796030225.3987799
     },
     "aniscoupons": {
-      "last_message_id": 36073,
-      "last_check_time": 1796029861.5629408
+      "last_message_id": 36074,
+      "last_check_time": 1796030231.782037
     },
     "bnddeals": {
       "last_message_id": 51469,
@@ -6793,7 +6795,7 @@
     "1005012066096196": 9.4,
     "1005013604778071": 8.5,
     "1005006408136075": 9.9,
-    "1005007010638019": 5.4,
+    "1005007010638019": 5.45,
     "1005012654322816": 22.0
   },
   "channel_published_deals": {
@@ -40329,6 +40331,16 @@
       "price": 11.8,
       "timestamp": 1796029858.2489738,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36074": {
+      "channel_msg_id": 4339,
+      "product_id": "1005007010638019",
+      "title": "Baseus 30W GaN PD",
+      "channel": "aniscoupons",
+      "source_msg_id": 36074,
+      "price": 5.45,
+      "timestamp": 1796030229.6012912,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40337,17 +40349,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796029862.6979513,
+    "last_deal_post_time": 1796030233.1796286,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796030043.663099,
+    "last_sweep_time": 1796030238.9929838,
     "last_sweep_times": {
-      "algeria": 1796030039.2597673,
-      "france": 1796030043.663099
+      "algeria": 1796030233.1284583,
+      "france": 1796030238.9929838
     },
     "last_deal_post_times": {
-      "algeria": 1796029862.6979513
+      "algeria": 1796030233.1796286
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41393,7 +41405,7 @@
     "1005013604778071": "zedstoreonline",
     "ADHOC_lodydeals_47059": "lodydeals",
     "1005006408136075": "zedstoreonline",
-    "1005007010638019": "zedstoreonline",
+    "1005007010638019": "aniscoupons",
     "1005012654322816": "zedstoreonline"
   },
   "published_title_channels": {
@@ -42785,7 +42797,8 @@
     "Baseus 30W GaN Charger PD": "zedstoreonline",
     "Baseus 100W Fast Charge With Cable": "zedstoreonline",
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": "aniscoupons",
-    "KUULAA 35W Mini GaN": "zedstoreonline"
+    "KUULAA 35W Mini GaN": "zedstoreonline",
+    "Baseus 30W GaN PD": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -43583,7 +43596,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35263",
     "zedstoreonline:40402",
     "ecksdeal:6099",
     "zedstoreonline:40404",
@@ -44582,7 +44594,8 @@
     "zedstoreonline:41027",
     "bnddeals:51469",
     "zedstoreonline:41030",
-    "aniscoupons:36073"
+    "aniscoupons:36073",
+    "zedstoreonline:41033"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -45382,6 +45395,11 @@
         "channel": "lodydeals",
         "ts": 1796027287.7746947,
         "price": 5.4
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796030227.0069926,
+        "price": 5.45
       }
     ],
     "1005009313079431": [
@@ -45487,7 +45505,8 @@
     "1005007027334636": 1795874251.480893,
     "1005012899783721": 1795964904.6820848,
     "1005009281115306": 1795977588.7237794,
-    "1005010759680003": 1795988150.8381045
+    "1005010759680003": 1795988150.8381045,
+    "1005007010638019": 1796030229.6741412
   },
   "published_tajmi3at": [
     {
