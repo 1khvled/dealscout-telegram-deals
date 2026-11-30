@@ -2043,7 +2043,7 @@
     "ADHOC_aniscoupons_35818": 1795811369.389761,
     "TAJMI3AT_lodydeals_46985": 1795814491.8646457,
     "1005005429986681": 1795815415.2610617,
-    "1005013516945692": 1795943451.7530549,
+    "1005013516945692": 1796028766.2910864,
     "1005007792189142": 1795818897.6959238,
     "1005010572861466": 1795819829.0642247,
     "1005011568295224": 1795820013.4851985,
@@ -4791,7 +4791,7 @@
     "نقاط راهم نادرين أكثر من بطاطا وزيت كاش واحد عندو": 1795811369.389761,
     "الحححححق باآآآآاطل": 1795814491.8646457,
     "Kingston USB Pen Drive": 1795815415.2610617,
-    "OnePlus Ace7 12/256GB": 1795943451.7530549,
+    "OnePlus Ace7 12/256GB": 1796028766.2910864,
     "OnePlus ACE 6 12/256": 1795817442.1410594,
     "VA VA VOOM Sports Watch": 1795818897.6959238,
     "HTMCK Smart TV Box 8/128GB": 1795819829.0642247,
@@ -4859,7 +4859,6 @@
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796027293.0734067
   },
   "published_post_keys": [
-    "aniscoupons:35315",
     "aniscoupons:35316",
     "aniscoupons:35318",
     "aniscoupons:35319",
@@ -5858,11 +5857,12 @@
     "aniscoupons:36064",
     "lodydeals:47061",
     "aniscoupons:36065",
-    "aniscoupons:36068"
+    "aniscoupons:36068",
+    "aniscoupons:36069"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796028204.6990075,
+  "last_run_time": 1796028766.2910864,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6193,
@@ -5889,16 +5889,16 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41026,
-      "last_check_time": 1796028390.2536705
+      "last_message_id": 41027,
+      "last_check_time": 1796028759.4876783
     },
     "aniscoupons": {
-      "last_message_id": 36068,
-      "last_check_time": 1796028206.779633
+      "last_message_id": 36069,
+      "last_check_time": 1796028768.374559
     },
     "bnddeals": {
-      "last_message_id": 51468,
-      "last_check_time": 1796027837.5165997
+      "last_message_id": 51469,
+      "last_check_time": 1796028770.7334838
     }
   },
   "published_product_prices": {
@@ -40257,6 +40257,16 @@
       "price": 48.99,
       "timestamp": 1796028204.6990075,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36069": {
+      "channel_msg_id": 4332,
+      "product_id": "1005013516945692",
+      "title": "OnePlus Ace7 12/256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36069,
+      "price": 487.7,
+      "timestamp": 1796028766.2910864,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40265,17 +40275,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796028207.916261,
+    "last_deal_post_time": 1796028770.812017,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796028584.7043705,
+    "last_sweep_time": 1796028775.637827,
     "last_sweep_times": {
-      "algeria": 1796028578.065785,
-      "france": 1796028584.7043705
+      "algeria": 1796028770.7733786,
+      "france": 1796028775.637827
     },
     "last_deal_post_times": {
-      "algeria": 1796028207.916261
+      "algeria": 1796028770.812017
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -43510,8 +43520,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "ecksdeal:6095",
-    "ecksdeal:6098",
     "zedstoreonline:40400",
     "zedstoreonline:40401",
     "aniscoupons:35263",
@@ -44509,7 +44517,9 @@
     "aniscoupons:36066",
     "aniscoupons:36067",
     "bnddeals:51468",
-    "zedstoreonline:41026"
+    "zedstoreonline:41026",
+    "zedstoreonline:41027",
+    "bnddeals:51469"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -45258,6 +45268,16 @@
         "channel": "lodydeals",
         "ts": 1796027479.185491,
         "price": 6.5
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796028759.3463235,
+        "price": 6.5
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1796028770.5872133,
+        "price": 6.5
       }
     ],
     "1005012927159948": [
@@ -45334,6 +45354,13 @@
         "channel": "aniscoupons",
         "ts": 1796028202.2402463,
         "price": 48.99
+      }
+    ],
+    "1005013516945692": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796028763.7906878,
+        "price": 487.7
       }
     ]
   },
