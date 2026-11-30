@@ -2073,10 +2073,10 @@
     "1005011824838108": 1795968202.9523904,
     "1005013649231202": 1795948749.2091415,
     "1005013511170381": 1795950243.5708447,
-    "1005013566265068": 1795950765.0202482,
+    "1005013566265068": 1796029672.266442,
     "1005007987894212": 1795969125.1059716,
     "1005012801344678": 1795970225.8141196,
-    "1005006022670718": 1795975394.3712883,
+    "1005006022670718": 1796029678.7978413,
     "1005010759680003": 1796027293.0734067,
     "TAJMI3AT_lodydeals_47054": 1795978136.5399933,
     "1005009354854606": 1795985945.5023303,
@@ -3469,7 +3469,8 @@
     "Kootion SSD SATA  128GB",
     "Baseus 30W GaN Charger PD",
     "Baseus 100W Fast Charge With Cable",
-    "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind"
+    "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind",
+    "KUULAA 35W Mini GaN"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4840,7 +4841,7 @@
     "Ajazz NJ08 PAW3311  12800DPI": 1795968202.9523904,
     "Adapter Type C to A": 1795969125.1059716,
     "Redmi Note 17 4G (8/256GB)": 1795970225.8141196,
-    "Baseus 45W GaN Charger + Cable type C": 1795975394.3712883,
+    "Baseus 45W GaN Charger + Cable type C": 1796029678.7978413,
     "QCY buds Wireless Earphone": 1795976499.5153053,
     "QCY Buds ANC 45dB Adaptive Noise Cancelling Wireless Bluetooth 5.4 Earbuds": 1795979063.5523255,
     "ACEFAST 4 Mics 40dB ANC+ENC": 1795985945.5023303,
@@ -4856,11 +4857,10 @@
     "Kootion SSD SATA  128GB": 1796026382.6619143,
     "Baseus 30W GaN Charger PD": 1796026563.9407992,
     "Baseus 100W Fast Charge With Cable": 1796027107.1956697,
-    "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796027293.0734067
+    "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796027293.0734067,
+    "KUULAA 35W Mini GaN": 1796029672.266442
   },
   "published_post_keys": [
-    "aniscoupons:35320",
-    "aniscoupons:35321",
     "aniscoupons:35323",
     "aniscoupons:35325",
     "zedstoreonline:40452",
@@ -5858,11 +5858,13 @@
     "aniscoupons:36069",
     "aniscoupons:36070",
     "zedstoreonline:41029",
-    "aniscoupons:36071"
+    "aniscoupons:36071",
+    "zedstoreonline:41031",
+    "aniscoupons:36072"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796029311.257881,
+  "last_run_time": 1796029678.7978413,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6193,
@@ -5889,12 +5891,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41030,
-      "last_check_time": 1796029488.3636172
+      "last_message_id": 41031,
+      "last_check_time": 1796029674.39077
     },
     "aniscoupons": {
-      "last_message_id": 36071,
-      "last_check_time": 1796029313.3678622
+      "last_message_id": 36072,
+      "last_check_time": 1796029680.9649634
     },
     "bnddeals": {
       "last_message_id": 51469,
@@ -6780,7 +6782,7 @@
     "1005011824838108": 9.46,
     "1005013649231202": 1.5,
     "1005013511170381": 549.0,
-    "1005013566265068": 1.44,
+    "1005013566265068": 1.4,
     "1005007987894212": 1.67,
     "1005012801344678": 206.16,
     "1005006022670718": 13.98,
@@ -40297,6 +40299,26 @@
       "price": 273.7,
       "timestamp": 1796029311.257881,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41031": {
+      "channel_msg_id": 4336,
+      "product_id": "1005013566265068",
+      "title": "KUULAA 35W Mini GaN",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41031,
+      "price": 1.4,
+      "timestamp": 1796029672.266442,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36072": {
+      "channel_msg_id": 4337,
+      "product_id": "1005006022670718",
+      "title": "Baseus 45W GaN Charger + Cable type C",
+      "channel": "aniscoupons",
+      "source_msg_id": 36072,
+      "price": 13.98,
+      "timestamp": 1796029678.7978413,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40305,17 +40327,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796029314.7280307,
+    "last_deal_post_time": 1796029682.3660915,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796029494.644203,
+    "last_sweep_time": 1796029687.5433664,
     "last_sweep_times": {
-      "algeria": 1796029489.9510496,
-      "france": 1796029494.644203
+      "algeria": 1796029682.3073995,
+      "france": 1796029687.5433664
     },
     "last_deal_post_times": {
-      "algeria": 1796029314.7280307
+      "algeria": 1796029682.3660915
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41348,7 +41370,7 @@
     "1005011824838108": "lodydeals",
     "1005013649231202": "zedstoreonline",
     "1005013511170381": "zedstoreonline",
-    "1005013566265068": "lodydeals",
+    "1005013566265068": "zedstoreonline",
     "1005007987894212": "ecksdeal",
     "1005012801344678": "aniscoupons",
     "1005006022670718": "aniscoupons",
@@ -42752,7 +42774,8 @@
     "Kootion SSD SATA  128GB": "aniscoupons",
     "Baseus 30W GaN Charger PD": "zedstoreonline",
     "Baseus 100W Fast Charge With Cable": "zedstoreonline",
-    "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": "aniscoupons"
+    "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": "aniscoupons",
+    "KUULAA 35W Mini GaN": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -45193,6 +45216,11 @@
         "channel": "bnddeals",
         "ts": 1795987775.5423393,
         "price": 13.4
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796029676.4125175,
+        "price": 13.98
       }
     ],
     "1005013097951450": [
@@ -45415,6 +45443,13 @@
         "channel": "aniscoupons",
         "ts": 1796029308.9066503,
         "price": 273.7
+      }
+    ],
+    "1005013566265068": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796029669.3973372,
+        "price": 1.4
       }
     ]
   },
