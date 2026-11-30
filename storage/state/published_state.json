@@ -1716,7 +1716,7 @@
     "9998887678": 1793967678.8184059,
     "9998887703": 1793967703.2348685,
     "1005008708333999": 1796033538.7899938,
-    "1005012254132930": 1795805836.1998806,
+    "1005012254132930": 1796052986.335522,
     "1005013028124905": 1795950782.327283,
     "1005012691642623": 1794074230.5173922,
     "1005010266233059": 1793977272.9654846,
@@ -1733,7 +1733,7 @@
     "1005012925301774": 1795862523.7079196,
     "1005012959738411": 1795467282.6052318,
     "1005008357913212": 1795471879.4752672,
-    "1005008703989845": 1795971136.8004398,
+    "1005008703989845": 1796052995.0364168,
     "1005007162099601": 1794524556.2538168,
     "1005007038130594": 1795291550.8320675,
     "1005008248187128": 1794057675.8729835,
@@ -4315,7 +4315,7 @@
     "GameSir T4 Nova Lite": 1795806391.8729615,
     "Xiaoxin Pad Pro GT 8/256GB": 1793737359.999931,
     "EasyThreed 3D Printer Entry": 1793741666.9686077,
-    "CUSU SSD SATA 1TB": 1795971136.8004398,
+    "CUSU SSD SATA 1TB": 1796052995.0364168,
     "MAONO PD400X USB/XLR": 1793742770.1634803,
     "HyperX Cloud 3 DTS": 1794677799.9420233,
     "KOOTION X15 M.2 Nvme 512GB": 1793969920.9023197,
@@ -4355,7 +4355,7 @@
     "Vivo Y600 Pro": 1793969543.5771117,
     "MAONO PD100X USB/XL": 1793969903.1419857,
     "Realme C100D 4G 4/128GB": 1794913830.7898324,
-    "HAYLOU Flowbuds N50 ANC": 1795601364.2609103,
+    "HAYLOU Flowbuds N50 ANC": 1796052986.335522,
     "Honor 600 Pro 12/256": 1795952240.3391898,
     "HONOR Pad X8a (4/64GB)": 1794683885.7547128,
     "Magcubic HY350 Max 900ANSI": 1794476813.180707,
@@ -4951,8 +4951,6 @@
     "Zeblaze Btalk 4 Pro AMOLED": 1796050788.5719788
   },
   "published_post_keys": [
-    "aniscoupons:35393",
-    "aniscoupons:35394",
     "aniscoupons:35395",
     "aniscoupons:35396",
     "zedstoreonline:40505",
@@ -5950,11 +5948,13 @@
     "aniscoupons:36127",
     "zedstoreonline:41086",
     "aniscoupons:36131",
-    "zedstoreonline:41089"
+    "zedstoreonline:41089",
+    "zedstoreonline:41090",
+    "aniscoupons:36133"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796052801.2091622,
+  "last_run_time": 1796052995.0364168,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5981,12 +5981,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41089,
-      "last_check_time": 1796052803.3479512
+      "last_message_id": 41090,
+      "last_check_time": 1796052988.4518518
     },
     "aniscoupons": {
-      "last_message_id": 36132,
-      "last_check_time": 1796052252.760712
+      "last_message_id": 36133,
+      "last_check_time": 1796052997.1477714
     },
     "bnddeals": {
       "last_message_id": 51471,
@@ -6548,7 +6548,7 @@
     "1005008060391372": 30.9,
     "1005012593794312": 241.5,
     "1005008357913212": 34.8,
-    "1005012254132930": 12.4,
+    "1005012254132930": 12.6,
     "1005008708333999": 138.7,
     "1005013028124905": 444.54,
     "1005012691642623": 37.1,
@@ -41206,6 +41206,26 @@
       "price": 38.9,
       "timestamp": 1796052801.2091622,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41090": {
+      "channel_msg_id": 4416,
+      "product_id": "1005012254132930",
+      "title": "HAYLOU Flowbuds N50 ANC",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41090,
+      "price": 12.6,
+      "timestamp": 1796052986.335522,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36133": {
+      "channel_msg_id": 4417,
+      "product_id": "1005008703989845",
+      "title": "CUSU SSD SATA 1TB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36133,
+      "price": 73.99,
+      "timestamp": 1796052995.0364168,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41214,17 +41234,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796052805.5457137,
+    "last_deal_post_time": 1796052998.5493052,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796052810.7100892,
+    "last_sweep_time": 1796053005.3719056,
     "last_sweep_times": {
-      "algeria": 1796052805.4806228,
-      "france": 1796052810.7100892
+      "algeria": 1796052998.4987974,
+      "france": 1796053005.3719056
     },
     "last_deal_post_times": {
-      "algeria": 1796052805.5457137
+      "algeria": 1796052998.5493052
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41890,7 +41910,7 @@
     "9998887678": "test_channel",
     "9998887703": "test_channel",
     "1005008708333999": "aniscoupons",
-    "1005012254132930": "bnddeals",
+    "1005012254132930": "zedstoreonline",
     "1005013028124905": "lodydeals",
     "1005012691642623": "zedstoreonline",
     "1005010266233059": "zedstoreonline",
@@ -46916,6 +46936,20 @@
         "channel": "aniscoupons",
         "ts": 1796052068.9362342,
         "price": 12.9
+      }
+    ],
+    "1005012254132930": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796052983.2380261,
+        "price": 12.6
+      }
+    ],
+    "1005008703989845": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796052992.3512435,
+        "price": 73.99
       }
     ]
   },
