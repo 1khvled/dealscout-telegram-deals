@@ -34,14 +34,14 @@
       "ewma": 0.9994
     },
     "bnddeals": {
-      "seen": 123,
-      "published": 61,
+      "seen": 124,
+      "published": 62,
       "skipped": 0,
-      "ewma": 0.9969
+      "ewma": 0.9971
     },
     "aniscoupons": {
-      "seen": 1015,
-      "published": 890,
+      "seen": 1016,
+      "published": 891,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -72,16 +72,16 @@
       "ewma": 0.9994
     },
     "home": {
-      "seen": 114,
-      "published": 106,
+      "seen": 115,
+      "published": 107,
       "skipped": 0,
       "ewma": 0.9994
     },
     "accessories": {
-      "seen": 91,
-      "published": 76,
+      "seen": 92,
+      "published": 77,
       "skipped": 0,
-      "ewma": 0.9991
+      "ewma": 0.9992
     },
     "audio": {
       "seen": 85,
@@ -2631,6 +2631,7 @@
       5.45
     ],
     "1005012654322816": [
+      22.0,
       22.0
     ],
     "1005008901941749": [
@@ -2638,34 +2639,21 @@
     ],
     "1005006727606712": [
       2.9
+    ],
+    "1005013399580025": [
+      26.0
     ]
   },
   "counters": {
-    "scored": 2291,
-    "verdict_publish": 2202,
+    "scored": 2293,
+    "verdict_publish": 2204,
     "verdict_hold": 88,
     "verdict_skip": 1,
-    "published": 1863,
+    "published": 1865,
     "skipped": 0
   },
-  "score_sum": 168282.57,
+  "score_sum": 168442.81,
   "recent_decisions": [
-    {
-      "ts": 1795887500,
-      "channel": "zedstoreonline",
-      "category": "other",
-      "product_id": "1005012328141367",
-      "score": 78.14,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1795887506,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005013622212545",
-      "score": 72.2,
-      "verdict": "publish"
-    },
     {
       "ts": 1795888050,
       "channel": "aniscoupons",
@@ -4249,7 +4237,23 @@
       "product_id": "1005012374550298",
       "score": 81.48,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796033159,
+      "channel": "aniscoupons",
+      "category": "accessories",
+      "product_id": "1005012654322816",
+      "score": 79.44,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796033165,
+      "channel": "bnddeals",
+      "category": "home",
+      "product_id": "1005013399580025",
+      "score": 80.8,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796032984.0475888
+  "updated_at": 1796033167.9015126
 }
