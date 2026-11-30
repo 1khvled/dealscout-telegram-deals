@@ -1492,7 +1492,7 @@
     "1005010141682336": 1796038854.4420907,
     "1005006782790827": 1794993100.653145,
     "1005012938359476": 1793448722.5382965,
-    "1005012931209980": 1795943472.6658368,
+    "1005012931209980": 1796056672.3244514,
     "1005011820893973": 1793540051.7895243,
     "1005009073904302": 1796032977.9372227,
     "1005009916208760": 1795791500.987218,
@@ -1653,7 +1653,7 @@
     "1005013137304827": 1793613926.9213502,
     "1005010355409000": 1793613934.9347482,
     "1005012648097890": 1793613942.3770478,
-    "1005012524603100": 1796037761.964228,
+    "1005012524603100": 1796056662.6674953,
     "1005012770405022": 1795337128.5106091,
     "1005012171521680": 1794246148.3838613,
     "1005010758512904": 1793613961.7877593,
@@ -4031,7 +4031,7 @@
     "Soundcore by Anker P20i": 1795969322.928394,
     "CUSU Memory DDR5  32GB(16GBX2) 5600MHz": 1793448632.7055113,
     "OPPO FIND X9 Pro": 1794486542.3386803,
-    "OPPO A7 Pro Max CN": 1795943472.6658368,
+    "OPPO A7 Pro Max CN": 1796056672.3244514,
     "Poco Pad X1 512GB": 1794990167.2493267,
     "Redmi Pad 2 9.7\"": 1793448729.1572442,
     "Anker 100W Max USB C Charger 3-Port": 1795949856.8528087,
@@ -4869,7 +4869,7 @@
     "Tanix TX1 Mini 2/16GB": 1795820013.4851985,
     "Honor Win Turbo 12/256": 1795947307.7182465,
     "يد تحكم لاسلكية مع شاحن GameSir G7 PRO 8K Aimlabs Edition": 1795862509.0719414,
-    "Lenovo Xiaoxin Pro 13  8/256": 1795863081.6204703,
+    "Lenovo Xiaoxin Pro 13  8/256": 1796056662.6674953,
     "سماعات الاذن  TANGZU WAN'ER S.G IEM": 1795863420.683032,
     "لاتنسى تحويل دولة التطبيق الى كندا": 1795863974.7843153,
     "Soundcore by Anker Space One": 1795949308.6434443,
@@ -4963,8 +4963,6 @@
     "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي": 1796056484.285143
   },
   "published_post_keys": [
-    "aniscoupons:35400",
-    "aniscoupons:35401",
     "lodydeals:46737",
     "lodydeals:46740",
     "lodydeals:46742",
@@ -5962,11 +5960,13 @@
     "zedstoreonline:41098",
     "aniscoupons:36139",
     "zedstoreonline:41100",
-    "zedstoreonline:41101"
+    "zedstoreonline:41101",
+    "zedstoreonline:41102",
+    "aniscoupons:36140"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796056484.285143,
+  "last_run_time": 1796056672.3244514,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5993,12 +5993,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41101,
-      "last_check_time": 1796056486.3907402
+      "last_message_id": 41102,
+      "last_check_time": 1796056664.779081
     },
     "aniscoupons": {
-      "last_message_id": 36139,
-      "last_check_time": 1796055743.98635
+      "last_message_id": 36140,
+      "last_check_time": 1796056674.440158
     },
     "bnddeals": {
       "last_message_id": 51471,
@@ -6434,7 +6434,7 @@
     "1005010114569881": 23.08,
     "1005013053122560": 53.59,
     "1005012322822595": 266.19,
-    "1005012524603100": 271.59,
+    "1005012524603100": 271.5,
     "1005009662812027": 78.4,
     "1005005975560350": 30.9,
     "1005011752891197": 119.3,
@@ -41360,6 +41360,26 @@
       "price": 10.1,
       "timestamp": 1796056484.285143,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41102": {
+      "channel_msg_id": 4430,
+      "product_id": "1005012524603100",
+      "title": "Lenovo Xiaoxin Pro 13  8/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41102,
+      "price": 271.5,
+      "timestamp": 1796056662.6674953,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36140": {
+      "channel_msg_id": 4431,
+      "product_id": "1005012931209980",
+      "title": "OPPO A7 Pro Max CN",
+      "channel": "aniscoupons",
+      "source_msg_id": 36140,
+      "price": 275.0,
+      "timestamp": 1796056672.3244514,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41368,17 +41388,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796056491.196755,
+    "last_deal_post_time": 1796056675.6945813,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796056495.6348252,
+    "last_sweep_time": 1796056680.4213486,
     "last_sweep_times": {
-      "algeria": 1796056491.1484783,
-      "france": 1796056495.6348252
+      "algeria": 1796056675.6431813,
+      "france": 1796056680.4213486
     },
     "last_deal_post_times": {
-      "algeria": 1796056491.196755
+      "algeria": 1796056675.6945813
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41916,7 +41936,7 @@
     "1005010114569881": "ecksdeal",
     "1005013053122560": "ecksdeal",
     "1005012322822595": "lodydeals",
-    "1005012524603100": "aniscoupons",
+    "1005012524603100": "zedstoreonline",
     "1005009662812027": "aniscoupons",
     "1005005975560350": "zedstoreonline",
     "1005011752891197": "zedstoreonline",
@@ -46761,6 +46781,11 @@
         "channel": "aniscoupons",
         "ts": 1796037759.132485,
         "price": 271.59
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796056660.4587834,
+        "price": 271.5
       }
     ],
     "1005008518280704": [
@@ -47165,6 +47190,13 @@
         "channel": "zedstoreonline",
         "ts": 1796055367.213296,
         "price": 22.3
+      }
+    ],
+    "1005012931209980": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796056670.008167,
+        "price": 275.0
       }
     ]
   },
