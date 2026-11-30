@@ -1929,7 +1929,7 @@
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1795344822.4527907,
     "1005013497504096": 1796021969.3145278,
-    "1005013482874428": 1795943428.5853095,
+    "1005013482874428": 1796047485.8999598,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
     "1005013048908707": 1795183557.3230655,
@@ -4674,7 +4674,7 @@
     "CUSU K5 Portable External SSD 512gb": 1795164006.096927,
     "UGREEN Nexode Air 65W GaN Charger": 1796041236.4557297,
     "Portable Wireless Electric Air Pump with LCD Display": 1795167145.0122104,
-    "Blackview Wave 7C": 1795862640.9559696,
+    "Blackview Wave 7C": 1796047485.8999598,
     "لي يحوس على حاجة أصلية ومضمونة": 1795175430.73419,
     "Soundcore by Anker Q20i": 1795180451.4710355,
     "HUAWEI Pura 90s Pro": 1795261651.3173792,
@@ -4931,7 +4931,6 @@
     "كنبة هوائية قابلة للنفخ والطي": 1796047303.2768807
   },
   "published_post_keys": [
-    "zedstoreonline:40487",
     "aniscoupons:35374",
     "aniscoupons:35375",
     "aniscoupons:35377",
@@ -5930,11 +5929,12 @@
     "zedstoreonline:41072",
     "aniscoupons:36116",
     "zedstoreonline:41074",
-    "zedstoreonline:41075"
+    "zedstoreonline:41075",
+    "aniscoupons:36117"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796047303.2768807,
+  "last_run_time": 1796047485.8999598,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5965,8 +5965,8 @@
       "last_check_time": 1796047305.4032598
     },
     "aniscoupons": {
-      "last_message_id": 36116,
-      "last_check_time": 1796046749.0984375
+      "last_message_id": 36117,
+      "last_check_time": 1796047487.9995995
     },
     "bnddeals": {
       "last_message_id": 51471,
@@ -40972,6 +40972,16 @@
       "price": 6.4,
       "timestamp": 1796047303.2768807,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36117": {
+      "channel_msg_id": 4395,
+      "product_id": "1005013482874428",
+      "title": "Blackview Wave 7C",
+      "channel": "aniscoupons",
+      "source_msg_id": 36117,
+      "price": 79.6,
+      "timestamp": 1796047485.8999598,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40980,17 +40990,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796047307.5703623,
+    "last_deal_post_time": 1796047489.0458531,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796047312.403222,
+    "last_sweep_time": 1796047492.998163,
     "last_sweep_times": {
-      "algeria": 1796047307.478328,
-      "france": 1796047312.403222
+      "algeria": 1796047489.002969,
+      "france": 1796047492.998163
     },
     "last_deal_post_times": {
-      "algeria": 1796047307.5703623
+      "algeria": 1796047489.0458531
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41870,7 +41880,7 @@
     "1005013603023857": "lodydeals",
     "1005009693337727": "lodydeals",
     "1005013497504096": "bnddeals",
-    "1005013482874428": "zedstoreonline",
+    "1005013482874428": "aniscoupons",
     "1005013354356242": "zedstoreonline",
     "1005013117620640": "ecksdeal",
     "1005013048908707": "aniscoupons",
@@ -42335,7 +42345,7 @@
     "Smart Body Fat Scale Accurate": "couponsglobal",
     "ماوس ألعاب سلكي خفيف الوزن من GameSir GM500 مزود بمستشعر بصري يصل إلى 12000 DPI": "zedstoreonline",
     "Anker Nano 3 Pro 45W GaN + Cable": "zedstoreonline",
-    "Blackview Wave 7C": "bnddeals",
+    "Blackview Wave 7C": "aniscoupons",
     "محبوبة الجماهير controller🎮": "bnddeals",
     "EasySMX X05 Pro Wireless Gamepad": "bnddeals",
     "MACHENIKE G5Pro Max SE Gaming Controller": "zedstoreonline",
@@ -46510,6 +46520,13 @@
         "channel": "aniscoupons",
         "ts": 1796046744.3957126,
         "price": 9.8
+      }
+    ],
+    "1005013482874428": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796047483.8155534,
+        "price": 79.6
       }
     ]
   },
