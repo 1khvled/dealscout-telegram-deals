@@ -1455,7 +1455,7 @@
     "1005013245248248": 1793467100.7719579,
     "1005011790544318": 1795882865.5789862,
     "1005010266614743": 1793380310.000534,
-    "1005006990064696": 1795976490.7259443,
+    "1005006990064696": 1796043083.2940097,
     "1005013254642366": 1795960311.8729954,
     "1005012725188908": 1793467076.3852122,
     "1005013224329670": 1795970037.6672728,
@@ -2065,7 +2065,7 @@
     "1005012278289862": 1795876817.8212612,
     "1005013410683659": 1795876845.3620453,
     "1005013133650436": 1795877009.7604308,
-    "1005011999799292": 1795877015.2598355,
+    "1005011999799292": 1796043076.2178516,
     "1005007162731447": 1795877020.2551324,
     "TAJMI3AT_lodydeals_47018": 1795877034.6407444,
     "1005012295558664": 1795878289.0757008,
@@ -3507,7 +3507,8 @@
     "Baseus Charger 25W With Cable",
     "Unihertz 8849 Hike  12/512GB",
     "Hagibis Retractable 70W GaN Charger",
-    "Unihertz SHARK  12/256GB"
+    "Unihertz SHARK  12/256GB",
+    "Baseus 70W Fast Charger"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4607,7 +4608,7 @@
     "Netac NVMe 3500MB/S 500GB": 1794771008.638466,
     "SMAILWOLF L80": 1794998044.6375778,
     "GIGABYTE B550M K Motherboard": 1795008458.7584739,
-    "UGREEN GaN 100W": 1795976490.7259443,
+    "UGREEN GaN 100W": 1796043083.2940097,
     "realme P4 Power 8/256GB": 1795862553.1112862,
     "HONGTOP H20PRO TV Box 2/16GB": 1794845239.5606787,
     "Xiaomi Redmi Note 17 5G Global Version 6/256GB": 1794914021.5924346,
@@ -4912,11 +4913,10 @@
     "Baseus Charger 25W With Cable": 1796040497.8671563,
     "Unihertz 8849 Hike  12/512GB": 1796041053.9037812,
     "Hagibis Retractable 70W GaN Charger": 1796041597.5991735,
-    "Unihertz SHARK  12/256GB": 1796041966.5252275
+    "Unihertz SHARK  12/256GB": 1796041966.5252275,
+    "Baseus 70W Fast Charger": 1796043076.2178516
   },
   "published_post_keys": [
-    "bnddeals:51362",
-    "aniscoupons:35364",
     "bnddeals:51363",
     "bnddeals:51364",
     "bnddeals:51366",
@@ -5914,11 +5914,13 @@
     "aniscoupons:36100",
     "zedstoreonline:41059",
     "zedstoreonline:41060",
-    "aniscoupons:36101"
+    "aniscoupons:36101",
+    "zedstoreonline:41062",
+    "aniscoupons:36103"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796042147.0536041,
+  "last_run_time": 1796043083.2940097,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5945,12 +5947,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41061,
-      "last_check_time": 1796042717.44896
+      "last_message_id": 41062,
+      "last_check_time": 1796043078.3569517
     },
     "aniscoupons": {
-      "last_message_id": 36102,
-      "last_check_time": 1796042514.6295738
+      "last_message_id": 36103,
+      "last_check_time": 1796043085.4369063
     },
     "bnddeals": {
       "last_message_id": 51471,
@@ -6279,7 +6281,7 @@
     "1005011790544318": 59.2,
     "1005010266614743": 57.8,
     "1005012741268303": 33.75,
-    "1005006990064696": 42.11,
+    "1005006990064696": 42.1,
     "1005013254642366": 25.5,
     "1005012725188908": 35.4,
     "1005013224329670": 22.0,
@@ -6820,7 +6822,7 @@
     "1005012278289862": 186.71,
     "1005013410683659": 5.98,
     "1005013133650436": 259.31,
-    "1005011999799292": 20.03,
+    "1005011999799292": 20.0,
     "1005007162731447": 21.38,
     "1005012295558664": 54.0,
     "1005012352569912": 312.4,
@@ -40783,6 +40785,26 @@
       "price": 111.9,
       "timestamp": 1796042147.0536041,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41062": {
+      "channel_msg_id": 4378,
+      "product_id": "1005011999799292",
+      "title": "Baseus 70W Fast Charger",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41062,
+      "price": 20.0,
+      "timestamp": 1796043076.2178516,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36103": {
+      "channel_msg_id": 4379,
+      "product_id": "1005006990064696",
+      "title": "UGREEN GaN 100W",
+      "channel": "aniscoupons",
+      "source_msg_id": 36103,
+      "price": 42.1,
+      "timestamp": 1796043083.2940097,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40791,17 +40813,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796042150.3701577,
+    "last_deal_post_time": 1796043087.0990105,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796042882.45392,
+    "last_sweep_time": 1796043093.004207,
     "last_sweep_times": {
-      "algeria": 1796042878.3609383,
-      "france": 1796042882.45392
+      "algeria": 1796043087.0343595,
+      "france": 1796043093.004207
     },
     "last_deal_post_times": {
-      "algeria": 1796042150.3701577
+      "algeria": 1796043087.0990105
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41224,7 +41246,7 @@
     "1005011790544318": "zedstoreonline",
     "1005010266614743": "zedstoreonline",
     "1005012741268303": "lodydeals",
-    "1005006990064696": "lodydeals",
+    "1005006990064696": "aniscoupons",
     "1005013254642366": "zedstoreonline",
     "1005012725188908": "zedstoreonline",
     "1005013224329670": "zedstoreonline",
@@ -41816,7 +41838,7 @@
     "1005012278289862": "lodydeals",
     "1005013410683659": "lodydeals",
     "1005013133650436": "lodydeals",
-    "1005011999799292": "lodydeals",
+    "1005011999799292": "zedstoreonline",
     "1005007162731447": "lodydeals",
     "TAJMI3AT_lodydeals_47018": "lodydeals",
     "1005012295558664": "zedstoreonline",
@@ -42960,7 +42982,7 @@
     "Netac NVMe 3500MB/S 500GB": "lodydeals",
     "SMAILWOLF L80": "aniscoupons",
     "GIGABYTE B550M K Motherboard": "aniscoupons",
-    "UGREEN GaN 100W": "lodydeals",
+    "UGREEN GaN 100W": "aniscoupons",
     "realme P4 Power 8/256GB": "zedstoreonline",
     "HONGTOP H20PRO TV Box 2/16GB": "lodydeals",
     "Xiaomi Redmi Note 17 5G Global Version 6/256GB": "aniscoupons",
@@ -43266,7 +43288,8 @@
     "Baseus Charger 25W With Cable": "zedstoreonline",
     "Unihertz 8849 Hike  12/512GB": "zedstoreonline",
     "Hagibis Retractable 70W GaN Charger": "zedstoreonline",
-    "Unihertz SHARK  12/256GB": "zedstoreonline"
+    "Unihertz SHARK  12/256GB": "zedstoreonline",
+    "Baseus 70W Fast Charger": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -46162,6 +46185,20 @@
         "channel": "aniscoupons",
         "ts": 1796042144.8711512,
         "price": 111.9
+      }
+    ],
+    "1005011999799292": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796043073.2972546,
+        "price": 20.0
+      }
+    ],
+    "1005006990064696": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796043080.6334777,
+        "price": 42.1
       }
     ]
   },
