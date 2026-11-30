@@ -1651,7 +1651,7 @@
     "1005007805750092": 1793613900.590816,
     "1005006966360399": 1793613905.8870661,
     "1005010706590867": 1796056484.285143,
-    "1005010428947440": 1795601370.637946,
+    "1005010428947440": 1796065667.2368474,
     "1005010585654037": 1795088190.1400514,
     "1005013137304827": 1793613926.9213502,
     "1005010355409000": 1793613934.9347482,
@@ -4268,7 +4268,7 @@
     "ONEPLUS 80W CHARGER": 1793613900.590816,
     "GAMINJA WIRELESS CONTROLLER": 1793613905.8870661,
     "ATTACK SHARK R1": 1796051161.4696403,
-    "Soundcore Select 4 Go": 1795601370.637946,
+    "Soundcore Select 4 Go": 1796065667.2368474,
     "Mortal Android TV Box": 1793613921.841963,
     "HONOR 600s 8/256GB": 1793613926.9213502,
     "Realme GT8 Pro": 1793613934.9347482,
@@ -4979,7 +4979,6 @@
     "سماعات احترافية مخصصة للاستماع الدقيق ومراقبة الصوت أثناء": 1796064199.4946666
   },
   "published_post_keys": [
-    "lodydeals:46760",
     "zedstoreonline:40531",
     "zedstoreonline:40532",
     "aniscoupons:35419",
@@ -5978,11 +5977,12 @@
     "zedstoreonline:41126",
     "aniscoupons:36153",
     "zedstoreonline:41127",
-    "aniscoupons:36154"
+    "aniscoupons:36154",
+    "zedstoreonline:41128"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796065485.3650575,
+  "last_run_time": 1796065667.2368474,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -6009,8 +6009,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41127,
-      "last_check_time": 1796065123.008509
+      "last_message_id": 41128,
+      "last_check_time": 1796065669.3810592
     },
     "aniscoupons": {
       "last_message_id": 36154,
@@ -41679,6 +41679,16 @@
       "price": 138.7,
       "timestamp": 1796065485.3650575,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41128": {
+      "channel_msg_id": 4462,
+      "product_id": "1005010428947440",
+      "title": "Soundcore Select 4 Go",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41128,
+      "price": 20.2,
+      "timestamp": 1796065667.2368474,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41687,17 +41697,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796065489.0940363,
+    "last_deal_post_time": 1796065671.7712297,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796065496.0563235,
+    "last_sweep_time": 1796065678.4538145,
     "last_sweep_times": {
-      "algeria": 1796065489.0320225,
-      "france": 1796065496.0563235
+      "algeria": 1796065671.7066934,
+      "france": 1796065678.4538145
     },
     "last_deal_post_times": {
-      "algeria": 1796065489.0940363
+      "algeria": 1796065671.7712297
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47678,6 +47688,13 @@
         "channel": "zedstoreonline",
         "ts": 1796065110.7862391,
         "price": 20.3
+      }
+    ],
+    "1005010428947440": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796065663.2906492,
+        "price": 20.2
       }
     ]
   },
