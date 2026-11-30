@@ -1458,7 +1458,7 @@
     "1005011961308530": 1793380460.5377874,
     "1005012994490034": 1793441317.3934674,
     "1005010146493558": 1793448836.300828,
-    "1005010575865619": 1795876830.504257,
+    "1005010575865619": 1796036280.5968544,
     "1005011778197787": 1794488939.6119785,
     "1005012839355198": 1794822570.4027405,
     "1005010133081414": 1793467151.9364934,
@@ -3957,7 +3957,7 @@
     "Redmi 17 5G": 1793448722.5382965,
     "OPPO A7 PRO MAX  (8/128)": 1793399619.8124897,
     "وحش الأخر": 1793448843.5220337,
-    "OnePlus ACE 6T 12/256": 1793613338.6107306,
+    "OnePlus ACE 6T 12/256": 1796036280.5968544,
     "AMD Ryzen 7 9700X": 1795947478.229915,
     "JUHOR DDR5 RAM 6000MHz 16GBx2": 1793441297.4632108,
     "KingSpec DDR5 RGB RAM 16GBX2 6000 MHz": 1793441302.3527575,
@@ -4877,7 +4877,6 @@
     "OnePlus Ace 7 Pro 12/256": 1796035729.217162
   },
   "published_post_keys": [
-    "aniscoupons:35342",
     "aniscoupons:35343",
     "aniscoupons:35344",
     "aniscoupons:35345",
@@ -5876,11 +5875,12 @@
     "aniscoupons:36085",
     "aniscoupons:36087",
     "aniscoupons:36090",
-    "zedstoreonline:41041"
+    "zedstoreonline:41041",
+    "zedstoreonline:41043"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796035729.217162,
+  "last_run_time": 1796036280.5968544,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6194,
@@ -5907,8 +5907,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41042,
-      "last_check_time": 1796035912.7738833
+      "last_message_id": 41043,
+      "last_check_time": 1796036282.706982
     },
     "aniscoupons": {
       "last_message_id": 36091,
@@ -6252,7 +6252,7 @@
     "1005011961308530": 313.7,
     "1005012994490034": 458.0,
     "1005010146493558": 562.0,
-    "1005010575865619": 363.46,
+    "1005010575865619": 369.0,
     "1005011778197787": 155.2,
     "1005012839355198": 157.29,
     "1005010133081414": 715.0,
@@ -40507,6 +40507,16 @@
       "price": 564.0,
       "timestamp": 1796035729.217162,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41043": {
+      "channel_msg_id": 4355,
+      "product_id": "1005010575865619",
+      "title": "OnePlus ACE 6T 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41043,
+      "price": 369.0,
+      "timestamp": 1796036280.5968544,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40515,17 +40525,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796035733.812871,
+    "last_deal_post_time": 1796036284.805606,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796036099.2079856,
+    "last_sweep_time": 1796036289.7243755,
     "last_sweep_times": {
-      "algeria": 1796036092.311613,
-      "france": 1796036099.2079856
+      "algeria": 1796036284.7568488,
+      "france": 1796036289.7243755
     },
     "last_deal_post_times": {
-      "algeria": 1796035733.812871
+      "algeria": 1796036284.805606
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -40959,7 +40969,7 @@
     "1005011961308530": "megaphonna",
     "1005012994490034": "zedstoreonline",
     "1005010146493558": "megaphonna",
-    "1005010575865619": "lodydeals",
+    "1005010575865619": "zedstoreonline",
     "1005011778197787": "zedstoreonline",
     "1005012839355198": "lodydeals",
     "1005010133081414": "aniscoupons",
@@ -45354,11 +45364,6 @@
   "competitor_product_sightings": {
     "1005011557016158": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1795992777.1365478,
-        "price": 289.7
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1796028942.5291905,
         "price": 289.79
@@ -45742,6 +45747,13 @@
         "channel": "zedstoreonline",
         "ts": 1796035726.7664506,
         "price": 564.0
+      }
+    ],
+    "1005010575865619": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796036278.0199697,
+        "price": 369.0
       }
     ]
   },
