@@ -2086,7 +2086,7 @@
     "1005012370985425": 1795952240.3391898,
     "1005011796602981": 1795892587.348878,
     "TAJMI3AT_aniscoupons_35952": 1795899555.7929502,
-    "1005011824838108": 1795968202.9523904,
+    "1005011824838108": 1796049509.0854795,
     "1005013649231202": 1795948749.2091415,
     "1005013511170381": 1795950243.5708447,
     "1005013566265068": 1796029672.266442,
@@ -3527,7 +3527,8 @@
     "كنبة هوائية قابلة للنفخ والطي",
     "Kemei KM-RS7098 Professional Hair Trimmer Electric Hair Clipper",
     "CRUCIAL DDR3 8GB 1600MHZ",
-    "منشار سلسلة يدوي محمول"
+    "منشار سلسلة يدوي محمول",
+    "Ajazz NJ08 RGB PAW3311"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4940,10 +4941,10 @@
     "كنبة هوائية قابلة للنفخ والطي": 1796047303.2768807,
     "Kemei KM-RS7098 Professional Hair Trimmer Electric Hair Clipper": 1796048035.989662,
     "CRUCIAL DDR3 8GB 1600MHZ": 1796048784.2312245,
-    "منشار سلسلة يدوي محمول": 1796049327.329671
+    "منشار سلسلة يدوي محمول": 1796049327.329671,
+    "Ajazz NJ08 RGB PAW3311": 1796049509.0854795
   },
   "published_post_keys": [
-    "aniscoupons:35381",
     "aniscoupons:35382",
     "aniscoupons:35383",
     "aniscoupons:35386",
@@ -5942,19 +5943,20 @@
     "zedstoreonline:41079",
     "lodydeals:47070",
     "zedstoreonline:41080",
-    "aniscoupons:36122"
+    "aniscoupons:36122",
+    "lodydeals:47072"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796049333.3731627,
+  "last_run_time": 1796049509.0854795,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
       "last_check_time": 1796037939.1703427
     },
     "lodydeals": {
-      "last_message_id": 47071,
-      "last_check_time": 1796049322.4782004
+      "last_message_id": 47072,
+      "last_check_time": 1796049511.1817987
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6861,7 +6863,7 @@
     "1005011648649269": 668.0,
     "1005012370985425": 473.0,
     "1005011796602981": 38.3,
-    "1005011824838108": 9.46,
+    "1005011824838108": 9.4,
     "1005013649231202": 1.5,
     "1005013511170381": 549.0,
     "1005013566265068": 1.4,
@@ -41087,6 +41089,16 @@
       "price": 2.5,
       "timestamp": 1796049333.3731627,
       "status": "ACTIVE"
+    },
+    "lodydeals:47072": {
+      "channel_msg_id": 4405,
+      "product_id": "1005011824838108",
+      "title": "Ajazz NJ08 RGB PAW3311",
+      "channel": "lodydeals",
+      "source_msg_id": 47072,
+      "price": 9.4,
+      "timestamp": 1796049509.0854795,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41095,17 +41107,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796049336.5424583,
+    "last_deal_post_time": 1796049514.3093042,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796049340.4723907,
+    "last_sweep_time": 1796049520.7697399,
     "last_sweep_times": {
-      "algeria": 1796049336.4994426,
-      "france": 1796049340.4723907
+      "algeria": 1796049514.2701576,
+      "france": 1796049520.7697399
     },
     "last_deal_post_times": {
-      "algeria": 1796049336.5424583
+      "algeria": 1796049514.3093042
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -43584,7 +43596,8 @@
     "كنبة هوائية قابلة للنفخ والطي": "zedstoreonline",
     "Kemei KM-RS7098 Professional Hair Trimmer Electric Hair Clipper": "zedstoreonline",
     "CRUCIAL DDR3 8GB 1600MHZ": "aniscoupons",
-    "منشار سلسلة يدوي محمول": "zedstoreonline"
+    "منشار سلسلة يدوي محمول": "zedstoreonline",
+    "Ajazz NJ08 RGB PAW3311": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -46693,6 +46706,13 @@
         "channel": "aniscoupons",
         "ts": 1796049331.2531805,
         "price": 2.5
+      }
+    ],
+    "1005011824838108": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796049505.953209,
+        "price": 9.4
       }
     ]
   },
