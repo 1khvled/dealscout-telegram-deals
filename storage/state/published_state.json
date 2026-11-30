@@ -1985,7 +1985,7 @@
     "1005012927159948": 1796026555.8166873,
     "1005012971094543": 1796027284.3052793,
     "1005012987957842": 1795878281.7411761,
-    "1005012172859239": 1795958841.1492333,
+    "1005012172859239": 1796057222.587311,
     "1005006648408257": 1795521718.768218,
     "1005005543641427": 1795956097.548226,
     "COUPONBULLETIN_zedstoreonline_40618": 1795521740.997882,
@@ -4796,7 +4796,7 @@
     "سماعات SOUNDPEATS C30": 1795558896.5588944,
     "OPPO Enco Buds 3": 1796055370.4905193,
     "realme P4  8/256": 1795947325.016372,
-    "ATTACK SHARK V6": 1795958841.1492333,
+    "ATTACK SHARK V6": 1796057222.587311,
     "Outdoor Camping Hammock": 1795603012.8186684,
     "HOMEFISH Vertical Mouse": 1795603024.1222618,
     "2.4G 300Mbps WiFi Repeater": 1795603029.6819038,
@@ -4963,7 +4963,6 @@
     "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي": 1796056484.285143
   },
   "published_post_keys": [
-    "lodydeals:46737",
     "lodydeals:46740",
     "lodydeals:46742",
     "lodydeals:46743",
@@ -5962,11 +5961,12 @@
     "zedstoreonline:41100",
     "zedstoreonline:41101",
     "zedstoreonline:41102",
-    "aniscoupons:36140"
+    "aniscoupons:36140",
+    "zedstoreonline:41104"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796056672.3244514,
+  "last_run_time": 1796057222.587311,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5993,16 +5993,16 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41103,
-      "last_check_time": 1796056851.8747241
+      "last_message_id": 41104,
+      "last_check_time": 1796057224.690254
     },
     "aniscoupons": {
       "last_message_id": 36141,
       "last_check_time": 1796057027.3902464
     },
     "bnddeals": {
-      "last_message_id": 51471,
-      "last_check_time": 1796033169.9271314
+      "last_message_id": 51472,
+      "last_check_time": 1796057226.9191039
     }
   },
   "published_product_prices": {
@@ -6809,7 +6809,7 @@
     "1005012927159948": 188.71,
     "1005012971094543": 206.5,
     "1005012987957842": 279.22,
-    "1005012172859239": 20.2,
+    "1005012172859239": 20.3,
     "1005006648408257": 39.8,
     "1005005543641427": 29.0,
     "1005013266074956": 888.0,
@@ -41380,6 +41380,16 @@
       "price": 275.0,
       "timestamp": 1796056672.3244514,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41104": {
+      "channel_msg_id": 4432,
+      "product_id": "1005012172859239",
+      "title": "ATTACK SHARK V6",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41104,
+      "price": 20.3,
+      "timestamp": 1796057222.587311,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41388,17 +41398,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796056675.6945813,
+    "last_deal_post_time": 1796057227.009331,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796057033.5493414,
+    "last_sweep_time": 1796057233.7638485,
     "last_sweep_times": {
-      "algeria": 1796057028.5501392,
-      "france": 1796057033.5493414
+      "algeria": 1796057226.9650428,
+      "france": 1796057233.7638485
     },
     "last_deal_post_times": {
-      "algeria": 1796056675.6945813
+      "algeria": 1796057227.009331
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44685,7 +44695,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35287",
     "aniscoupons:35288",
     "bnddeals:51330",
     "aniscoupons:35289",
@@ -45684,7 +45693,8 @@
     "aniscoupons:36138",
     "zedstoreonline:41099",
     "zedstoreonline:41103",
-    "aniscoupons:36141"
+    "aniscoupons:36141",
+    "bnddeals:51472"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47202,6 +47212,13 @@
         "channel": "aniscoupons",
         "ts": 1796056670.008167,
         "price": 275.0
+      }
+    ],
+    "1005012172859239": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796057219.5333376,
+        "price": 20.3
       }
     ]
   },
