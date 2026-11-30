@@ -1480,7 +1480,7 @@
     "1005012839355198": 1794822570.4027405,
     "1005010133081414": 1793467151.9364934,
     "1005005373032877": 1795950813.30705,
-    "1005007869955343": 1795958657.8023152,
+    "1005007869955343": 1796058513.930169,
     "1005012644570693": 1793441338.6619778,
     "1005003949106838": 1795876851.8979256,
     "1005012436082838": 1793733101.535615,
@@ -1856,7 +1856,7 @@
     "1005012840419521": 1794591008.1982286,
     "1005010218815499": 1795884524.5913568,
     "1005011897409757": 1794593403.339319,
-    "1005013203288194": 1795725757.071366,
+    "1005013203288194": 1796058524.6944332,
     "1005010305059795": 1796043263.4379387,
     "1005013078612320": 1795256152.5715585,
     "1005007010612283": 1794599454.461018,
@@ -3944,7 +3944,7 @@
     "UGREEN 60W Car Charger 145W 90W": 1793448653.6981916,
     "UGREEN HiTune S3 Air Open Ear Earbuds": 1793361183.531266,
     "Soundcore by Anker Space Q45": 1793448672.3363433,
-    "OPPO Reno 16F 5G Global (8/256GB)": 1795185828.2808123,
+    "OPPO Reno 16F 5G Global (8/256GB)": 1796058524.6944332,
     "REALME P4 POWER (8/256)": 1793448688.2878077,
     "ONEPLUS 13T (12/256)": 1793448695.876665,
     "VIVO Y600 pro": 1793448703.2952108,
@@ -4028,7 +4028,7 @@
     "OnePlus Turbo 6X Pro 8/128": 1795650497.61249,
     "Soundcore by Anker Life Q30 Hybrid Active Noise Cancelling Headphones": 1793448587.6507976,
     "بروجكتور Magcubic HY300 max – أوتو فوكس، Android 14، إضاءة 400 ANSI": 1793448612.7938895,
-    "MAONO PD100X Dynamic Microphone": 1795958657.8023152,
+    "MAONO PD100X Dynamic Microphone": 1796058513.930169,
     "Soundcore by Anker P20i": 1795969322.928394,
     "CUSU Memory DDR5  32GB(16GBX2) 5600MHz": 1793448632.7055113,
     "OPPO FIND X9 Pro": 1794486542.3386803,
@@ -4965,8 +4965,6 @@
     "Lenovo Legion Y70 2026 Gaming 12/512": 1796057589.526915
   },
   "published_post_keys": [
-    "aniscoupons:35403",
-    "lodydeals:46735",
     "lodydeals:46744",
     "lodydeals:46747",
     "lodydeals:46749",
@@ -5964,11 +5962,13 @@
     "zedstoreonline:41104",
     "zedstoreonline:41105",
     "aniscoupons:36142",
-    "zedstoreonline:41106"
+    "zedstoreonline:41106",
+    "zedstoreonline:41108",
+    "aniscoupons:36143"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796058135.663584,
+  "last_run_time": 1796058524.6944332,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5995,12 +5995,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41107,
-      "last_check_time": 1796058311.1271691
+      "last_message_id": 41108,
+      "last_check_time": 1796058516.0551577
     },
     "aniscoupons": {
-      "last_message_id": 36142,
-      "last_check_time": 1796057598.8292484
+      "last_message_id": 36143,
+      "last_check_time": 1796058526.809937
     },
     "bnddeals": {
       "last_message_id": 51472,
@@ -6688,7 +6688,7 @@
     "1005012840419521": 31.63,
     "1005010218815499": 12.9,
     "1005011897409757": 7.07,
-    "1005013203288194": 346.22,
+    "1005013203288194": 346.3,
     "1005010305059795": 27.5,
     "1005013078612320": 23.6,
     "1005007010612283": 23.2,
@@ -41422,6 +41422,26 @@
       "price": 276.0,
       "timestamp": 1796058135.663584,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41108": {
+      "channel_msg_id": 4437,
+      "product_id": "1005007869955343",
+      "title": "MAONO PD100X Dynamic Microphone",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41108,
+      "price": 35.9,
+      "timestamp": 1796058513.930169,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36143": {
+      "channel_msg_id": 4438,
+      "product_id": "1005013203288194",
+      "title": "OPPO Reno 16F 5G Global (8/256GB)",
+      "channel": "aniscoupons",
+      "source_msg_id": 36143,
+      "price": 346.3,
+      "timestamp": 1796058524.6944332,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41430,17 +41450,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796058140.2363927,
+    "last_deal_post_time": 1796058528.2031069,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796058321.7811453,
+    "last_sweep_time": 1796058534.5008473,
     "last_sweep_times": {
-      "algeria": 1796058316.1603396,
-      "france": 1796058321.7811453
+      "algeria": 1796058528.1514423,
+      "france": 1796058534.5008473
     },
     "last_deal_post_times": {
-      "algeria": 1796058140.2363927
+      "algeria": 1796058528.2031069
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -42242,7 +42262,7 @@
     "1005012840419521": "ecksdeal",
     "1005010218815499": "aniscoupons",
     "1005011897409757": "lodydeals",
-    "1005013203288194": "lodydeals",
+    "1005013203288194": "aniscoupons",
     "1005010305059795": "zedstoreonline",
     "1005013078612320": "zedstoreonline",
     "1005007010612283": "zedstoreonline",
@@ -47271,6 +47291,20 @@
         "channel": "zedstoreonline",
         "ts": 1796058132.7745032,
         "price": 276.0
+      }
+    ],
+    "1005007869955343": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796058510.8423424,
+        "price": 35.9
+      }
+    ],
+    "1005013203288194": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796058521.7645783,
+        "price": 346.3
       }
     ]
   },
