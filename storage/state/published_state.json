@@ -1477,7 +1477,7 @@
     "1005011961308530": 1793380460.5377874,
     "1005012994490034": 1793441317.3934674,
     "1005010146493558": 1793448836.300828,
-    "1005010575865619": 1796036280.5968544,
+    "1005010575865619": 1796063473.5166678,
     "1005011778197787": 1794488939.6119785,
     "1005012839355198": 1794822570.4027405,
     "1005010133081414": 1793467151.9364934,
@@ -1867,7 +1867,7 @@
     "1005012138794873": 1795081588.9428203,
     "1005007129557126": 1795271082.5291889,
     "1005010519693722": 1794680859.9419408,
-    "1005010788149535": 1795776467.35243,
+    "1005010788149535": 1796063483.785618,
     "1005007857182319": 1794666000.5453608,
     "1005010706574985": 1796025646.460036,
     "1005006904640542": 1796046380.4428585,
@@ -4025,7 +4025,7 @@
     "Redmi 17 5G": 1793448722.5382965,
     "OPPO A7 PRO MAX  (8/128)": 1793399619.8124897,
     "وحش الأخر": 1793448843.5220337,
-    "OnePlus ACE 6T 12/256": 1796036280.5968544,
+    "OnePlus ACE 6T 12/256": 1796063473.5166678,
     "AMD Ryzen 7 9700X": 1795947478.229915,
     "JUHOR DDR5 RAM 6000MHz 16GBx2": 1793441297.4632108,
     "KingSpec DDR5 RGB RAM 16GBX2 6000 MHz": 1793441302.3527575,
@@ -4093,7 +4093,7 @@
     "realme Watch S5 – Stunning AMOLED Display, 20-Day Battery Life & 110 Sports Modes": 1793490079.2945042,
     "COLMI i28 Ultra AI Smartwatch – AMOLED Display,": 1793490090.28376,
     "POCO Pad C1 4/64": 1793490102.028307,
-    "IQOO Z11 Turbo": 1794995660.7798858,
+    "IQOO Z11 Turbo": 1796063483.785618,
     "Vivo X300 5G 12/256GB": 1793540023.002178,
     "VIVO X300 Pro China Version 50MP OIS 6.78 Inch AMOLED 120Hz Dimensity9500": 1793540051.7895243,
     "VIVO IQOO Z11 TURBO (12/256)": 1793540059.832893,
@@ -4975,8 +4975,6 @@
     "ساعة من علامة VA VA VOOM⌚": 1796062564.4370735
   },
   "published_post_keys": [
-    "aniscoupons:35409",
-    "aniscoupons:35410",
     "zedstoreonline:40523",
     "bnddeals:51382",
     "zedstoreonline:40524",
@@ -5974,11 +5972,13 @@
     "aniscoupons:36149",
     "zedstoreonline:41119",
     "bnddeals:51473",
-    "aniscoupons:36150"
+    "aniscoupons:36150",
+    "zedstoreonline:41122",
+    "aniscoupons:36151"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796062919.0770745,
+  "last_run_time": 1796063483.785618,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -6005,12 +6005,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41120,
-      "last_check_time": 1796063092.269107
+      "last_message_id": 41122,
+      "last_check_time": 1796063475.662121
     },
     "aniscoupons": {
-      "last_message_id": 36150,
-      "last_check_time": 1796062921.1920695
+      "last_message_id": 36151,
+      "last_check_time": 1796063485.9267392
     },
     "bnddeals": {
       "last_message_id": 51473,
@@ -6707,7 +6707,7 @@
     "1005012138794873": 86.01,
     "1005007129557126": 85.53,
     "1005010519693722": 13.42,
-    "1005010788149535": 356.59,
+    "1005010788149535": 358.0,
     "1005007857182319": 23.88,
     "1005010706574985": 9.6,
     "1005006904640542": 6.7,
@@ -41574,6 +41574,26 @@
       "price": 21.4,
       "timestamp": 1796062919.0770745,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41122": {
+      "channel_msg_id": 4452,
+      "product_id": "1005010575865619",
+      "title": "OnePlus ACE 6T 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41122,
+      "price": 369.0,
+      "timestamp": 1796063473.5166678,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36151": {
+      "channel_msg_id": 4453,
+      "product_id": "1005010788149535",
+      "title": "IQOO Z11 Turbo",
+      "channel": "aniscoupons",
+      "source_msg_id": 36151,
+      "price": 358.0,
+      "timestamp": 1796063483.785618,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41582,17 +41602,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796062922.664874,
+    "last_deal_post_time": 1796063487.7251477,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796063285.6502273,
+    "last_sweep_time": 1796063494.4588387,
     "last_sweep_times": {
-      "algeria": 1796063278.5832424,
-      "france": 1796063285.6502273
+      "algeria": 1796063487.6610706,
+      "france": 1796063494.4588387
     },
     "last_deal_post_times": {
-      "algeria": 1796062922.664874
+      "algeria": 1796063487.7251477
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -42403,7 +42423,7 @@
     "1005012138794873": "lodydeals",
     "1005007129557126": "lodydeals",
     "1005010519693722": "lodydeals",
-    "1005010788149535": "lodydeals",
+    "1005010788149535": "aniscoupons",
     "1005007857182319": "ecksdeal",
     "1005010706574985": "zedstoreonline",
     "1005006904640542": "zedstoreonline",
@@ -46990,6 +47010,11 @@
         "channel": "zedstoreonline",
         "ts": 1796036278.0199697,
         "price": 369.0
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796063464.7339034,
+        "price": 369.0
       }
     ],
     "1005007805497968": [
@@ -47521,6 +47546,13 @@
         "channel": "aniscoupons",
         "ts": 1796062362.8747237,
         "price": 50.7
+      }
+    ],
+    "1005010788149535": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796063480.5675354,
+        "price": 358.0
       }
     ]
   },
