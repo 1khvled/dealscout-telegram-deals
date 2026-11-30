@@ -1570,7 +1570,7 @@
     "1005012790288780": 1793656271.0286891,
     "1005012345939726": 1793656202.4239671,
     "1005010722422210": 1795888845.641051,
-    "1005012582348584": 1796026571.9832623,
+    "1005012582348584": 1796057596.7296627,
     "1005012529582418": 1795863974.7843153,
     "1005008605565544": 1793543812.9442995,
     "1005009508910625": 1793543817.982839,
@@ -1815,7 +1815,7 @@
     "1005012639349629": 1794579990.5893576,
     "1005010153422760": 1794487260.3295033,
     "1005012809141747": 1795725764.1692784,
-    "1005012912160949": 1795872411.0429587,
+    "1005012912160949": 1796057589.526915,
     "1005012167744546": 1794437860.4294534,
     "1005009582538267": 1794439531.0399334,
     "1005005471311412": 1794475858.8069391,
@@ -3540,7 +3540,8 @@
     "Redmi Note 17 4G",
     "سيارة سباق صغيرة وتحكم عن بُعد",
     "جهاز إزالة الشعر بتقنية الضوء النبضي المكثف IPL",
-    "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي"
+    "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي",
+    "Lenovo Legion Y70 2026 Gaming 12/512"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4486,7 +4487,7 @@
     "KOOTION SATA3 SSD 128GB": 1794585682.0605152,
     "Inphic YuanChuang Cyber Gaming Mouse": 1794320674.833981,
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": 1794331533.1223195,
-    "Kootion SSD SATA": 1796026571.9832623,
+    "Kootion SSD SATA": 1796057596.7296627,
     "KOOTION SATA SSD 128GB": 1795768795.3843074,
     "Kingston DataTraveler 128GB": 1795249207.7202265,
     "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
@@ -4960,11 +4961,10 @@
     "Redmi Note 17 4G": 1796053367.6015704,
     "سيارة سباق صغيرة وتحكم عن بُعد": 1796053641.5934675,
     "جهاز إزالة الشعر بتقنية الضوء النبضي المكثف IPL": 1796056108.1614988,
-    "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي": 1796056484.285143
+    "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي": 1796056484.285143,
+    "Lenovo Legion Y70 2026 Gaming 12/512": 1796057589.526915
   },
   "published_post_keys": [
-    "lodydeals:46740",
-    "lodydeals:46742",
     "lodydeals:46743",
     "aniscoupons:35403",
     "lodydeals:46735",
@@ -5962,11 +5962,13 @@
     "zedstoreonline:41101",
     "zedstoreonline:41102",
     "aniscoupons:36140",
-    "zedstoreonline:41104"
+    "zedstoreonline:41104",
+    "zedstoreonline:41105",
+    "aniscoupons:36142"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796057222.587311,
+  "last_run_time": 1796057596.7296627,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5993,12 +5995,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41104,
-      "last_check_time": 1796057224.690254
+      "last_message_id": 41105,
+      "last_check_time": 1796057591.6300025
     },
     "aniscoupons": {
-      "last_message_id": 36141,
-      "last_check_time": 1796057027.3902464
+      "last_message_id": 36142,
+      "last_check_time": 1796057598.8292484
     },
     "bnddeals": {
       "last_message_id": 51472,
@@ -6647,7 +6649,7 @@
     "1005012639349629": 378.14,
     "1005010153422760": 58.7,
     "1005012809141747": 353.37,
-    "1005012912160949": 374.5,
+    "1005012912160949": 374.0,
     "1005012167744546": 558.49,
     "1005009582538267": 25.1,
     "1005005471311412": 7.77,
@@ -41390,6 +41392,26 @@
       "price": 20.3,
       "timestamp": 1796057222.587311,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41105": {
+      "channel_msg_id": 4433,
+      "product_id": "1005012912160949",
+      "title": "Lenovo Legion Y70 2026 Gaming 12/512",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41105,
+      "price": 374.0,
+      "timestamp": 1796057589.526915,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36142": {
+      "channel_msg_id": 4434,
+      "product_id": "1005012582348584",
+      "title": "Kootion SSD SATA",
+      "channel": "aniscoupons",
+      "source_msg_id": 36142,
+      "price": 15.5,
+      "timestamp": 1796057596.7296627,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41398,17 +41420,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796057227.009331,
+    "last_deal_post_time": 1796057600.1815732,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796057402.0383544,
+    "last_sweep_time": 1796057606.8419833,
     "last_sweep_times": {
-      "algeria": 1796057396.4247508,
-      "france": 1796057402.0383544
+      "algeria": 1796057600.135812,
+      "france": 1796057606.8419833
     },
     "last_deal_post_times": {
-      "algeria": 1796057227.009331
+      "algeria": 1796057600.1815732
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -42171,7 +42193,7 @@
     "1005012639349629": "aniscoupons",
     "1005010153422760": "zedstoreonline",
     "1005012809141747": "lodydeals",
-    "1005012912160949": "aniscoupons",
+    "1005012912160949": "zedstoreonline",
     "1005012167744546": "aniscoupons",
     "1005009582538267": "zedstoreonline",
     "1005005471311412": "lodydeals",
@@ -43897,7 +43919,8 @@
     "Redmi Note 17 4G": "aniscoupons",
     "سيارة سباق صغيرة وتحكم عن بُعد": "zedstoreonline",
     "جهاز إزالة الشعر بتقنية الضوء النبضي المكثف IPL": "zedstoreonline",
-    "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي": "zedstoreonline"
+    "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي": "zedstoreonline",
+    "Lenovo Legion Y70 2026 Gaming 12/512": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -46501,6 +46524,11 @@
         "channel": "lodydeals",
         "ts": 1796034624.860057,
         "price": 15.56
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796057594.0720491,
+        "price": 15.5
       }
     ],
     "1005007010638019": [
@@ -47219,6 +47247,13 @@
         "channel": "zedstoreonline",
         "ts": 1796057219.5333376,
         "price": 20.3
+      }
+    ],
+    "1005012912160949": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796057586.490341,
+        "price": 374.0
       }
     ]
   },
