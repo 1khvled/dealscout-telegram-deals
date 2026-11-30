@@ -34,10 +34,10 @@
       "ewma": 0.9994
     },
     "bnddeals": {
-      "seen": 122,
-      "published": 60,
+      "seen": 123,
+      "published": 61,
       "skipped": 0,
-      "ewma": 0.9966
+      "ewma": 0.9969
     },
     "aniscoupons": {
       "seen": 1002,
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 846,
-      "published": 744,
+      "seen": 847,
+      "published": 745,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1874,7 +1874,8 @@
       3.2,
       3.5,
       3.5,
-      2.34
+      2.34,
+      2.2
     ],
     "1005013482874428": [
       79.6,
@@ -2603,23 +2604,15 @@
     ]
   },
   "counters": {
-    "scored": 2256,
-    "verdict_publish": 2167,
+    "scored": 2257,
+    "verdict_publish": 2168,
     "verdict_hold": 88,
     "verdict_skip": 1,
-    "published": 1829,
+    "published": 1830,
     "skipped": 0
   },
-  "score_sum": 165585.97,
+  "score_sum": 165665.44,
   "recent_decisions": [
-    {
-      "ts": 1795877013,
-      "channel": "lodydeals",
-      "category": "accessories",
-      "product_id": "1005011999799292",
-      "score": 73.22,
-      "verdict": "publish"
-    },
     {
       "ts": 1795877018,
       "channel": "lodydeals",
@@ -4211,7 +4204,15 @@
       "product_id": "1005012773302941",
       "score": 82.63,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796021967,
+      "channel": "bnddeals",
+      "category": "other",
+      "product_id": "1005013497504096",
+      "score": 79.47,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796019046.7661662
+  "updated_at": 1796021969.4179726
 }
