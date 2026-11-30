@@ -1157,7 +1157,7 @@
     "1005008901941749": 1796030412.7782784,
     "1005010178295650": 1793743848.9735239,
     "1005006861002512": 1791151259.5667012,
-    "1005012285327063": 1795965815.2694798,
+    "1005012285327063": 1796070459.9523861,
     "1005006581583862": 1794852936.201381,
     "1005012816171978": 1792157876.0860639,
     "1005006248571160": 1791012946.4110153,
@@ -3664,7 +3664,7 @@
     "Attack Shark X1": 1790972445.6591878,
     "KUULAA USB C Cable": 1790973051.970508,
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": 1790974856.4783835,
-    "HAYLOU Watch Faro": 1795965815.2694798,
+    "HAYLOU Watch Faro": 1796070459.9523861,
     "HAYLOU S30": 1794852936.201381,
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": 1790976654.120254,
     "VIVO Y600 Pro 8/128GB": 1793656161.7382708,
@@ -4997,7 +4997,6 @@
     "Baseus Eli 2i Fit Open-Ear Earphones": 1796070271.062069
   },
   "published_post_keys": [
-    "aniscoupons:35428",
     "aniscoupons:35429",
     "aniscoupons:35430",
     "lodydeals:46765",
@@ -5996,11 +5995,12 @@
     "zedstoreonline:41135",
     "zedstoreonline:41136",
     "aniscoupons:36159",
-    "zedstoreonline:41140"
+    "zedstoreonline:41140",
+    "aniscoupons:36164"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796070271.062069,
+  "last_run_time": 1796070459.9523861,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6196,
@@ -6031,8 +6031,8 @@
       "last_check_time": 1796070273.201081
     },
     "aniscoupons": {
-      "last_message_id": 36163,
-      "last_check_time": 1796069898.649728
+      "last_message_id": 36164,
+      "last_check_time": 1796070462.0567405
     },
     "bnddeals": {
       "last_message_id": 51473,
@@ -6122,7 +6122,7 @@
     "1005012554205120": 7.22,
     "1005008901941749": 1.24,
     "1005006861002512": 13.56,
-    "1005012285327063": 9.1,
+    "1005012285327063": 10.6,
     "1005006581583862": 18.4,
     "1005012816171978": 274.46,
     "1005009834132291": 20.04,
@@ -41820,6 +41820,16 @@
       "price": 15.2,
       "timestamp": 1796070271.062069,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36164": {
+      "channel_msg_id": 4474,
+      "product_id": "1005012285327063",
+      "title": "HAYLOU Watch Faro",
+      "channel": "aniscoupons",
+      "source_msg_id": 36164,
+      "price": 10.6,
+      "timestamp": 1796070459.9523861,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41828,17 +41838,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796070275.8732276,
+    "last_deal_post_time": 1796070463.387407,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796070282.5043373,
+    "last_sweep_time": 1796070469.957627,
     "last_sweep_times": {
-      "algeria": 1796070275.80846,
-      "france": 1796070282.5043373
+      "algeria": 1796070463.342922,
+      "france": 1796070469.957627
     },
     "last_deal_post_times": {
-      "algeria": 1796070275.8732276
+      "algeria": 1796070463.387407
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46906,11 +46916,6 @@
     ],
     "1005009313079431": [
       {
-        "channel": "aniscoupons",
-        "ts": 1796027113.5351338,
-        "price": 38.9
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1796028390.0258236,
         "price": 38.9
@@ -47845,6 +47850,13 @@
         "channel": "zedstoreonline",
         "ts": 1796068424.1083128,
         "price": 30.1
+      }
+    ],
+    "1005012285327063": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796070456.779999,
+        "price": 10.6
       }
     ]
   },
