@@ -1628,7 +1628,7 @@
     "1005009569642817": 1794004758.429218,
     "1005013438789813": 1793569553.2022223,
     "1005012823102793": 1793569904.419889,
-    "1005012773302941": 1796050788.5719788,
+    "1005012773302941": 1796079656.6374855,
     "1005008430147176": 1796059977.573832,
     "1005011742851856": 1795948930.8511684,
     "1005006304425302": 1793656107.995781,
@@ -4248,7 +4248,7 @@
     "Realme Neo 8  12/256GB": 1793569553.2022223,
     "Blackview MEGA 5 AI 8/256GB": 1793569904.419889,
     "Anker Nano Smart Display 45W": 1793570287.0210865,
-    "Zeblaze Btalk 4 Pro": 1795521209.4715214,
+    "Zeblaze Btalk 4 Pro": 1796079656.6374855,
     "Anker Soundcore 2": 1793571013.3288968,
     "MACHENIKE G5Pro Max SE": 1793571550.5645735,
     "MACHENIKE G1 Gaming": 1794822583.449546,
@@ -5025,7 +5025,6 @@
     "📣": 1796076532.1047301
   },
   "published_post_keys": [
-    "lodydeals:46773",
     "aniscoupons:35439",
     "aniscoupons:35441",
     "aniscoupons:35443",
@@ -6024,11 +6023,12 @@
     "aniscoupons:36170",
     "zedstoreonline:41150",
     "aniscoupons:36171",
-    "aniscoupons:36172"
+    "aniscoupons:36172",
+    "aniscoupons:36174"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796077991.8130677,
+  "last_run_time": 1796079656.6374855,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6059,8 +6059,8 @@
       "last_check_time": 1796076532.3146439
     },
     "aniscoupons": {
-      "last_message_id": 36173,
-      "last_check_time": 1796079090.3231664
+      "last_message_id": 36174,
+      "last_check_time": 1796079658.7482872
     },
     "bnddeals": {
       "last_message_id": 51476,
@@ -6534,7 +6534,7 @@
     "1005009569642817": 28.43,
     "1005013438789813": 408.02,
     "1005012823102793": 226.25,
-    "1005012773302941": 15.54,
+    "1005012773302941": 15.5,
     "1005008430147176": 20.56,
     "1005011742851856": 5.2,
     "1005006304425302": 2.24,
@@ -42033,6 +42033,16 @@
       "price": 38.9,
       "timestamp": 1796077991.8130677,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36174": {
+      "channel_msg_id": 4492,
+      "product_id": "1005012773302941",
+      "title": "Zeblaze Btalk 4 Pro",
+      "channel": "aniscoupons",
+      "source_msg_id": 36174,
+      "price": 15.5,
+      "timestamp": 1796079656.6374855,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42041,17 +42051,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796077995.2331498,
+    "last_deal_post_time": 1796079660.014551,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796079461.8043213,
+    "last_sweep_time": 1796079666.5605502,
     "last_sweep_times": {
-      "algeria": 1796079457.83892,
-      "france": 1796079461.8043213
+      "algeria": 1796079659.9657104,
+      "france": 1796079666.5605502
     },
     "last_deal_post_times": {
-      "algeria": 1796077995.2331498
+      "algeria": 1796079660.014551
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -42627,7 +42637,7 @@
     "1005009569642817": "lodydeals",
     "1005013438789813": "lodydeals",
     "1005012823102793": "lodydeals",
-    "1005012773302941": "lodydeals",
+    "1005012773302941": "aniscoupons",
     "1005008430147176": "aniscoupons",
     "1005011742851856": "zedstoreonline",
     "1005006304425302": "lodydeals",
@@ -43799,7 +43809,7 @@
     "Realme Neo 8  12/256GB": "lodydeals",
     "Blackview MEGA 5 AI 8/256GB": "lodydeals",
     "Anker Nano Smart Display 45W": "lodydeals",
-    "Zeblaze Btalk 4 Pro": "lodydeals",
+    "Zeblaze Btalk 4 Pro": "aniscoupons",
     "Anker Soundcore 2": "lodydeals",
     "MACHENIKE G5Pro Max SE": "lodydeals",
     "MACHENIKE G1 Gaming": "lodydeals",
@@ -46993,13 +47003,6 @@
         "price": 6.76
       }
     ],
-    "1005006022670718": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796035912.5849695,
-        "price": 13.9
-      }
-    ],
     "1005012325373696": [
       {
         "channel": "zedstoreonline",
@@ -47012,6 +47015,11 @@
         "channel": "lodydeals",
         "ts": 1796050786.2297933,
         "price": 15.54
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796079653.8416073,
+        "price": 15.5
       }
     ],
     "1005010653559191": [
@@ -47206,26 +47214,7 @@
         "price": 280.0
       }
     ],
-    "1005009390995992": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796035357.8625333,
-        "price": 27.59
-      }
-    ],
-    "1005013474555268": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796035726.7664506,
-        "price": 564.0
-      }
-    ],
     "1005010575865619": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796036278.0199697,
-        "price": 369.0
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1796063464.7339034,
