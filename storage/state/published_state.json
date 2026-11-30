@@ -1900,7 +1900,7 @@
     "1005010538481521": 1795088201.579061,
     "1005009354317262": 1795079588.3610423,
     "1005007721842895": 1795083426.9610174,
-    "1005012325373696": 1795991299.4544127,
+    "1005012325373696": 1796031693.1887207,
     "1005012929627900": 1795283256.2680137,
     "1005009465190932": 1795095306.94495,
     "1005013270397194": 1795948018.4065475,
@@ -4610,7 +4610,7 @@
     "CUSU DDR4 8GBx2 3200MHz": 1795081588.9428203,
     "لأكثر طلباً شاحن": 1795081619.0346873,
     "HOCO CS25A 20W PD": 1795083426.9610174,
-    "Realme P4 (8/256GB)": 1795991299.4544127,
+    "Realme P4 (8/256GB)": 1796031693.1887207,
     "Ulanzi ST-06S ✅": 1795085808.5784442,
     "ESSAGER 45W Car Charger PD Fast Charging with Retractable": 1795086173.3845732,
     "Wireless Car Air Pump": 1795283256.2680137,
@@ -4869,7 +4869,6 @@
     "Toocki 2PCS 3A cable 1M and 2M": 1796030590.2229488
   },
   "published_post_keys": [
-    "bnddeals:51352",
     "zedstoreonline:40458",
     "zedstoreonline:40459",
     "aniscoupons:35328",
@@ -5868,11 +5867,12 @@
     "aniscoupons:36074",
     "lodydeals:47065",
     "zedstoreonline:41034",
-    "zedstoreonline:41035"
+    "zedstoreonline:41035",
+    "aniscoupons:36079"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796031332.4512954,
+  "last_run_time": 1796031693.1887207,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6193,
@@ -5903,8 +5903,8 @@
       "last_check_time": 1796031334.5529783
     },
     "aniscoupons": {
-      "last_message_id": 36078,
-      "last_check_time": 1796031340.074794
+      "last_message_id": 36079,
+      "last_check_time": 1796031695.32789
     },
     "bnddeals": {
       "last_message_id": 51469,
@@ -40378,6 +40378,16 @@
       "price": 20.5,
       "timestamp": 1796031332.4512954,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36079": {
+      "channel_msg_id": 4343,
+      "product_id": "1005012325373696",
+      "title": "Realme P4 (8/256GB)",
+      "channel": "aniscoupons",
+      "source_msg_id": 36079,
+      "price": 203.3,
+      "timestamp": 1796031693.1887207,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40386,17 +40396,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796031341.0007806,
+    "last_deal_post_time": 1796031696.6705606,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796031518.4640522,
+    "last_sweep_time": 1796031700.9287431,
     "last_sweep_times": {
-      "algeria": 1796031512.9216645,
-      "france": 1796031518.4640522
+      "algeria": 1796031696.6096528,
+      "france": 1796031700.9287431
     },
     "last_deal_post_times": {
-      "algeria": 1796031341.0007806
+      "algeria": 1796031696.6705606
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -45252,11 +45262,6 @@
     ],
     "1005010759680003": [
       {
-        "channel": "lodydeals",
-        "ts": 1795988148.1821215,
-        "price": 6.76
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1796027291.0578063,
         "price": 6.76
@@ -45285,6 +45290,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1795991297.3004868,
+        "price": 203.3
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796031690.7955153,
         "price": 203.3
       }
     ],
