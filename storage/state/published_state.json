@@ -1454,7 +1454,7 @@
     "1005012382148199": 1793500800.6950834,
     "1005010158485058": 1793543612.279949,
     "1005012910719451": 1795184387.5053294,
-    "1005006307798542": 1795961787.0742278,
+    "1005006307798542": 1796055190.6617765,
     "1005011787296177": 1795615767.5098379,
     "1005007375332966": 1793467173.1692383,
     "1005012543970886": 1793467209.762414,
@@ -4903,7 +4903,7 @@
     "Realme GT8 5G 12/256GB": 1795950774.140443,
     "MAONO T5 Wireless Mic": 1795950803.8092916,
     "Digital Weight Scale": 1795954437.2204785,
-    "SounPeats Space": 1795961787.0742278,
+    "SounPeats Space": 1796055190.6617765,
     "Ajazz NJ08 PAW3311  12800DPI": 1795968202.9523904,
     "Adapter Type C to A": 1795969125.1059716,
     "Redmi Note 17 4G (8/256GB)": 1795970225.8141196,
@@ -4957,7 +4957,6 @@
     "سيارة سباق صغيرة وتحكم عن بُعد": 1796053641.5934675
   },
   "published_post_keys": [
-    "zedstoreonline:40509",
     "zedstoreonline:40510",
     "aniscoupons:35398",
     "zedstoreonline:40511",
@@ -5956,11 +5955,12 @@
     "zedstoreonline:41094",
     "zedstoreonline:41095",
     "aniscoupons:36136",
-    "zedstoreonline:41096"
+    "zedstoreonline:41096",
+    "aniscoupons:36137"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796054817.5490806,
+  "last_run_time": 1796055190.6617765,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5987,12 +5987,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41096,
-      "last_check_time": 1796054819.6969895
+      "last_message_id": 41097,
+      "last_check_time": 1796055185.6091025
     },
     "aniscoupons": {
-      "last_message_id": 36136,
-      "last_check_time": 1796054655.637658
+      "last_message_id": 36138,
+      "last_check_time": 1796055194.0304072
     },
     "bnddeals": {
       "last_message_id": 51471,
@@ -41303,6 +41303,16 @@
       "price": 445.0,
       "timestamp": 1796054817.5490806,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36137": {
+      "channel_msg_id": 4425,
+      "product_id": "1005006307798542",
+      "title": "SounPeats Space",
+      "channel": "aniscoupons",
+      "source_msg_id": 36137,
+      "price": 35.0,
+      "timestamp": 1796055190.6617765,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41311,17 +41321,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796054822.1874855,
+    "last_deal_post_time": 1796055195.5202277,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796055005.603824,
+    "last_sweep_time": 1796055201.3353543,
     "last_sweep_times": {
-      "algeria": 1796054998.7859175,
-      "france": 1796055005.603824
+      "algeria": 1796055195.4688616,
+      "france": 1796055201.3353543
     },
     "last_deal_post_times": {
-      "algeria": 1796054822.1874855
+      "algeria": 1796055195.5202277
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44605,8 +44615,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "bnddeals:51325",
-    "lodydeals:46664",
     "zedstoreonline:40420",
     "bnddeals:51329",
     "zedstoreonline:40422",
@@ -45604,7 +45612,9 @@
     "aniscoupons:36130",
     "aniscoupons:36132",
     "zedstoreonline:41093",
-    "aniscoupons:36135"
+    "aniscoupons:36135",
+    "zedstoreonline:41097",
+    "aniscoupons:36138"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -46198,6 +46208,11 @@
         "channel": "zedstoreonline",
         "ts": 1796051164.2236545,
         "price": 289.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796055193.8365378,
+        "price": 289.79
       }
     ],
     "1005010210432531": [
@@ -47003,6 +47018,11 @@
         "channel": "lodydeals",
         "ts": 1796049505.953209,
         "price": 9.4
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796055185.4063592,
+        "price": 9.4
       }
     ],
     "1005011778621042": [
@@ -47066,6 +47086,13 @@
         "channel": "zedstoreonline",
         "ts": 1796054815.0723302,
         "price": 445.0
+      }
+    ],
+    "1005006307798542": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796055187.70758,
+        "price": 35.0
       }
     ]
   },
