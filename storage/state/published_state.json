@@ -1528,7 +1528,7 @@
     "1005009980316035": 1793542552.2730343,
     "1005005905462505": 1795951320.789797,
     "1005008248133489": 1794475825.54016,
-    "1005008684239370": 1795875169.8516784,
+    "1005008684239370": 1796024543.299596,
     "1005011583202464": 1795969677.7255073,
     "1005009921069024": 1795968014.2409863,
     "1005009916209766": 1794167239.3538153,
@@ -4279,7 +4279,7 @@
     "HONOR Pad X8a (4/64GB)": 1794683885.7547128,
     "Magcubic HY350 Max 900ANSI": 1794476813.180707,
     "Honor X9d (no charger)": 1794990160.20343,
-    "MAONO Wave T1 Mini Pro Wireless Lavalier Microphone": 1795875169.8516784,
+    "MAONO Wave T1 Mini Pro Wireless Lavalier Microphone": 1796024543.299596,
     "ميكروفون MAONO DGM20W لاسلكي للألعاب – تقليل الضوضاء مع إضاءة RGB، مثالي للبث المباشر والتسجيل والأل": 1793976348.7503736,
     "Ulanzi A21 Wireless Lavalier Microphone": 1793977272.9654846,
     "ميكروفون Ulanzi A100 لاسلكي صغير": 1795257430.9310815,
@@ -4833,7 +4833,6 @@
     "ACEFAST B1795W Car Charger With Cable 70cm": 1796024350.7084665
   },
   "published_post_keys": [
-    "zedstoreonline:40435",
     "bnddeals:51342",
     "aniscoupons:35305",
     "lodydeals:46687",
@@ -5832,11 +5831,12 @@
     "aniscoupons:36056",
     "bnddeals:51459",
     "bnddeals:51460",
-    "zedstoreonline:41015"
+    "zedstoreonline:41015",
+    "zedstoreonline:41016"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796024350.7084665,
+  "last_run_time": 1796024543.299596,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6192,
@@ -5863,8 +5863,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41015,
-      "last_check_time": 1796024352.786341
+      "last_message_id": 41016,
+      "last_check_time": 1796024545.4141417
     },
     "aniscoupons": {
       "last_message_id": 36058,
@@ -40067,6 +40067,16 @@
       "price": 9.4,
       "timestamp": 1796024350.7084665,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41016": {
+      "channel_msg_id": 4316,
+      "product_id": "1005008684239370",
+      "title": "MAONO Wave T1 Mini Pro Wireless Lavalier Microphone",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41016,
+      "price": 8.4,
+      "timestamp": 1796024543.299596,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40075,17 +40085,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796024354.4357998,
+    "last_deal_post_time": 1796024547.6084518,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796024360.0012023,
+    "last_sweep_time": 1796024554.2560842,
     "last_sweep_times": {
-      "algeria": 1796024354.4041853,
-      "france": 1796024360.0012023
+      "algeria": 1796024547.5575497,
+      "france": 1796024554.2560842
     },
     "last_deal_post_times": {
-      "algeria": 1796024354.4357998
+      "algeria": 1796024547.6084518
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44928,57 +44938,6 @@
         "price": 6.76
       }
     ],
-    "1005012726037568": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1795978881.3072157,
-        "price": 6.54
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795979253.6057029,
-        "price": 6.5
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795979820.047337,
-        "price": 6.5
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1795979823.45715,
-        "price": 6.5
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795980174.2456722,
-        "price": 6.5
-      }
-    ],
-    "1005010707075064": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1795979061.5576859,
-        "price": 10.5
-      }
-    ],
-    "1005012582348584": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1795979432.5107343,
-        "price": 15.5
-      },
-      {
-        "channel": "bnddeals",
-        "ts": 1795979439.0195346,
-        "price": 15.5
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1795979624.698653,
-        "price": 15.5
-      }
-    ],
     "1005012741268303": [
       {
         "channel": "lodydeals",
@@ -45024,6 +44983,13 @@
         "channel": "bnddeals",
         "ts": 1796021966.958982,
         "price": 2.2
+      }
+    ],
+    "1005008684239370": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796024540.3152094,
+        "price": 8.4
       }
     ]
   },
