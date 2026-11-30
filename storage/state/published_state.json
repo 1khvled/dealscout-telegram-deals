@@ -1811,7 +1811,7 @@
     "1005009104334975": 1795806397.1514552,
     "1005012474727998": 1794320674.833981,
     "1005006807619368": 1795195549.9206557,
-    "1005010653559191": 1796026004.4027581,
+    "1005010653559191": 1796072666.2904255,
     "COUPON_CLAIM_zedstoreonline_39827": 1794363974.314961,
     "1005012197291105": 1796054646.693492,
     "1005010179192246": 1794486542.3386803,
@@ -4522,7 +4522,7 @@
     "Kingston DataTraveler 128GB": 1795249207.7202265,
     "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
     "Kootion X15 M.2 NVMe 256GB": 1794346230.0535362,
-    "Baseus BS2 Lite": 1796026004.4027581,
+    "Baseus BS2 Lite": 1796072666.2904255,
     "حجز وتجدد كوبونات 11.11": 1794363974.314961,
     "Huawei Pura 90s Pro Max 12/256GB": 1794390200.6061625,
     "OnePlus 13": 1794486549.7011836,
@@ -5005,7 +5005,6 @@
     "Magcubic HY350 580ANSI": 1796072111.8803346
   },
   "published_post_keys": [
-    "lodydeals:46767",
     "lodydeals:46768",
     "aniscoupons:35433",
     "lodydeals:46770",
@@ -6004,11 +6003,12 @@
     "zedstoreonline:41141",
     "zedstoreonline:41142",
     "zedstoreonline:41143",
-    "zedstoreonline:41144"
+    "zedstoreonline:41144",
+    "zedstoreonline:41145"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796072111.8803346,
+  "last_run_time": 1796072666.2904255,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6035,8 +6035,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41144,
-      "last_check_time": 1796072114.0250616
+      "last_message_id": 41145,
+      "last_check_time": 1796072668.433309
     },
     "aniscoupons": {
       "last_message_id": 36166,
@@ -41880,6 +41880,16 @@
       "price": 79.4,
       "timestamp": 1796072111.8803346,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41145": {
+      "channel_msg_id": 4479,
+      "product_id": "1005010653559191",
+      "title": "Baseus BS2 Lite",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41145,
+      "price": 8.9,
+      "timestamp": 1796072666.2904255,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41888,17 +41898,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796072116.9071815,
+    "last_deal_post_time": 1796072671.2229857,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796072479.7255573,
+    "last_sweep_time": 1796072678.2679358,
     "last_sweep_times": {
-      "algeria": 1796072473.429787,
-      "france": 1796072479.7255573
+      "algeria": 1796072671.1577911,
+      "france": 1796072678.2679358
     },
     "last_deal_post_times": {
-      "algeria": 1796072116.9071815
+      "algeria": 1796072671.2229857
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46791,11 +46801,6 @@
   "competitor_product_sightings": {
     "1005011557016158": [
       {
-        "channel": "aniscoupons",
-        "ts": 1796028942.5291905,
-        "price": 289.79
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1796051164.2236545,
         "price": 289.7
@@ -46900,19 +46905,14 @@
         "channel": "aniscoupons",
         "ts": 1796032075.3647275,
         "price": 8.91
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796072663.723492,
+        "price": 8.9
       }
     ],
     "1005012726037568": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796028759.3463235,
-        "price": 6.5
-      },
-      {
-        "channel": "bnddeals",
-        "ts": 1796028770.5872133,
-        "price": 6.5
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1796047123.43599,
@@ -46950,11 +46950,6 @@
     ],
     "1005009313079431": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1796028390.0258236,
-        "price": 38.9
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1796032073.8904943,
         "price": 38.9
@@ -46982,21 +46977,11 @@
     "1005007916078341": [
       {
         "channel": "aniscoupons",
-        "ts": 1796028202.2402463,
-        "price": 48.99
-      },
-      {
-        "channel": "aniscoupons",
         "ts": 1796054650.8222404,
         "price": 48.99
       }
     ],
     "1005013516945692": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796028763.7906878,
-        "price": 487.7
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1796043988.0377784,
@@ -47009,11 +46994,6 @@
       }
     ],
     "1005010369693975": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796029121.135431,
-        "price": 9.9
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1796040127.624096,
@@ -47041,11 +47021,6 @@
       }
     ],
     "1005012577991043": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796029308.9066503,
-        "price": 273.7
-      },
       {
         "channel": "aniscoupons",
         "ts": 1796055739.358534,
