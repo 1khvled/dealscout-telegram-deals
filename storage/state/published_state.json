@@ -1967,7 +1967,7 @@
     "1005009649241196": 1795290145.0386395,
     "1005007097015654": 1795290732.7583535,
     "1005007805749110": 1795290738.086464,
-    "1005009319376059": 1795975384.7112808,
+    "1005009319376059": 1796062365.691377,
     "1005011974295002": 1796048045.4104652,
     "1005010063967666": 1796042147.0536041,
     "1005009873824892": 1795346646.0617936,
@@ -4738,7 +4738,7 @@
     "Electric Lint Remover": 1795290732.7583535,
     "500mL Water Bottle": 1795290738.086464,
     "WALRAM 2.5  sata 480GB": 1795294136.0974371,
-    "WALRAM  M.2 NVMe SSD 512GB": 1795863618.2339473,
+    "WALRAM  M.2 NVMe SSD 512GB": 1796062365.691377,
     "VIVO X300 Ultra 12/256": 1795947655.8589745,
     "Lenovo Legion Y900 11 Tablet CN Version": 1795337128.5106091,
     "WALRAM 2.5  sata 480GB": 1795381363.7169378,
@@ -4971,7 +4971,6 @@
     "MACHENIKE G1 Wireless": 1796059977.573832
   },
   "published_post_keys": [
-    "aniscoupons:35406",
     "aniscoupons:35407",
     "aniscoupons:35408",
     "zedstoreonline:40521",
@@ -5970,11 +5969,12 @@
     "aniscoupons:36146",
     "aniscoupons:36147",
     "zedstoreonline:41118",
-    "aniscoupons:36148"
+    "aniscoupons:36148",
+    "aniscoupons:36149"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796062186.752605,
+  "last_run_time": 1796062365.691377,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -6005,8 +6005,8 @@
       "last_check_time": 1796061447.4610188
     },
     "aniscoupons": {
-      "last_message_id": 36148,
-      "last_check_time": 1796062188.8822937
+      "last_message_id": 36149,
+      "last_check_time": 1796062367.9055095
     },
     "bnddeals": {
       "last_message_id": 51472,
@@ -6799,7 +6799,7 @@
     "1005009649241196": 3.29,
     "1005007097015654": 5.69,
     "1005007805749110": 4.09,
-    "1005009319376059": 45.0,
+    "1005009319376059": 50.7,
     "1005011974295002": 878.9,
     "1005010063967666": 111.9,
     "1005009873824892": 211.5,
@@ -41529,6 +41529,16 @@
       "price": 177.9,
       "timestamp": 1796062186.752605,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36149": {
+      "channel_msg_id": 4448,
+      "product_id": "1005009319376059",
+      "title": "WALRAM  M.2 NVMe SSD 512GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36149,
+      "price": 50.7,
+      "timestamp": 1796062365.691377,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41537,17 +41547,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796062190.464445,
+    "last_deal_post_time": 1796062369.4148548,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796062196.9562771,
+    "last_sweep_time": 1796062374.5981355,
     "last_sweep_times": {
-      "algeria": 1796062190.410179,
-      "france": 1796062196.9562771
+      "algeria": 1796062369.347887,
+      "france": 1796062374.5981355
     },
     "last_deal_post_times": {
-      "algeria": 1796062190.464445
+      "algeria": 1796062369.4148548
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -42456,7 +42466,7 @@
     "1005009649241196": "lodydeals",
     "1005007097015654": "lodydeals",
     "1005007805749110": "lodydeals",
-    "1005009319376059": "lodydeals",
+    "1005009319376059": "aniscoupons",
     "1005011974295002": "aniscoupons",
     "1005010063967666": "aniscoupons",
     "1005009873824892": "bnddeals",
@@ -46493,11 +46503,6 @@
     ],
     "1005012773302941": [
       {
-        "channel": "bnddeals",
-        "ts": 1796019043.7629929,
-        "price": 15.3
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1796025271.952447,
         "price": 9.8
@@ -47457,6 +47462,13 @@
         "channel": "aniscoupons",
         "ts": 1796062182.2134902,
         "price": 177.9
+      }
+    ],
+    "1005009319376059": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796062362.8747237,
+        "price": 50.7
       }
     ]
   },
