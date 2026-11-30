@@ -28,8 +28,8 @@
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 760,
-      "published": 562,
+      "seen": 761,
+      "published": 563,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 751,
-      "published": 522,
+      "seen": 752,
+      "published": 523,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -2087,7 +2087,8 @@
       272.0,
       272.0,
       272.0,
-      272.0
+      272.0,
+      273.0
     ],
     "1005008248024782": [
       13.47
@@ -2640,23 +2641,15 @@
     ]
   },
   "counters": {
-    "scored": 2288,
-    "verdict_publish": 2199,
+    "scored": 2289,
+    "verdict_publish": 2200,
     "verdict_hold": 88,
     "verdict_skip": 1,
-    "published": 1860,
+    "published": 1861,
     "skipped": 0
   },
-  "score_sum": 168053.57,
+  "score_sum": 168122.69,
   "recent_decisions": [
-    {
-      "ts": 1795885983,
-      "channel": "zedstoreonline",
-      "category": "phones",
-      "product_id": "1005010656922924",
-      "score": 76.29,
-      "verdict": "publish"
-    },
     {
       "ts": 1795886373,
       "channel": "zedstoreonline",
@@ -4248,7 +4241,15 @@
       "product_id": "1005010210432531",
       "score": 75.39,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796032794,
+      "channel": "zedstoreonline",
+      "category": "phones",
+      "product_id": "1005012574108028",
+      "score": 69.12,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796032237.3500395
+  "updated_at": 1796032797.3426893
 }

@@ -1122,7 +1122,7 @@
     "9998885747": 1790965747.5380507,
     "1005010129356058": 1793956183.6769423,
     "9998885993": 1790965993.3792443,
-    "1005012574108028": 1795947294.004052,
+    "1005012574108028": 1796032797.235433,
     "1005008599340405": 1791638441.843642,
     "1005007572968437": 1790969442.7810974,
     "1005009120957437": 1790970941.2570727,
@@ -4505,7 +4505,7 @@
     "S80 Flash Drive USB 3.2 Type-A 128GB": 1794649534.468107,
     "ATK VXE Dragonfly V3 PRO": 1794733838.2777092,
     "Kingston DataTraveler USB 128GB": 1795501553.790957,
-    "Honor X80 Pro Max 8/128": 1795947294.004052,
+    "Honor X80 Pro Max 8/128": 1796032797.235433,
     "ماوس فخم Logitech G502 Hero": 1794591008.1982286,
     "ماوس لاسلكي Delux M800 Mini Series": 1795810993.7904139,
     "Lexar V400 USB3.0 64GB": 1794593403.339319,
@@ -4869,7 +4869,6 @@
     "Toocki 2PCS 3A cable 1M and 2M": 1796030590.2229488
   },
   "published_post_keys": [
-    "aniscoupons:35328",
     "aniscoupons:35329",
     "zedstoreonline:40461",
     "bnddeals:51355",
@@ -5868,11 +5867,12 @@
     "zedstoreonline:41035",
     "aniscoupons:36079",
     "zedstoreonline:41036",
-    "zedstoreonline:41037"
+    "zedstoreonline:41037",
+    "zedstoreonline:41038"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796032237.2640994,
+  "last_run_time": 1796032797.235433,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6194,
@@ -5899,8 +5899,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41037,
-      "last_check_time": 1796032239.3768277
+      "last_message_id": 41038,
+      "last_check_time": 1796032799.3801522
     },
     "aniscoupons": {
       "last_message_id": 36082,
@@ -5986,7 +5986,7 @@
     "1005011991145678": 0.8,
     "1005011682821623": 0.8,
     "1005009774318553": 43.58,
-    "1005012574108028": 272.0,
+    "1005012574108028": 273.0,
     "1005008599340405": 48.7,
     "1005007572968437": 17.47,
     "1005009120957437": 189.21,
@@ -40408,6 +40408,16 @@
       "price": 133.8,
       "timestamp": 1796032237.2640994,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41038": {
+      "channel_msg_id": 4346,
+      "product_id": "1005012574108028",
+      "title": "Honor X80 Pro Max 8/128",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41038,
+      "price": 273.0,
+      "timestamp": 1796032797.235433,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40416,17 +40426,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796032242.2110326,
+    "last_deal_post_time": 1796032801.8952947,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796032614.205824,
+    "last_sweep_time": 1796032806.4465902,
     "last_sweep_times": {
-      "algeria": 1796032609.5518863,
-      "france": 1796032614.205824
+      "algeria": 1796032801.8259535,
+      "france": 1796032806.4465902
     },
     "last_deal_post_times": {
-      "algeria": 1796032242.2110326
+      "algeria": 1796032801.8952947
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -45599,6 +45609,13 @@
         "channel": "zedstoreonline",
         "ts": 1796032064.112846,
         "price": 16.1
+      }
+    ],
+    "1005012574108028": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796032794.776892,
+        "price": 273.0
       }
     ]
   },
