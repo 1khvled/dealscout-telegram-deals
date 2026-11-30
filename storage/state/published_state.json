@@ -1996,7 +1996,7 @@
     "1005006995294624": 1795967650.0644734,
     "1005012899783721": 1796051526.2848911,
     "1005013423776757": 1795603012.8186684,
-    "1005012383444183": 1795954249.963055,
+    "1005012383444183": 1796055370.4905193,
     "1005013519635614": 1795546736.9831076,
     "33061115247": 1795547454.3449724,
     "1005012374298987": 1795725779.0574965,
@@ -4790,7 +4790,7 @@
     "Godox C01 Kit 2 Microphone Lavalier": 1795970777.3197114,
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": 1795718888.2253578,
     "سماعات SOUNDPEATS C30": 1795558896.5588944,
-    "OPPO Enco Buds 3": 1795862546.7561157,
+    "OPPO Enco Buds 3": 1796055370.4905193,
     "realme P4  8/256": 1795947325.016372,
     "ATTACK SHARK V6": 1795958841.1492333,
     "Outdoor Camping Hammock": 1795603012.8186684,
@@ -4957,7 +4957,6 @@
     "سيارة سباق صغيرة وتحكم عن بُعد": 1796053641.5934675
   },
   "published_post_keys": [
-    "zedstoreonline:40510",
     "aniscoupons:35398",
     "zedstoreonline:40511",
     "aniscoupons:35399",
@@ -5956,11 +5955,12 @@
     "zedstoreonline:41095",
     "aniscoupons:36136",
     "zedstoreonline:41096",
-    "aniscoupons:36137"
+    "aniscoupons:36137",
+    "zedstoreonline:41098"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796055190.6617765,
+  "last_run_time": 1796055370.4905193,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5987,8 +5987,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41097,
-      "last_check_time": 1796055185.6091025
+      "last_message_id": 41098,
+      "last_check_time": 1796055372.636544
     },
     "aniscoupons": {
       "last_message_id": 36138,
@@ -6813,7 +6813,7 @@
     "1005006995294624": 12.27,
     "1005012899783721": 6.8,
     "1005013423776757": 3.52,
-    "1005012383444183": 22.35,
+    "1005012383444183": 22.3,
     "1005013519635614": 273.26,
     "33061115247": 10.09,
     "1005012374298987": 26.6,
@@ -41313,6 +41313,16 @@
       "price": 35.0,
       "timestamp": 1796055190.6617765,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41098": {
+      "channel_msg_id": 4426,
+      "product_id": "1005012383444183",
+      "title": "OPPO Enco Buds 3",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41098,
+      "price": 22.3,
+      "timestamp": 1796055370.4905193,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41321,17 +41331,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796055195.5202277,
+    "last_deal_post_time": 1796055375.4614456,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796055201.3353543,
+    "last_sweep_time": 1796055382.249814,
     "last_sweep_times": {
-      "algeria": 1796055195.4688616,
-      "france": 1796055201.3353543
+      "algeria": 1796055375.3972027,
+      "france": 1796055382.249814
     },
     "last_deal_post_times": {
-      "algeria": 1796055195.5202277
+      "algeria": 1796055375.4614456
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -42271,7 +42281,7 @@
     "1005006995294624": "ecksdeal",
     "1005012899783721": "zedstoreonline",
     "1005013423776757": "lodydeals",
-    "1005012383444183": "aniscoupons",
+    "1005012383444183": "zedstoreonline",
     "1005013519635614": "aniscoupons",
     "33061115247": "lodydeals",
     "1005012374298987": "zedstoreonline",
@@ -47093,6 +47103,13 @@
         "channel": "aniscoupons",
         "ts": 1796055187.70758,
         "price": 35.0
+      }
+    ],
+    "1005012383444183": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796055367.213296,
+        "price": 22.3
       }
     ]
   },
