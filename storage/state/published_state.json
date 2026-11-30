@@ -1833,7 +1833,7 @@
     "1005011936109841": 1794475842.5666552,
     "1005012333024137": 1794649534.468107,
     "1005007822635375": 1794852953.5188413,
-    "1005001849536579": 1795871855.328107,
+    "1005001849536579": 1796065120.9124997,
     "1005006967391791": 1794476797.164376,
     "1005013288890301": 1794477157.5349603,
     "1005013089015192": 1795185813.1399975,
@@ -4550,7 +4550,7 @@
     "Lenovo Legion Y700 12/256GB": 1794475842.5666552,
     "S80 USB 3.2 Flash Drive 128GB": 1794475849.927629,
     "FANTECH SHOOTER III": 1794666179.4152045,
-    "MAONO PM360TR Condenser Microphone": 1795521712.1644876,
+    "MAONO PM360TR Condenser Microphone": 1796065120.9124997,
     "Machenike G5 Pro Gaming Controller": 1794476797.164376,
     "Webcam EMEET C100 1080P": 1794477157.5349603,
     "FIFINE 1440p Full HD PC Webcam with Microphone": 1794650936.0000904,
@@ -4979,7 +4979,6 @@
     "سماعات احترافية مخصصة للاستماع الدقيق ومراقبة الصوت أثناء": 1796064199.4946666
   },
   "published_post_keys": [
-    "aniscoupons:35416",
     "zedstoreonline:40530",
     "lodydeals:46760",
     "zedstoreonline:40531",
@@ -5978,11 +5977,12 @@
     "aniscoupons:36152",
     "zedstoreonline:41125",
     "zedstoreonline:41126",
-    "aniscoupons:36153"
+    "aniscoupons:36153",
+    "zedstoreonline:41127"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796064768.9717681,
+  "last_run_time": 1796065120.9124997,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -6009,8 +6009,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41126,
-      "last_check_time": 1796064757.3158753
+      "last_message_id": 41127,
+      "last_check_time": 1796065123.008509
     },
     "aniscoupons": {
       "last_message_id": 36153,
@@ -41659,6 +41659,16 @@
       "price": 37.57,
       "timestamp": 1796064768.9717681,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41127": {
+      "channel_msg_id": 4460,
+      "product_id": "1005001849536579",
+      "title": "MAONO PM360TR Condenser Microphone",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41127,
+      "price": 20.3,
+      "timestamp": 1796065120.9124997,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41667,17 +41677,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796064772.4840171,
+    "last_deal_post_time": 1796065125.1608577,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796064930.4145145,
+    "last_sweep_time": 1796065131.8320024,
     "last_sweep_times": {
-      "algeria": 1796064925.2687101,
-      "france": 1796064930.4145145
+      "algeria": 1796065125.1188438,
+      "france": 1796065131.8320024
     },
     "last_deal_post_times": {
-      "algeria": 1796064772.4840171
+      "algeria": 1796065125.1608577
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -42454,7 +42464,7 @@
     "1005012650636759": "lodydeals",
     "1005011936109841": "lodydeals",
     "1005012333024137": "aniscoupons",
-    "1005001849536579": "aniscoupons",
+    "1005001849536579": "zedstoreonline",
     "1005006967391791": "zedstoreonline",
     "1005013288890301": "zedstoreonline",
     "1005013089015192": "aniscoupons",
@@ -47653,6 +47663,13 @@
         "channel": "aniscoupons",
         "ts": 1796064759.756233,
         "price": 37.57
+      }
+    ],
+    "1005001849536579": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796065110.7862391,
+        "price": 20.3
       }
     ]
   },
