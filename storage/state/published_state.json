@@ -1835,7 +1835,7 @@
     "1005013485724377": 1795863465.6979449,
     "1005012783197164": 1794606646.2896297,
     "1005012993724126": 1794515920.3397443,
-    "1005012726037568": 1796026382.6619143,
+    "1005012726037568": 1796047126.7540076,
     "1005011940143389": 1795291139.3742876,
     "1005010374799328": 1794524370.7043138,
     "1005010487219975": 1794524381.8060858,
@@ -4832,7 +4832,7 @@
     "HAYLOU Solar Lite 2 AMOLED": 1795806410.735781,
     "HAYLOU Watch 4S GPS Smartwatch": 1795806576.0435193,
     "HAYLOU Solar Ultra GPS AMOLED": 1795806581.609375,
-    "KOOTION SATA SSD 128GB   6.5": 1795808592.9813356,
+    "KOOTION SATA SSD 128GB   6.5": 1796047126.7540076,
     "مايكروفون ديناميكي Maono PD100X Dynamic USB/XLR Mic": 1795810074.8482933,
     "نقاط راهم نادرين أكثر من بطاطا وزيت كاش واحد عندو": 1795811369.389761,
     "الحححححق باآآآآاطل": 1795814491.8646457,
@@ -4927,7 +4927,6 @@
     "Kemei KM-418 Professional Hair Trimmer Electric Hair Clipper": 1796046740.3111641
   },
   "published_post_keys": [
-    "aniscoupons:35373",
     "lodydeals:46718",
     "zedstoreonline:40487",
     "aniscoupons:35374",
@@ -5926,11 +5925,12 @@
     "zedstoreonline:41071",
     "aniscoupons:36115",
     "zedstoreonline:41072",
-    "aniscoupons:36116"
+    "aniscoupons:36116",
+    "zedstoreonline:41074"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796046747.0117874,
+  "last_run_time": 1796047126.7540076,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5957,8 +5957,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41072,
-      "last_check_time": 1796046742.3981612
+      "last_message_id": 41074,
+      "last_check_time": 1796047128.9021654
     },
     "aniscoupons": {
       "last_message_id": 36116,
@@ -40947,6 +40947,16 @@
       "price": 9.8,
       "timestamp": 1796046747.0117874,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41074": {
+      "channel_msg_id": 4393,
+      "product_id": "1005012726037568",
+      "title": "KOOTION SATA SSD 128GB   6.5",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41074,
+      "price": 6.5,
+      "timestamp": 1796047126.7540076,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40955,17 +40965,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796046750.3599925,
+    "last_deal_post_time": 1796047131.7434783,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796046952.210047,
+    "last_sweep_time": 1796047138.414648,
     "last_sweep_times": {
-      "algeria": 1796046939.811809,
-      "france": 1796046952.210047
+      "algeria": 1796047131.6769276,
+      "france": 1796047138.414648
     },
     "last_deal_post_times": {
-      "algeria": 1796046750.3599925
+      "algeria": 1796047131.7434783
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41753,7 +41763,7 @@
     "1005013485724377": "aniscoupons",
     "1005012783197164": "lodydeals",
     "1005012993724126": "aniscoupons",
-    "1005012726037568": "aniscoupons",
+    "1005012726037568": "zedstoreonline",
     "1005011940143389": "lodydeals",
     "1005010374799328": "lodydeals",
     "1005010487219975": "lodydeals",
@@ -44234,7 +44244,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35277",
     "bnddeals:51318",
     "bnddeals:51319",
     "zedstoreonline:40415",
@@ -45233,7 +45242,8 @@
     "aniscoupons:36111",
     "lodydeals:47069",
     "zedstoreonline:41069",
-    "aniscoupons:36113"
+    "aniscoupons:36113",
+    "zedstoreonline:41073"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -45991,6 +46001,11 @@
         "channel": "bnddeals",
         "ts": 1796028770.5872133,
         "price": 6.5
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796047123.43599,
+        "price": 6.5
       }
     ],
     "1005012927159948": [
@@ -46206,6 +46221,11 @@
         "channel": "aniscoupons",
         "ts": 1796042514.384656,
         "price": 138.7
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796047122.130772,
+        "price": 138.0
       }
     ],
     "1005013361453762": [
