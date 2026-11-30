@@ -1949,7 +1949,7 @@
     "COUPONS_67c5d85c": 1795768421.328644,
     "COUPONS_Black Friday & Cyber Monday": 1795768421.328644,
     "1005013612885095": 1795282393.4390564,
-    "1005009120961416": 1795950821.4055922,
+    "1005009120961416": 1796043809.867116,
     "1005006460821282": 1795808969.6852784,
     "1005007038424043": 1795283249.1787498,
     "1005010439285778": 1795290129.2736075,
@@ -4692,7 +4692,7 @@
     "GIGABYTE B550M K AM4 Motherboard": 1795265573.5780053,
     "KingSpec DDR4 16GB 3200Mhz": 1795546166.1725361,
     "ماوس لاسلكي Aula Kunlun L5 Magnetic": 1795282393.4390564,
-    "ASROCK B850M STEEL LEGEND": 1795950821.4055922,
+    "ASROCK B850M STEEL LEGEND": 1796043809.867116,
     "لوووووووووووووووووووز": 1795282419.1354063,
     "Men's Watch Business": 1795290129.2736075,
     "LAXASFIT Men Watch": 1795290139.8130522,
@@ -4917,7 +4917,6 @@
     "Baseus 70W Fast Charger": 1796043076.2178516
   },
   "published_post_keys": [
-    "bnddeals:51364",
     "bnddeals:51366",
     "aniscoupons:35365",
     "ecksdeal:6112",
@@ -5916,11 +5915,12 @@
     "aniscoupons:36101",
     "zedstoreonline:41062",
     "aniscoupons:36103",
-    "zedstoreonline:41063"
+    "zedstoreonline:41063",
+    "aniscoupons:36104"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796043263.4379387,
+  "last_run_time": 1796043809.867116,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5951,8 +5951,8 @@
       "last_check_time": 1796043265.535017
     },
     "aniscoupons": {
-      "last_message_id": 36103,
-      "last_check_time": 1796043085.4369063
+      "last_message_id": 36104,
+      "last_check_time": 1796043812.010622
     },
     "bnddeals": {
       "last_message_id": 51471,
@@ -40815,6 +40815,16 @@
       "price": 27.5,
       "timestamp": 1796043263.4379387,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36104": {
+      "channel_msg_id": 4381,
+      "product_id": "1005009120961416",
+      "title": "ASROCK B850M STEEL LEGEND",
+      "channel": "aniscoupons",
+      "source_msg_id": 36104,
+      "price": 212.0,
+      "timestamp": 1796043809.867116,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40823,17 +40833,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796043267.4509466,
+    "last_deal_post_time": 1796043813.7286003,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796043625.157386,
+    "last_sweep_time": 1796043826.3176908,
     "last_sweep_times": {
-      "algeria": 1796043619.070486,
-      "france": 1796043625.157386
+      "algeria": 1796043813.6626396,
+      "france": 1796043826.3176908
     },
     "last_deal_post_times": {
-      "algeria": 1796043267.4509466
+      "algeria": 1796043813.7286003
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -46216,6 +46226,13 @@
         "channel": "zedstoreonline",
         "ts": 1796043260.3564842,
         "price": 27.5
+      }
+    ],
+    "1005009120961416": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796043805.6604664,
+        "price": 212.0
       }
     ]
   },
