@@ -1124,7 +1124,7 @@
     "1005009281115306": 1796038480.8126006,
     "1005011797801269": 1791203753.790013,
     "1005007168829266": 1795081619.0346873,
-    "1005012406142215": 1796038846.1908848,
+    "1005012406142215": 1796075606.4408033,
     "1005007345398413": 1790943717.3545928,
     "1005012504076921": 1791236011.4353654,
     "1005008715050858": 1791033345.3970714,
@@ -4486,7 +4486,7 @@
     "iQOO Z11 Turbo 12/256GB": 1795776467.35243,
     "CMF Buds 2a ANC": 1794166876.875887,
     "Ajazz NK61 Wired Mechanical Keyboard": 1794167239.3538153,
-    "Honor Win Turbo": 1795873889.7901368,
+    "Honor Win Turbo": 1796075606.4408033,
     "POCO PAD C1 4/64": 1794171698.893023,
     "Smailwolf L80 Wireless Headset": 1794171706.368645,
     "KOOTION SSD SATA3 480GB": 1794503164.1120768,
@@ -5021,7 +5021,6 @@
     "⏺": 1796074870.5746672
   },
   "published_post_keys": [
-    "zedstoreonline:40545",
     "aniscoupons:35436",
     "aniscoupons:35438",
     "bnddeals:51384",
@@ -6020,11 +6019,12 @@
     "zedstoreonline:41147",
     "bnddeals:51476",
     "aniscoupons:36168",
-    "zedstoreonline:41149"
+    "zedstoreonline:41149",
+    "aniscoupons:36169"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796074870.5746672,
+  "last_run_time": 1796075606.4408033,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6055,8 +6055,8 @@
       "last_check_time": 1796074870.8214626
     },
     "aniscoupons": {
-      "last_message_id": 36168,
-      "last_check_time": 1796074510.4579434
+      "last_message_id": 36169,
+      "last_check_time": 1796075608.5880227
     },
     "bnddeals": {
       "last_message_id": 51476,
@@ -6117,7 +6117,7 @@
     "1005009281115306": 11.75,
     "1005011797801269": 55.78,
     "1005007168829266": 16.5,
-    "1005012406142215": 357.0,
+    "1005012406142215": 358.4,
     "1005008390562391": 11.79,
     "1005007345398413": 14.3,
     "1005012504076921": 257.4,
@@ -41979,6 +41979,16 @@
       "price": null,
       "timestamp": 1796074870.5746672,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36169": {
+      "channel_msg_id": 4487,
+      "product_id": "1005012406142215",
+      "title": "Honor Win Turbo",
+      "channel": "aniscoupons",
+      "source_msg_id": 36169,
+      "price": 358.4,
+      "timestamp": 1796075606.4408033,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41987,17 +41997,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796074872.7976363,
+    "last_deal_post_time": 1796075610.0201724,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796075425.2589648,
+    "last_sweep_time": 1796075614.4531393,
     "last_sweep_times": {
-      "algeria": 1796075419.9238129,
-      "france": 1796075425.2589648
+      "algeria": 1796075609.952661,
+      "france": 1796075614.4531393
     },
     "last_deal_post_times": {
-      "algeria": 1796074872.7976363
+      "algeria": 1796075610.0201724
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -42034,7 +42044,7 @@
     "1005007168829266": "bnddeals",
     "1005008880082336": "zedstoreonline",
     "1005010453516983": "megaphonna",
-    "1005012406142215": "zedstoreonline",
+    "1005012406142215": "aniscoupons",
     "1005008390562391": "lodydeals",
     "1005007345398413": "bnddeals",
     "1005012504076921": "megaphonna",
@@ -46911,16 +46921,6 @@
     "1005010210432531": [
       {
         "channel": "zedstoreonline",
-        "ts": 1796032235.123949,
-        "price": 133.8
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1796032240.9601557,
-        "price": 133.8
-      },
-      {
-        "channel": "zedstoreonline",
         "ts": 1796053355.7238548,
         "price": 133.8
       }
@@ -46956,11 +46956,6 @@
     ],
     "1005012325373696": [
       {
-        "channel": "aniscoupons",
-        "ts": 1796031690.7955153,
-        "price": 203.3
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1796038290.7038877,
         "price": 203.3
@@ -46973,19 +46968,7 @@
         "price": 15.54
       }
     ],
-    "1005010706574985": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796031339.9149158,
-        "price": 9.68
-      }
-    ],
     "1005010653559191": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796032075.3647275,
-        "price": 8.91
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1796072663.723492,
@@ -47032,11 +47015,6 @@
       }
     ],
     "1005009313079431": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796032073.8904943,
-        "price": 38.9
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1796052798.692344,
@@ -47131,11 +47109,6 @@
     ],
     "1005008430147176": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1796031329.4230762,
-        "price": 20.5
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1796034442.8182778,
         "price": 20.56
@@ -47157,11 +47130,6 @@
       }
     ],
     "1005010706590867": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796032064.112846,
-        "price": 16.1
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1796051158.9465997,
@@ -47319,6 +47287,11 @@
         "channel": "zedstoreonline",
         "ts": 1796038843.6453311,
         "price": 357.0
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796075604.2275143,
+        "price": 358.4
       }
     ],
     "1005010141682336": [
