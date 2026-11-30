@@ -2053,7 +2053,7 @@
     "ADHOC_aniscoupons_35818": 1795811369.389761,
     "TAJMI3AT_lodydeals_46985": 1795814491.8646457,
     "1005005429986681": 1795815415.2610617,
-    "1005013516945692": 1796028766.2910864,
+    "1005013516945692": 1796043990.5041685,
     "1005007792189142": 1795818897.6959238,
     "1005010572861466": 1795819829.0642247,
     "1005011568295224": 1795820013.4851985,
@@ -3508,7 +3508,8 @@
     "Unihertz 8849 Hike  12/512GB",
     "Hagibis Retractable 70W GaN Charger",
     "Unihertz SHARK  12/256GB",
-    "Baseus 70W Fast Charger"
+    "Baseus 70W Fast Charger",
+    "OnePlus ACE 7 12/256"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4914,10 +4915,10 @@
     "Unihertz 8849 Hike  12/512GB": 1796041053.9037812,
     "Hagibis Retractable 70W GaN Charger": 1796041597.5991735,
     "Unihertz SHARK  12/256GB": 1796041966.5252275,
-    "Baseus 70W Fast Charger": 1796043076.2178516
+    "Baseus 70W Fast Charger": 1796043076.2178516,
+    "OnePlus ACE 7 12/256": 1796043990.5041685
   },
   "published_post_keys": [
-    "bnddeals:51366",
     "aniscoupons:35365",
     "ecksdeal:6112",
     "ecksdeal:6113",
@@ -5916,11 +5917,12 @@
     "zedstoreonline:41062",
     "aniscoupons:36103",
     "zedstoreonline:41063",
-    "aniscoupons:36104"
+    "aniscoupons:36104",
+    "zedstoreonline:41064"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796043809.867116,
+  "last_run_time": 1796043990.5041685,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5947,8 +5949,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41063,
-      "last_check_time": 1796043265.535017
+      "last_message_id": 41064,
+      "last_check_time": 1796043992.6152985
     },
     "aniscoupons": {
       "last_message_id": 36104,
@@ -40825,6 +40827,16 @@
       "price": 212.0,
       "timestamp": 1796043809.867116,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41064": {
+      "channel_msg_id": 4382,
+      "product_id": "1005013516945692",
+      "title": "OnePlus ACE 7 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41064,
+      "price": 487.7,
+      "timestamp": 1796043990.5041685,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -40833,17 +40845,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796043813.7286003,
+    "last_deal_post_time": 1796043994.781974,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796043826.3176908,
+    "last_sweep_time": 1796043999.9996507,
     "last_sweep_times": {
-      "algeria": 1796043813.6626396,
-      "france": 1796043826.3176908
+      "algeria": 1796043994.7310827,
+      "france": 1796043999.9996507
     },
     "last_deal_post_times": {
-      "algeria": 1796043813.7286003
+      "algeria": 1796043994.781974
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41846,7 +41858,7 @@
     "ADHOC_aniscoupons_35818": "aniscoupons",
     "TAJMI3AT_lodydeals_46985": "lodydeals",
     "1005005429986681": "lodydeals",
-    "1005013516945692": "aniscoupons",
+    "1005013516945692": "zedstoreonline",
     "1005007792189142": "zedstoreonline",
     "1005010572861466": "zedstoreonline",
     "1005011568295224": "zedstoreonline",
@@ -43309,7 +43321,8 @@
     "Unihertz 8849 Hike  12/512GB": "zedstoreonline",
     "Hagibis Retractable 70W GaN Charger": "zedstoreonline",
     "Unihertz SHARK  12/256GB": "zedstoreonline",
-    "Baseus 70W Fast Charger": "zedstoreonline"
+    "Baseus 70W Fast Charger": "zedstoreonline",
+    "OnePlus ACE 7 12/256": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -45971,6 +45984,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1796028763.7906878,
+        "price": 487.7
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796043988.0377784,
         "price": 487.7
       }
     ],
