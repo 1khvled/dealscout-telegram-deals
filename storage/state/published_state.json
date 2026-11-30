@@ -1445,7 +1445,7 @@
     "1005013351519067": 1793448628.3734028,
     "1005012484784752": 1795869290.2564855,
     "1005013222140851": 1794732855.3959744,
-    "1005013438245033": 1795950774.140443,
+    "1005013438245033": 1796077259.0050511,
     "1005008986635164": 1793314892.9200466,
     "1005008327980403": 1795256330.146872,
     "1005012838686691": 1794822577.4407666,
@@ -3968,7 +3968,7 @@
     "ViVO X300E 12/256": 1793282624.5538614,
     "Oneplus 13T 12/256GB": 1795883598.426724,
     "Anker USB C GaN Charger 30W": 1796052071.2874804,
-    "Realme GT8": 1794996403.594225,
+    "Realme GT8": 1796077259.0050511,
     "Realme C100  6/128GB": 1793448628.3734028,
     "معالج Ryzen 5 5600XT": 1793299476.5930903,
     "معالج Ryzen 7 5700X": 1795976859.8716965,
@@ -5025,7 +5025,6 @@
     "📣": 1796076532.1047301
   },
   "published_post_keys": [
-    "bnddeals:51384",
     "lodydeals:46771",
     "lodydeals:46773",
     "aniscoupons:35439",
@@ -6024,11 +6023,12 @@
     "zedstoreonline:41149",
     "aniscoupons:36169",
     "aniscoupons:36170",
-    "zedstoreonline:41150"
+    "zedstoreonline:41150",
+    "aniscoupons:36171"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796076532.1047301,
+  "last_run_time": 1796077259.0050511,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6059,8 +6059,8 @@
       "last_check_time": 1796076532.3146439
     },
     "aniscoupons": {
-      "last_message_id": 36170,
-      "last_check_time": 1796075973.4658983
+      "last_message_id": 36171,
+      "last_check_time": 1796077261.1511226
     },
     "bnddeals": {
       "last_message_id": 51476,
@@ -6356,7 +6356,7 @@
     "1005012484784752": 99.79,
     "1005013222140851": 74.53,
     "1005010355409000": 494.2,
-    "1005013438245033": 413.21,
+    "1005013438245033": 414.3,
     "1005008986635164": 185.9,
     "1005008327980403": 86.23,
     "1005012838686691": 153.39,
@@ -42013,6 +42013,16 @@
       "price": null,
       "timestamp": 1796076532.1047301,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36171": {
+      "channel_msg_id": 4490,
+      "product_id": "1005013438245033",
+      "title": "Realme GT8",
+      "channel": "aniscoupons",
+      "source_msg_id": 36171,
+      "price": 414.3,
+      "timestamp": 1796077259.0050511,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42021,17 +42031,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796076534.4977067,
+    "last_deal_post_time": 1796077262.4880633,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796077079.0285685,
+    "last_sweep_time": 1796077266.808704,
     "last_sweep_times": {
-      "algeria": 1796077073.700039,
-      "france": 1796077079.0285685
+      "algeria": 1796077262.4218554,
+      "france": 1796077266.808704
     },
     "last_deal_post_times": {
-      "algeria": 1796076534.4977067
+      "algeria": 1796077262.4880633
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -42421,7 +42431,7 @@
     "1005012484784752": "aniscoupons",
     "1005013222140851": "lodydeals",
     "1005010355409000": "aniscoupons",
-    "1005013438245033": "lodydeals",
+    "1005013438245033": "aniscoupons",
     "1005008986635164": "aniscoupons",
     "1005008327980403": "lodydeals",
     "1005012838686691": "lodydeals",
@@ -47047,13 +47057,6 @@
         "price": 38.9
       }
     ],
-    "1005012654322816": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796033159.5694945,
-        "price": 22.0
-      }
-    ],
     "1005007916078341": [
       {
         "channel": "aniscoupons",
@@ -47163,40 +47166,18 @@
     "1005012574108028": [
       {
         "channel": "zedstoreonline",
-        "ts": 1796032794.776892,
-        "price": 273.0
-      },
-      {
-        "channel": "zedstoreonline",
         "ts": 1796062552.245707,
         "price": 273.0
       }
     ],
     "1005009073904302": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1796032975.6466243,
-        "price": 228.3
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1796073397.8280308,
         "price": 228.3
       }
     ],
-    "1005012374550298": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796032981.7502992,
-        "price": 14.48
-      }
-    ],
     "1005008708333999": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796033535.8398356,
-        "price": 138.7
-      },
       {
         "channel": "aniscoupons",
         "ts": 1796042514.384656,
@@ -47926,6 +47907,13 @@
         "channel": "aniscoupons",
         "ts": 1796075968.8619857,
         "price": 8.7
+      }
+    ],
+    "1005013438245033": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796077256.6293364,
+        "price": 414.3
       }
     ]
   },

@@ -40,8 +40,8 @@
       "ewma": 0.9979
     },
     "aniscoupons": {
-      "seen": 1069,
-      "published": 944,
+      "seen": 1070,
+      "published": 945,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 788,
-      "published": 559,
+      "seen": 789,
+      "published": 560,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -600,7 +600,8 @@
       409.36,
       409.36,
       413.7,
-      413.21
+      413.21,
+      414.3
     ],
     "1005012639349629": [
       378.14,
@@ -2712,23 +2713,15 @@
     ]
   },
   "counters": {
-    "scored": 2426,
-    "verdict_publish": 2333,
+    "scored": 2427,
+    "verdict_publish": 2334,
     "verdict_hold": 92,
     "verdict_skip": 1,
-    "published": 1998,
+    "published": 1999,
     "skipped": 0
   },
-  "score_sum": 178387.43,
+  "score_sum": 178466.33,
   "recent_decisions": [
-    {
-      "ts": 1795970042,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005010485068924",
-      "score": 70.81,
-      "verdict": "publish"
-    },
     {
       "ts": 1795970223,
       "channel": "aniscoupons",
@@ -4320,7 +4313,15 @@
       "product_id": "1005011899097443",
       "score": 80.92,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796077256,
+      "channel": "aniscoupons",
+      "category": "phones",
+      "product_id": "1005013438245033",
+      "score": 78.9,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796075971.4384363
+  "updated_at": 1796077259.1168067
 }
