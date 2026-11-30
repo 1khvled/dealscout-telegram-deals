@@ -1718,7 +1718,7 @@
     "9998887703": 1793967703.2348685,
     "1005008708333999": 1796033538.7899938,
     "1005012254132930": 1796052986.335522,
-    "1005013028124905": 1795950782.327283,
+    "1005013028124905": 1796054817.5490806,
     "1005012691642623": 1794074230.5173922,
     "1005010266233059": 1793977272.9654846,
     "1005007469003552": 1795257430.9310815,
@@ -4017,7 +4017,7 @@
     "AMD Ryzen 7 9700X": 1795947478.229915,
     "JUHOR DDR5 RAM 6000MHz 16GBx2": 1793441297.4632108,
     "KingSpec DDR5 RGB RAM 16GBX2 6000 MHz": 1793441302.3527575,
-    "ViVO iQOO Neo 11 Ultra 12/256": 1795884516.2281737,
+    "ViVO iQOO Neo 11 Ultra 12/256": 1796054817.5490806,
     "VIVO X200 Pro 12/256": 1793441338.6619778,
     "HONOR 600S 8/256": 1793441343.47375,
     "OnePlus Turbo 6X Pro 8/128": 1795650497.61249,
@@ -4957,7 +4957,6 @@
     "سيارة سباق صغيرة وتحكم عن بُعد": 1796053641.5934675
   },
   "published_post_keys": [
-    "zedstoreonline:40508",
     "zedstoreonline:40509",
     "zedstoreonline:40510",
     "aniscoupons:35398",
@@ -5956,11 +5955,12 @@
     "zedstoreonline:41092",
     "zedstoreonline:41094",
     "zedstoreonline:41095",
-    "aniscoupons:36136"
+    "aniscoupons:36136",
+    "zedstoreonline:41096"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796054653.5506077,
+  "last_run_time": 1796054817.5490806,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5987,8 +5987,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41095,
-      "last_check_time": 1796054648.7847013
+      "last_message_id": 41096,
+      "last_check_time": 1796054819.6969895
     },
     "aniscoupons": {
       "last_message_id": 36136,
@@ -6556,7 +6556,7 @@
     "1005008357913212": 34.8,
     "1005012254132930": 12.6,
     "1005008708333999": 138.7,
-    "1005013028124905": 444.54,
+    "1005013028124905": 445.0,
     "1005012691642623": 37.1,
     "1005010266233059": 17.1,
     "1005007469003552": 17.1,
@@ -41293,6 +41293,16 @@
       "price": 48.99,
       "timestamp": 1796054653.5506077,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41096": {
+      "channel_msg_id": 4424,
+      "product_id": "1005013028124905",
+      "title": "ViVO iQOO Neo 11 Ultra 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41096,
+      "price": 445.0,
+      "timestamp": 1796054817.5490806,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41301,17 +41311,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796054657.0491316,
+    "last_deal_post_time": 1796054822.1874855,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796054662.9093065,
+    "last_sweep_time": 1796054826.70576,
     "last_sweep_times": {
-      "algeria": 1796054657.0089884,
-      "france": 1796054662.9093065
+      "algeria": 1796054822.121751,
+      "france": 1796054826.70576
     },
     "last_deal_post_times": {
-      "algeria": 1796054657.0491316
+      "algeria": 1796054822.1874855
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -41978,7 +41988,7 @@
     "9998887703": "test_channel",
     "1005008708333999": "aniscoupons",
     "1005012254132930": "zedstoreonline",
-    "1005013028124905": "lodydeals",
+    "1005013028124905": "zedstoreonline",
     "1005012691642623": "zedstoreonline",
     "1005010266233059": "zedstoreonline",
     "1005007469003552": "zedstoreonline",
@@ -47049,6 +47059,13 @@
         "channel": "zedstoreonline",
         "ts": 1796054643.6389382,
         "price": 473.0
+      }
+    ],
+    "1005013028124905": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796054815.0723302,
+        "price": 445.0
       }
     ]
   },
