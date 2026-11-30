@@ -1270,7 +1270,7 @@
     "1005011557896041": 1795868655.3809178,
     "1005011754993234": 1795612289.48763,
     "1005011735727412": 1791943783.9162278,
-    "1005007916078341": 1796028204.6990075,
+    "1005007916078341": 1796054653.5506077,
     "1005006506862816": 1791947519.5815504,
     "1005008072923842": 1791968144.109348,
     "1005013336240375": 1791968149.7952893,
@@ -1802,7 +1802,7 @@
     "1005006807619368": 1795195549.9206557,
     "1005010653559191": 1796026004.4027581,
     "COUPON_CLAIM_zedstoreonline_39827": 1794363974.314961,
-    "1005012197291105": 1795969309.4015992,
+    "1005012197291105": 1796054646.693492,
     "1005010179192246": 1794486542.3386803,
     "1005010457635845": 1794393509.614562,
     "1005012921754472": 1794485983.772945,
@@ -3717,7 +3717,7 @@
     "ATTACK SHARK L80PRO Ultralight": 1791107750.295487,
     "AMD Ryzen 7 5700X": 1795943423.395106,
     "هاتف ينسيك في شارجور🤣🤣": 1791109857.5190113,
-    "CMF Smart Watch 3 pro AMOLED": 1796028204.6990075,
+    "CMF Smart Watch 3 pro AMOLED": 1796054653.5506077,
     "ATTACK SHARK V6 Tri-Mode": 1791110751.0808105,
     "POCO M7 (6/128)": 1791114651.412541,
     "OPPO A6 Pro 8/256GB": 1794340346.0747576,
@@ -4492,7 +4492,7 @@
     "Huawei Pura 90s Pro Max 12/256GB": 1794390200.6061625,
     "OnePlus 13": 1794486549.7011836,
     "Oppo Find X10 Pro Max 12/256": 1795521910.0091946,
-    "OnePlus ACE 6 Ultra 12/256": 1795969309.4015992,
+    "OnePlus ACE 6 Ultra 12/256": 1796054646.693492,
     "iQOO Neo 11 Ultra": 1794487267.6087227,
     "ONEPLUS 15 Global Rom 12/256": 1794393509.614562,
     "OPPO FIND X9s Pro": 1794394415.6108775,
@@ -4957,8 +4957,6 @@
     "سيارة سباق صغيرة وتحكم عن بُعد": 1796053641.5934675
   },
   "published_post_keys": [
-    "zedstoreonline:40507",
-    "bnddeals:51380",
     "zedstoreonline:40508",
     "zedstoreonline:40509",
     "zedstoreonline:40510",
@@ -5956,11 +5954,13 @@
     "zedstoreonline:41091",
     "aniscoupons:36134",
     "zedstoreonline:41092",
-    "zedstoreonline:41094"
+    "zedstoreonline:41094",
+    "zedstoreonline:41095",
+    "aniscoupons:36136"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796054262.4503481,
+  "last_run_time": 1796054653.5506077,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5987,12 +5987,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41094,
-      "last_check_time": 1796054264.530925
+      "last_message_id": 41095,
+      "last_check_time": 1796054648.7847013
     },
     "aniscoupons": {
-      "last_message_id": 36135,
-      "last_check_time": 1796053903.0521827
+      "last_message_id": 36136,
+      "last_check_time": 1796054655.637658
     },
     "bnddeals": {
       "last_message_id": 51471,
@@ -6630,7 +6630,7 @@
     "1005012474727998": 14.9,
     "1005006807619368": 6.55,
     "1005010653559191": 8.9,
-    "1005012197291105": 472.0,
+    "1005012197291105": 473.0,
     "1005010179192246": 609.9,
     "1005010457635845": 581.4,
     "1005012921754472": 265.11,
@@ -41273,6 +41273,26 @@
       "price": 12.7,
       "timestamp": 1796054262.4503481,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41095": {
+      "channel_msg_id": 4422,
+      "product_id": "1005012197291105",
+      "title": "OnePlus ACE 6 Ultra 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41095,
+      "price": 473.0,
+      "timestamp": 1796054646.693492,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36136": {
+      "channel_msg_id": 4423,
+      "product_id": "1005007916078341",
+      "title": "CMF Smart Watch 3 pro AMOLED",
+      "channel": "aniscoupons",
+      "source_msg_id": 36136,
+      "price": 48.99,
+      "timestamp": 1796054653.5506077,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41281,17 +41301,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796054265.8800933,
+    "last_deal_post_time": 1796054657.0491316,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796054458.4662263,
+    "last_sweep_time": 1796054662.9093065,
     "last_sweep_times": {
-      "algeria": 1796054453.5682573,
-      "france": 1796054458.4662263
+      "algeria": 1796054657.0089884,
+      "france": 1796054662.9093065
     },
     "last_deal_post_times": {
-      "algeria": 1796054265.8800933
+      "algeria": 1796054657.0491316
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -46458,6 +46478,11 @@
         "channel": "aniscoupons",
         "ts": 1796028202.2402463,
         "price": 48.99
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796054650.8222404,
+        "price": 48.99
       }
     ],
     "1005013516945692": [
@@ -47017,6 +47042,13 @@
         "channel": "aniscoupons",
         "ts": 1796053364.7241488,
         "price": 206.16
+      }
+    ],
+    "1005012197291105": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796054643.6389382,
+        "price": 473.0
       }
     ]
   },
