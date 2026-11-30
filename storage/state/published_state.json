@@ -1505,7 +1505,7 @@
     "1005010472570391": 1793571013.3288968,
     "1005012864293264": 1793570287.0210865,
     "1005010384976635": 1793448786.1863484,
-    "1005012341203600": 1795952057.2305782,
+    "1005012341203600": 1796061445.316898,
     "1005011825891016": 1794130143.129755,
     "1005013277965369": 1795883973.1054504,
     "1005010749192036": 1793467039.5413008,
@@ -3902,7 +3902,7 @@
     "Realme P3 (No Charger)": 1793399519.0209813,
     "Oppo Find X9 Pro 12/256": 1795963433.7948806,
     "Vivo X200S 12/256": 1793448596.0702198,
-    "IQOO 15T 12/256": 1795952057.2305782,
+    "IQOO 15T 12/256": 1796061445.316898,
     "Honor Power 2 12/256": 1795886375.5607054,
     "OnePlus Turbo 6x  6/128GB": 1794662824.2051413,
     "Oneplus ACE 6 Ultra 12/256GB": 1794487833.0095515,
@@ -4971,7 +4971,6 @@
     "MACHENIKE G1 Wireless": 1796059977.573832
   },
   "published_post_keys": [
-    "lodydeals:46753",
     "aniscoupons:35405",
     "aniscoupons:35406",
     "aniscoupons:35407",
@@ -5970,11 +5969,12 @@
     "aniscoupons:36145",
     "zedstoreonline:41116",
     "aniscoupons:36146",
-    "aniscoupons:36147"
+    "aniscoupons:36147",
+    "zedstoreonline:41118"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796061084.2553728,
+  "last_run_time": 1796061445.316898,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -6001,8 +6001,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41117,
-      "last_check_time": 1796060889.8802276
+      "last_message_id": 41118,
+      "last_check_time": 1796061447.4610188
     },
     "aniscoupons": {
       "last_message_id": 36147,
@@ -41509,6 +41509,16 @@
       "price": 28.4,
       "timestamp": 1796061084.2553728,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41118": {
+      "channel_msg_id": 4446,
+      "product_id": "1005012341203600",
+      "title": "IQOO 15T 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41118,
+      "price": 466.0,
+      "timestamp": 1796061445.316898,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41517,17 +41527,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796061088.2161524,
+    "last_deal_post_time": 1796061450.0547562,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796061265.067159,
+    "last_sweep_time": 1796061455.7758963,
     "last_sweep_times": {
-      "algeria": 1796061258.165831,
-      "france": 1796061265.067159
+      "algeria": 1796061449.988887,
+      "france": 1796061455.7758963
     },
     "last_deal_post_times": {
-      "algeria": 1796061088.2161524
+      "algeria": 1796061450.0547562
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47423,6 +47433,13 @@
         "channel": "aniscoupons",
         "ts": 1796061080.6767623,
         "price": 28.4
+      }
+    ],
+    "1005012341203600": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796061442.4650035,
+        "price": 466.0
       }
     ]
   },
