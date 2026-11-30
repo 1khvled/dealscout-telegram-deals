@@ -1556,7 +1556,7 @@
     "1005005905462505": 1796044374.7832713,
     "1005008248133489": 1794475825.54016,
     "1005008684239370": 1796024543.299596,
-    "1005011583202464": 1795969677.7255073,
+    "1005011583202464": 1796066594.8111951,
     "1005009921069024": 1795968014.2409863,
     "1005009916209766": 1794167239.3538153,
     "1005012537594921": 1793542611.8880281,
@@ -4542,7 +4542,7 @@
     "12V CORDLESS ELECTRIC DRILL": 1795876081.8335326,
     "FORSINING MECHANICAL SKELETON WATCH": 1794471412.477501,
     "ميزان رقمي محمول لحقائب السفر": 1794472329.794574,
-    "ميكروفون لاسلكي احترافي MAONO PD100W بمدى 50 متر مع تقليل": 1794913864.041144,
+    "ميكروفون لاسلكي احترافي MAONO PD100W بمدى 50 متر مع تقليل": 1796066594.8111951,
     "MAONO T1 Mini 2TX 1RX": 1794475809.562155,
     "FIFINE M9 Wireless Lavalier": 1794475814.3090613,
     "ADATA DDR4 16GB 2400MHz": 1794475830.5998907,
@@ -4979,7 +4979,6 @@
     "سماعات احترافية مخصصة للاستماع الدقيق ومراقبة الصوت أثناء": 1796064199.4946666
   },
   "published_post_keys": [
-    "zedstoreonline:40531",
     "zedstoreonline:40532",
     "aniscoupons:35419",
     "zedstoreonline:40534",
@@ -5978,19 +5977,20 @@
     "aniscoupons:36153",
     "zedstoreonline:41127",
     "aniscoupons:36154",
-    "zedstoreonline:41128"
+    "zedstoreonline:41128",
+    "zedstoreonline:41130"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796065667.2368474,
+  "last_run_time": 1796066594.8111951,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
       "last_check_time": 1796037939.1703427
     },
     "lodydeals": {
-      "last_message_id": 47073,
-      "last_check_time": 1796050790.7066634
+      "last_message_id": 47074,
+      "last_check_time": 1796066583.6107438
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6009,8 +6009,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41129,
-      "last_check_time": 1796066232.9756112
+      "last_message_id": 41130,
+      "last_check_time": 1796066596.900312
     },
     "aniscoupons": {
       "last_message_id": 36155,
@@ -6426,7 +6426,7 @@
     "1005005905462505": 52.6,
     "1005008248133489": 15.61,
     "1005008684239370": 8.4,
-    "1005011583202464": 57.09,
+    "1005011583202464": 59.0,
     "1005009921069024": 12.2,
     "1005009916209766": 27.14,
     "1005012537594921": 45.74,
@@ -41689,6 +41689,16 @@
       "price": 20.2,
       "timestamp": 1796065667.2368474,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41130": {
+      "channel_msg_id": 4463,
+      "product_id": "1005011583202464",
+      "title": "ميكروفون لاسلكي احترافي MAONO PD100W بمدى 50 متر مع تقليل",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41130,
+      "price": 59.0,
+      "timestamp": 1796066594.8111951,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41697,17 +41707,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796065671.7712297,
+    "last_deal_post_time": 1796066599.0069957,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796066407.373146,
+    "last_sweep_time": 1796066605.895717,
     "last_sweep_times": {
-      "algeria": 1796066399.592706,
-      "france": 1796066407.373146
+      "algeria": 1796066598.968776,
+      "france": 1796066605.895717
     },
     "last_deal_post_times": {
-      "algeria": 1796065671.7712297
+      "algeria": 1796066599.0069957
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -42221,7 +42231,7 @@
     "1005005905462505": "aniscoupons",
     "1005008248133489": "lodydeals",
     "1005008684239370": "zedstoreonline",
-    "1005011583202464": "ecksdeal",
+    "1005011583202464": "zedstoreonline",
     "1005009921069024": "zedstoreonline",
     "1005009916209766": "aniscoupons",
     "1005012537594921": "ecksdeal",
@@ -45002,7 +45012,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46667",
     "zedstoreonline:40429",
     "bnddeals:51333",
     "lodydeals:46666",
@@ -46001,7 +46010,8 @@
     "zedstoreonline:41117",
     "zedstoreonline:41120",
     "aniscoupons:36155",
-    "zedstoreonline:41129"
+    "zedstoreonline:41129",
+    "lodydeals:47074"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47590,6 +47600,11 @@
         "channel": "zedstoreonline",
         "ts": 1796058510.8423424,
         "price": 35.9
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796066583.473378,
+        "price": 34.92
       }
     ],
     "1005013203288194": [
@@ -47700,6 +47715,13 @@
         "channel": "zedstoreonline",
         "ts": 1796065663.2906492,
         "price": 20.2
+      }
+    ],
+    "1005011583202464": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796066586.9311595,
+        "price": 59.0
       }
     ]
   },
