@@ -1973,7 +1973,7 @@
     "1005010680777854": 1795376024.6586418,
     "1005007893508418": 1795381174.309368,
     "1005004433755802": 1795382836.9089916,
-    "1005013572353302": 1795947319.4810688,
+    "1005013572353302": 1796050419.5155776,
     "1005012172081619": 1796046196.1775942,
     "1005007869625249": 1795794071.5091987,
     "1005013572273568": 1795951502.8143306,
@@ -4745,7 +4745,7 @@
     "CMF Buds Neo Titanium": 1795437264.8543983,
     "WALRAM 2.5  sata 512GB": 1796027115.7893193,
     "Zeblaze Btalk 4 Pro": 1796019046.6932592,
-    "HONOR Earbuds X10 Play": 1795947319.4810688,
+    "HONOR Earbuds X10 Play": 1796050419.5155776,
     "OPPO Enco Buds3 Pro True Wireless Earbuds": 1796046196.1775942,
     "Zeblaze Btalk 4 Pro Voice Calling Amoled": 1795463758.3094215,
     "CUSU RAM DDR4 3200MHz 16GB": 1795794071.5091987,
@@ -4949,7 +4949,6 @@
     "1.8L STEEL ELECTRIC KETTLE": 1796050059.1435208
   },
   "published_post_keys": [
-    "aniscoupons:35386",
     "zedstoreonline:40496",
     "aniscoupons:35388",
     "aniscoupons:35390",
@@ -5948,11 +5947,12 @@
     "aniscoupons:36122",
     "lodydeals:47072",
     "aniscoupons:36123",
-    "aniscoupons:36124"
+    "aniscoupons:36124",
+    "zedstoreonline:41083"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796050059.1435208,
+  "last_run_time": 1796050419.5155776,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6195,
@@ -5979,12 +5979,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41082,
-      "last_check_time": 1796050054.376531
+      "last_message_id": 41083,
+      "last_check_time": 1796050421.605096
     },
     "aniscoupons": {
-      "last_message_id": 36124,
-      "last_check_time": 1796050061.2354329
+      "last_message_id": 36125,
+      "last_check_time": 1796050422.5953858
     },
     "bnddeals": {
       "last_message_id": 51471,
@@ -41124,6 +41124,16 @@
       "price": 5.7,
       "timestamp": 1796050059.1435208,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41083": {
+      "channel_msg_id": 4408,
+      "product_id": "1005013572353302",
+      "title": "HONOR Earbuds X10 Play",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41083,
+      "price": 13.2,
+      "timestamp": 1796050419.5155776,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -41132,17 +41142,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796050062.4978237,
+    "last_deal_post_time": 1796050423.4927342,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796050250.1549535,
+    "last_sweep_time": 1796050428.397501,
     "last_sweep_times": {
-      "algeria": 1796050243.1042132,
-      "france": 1796050250.1549535
+      "algeria": 1796050423.4535415,
+      "france": 1796050428.397501
     },
     "last_deal_post_times": {
-      "algeria": 1796050062.4978237
+      "algeria": 1796050423.4927342
     }
   },
   "last_coin_reminder_time": 1795828812.983117,
@@ -44422,7 +44432,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40416",
     "zedstoreonline:40417",
     "zedstoreonline:40418",
     "bnddeals:51322",
@@ -45421,7 +45430,8 @@
     "zedstoreonline:41078",
     "lodydeals:47071",
     "zedstoreonline:41081",
-    "zedstoreonline:41082"
+    "zedstoreonline:41082",
+    "aniscoupons:36125"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -46757,6 +46767,13 @@
         "channel": "aniscoupons",
         "ts": 1796049690.3887541,
         "price": 119.5
+      }
+    ],
+    "1005013572353302": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796050417.012494,
+        "price": 13.2
       }
     ]
   },
