@@ -1824,7 +1824,7 @@
     "1005010179192246": 1794486542.3386803,
     "1005010457635845": 1794393509.614562,
     "1005012921754472": 1794485983.772945,
-    "1005013399086495": 1796048778.5094292,
+    "1005013399086495": 1796139489.337741,
     "1005006257950849": 1794420680.672656,
     "1005013391950901": 1794420685.287832,
     "1005007477084001": 1794420689.8352551,
@@ -4565,7 +4565,7 @@
     "Realme P4 Power 8/256GB": 1796120966.3394423,
     "ASROCK X570M PRO4 MOTHERBOARD": 1794562340.4789197,
     "EASYSMX X05 PRO Controller": 1795799582.844073,
-    "ONEPLUS 16 12/256GB": 1796048778.5094292,
+    "ONEPLUS 16 12/256GB": 1796139489.337741,
     "Fifine H9 USB Gaming Headset": 1795601351.5019817,
     "Honor 600 5G Global 8/256GB": 1794993460.3042686,
     "Baseus GoTrip VA1 Wireless Air Pump": 1794420675.7412696,
@@ -5039,7 +5039,6 @@
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532
   },
   "published_post_keys": [
-    "aniscoupons:35483",
     "lodydeals:46806",
     "zedstoreonline:40570",
     "aniscoupons:35485",
@@ -6038,11 +6037,12 @@
     "zedstoreonline:41207",
     "aniscoupons:36225",
     "zedstoreonline:41208",
-    "aniscoupons:36227"
+    "aniscoupons:36227",
+    "aniscoupons:36229"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796138414.5810356,
+  "last_run_time": 1796139489.337741,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6199,
@@ -6073,8 +6073,8 @@
       "last_check_time": 1796138590.446336
     },
     "aniscoupons": {
-      "last_message_id": 36228,
-      "last_check_time": 1796138771.675465
+      "last_message_id": 36229,
+      "last_check_time": 1796139491.4803739
     },
     "bnddeals": {
       "last_message_id": 51485,
@@ -42608,6 +42608,16 @@
       "price": 79.6,
       "timestamp": 1796138414.5810356,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36229": {
+      "channel_msg_id": 4550,
+      "product_id": "1005013399086495",
+      "title": "ONEPLUS 16 12/256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36229,
+      "price": 792.2,
+      "timestamp": 1796139489.337741,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42616,17 +42626,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796138418.2980955,
+    "last_deal_post_time": 1796139492.8731163,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796139322.2619126,
+    "last_sweep_time": 1796139497.4400399,
     "last_sweep_times": {
-      "algeria": 1796139315.7945883,
-      "france": 1796139322.2619126
+      "algeria": 1796139492.808141,
+      "france": 1796139497.4400399
     },
     "last_deal_post_times": {
-      "algeria": 1796138418.2980955
+      "algeria": 1796139492.8731163
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48026,6 +48036,13 @@
         "channel": "zedstoreonline",
         "ts": 1796137686.5186663,
         "price": 20.2
+      }
+    ],
+    "1005013399086495": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796139486.943809,
+        "price": 792.2
       }
     ]
   },
