@@ -300,18 +300,36 @@ class TelegramPublisher:
                         logger.warning(f"Telegram API publish attempt {attempt} returned {resp.status_code}: {resp.text}")
                         if attempt < 3:
                             await asyncio.sleep(2.0 * attempt)
-                    except (httpx.ConnectError, httpx.TimeoutException, httpx.NetworkError) as net_err:
-                        logger.warning(f"Telegram API connect error on attempt {attempt}/3: {net_err}")
+                    # PRE-SEND failures: the connection (or pool slot) was never
+                    # established, so the request never reached Telegram and the deal
+                    # CANNOT be live. Retrying cannot create a duplicate, so use the
+                    # remaining attempts instead of dropping the deal.
+                    # NOTE: must stay ABOVE the ambiguous group - ConnectError is a
+                    # subclass of NetworkError and ConnectTimeout of TimeoutException.
+                    except (httpx.ConnectError, httpx.ConnectTimeout, httpx.PoolTimeout) as net_err:
+                        logger.warning(
+                            f"Telegram connection failed on attempt {attempt}/3 (nothing sent): {net_err}"
+                        )
+                        if attempt < 3:
+                            await asyncio.sleep(2.0 * attempt)
+                            continue
+                        return False, f"Telegram connection failed after {attempt} attempts: {net_err}"
+
+                    # Ambiguous failures: the request may have reached Telegram before
+                    # the response was lost (read/write timeout, read error). Never retry
+                    # blind - re-check the channel, then leave it to the next run.
+                    except (httpx.TimeoutException, httpx.NetworkError) as net_err:
+                        logger.warning(f"Telegram API network error on attempt {attempt}/3: {net_err}")
                         recovered_id = await self._find_recent_channel_post(marker)
                         if recovered_id:
                             logger.warning(
-                                f"Telegram timed out but the deal is already live (msg #{recovered_id}); "
+                                f"Telegram response lost but the deal is already live (msg #{recovered_id}); "
                                 "not resending to avoid a duplicate"
                             )
                             resp = _SyntheticTelegramOK(recovered_id)
                             break
-                        # Ambiguous failure: Telegram may have accepted it. Do NOT retry;
-                        # the next scheduled run re-checks the channel before sending.
+                        # The next scheduled run re-checks the channel before sending,
+                        # so a duplicate is impossible.
                         return False, f"Telegram network error, delivery unconfirmed: {net_err}"
 
                 if resp is None:
