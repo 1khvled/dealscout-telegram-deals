@@ -2149,7 +2149,7 @@
     "1005012390254669": 1796058686.1380436,
     "1005006995001858": 1796062564.4370735,
     "1005012443132628": 1796064199.4946666,
-    "1005011718166414": 1796066787.1772182,
+    "1005011718166414": 1796156960.156033,
     "1005011824746294": 1796067334.1210828,
     "TAJMI3AT_zedstoreonline_41136": 1796068830.8283713,
     "ADHOC_aniscoupons_36159": 1796068832.8697164,
@@ -3603,7 +3603,8 @@
     "Walram SSD SATA3 512GB",
     "سيارة تسلق وتحكم عن بُعد",
     "Magcubic HY350",
-    "✔️"
+    "✔️",
+    "1️⃣ POEDAGAR 785    5.4 💵⤵️"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5046,10 +5047,10 @@
     "Walram SSD SATA3 512GB": 1796127730.7795956,
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532,
     "Magcubic HY350": 1796142556.663519,
-    "✔️": 1796147945.198622
+    "✔️": 1796147945.198622,
+    "1️⃣ POEDAGAR 785    5.4 💵⤵️": 1796156960.156033
   },
   "published_post_keys": [
-    "aniscoupons:35509",
     "aniscoupons:35510",
     "aniscoupons:35511",
     "aniscoupons:35512",
@@ -6048,11 +6049,12 @@
     "aniscoupons:36239",
     "aniscoupons:36240",
     "aniscoupons:36241",
-    "aniscoupons:36243"
+    "aniscoupons:36243",
+    "zedstoreonline:41220"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796155879.5349634,
+  "last_run_time": 1796156960.156033,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6079,8 +6081,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41219,
-      "last_check_time": 1796154243.6502795
+      "last_message_id": 41220,
+      "last_check_time": 1796156962.2609777
     },
     "aniscoupons": {
       "last_message_id": 36243,
@@ -42779,6 +42781,16 @@
       "price": 214.48,
       "timestamp": 1796155879.5349634,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41220": {
+      "channel_msg_id": 4567,
+      "product_id": "1005011718166414",
+      "title": "1️⃣ POEDAGAR 785    5.4 💵⤵️",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41220,
+      "price": 5.4,
+      "timestamp": 1796156960.156033,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42787,17 +42799,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796155883.193758,
+    "last_deal_post_time": 1796156964.0774636,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796156772.2923226,
+    "last_sweep_time": 1796156972.3903432,
     "last_sweep_times": {
-      "algeria": 1796156765.7233255,
-      "france": 1796156772.2923226
+      "algeria": 1796156964.0303237,
+      "france": 1796156972.3903432
     },
     "last_deal_post_times": {
-      "algeria": 1796155883.193758
+      "algeria": 1796156964.0774636
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -45329,7 +45341,8 @@
     "Walram SSD SATA3 512GB": "lodydeals",
     "سيارة تسلق وتحكم عن بُعد": "zedstoreonline",
     "Magcubic HY350": "bnddeals",
-    "✔️": "zedstoreonline"
+    "✔️": "zedstoreonline",
+    "1️⃣ POEDAGAR 785    5.4 💵⤵️": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -48289,6 +48302,13 @@
         "channel": "aniscoupons",
         "ts": 1796145427.323443,
         "price": 275.0
+      }
+    ],
+    "1005011718166414": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796156945.7984912,
+        "price": 5.4
       }
     ]
   },
