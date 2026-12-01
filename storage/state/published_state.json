@@ -2138,7 +2138,7 @@
     "1005007124752526": 1796046740.3111641,
     "1005013592559095": 1796047303.2768807,
     "1005010044068903": 1796048035.989662,
-    "1005013203835355": 1796048784.2312245,
+    "1005013203835355": 1796144882.9722137,
     "1005007468572062": 1796049327.329671,
     "1005013694946050": 1796050059.1435208,
     "1005012889967237": 1796053641.5934675,
@@ -5008,7 +5008,7 @@
     "Kemei KM-418 Professional Hair Trimmer Electric Hair Clipper": 1796046740.3111641,
     "كنبة هوائية قابلة للنفخ والطي": 1796047303.2768807,
     "Kemei KM-RS7098 Professional Hair Trimmer Electric Hair Clipper": 1796048035.989662,
-    "CRUCIAL DDR3 8GB 1600MHZ": 1796048784.2312245,
+    "CRUCIAL DDR3 8GB 1600MHZ": 1796144882.9722137,
     "منشار سلسلة يدوي محمول": 1796049327.329671,
     "Ajazz NJ08 RGB PAW3311": 1796049509.0854795,
     "1.8L STEEL ELECTRIC KETTLE": 1796050059.1435208,
@@ -5041,7 +5041,6 @@
     "Magcubic HY350": 1796142556.663519
   },
   "published_post_keys": [
-    "aniscoupons:35489",
     "zedstoreonline:40572",
     "lodydeals:46811",
     "aniscoupons:35490",
@@ -6040,11 +6039,12 @@
     "bnddeals:51486",
     "aniscoupons:36233",
     "aniscoupons:36234",
-    "aniscoupons:36235"
+    "aniscoupons:36235",
+    "aniscoupons:36236"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796144358.3281326,
+  "last_run_time": 1796144882.9722137,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6199,
@@ -6075,8 +6075,8 @@
       "last_check_time": 1796144533.0847619
     },
     "aniscoupons": {
-      "last_message_id": 36235,
-      "last_check_time": 1796144360.4428627
+      "last_message_id": 36236,
+      "last_check_time": 1796144885.0469496
     },
     "bnddeals": {
       "last_message_id": 51486,
@@ -42680,6 +42680,16 @@
       "price": 10.6,
       "timestamp": 1796144358.3281326,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36236": {
+      "channel_msg_id": 4557,
+      "product_id": "1005013203835355",
+      "title": "CRUCIAL DDR3 8GB 1600MHZ",
+      "channel": "aniscoupons",
+      "source_msg_id": 36236,
+      "price": 8.7,
+      "timestamp": 1796144882.9722137,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42688,17 +42698,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796144361.7995582,
+    "last_deal_post_time": 1796144885.8687513,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796144720.6527662,
+    "last_sweep_time": 1796144890.3460557,
     "last_sweep_times": {
-      "algeria": 1796144713.3885424,
-      "france": 1796144720.6527662
+      "algeria": 1796144885.8371348,
+      "france": 1796144890.3460557
     },
     "last_deal_post_times": {
-      "algeria": 1796144361.7995582
+      "algeria": 1796144885.8687513
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48147,6 +48157,13 @@
         "channel": "aniscoupons",
         "ts": 1796143082.8944283,
         "price": 116.4
+      }
+    ],
+    "1005013203835355": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796144880.4787776,
+        "price": 8.7
       }
     ]
   },
