@@ -2079,7 +2079,7 @@
     "ADHOC_aniscoupons_35818": 1795811369.389761,
     "TAJMI3AT_lodydeals_46985": 1795814491.8646457,
     "1005005429986681": 1795815415.2610617,
-    "1005013516945692": 1796120960.6279554,
+    "1005013516945692": 1796136608.966269,
     "1005007792189142": 1795818897.6959238,
     "1005010572861466": 1795819829.0642247,
     "1005011568295224": 1795820013.4851985,
@@ -5002,7 +5002,7 @@
     "Hagibis Retractable 70W GaN Charger": 1796136071.918793,
     "Unihertz SHARK  12/256GB": 1796041966.5252275,
     "Baseus 70W Fast Charger": 1796043076.2178516,
-    "OnePlus ACE 7 12/256": 1796071006.6666367,
+    "OnePlus ACE 7 12/256": 1796136608.966269,
     "لعبة مصغرة بتصميم شاحنة ورافعة  مصنوعة من المعدن": 1796045092.0195217,
     "Kemei KM-418 Professional Hair Trimmer Electric Hair Clipper": 1796046740.3111641,
     "كنبة هوائية قابلة للنفخ والطي": 1796047303.2768807,
@@ -5039,7 +5039,6 @@
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532
   },
   "published_post_keys": [
-    "ecksdeal:6123",
     "aniscoupons:35480",
     "aniscoupons:35481",
     "zedstoreonline:40565",
@@ -6038,11 +6037,12 @@
     "aniscoupons:36220",
     "aniscoupons:36222",
     "aniscoupons:36223",
-    "aniscoupons:36224"
+    "aniscoupons:36224",
+    "zedstoreonline:41207"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796136071.918793,
+  "last_run_time": 1796136608.966269,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6199,
@@ -6069,8 +6069,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41206,
-      "last_check_time": 1796134620.987892
+      "last_message_id": 41207,
+      "last_check_time": 1796136611.060103
     },
     "aniscoupons": {
       "last_message_id": 36224,
@@ -42568,6 +42568,16 @@
       "price": 21.8,
       "timestamp": 1796136071.918793,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41207": {
+      "channel_msg_id": 4546,
+      "product_id": "1005013516945692",
+      "title": "OnePlus ACE 7 12/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41207,
+      "price": 487.7,
+      "timestamp": 1796136608.966269,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42576,17 +42586,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796136075.4466252,
+    "last_deal_post_time": 1796136612.8063984,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796136428.8863308,
+    "last_sweep_time": 1796136617.7362335,
     "last_sweep_times": {
-      "algeria": 1796136425.0265715,
-      "france": 1796136428.8863308
+      "algeria": 1796136612.7671576,
+      "france": 1796136617.7362335
     },
     "last_deal_post_times": {
-      "algeria": 1796136075.4466252
+      "algeria": 1796136612.8063984
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43589,7 +43599,7 @@
     "ADHOC_aniscoupons_35818": "aniscoupons",
     "TAJMI3AT_lodydeals_46985": "lodydeals",
     "1005005429986681": "lodydeals",
-    "1005013516945692": "aniscoupons",
+    "1005013516945692": "zedstoreonline",
     "1005007792189142": "zedstoreonline",
     "1005010572861466": "zedstoreonline",
     "1005011568295224": "zedstoreonline",
@@ -47648,6 +47658,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1796120958.2835972,
+        "price": 487.7
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796136606.595737,
         "price": 487.7
       }
     ],
