@@ -554,12 +554,28 @@ async def publish_adhoc_news_post(raw_text: str, source_channel: str, source_msg
             adhoc_kind == "promo_news"
             and re.search(r'(?:كوبون|كود|coupon|قسيمة|تخفيضات|black friday|11\.11|choice day)', raw_text, re.IGNORECASE)
         )
-        adhoc_text = format_adhoc_post(
-            raw_text,
-            adhoc_kind,
+        ah_fallback_url = "https://s.click.aliexpress.com/e/_c3OOlDBD" if (has_coupon_news and not adhoc_map) else None
+
+        from app.ai.gemini_reformatter import reformat_adhoc_with_gemini
+        gem_adhoc = await reformat_adhoc_with_gemini(
+            raw_text=raw_text,
+            detected_kind=adhoc_kind,
             link_mapping=adhoc_map,
-            fallback_url="https://s.click.aliexpress.com/e/_c3OOlDBD" if (has_coupon_news and not adhoc_map) else None,
+            fallback_url=ah_fallback_url,
         )
+        if gem_adhoc.action == "reject":
+            print(f"  [GEMINI ADHOC REJECTED] {source_channel} #{source_msg_id}: {gem_adhoc.reason}")
+            return False
+        if gem_adhoc.action == "publish" and gem_adhoc.formatted_text:
+            adhoc_kind = gem_adhoc.kind or adhoc_kind
+            adhoc_text = gem_adhoc.formatted_text
+        else:
+            adhoc_text = format_adhoc_post(
+                raw_text,
+                adhoc_kind,
+                link_mapping=adhoc_map,
+                fallback_url=ah_fallback_url,
+            )
         token_ah = get_bot_token()
         if not token_ah:
             return False
@@ -1244,13 +1260,34 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                     if deal_type == "coin" and not extracted.is_coupon_list:
                         extracted.has_points_discount = True
 
-                    # 10. Generate 1:1 mirror caption for monitored channels
+                    # 10. Clean noisy titles / filter unpriced slop via Gemini, then generate 1:1 mirror caption
+                    effective_title = extracted.title
+                    if not extracted.is_coupon_list:
+                        try:
+                            from app.ai.gemini_reformatter import reformat_deal_with_gemini
+                            gem_deal = await reformat_deal_with_gemini(
+                                raw_text=raw_text,
+                                extracted_title=extracted.title or "",
+                                language="ar",
+                                region="algeria",
+                            )
+                            if gem_deal.is_slop and not extracted.current_price:
+                                print(f"  [GEMINI DEAL SLOP REJECTED] #{msg_id} from {ch}: {gem_deal.reason}")
+                                max_processed_id = max(max_processed_id, msg_id)
+                                record_monitored_channel_last_id(ch, msg_id)
+                                record_post_handled(ch, msg_id)
+                                continue
+                            if gem_deal.clean_title:
+                                effective_title = gem_deal.clean_title
+                        except Exception as gem_err:
+                            logger.debug(f"Gemini deal polish skipped for {ch} #{msg_id}: {gem_err}")
+
                     if ch.lower() == "lodydeals":
                         caption = format_lodydeals_caption_1to1(
                             raw_text=raw_text,
                             affiliate_url=aff_link,
                             coupon_code=extracted.coupon_code,
-                            extracted_title=extracted.title,
+                            extracted_title=effective_title,
                             deal_type=deal_type,
                             usd_price=extracted.current_price,
                             eur_price=extracted.current_price_eur
@@ -1260,14 +1297,14 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                             raw_text=raw_text,
                             affiliate_url=aff_link,
                             coupon_code=extracted.coupon_code,
-                            extracted_title=extracted.title,
+                            extracted_title=effective_title,
                             deal_type=deal_type,
                             usd_price=extracted.current_price,
                             eur_price=extracted.current_price_eur
                         )
                     else:
                         caption = await caption_generator.generate(
-                            title=extracted.title or "AliExpress Deal",
+                            title=effective_title or "AliExpress Deal",
                             usd_price=extracted.current_price,
                             eur_price=extracted.current_price_eur,
                             affiliate_url=aff_link,

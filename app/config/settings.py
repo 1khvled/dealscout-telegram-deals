@@ -74,6 +74,9 @@ class Settings(BaseSettings):
     # AI Provider
     OPENAI_API_KEY: Optional[str] = None
     AI_MODEL: str = "gpt-4o-mini"
+    GEMINI_API_KEY: Optional[str] = None
+    GEMINI_MODEL: str = "gemini-3.5-flash-lite"
+    GEMINI_REFORMAT_ENABLED: bool = True
 
     # Facebook Auto-Publisher (Meta Graph API)
     FACEBOOK_PAGE_ID: Optional[str] = None
@@ -111,6 +114,7 @@ class Settings(BaseSettings):
         "ALIEXPRESS_AFFILIATE_APP_SECRET",
         "ALIEXPRESS_CUSTOM_AFFILIATE_PREFIX",
         "OPENAI_API_KEY",
+        "GEMINI_API_KEY",
         "INTELLIGENCE_MODEL_PATH",
         "INTELLIGENCE_CONTROL_PATH",
         "FACEBOOK_PAGE_ID",

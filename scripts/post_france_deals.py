@@ -409,9 +409,27 @@ async def publish_extracted_deal_to_france(
         deal_type=deal_type
     )
 
-    # Region & Caption
+    # Region & Caption (Gemini title polish + slop guard when API key configured)
+    effective_title = extracted.title or "AliExpress Deal"
+    if not extracted.is_coupon_list:
+        try:
+            from app.ai.gemini_reformatter import reformat_deal_with_gemini
+            gem_fr = await reformat_deal_with_gemini(
+                raw_text=raw_text,
+                extracted_title=effective_title,
+                language="fr",
+                region=region,
+            )
+            if gem_fr.is_slop and not extracted.current_price_eur and not extracted.current_price:
+                print(f"  [GEMINI FRANCE SLOP REJECTED] {channel_username} #{msg_id}: {gem_fr.reason}")
+                return False
+            if gem_fr.clean_title:
+                effective_title = gem_fr.clean_title
+        except Exception as gem_err:
+            logger.debug(f"Gemini France deal polish skipped: {gem_err}")
+
     caption = await france_caption_generator.generate(
-        title=extracted.title or "AliExpress Deal",
+        title=effective_title,
         eur_price=extracted.current_price_eur,
         usd_price=extracted.current_price,
         affiliate_url=aff_link,
@@ -985,12 +1003,32 @@ async def collect_and_post_france_deals(force: bool = False, force_tajmi3at: boo
                 )
 
                 # 9. Generate French & Europe caption (region-aware for FR / ES / IT)
+                effective_title = extracted.title or "AliExpress Deal"
+                if not extracted.is_coupon_list and clean_ch != "alifrdrop":
+                    try:
+                        from app.ai.gemini_reformatter import reformat_deal_with_gemini
+                        gem_fr = await reformat_deal_with_gemini(
+                            raw_text=raw_text,
+                            extracted_title=effective_title,
+                            language="fr",
+                            region=region,
+                        )
+                        if gem_fr.is_slop and not extracted.current_price_eur and not extracted.current_price:
+                            print(f"  [GEMINI FRANCE SLOP REJECTED] #{msg_id}: {gem_fr.reason}")
+                            published_keys.add(post_key)
+                            max_processed_id = max(max_processed_id, msg_id)
+                            continue
+                        if gem_fr.clean_title:
+                            effective_title = gem_fr.clean_title
+                    except Exception as gem_err:
+                        logger.debug(f"Gemini France deal polish skipped for #{msg_id}: {gem_err}")
+
                 if clean_ch == "alifrdrop":
                     from app.ai.generator_fr import format_alifrdrop_caption_1to1
                     caption = format_alifrdrop_caption_1to1(raw_text, aff_link, extracted.coupon_code)
                 else:
                     caption = await france_caption_generator.generate(
-                        title=extracted.title or "AliExpress Deal",
+                        title=effective_title,
                         eur_price=extracted.current_price_eur,
                         usd_price=extracted.current_price,
                         affiliate_url=aff_link,
