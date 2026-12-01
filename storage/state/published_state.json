@@ -1816,7 +1816,7 @@
     "1005009104334975": 1795806397.1514552,
     "1005012474727998": 1794320674.833981,
     "1005006807619368": 1795195549.9206557,
-    "1005010653559191": 1796072666.2904255,
+    "1005010653559191": 1796122307.368973,
     "COUPON_CLAIM_zedstoreonline_39827": 1794363974.314961,
     "1005012197291105": 1796054646.693492,
     "1005010179192246": 1794486542.3386803,
@@ -4538,7 +4538,7 @@
     "Kingston DataTraveler 128GB": 1795249207.7202265,
     "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
     "Kootion X15 M.2 NVMe 256GB": 1794346230.0535362,
-    "Baseus BS2 Lite": 1796072666.2904255,
+    "Baseus BS2 Lite": 1796122307.368973,
     "حجز وتجدد كوبونات 11.11": 1794363974.314961,
     "Huawei Pura 90s Pro Max 12/256GB": 1794390200.6061625,
     "OnePlus 13": 1794486549.7011836,
@@ -5027,7 +5027,6 @@
     "Baseus Bass E19s True Wireless Earphones": 1796121125.286878
   },
   "published_post_keys": [
-    "aniscoupons:35451",
     "aniscoupons:35453",
     "aniscoupons:35454",
     "zedstoreonline:40553",
@@ -6026,11 +6025,12 @@
     "aniscoupons:36193",
     "aniscoupons:36194",
     "aniscoupons:36196",
-    "aniscoupons:36197"
+    "aniscoupons:36197",
+    "aniscoupons:36198"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796121673.4396899,
+  "last_run_time": 1796122307.368973,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6057,12 +6057,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41187,
-      "last_check_time": 1796121669.1795645
+      "last_message_id": 41189,
+      "last_check_time": 1796122302.968578
     },
     "aniscoupons": {
-      "last_message_id": 36197,
-      "last_check_time": 1796121675.5307698
+      "last_message_id": 36198,
+      "last_check_time": 1796122309.4587736
     },
     "bnddeals": {
       "last_message_id": 51479,
@@ -6699,7 +6699,7 @@
     "1005009104334975": 8.7,
     "1005012474727998": 14.9,
     "1005006807619368": 6.55,
-    "1005010653559191": 8.9,
+    "1005010653559191": 8.91,
     "1005012197291105": 473.0,
     "1005010179192246": 609.9,
     "1005010457635845": 581.4,
@@ -42235,6 +42235,16 @@
       "price": 203.3,
       "timestamp": 1796121673.4396899,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36198": {
+      "channel_msg_id": 4514,
+      "product_id": "1005010653559191",
+      "title": "Baseus BS2 Lite",
+      "channel": "aniscoupons",
+      "source_msg_id": 36198,
+      "price": 8.91,
+      "timestamp": 1796122307.368973,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42243,17 +42253,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796121676.6176174,
+    "last_deal_post_time": 1796122310.734454,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796121681.5630112,
+    "last_sweep_time": 1796122315.4804091,
     "last_sweep_times": {
-      "algeria": 1796121676.5772629,
-      "france": 1796121681.5630112
+      "algeria": 1796122310.68886,
+      "france": 1796122315.4804091
     },
     "last_deal_post_times": {
-      "algeria": 1796121676.6176174
+      "algeria": 1796122310.734454
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43002,7 +43012,7 @@
     "1005009104334975": "lodydeals",
     "1005012474727998": "zedstoreonline",
     "1005006807619368": "aniscoupons",
-    "1005010653559191": "zedstoreonline",
+    "1005010653559191": "aniscoupons",
     "COUPON_CLAIM_zedstoreonline_39827": "zedstoreonline",
     "1005012197291105": "zedstoreonline",
     "1005010179192246": "aniscoupons",
@@ -44287,7 +44297,7 @@
     "Kingston DataTraveler 128GB": "lodydeals",
     "CUSU CV3500  M.2 NVMe SSD (1tb)": "aniscoupons",
     "Kootion X15 M.2 NVMe 256GB": "lodydeals",
-    "Baseus BS2 Lite": "zedstoreonline",
+    "Baseus BS2 Lite": "aniscoupons",
     "حجز وتجدد كوبونات 11.11": "zedstoreonline",
     "Huawei Pura 90s Pro Max 12/256GB": "lodydeals",
     "OnePlus 13": "aniscoupons",
@@ -45573,8 +45583,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40449",
-    "zedstoreonline:40450",
     "aniscoupons:35322",
     "aniscoupons:35324",
     "zedstoreonline:40451",
@@ -46572,7 +46580,9 @@
     "zedstoreonline:41184",
     "zedstoreonline:41185",
     "zedstoreonline:41186",
-    "zedstoreonline:41187"
+    "zedstoreonline:41187",
+    "zedstoreonline:41188",
+    "zedstoreonline:41189"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47330,6 +47340,13 @@
         "channel": "aniscoupons",
         "ts": 1796121671.129359,
         "price": 203.3
+      }
+    ],
+    "1005010653559191": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796122305.0658543,
+        "price": 8.91
       }
     ]
   },
