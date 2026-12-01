@@ -1690,7 +1690,7 @@
     "1005006783028347": 1794771190.3471751,
     "1005007010104970": 1796040497.8671563,
     "1005008637113849": 1793656145.7068295,
-    "1005010419207841": 1795640920.748973,
+    "1005010419207841": 1796132475.555868,
     "1005011891052345": 1793706864.9165008,
     "1005009648930854": 1793707047.5983977,
     "1005010184029817": 1794565826.9368062,
@@ -4347,7 +4347,7 @@
     "HONOR Pad X9a 8/256GB Global": 1793656173.8785615,
     "CUSU RAM DDR5 16GB 6000Mhz": 1794475875.1316102,
     "UGREEN MAX5S ANC -45dB": 1793656197.5558417,
-    "سماعات لاسلكية VGN VXE Siren V1": 1795640920.748973,
+    "سماعات لاسلكية VGN VXE Siren V1": 1796132475.555868,
     "ماوس لاسلكي بألياف الكربون Attack Shark X11 Ultimate 8K Carbon": 1793706864.9165008,
     "Leaven X3 RGB Magnetic 1600DPI": 1793707047.5983977,
     "CUSU DDR5 32GB(16GBX2) 5600MHz": 1793707052.9762022,
@@ -5039,7 +5039,6 @@
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532
   },
   "published_post_keys": [
-    "lodydeals:46798",
     "aniscoupons:35474",
     "bnddeals:51388",
     "ecksdeal:6120",
@@ -6038,15 +6037,16 @@
     "aniscoupons:36216",
     "zedstoreonline:41203",
     "aniscoupons:36217",
-    "zedstoreonline:41204"
+    "zedstoreonline:41204",
+    "ecksdeal:6199"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796132116.5966194,
+  "last_run_time": 1796132475.555868,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6198,
-      "last_check_time": 1796071733.227004
+      "last_message_id": 6199,
+      "last_check_time": 1796132477.6630166
     },
     "lodydeals": {
       "last_message_id": 47086,
@@ -6073,8 +6073,8 @@
       "last_check_time": 1796132118.6977715
     },
     "aniscoupons": {
-      "last_message_id": 36217,
-      "last_check_time": 1796131930.2615402
+      "last_message_id": 36218,
+      "last_check_time": 1796132481.0197613
     },
     "bnddeals": {
       "last_message_id": 51485,
@@ -42508,6 +42508,16 @@
       "price": 17.5,
       "timestamp": 1796132116.5966194,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6199": {
+      "channel_msg_id": 4540,
+      "product_id": "1005010419207841",
+      "title": "سماعات لاسلكية VGN VXE Siren V1",
+      "channel": "ecksdeal",
+      "source_msg_id": 6199,
+      "price": 28.53,
+      "timestamp": 1796132475.555868,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42516,17 +42526,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796132120.8285604,
+    "last_deal_post_time": 1796132482.0210238,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796132289.1637552,
+    "last_sweep_time": 1796132488.8463635,
     "last_sweep_times": {
-      "algeria": 1796132284.2756536,
-      "france": 1796132289.1637552
+      "algeria": 1796132481.9745538,
+      "france": 1796132488.8463635
     },
     "last_deal_post_times": {
-      "algeria": 1796132120.8285604
+      "algeria": 1796132482.0210238
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -45852,7 +45862,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46712",
     "zedstoreonline:40464",
     "aniscoupons:35333",
     "bnddeals:51357",
@@ -46851,7 +46860,8 @@
     "bnddeals:51485",
     "zedstoreonline:41198",
     "zedstoreonline:41201",
-    "zedstoreonline:41202"
+    "zedstoreonline:41202",
+    "aniscoupons:36218"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47565,6 +47575,11 @@
         "channel": "aniscoupons",
         "ts": 1796120944.4681492,
         "price": 138.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796132480.8510873,
+        "price": 138.7
       }
     ],
     "1005007916078341": [
@@ -47835,6 +47850,13 @@
         "channel": "zedstoreonline",
         "ts": 1796132113.6865718,
         "price": 17.5
+      }
+    ],
+    "1005010419207841": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1796132472.34931,
+        "price": 28.53
       }
     ]
   },
