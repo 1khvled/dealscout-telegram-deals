@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 308,
-      "published": 268,
+      "seen": 313,
+      "published": 273,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -40,8 +40,8 @@
       "ewma": 0.9981
     },
     "aniscoupons": {
-      "seen": 1093,
-      "published": 968,
+      "seen": 1094,
+      "published": 969,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,14 +54,14 @@
   },
   "category_stats": {
     "other": {
-      "seen": 928,
-      "published": 826,
+      "seen": 932,
+      "published": 830,
       "skipped": 0,
       "ewma": 0.9994
     },
     "pc": {
-      "seen": 414,
-      "published": 344,
+      "seen": 416,
+      "published": 346,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -933,14 +933,14 @@
     "1005011778621042": [
       119.5,
       119.5,
-      119.5,
       119.59,
       119.5,
       119.59,
       119.5,
       119.5,
       119.59,
-      119.5
+      119.5,
+      119.59
     ],
     "1005013222073946": [
       19.5
@@ -1189,6 +1189,7 @@
       79.5,
       79.5,
       79.5,
+      82.5,
       82.5,
       82.5,
       82.5,
@@ -1599,6 +1600,7 @@
       27.0,
       27.59,
       27.59,
+      27.59,
       27.59
     ],
     "1005008913425060": [
@@ -1798,7 +1800,6 @@
       116.4
     ],
     "1005009281115306": [
-      13.61,
       12.73,
       13.64,
       11.75,
@@ -1807,6 +1808,7 @@
       11.7,
       11.75,
       10.84,
+      11.75,
       11.75
     ],
     "1005013497504096": [
@@ -1985,7 +1987,6 @@
       4.09
     ],
     "1005009313079431": [
-      38.94,
       38.9,
       39.8,
       38.9,
@@ -1994,7 +1995,8 @@
       38.9,
       38.9,
       38.9,
-      38.9
+      38.9,
+      38.94
     ],
     "1005009319376059": [
       49.5,
@@ -2005,7 +2007,8 @@
       45.0,
       50.7,
       45.0,
-      50.7
+      50.7,
+      45.0
     ],
     "1005011974295002": [
       887.7,
@@ -2729,63 +2732,15 @@
     ]
   },
   "counters": {
-    "scored": 2456,
-    "verdict_publish": 2363,
+    "scored": 2462,
+    "verdict_publish": 2369,
     "verdict_hold": 92,
     "verdict_skip": 1,
-    "published": 2028,
+    "published": 2034,
     "skipped": 0
   },
-  "score_sum": 180655.78,
+  "score_sum": 181086.23,
   "recent_decisions": [
-    {
-      "ts": 1796021967,
-      "channel": "bnddeals",
-      "category": "other",
-      "product_id": "1005013497504096",
-      "score": 79.47,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796024347,
-      "channel": "zedstoreonline",
-      "category": "accessories",
-      "product_id": "1005012066096196",
-      "score": 84.9,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796024540,
-      "channel": "zedstoreonline",
-      "category": "phones",
-      "product_id": "1005008684239370",
-      "score": 85.15,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796025272,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005012773302941",
-      "score": 86.09,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796025450,
-      "channel": "zedstoreonline",
-      "category": "other",
-      "product_id": "1005013604778071",
-      "score": 82.71,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796025643,
-      "channel": "zedstoreonline",
-      "category": "other",
-      "product_id": "1005010706574985",
-      "score": 83.04,
-      "verdict": "publish"
-    },
     {
       "ts": 1796026002,
       "channel": "zedstoreonline",
@@ -4337,7 +4292,55 @@
       "product_id": "1005011899097443",
       "score": 64.92,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796127703,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005011778621042",
+      "score": 69.43,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796127709,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005009281115306",
+      "score": 65.84,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796127718,
+      "channel": "lodydeals",
+      "category": "pc",
+      "product_id": "1005009319376059",
+      "score": 72.95,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796127728,
+      "channel": "lodydeals",
+      "category": "pc",
+      "product_id": "1005009313079431",
+      "score": 71.17,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796127736,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005011754993234",
+      "score": 72.65,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796127748,
+      "channel": "aniscoupons",
+      "category": "other",
+      "product_id": "1005009390995992",
+      "score": 78.41,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796126202.7009661
+  "updated_at": 1796127751.9492464
 }
