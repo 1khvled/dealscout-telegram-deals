@@ -1217,7 +1217,7 @@
     "1005010536089199": 1796051173.4856715,
     "1005012385221205": 1791102050.1835058,
     "1005012743092233": 1791104461.903693,
-    "1005007805497968": 1796037207.7779381,
+    "1005007805497968": 1796128793.2129276,
     "1005007345108759": 1793542577.5838556,
     "1005007394197021": 1792103174.5720932,
     "1005013290515237": 1791110751.0808105,
@@ -1950,7 +1950,7 @@
     "1005012274502051": 1796041236.4557297,
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1796059604.759187,
-    "1005013497504096": 1796021969.3145278,
+    "1005013497504096": 1796128786.74889,
     "1005013482874428": 1796120560.537922,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
@@ -4061,7 +4061,7 @@
     "GIGABYTE B550M AORUS ELITE Motherboard": 1793399464.4760919,
     "Redmi Pad 2  4/64": 1793399472.4016223,
     "MSI MAG X670E TOMAHAWK Motherboard": 1793399494.1323898,
-    "GameSir Nova Lite": 1796037207.7779381,
+    "GameSir Nova Lite": 1796128793.2129276,
     "QCY Crossky C50i Open": 1793399525.3383162,
     "Magcubic HY350MAX": 1793399534.209787,
     "BLACKVIEW OSCAL TANK1": 1793399542.6698716,
@@ -4837,7 +4837,7 @@
     "TCL Alcatel 1023": 1796120569.955424,
     "ULTRALIGHT TRAVEL HAMMOCK": 1795540462.4924362,
     "OPPO Enco Buds3 True Wireless Earbuds": 1795954249.963055,
-    "Digital weight scale": 1795546908.1570234,
+    "Digital weight scale": 1796128786.74889,
     "Lefon F35 Wireless Mouse Vertical": 1795547454.3449724,
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
     "Velec Tv Box 4/32GB": 1795725779.0574965,
@@ -5035,8 +5035,6 @@
     "Walram SSD SATA3 512GB": 1796127730.7795956
   },
   "published_post_keys": [
-    "aniscoupons:35465",
-    "zedstoreonline:40561",
     "aniscoupons:35467",
     "aniscoupons:35468",
     "aniscoupons:35470",
@@ -6034,11 +6032,13 @@
     "lodydeals:47084",
     "lodydeals:47085",
     "lodydeals:47086",
-    "aniscoupons:36205"
+    "aniscoupons:36205",
+    "zedstoreonline:41196",
+    "aniscoupons:36208"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796127751.8634467,
+  "last_run_time": 1796128793.2129276,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6065,16 +6065,16 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41195,
-      "last_check_time": 1796128122.8045986
+      "last_message_id": 41196,
+      "last_check_time": 1796128788.8415382
     },
     "aniscoupons": {
-      "last_message_id": 36207,
-      "last_check_time": 1796127754.091427
+      "last_message_id": 36210,
+      "last_check_time": 1796128797.8399892
     },
     "bnddeals": {
-      "last_message_id": 51479,
-      "last_check_time": 1796120587.3932936
+      "last_message_id": 51483,
+      "last_check_time": 1796128801.0333145
     }
   },
   "published_product_prices": {
@@ -6834,7 +6834,7 @@
     "1005012274502051": 20.9,
     "1005013603023857": 42.14,
     "1005009693337727": 116.4,
-    "1005013497504096": 2.2,
+    "1005013497504096": 2.5,
     "1005013482874428": 79.6,
     "1005013354356242": 11.8,
     "1005013117620640": 61.51,
@@ -42393,6 +42393,26 @@
       "price": 27.59,
       "timestamp": 1796127751.8634467,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41196": {
+      "channel_msg_id": 4529,
+      "product_id": "1005013497504096",
+      "title": "Digital weight scale",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41196,
+      "price": 2.5,
+      "timestamp": 1796128786.74889,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36208": {
+      "channel_msg_id": 4530,
+      "product_id": "1005007805497968",
+      "title": "GameSir Nova Lite",
+      "channel": "aniscoupons",
+      "source_msg_id": 36208,
+      "price": 19.0,
+      "timestamp": 1796128793.2129276,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42401,17 +42421,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796127755.4209938,
+    "last_deal_post_time": 1796128801.1170082,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796128136.5622396,
+    "last_sweep_time": 1796128805.9599597,
     "last_sweep_times": {
-      "algeria": 1796128124.6832645,
-      "france": 1796128136.5622396
+      "algeria": 1796128801.075461,
+      "france": 1796128805.9599597
     },
     "last_deal_post_times": {
-      "algeria": 1796127755.4209938
+      "algeria": 1796128801.1170082
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43290,7 +43310,7 @@
     "1005012274502051": "aniscoupons",
     "1005013603023857": "lodydeals",
     "1005009693337727": "zedstoreonline",
-    "1005013497504096": "bnddeals",
+    "1005013497504096": "zedstoreonline",
     "1005013482874428": "aniscoupons",
     "1005013354356242": "zedstoreonline",
     "1005013117620640": "ecksdeal",
@@ -45735,10 +45755,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "bnddeals:51350",
-    "bnddeals:51351",
-    "aniscoupons:35327",
-    "bnddeals:51353",
     "zedstoreonline:40460",
     "aniscoupons:35330",
     "aniscoupons:35331",
@@ -46734,7 +46750,11 @@
     "zedstoreonline:41194",
     "aniscoupons:36206",
     "aniscoupons:36207",
-    "zedstoreonline:41195"
+    "zedstoreonline:41195",
+    "aniscoupons:36209",
+    "aniscoupons:36210",
+    "bnddeals:51480",
+    "bnddeals:51483"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47593,6 +47613,40 @@
         "channel": "aniscoupons",
         "ts": 1796127748.781,
         "price": 27.59
+      }
+    ],
+    "1005013497504096": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796128784.1421576,
+        "price": 2.5
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796128796.2984698,
+        "price": 2.5
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796128797.6377895,
+        "price": 2.5
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1796128800.0776682,
+        "price": 2.4
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1796128800.874252,
+        "price": 2.4
+      }
+    ],
+    "1005007805497968": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796128790.9523122,
+        "price": 19.0
       }
     ]
   },
