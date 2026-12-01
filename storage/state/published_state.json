@@ -1884,7 +1884,7 @@
     "1005010788149535": 1796063483.785618,
     "1005007857182319": 1794666000.5453608,
     "1005010706574985": 1796121502.128587,
-    "1005006904640542": 1796046380.4428585,
+    "1005006904640542": 1796130491.5824409,
     "1005010155229810": 1794672468.775835,
     "1005011774259648": 1796064213.5230587,
     "1005012479648570": 1794672652.7192543,
@@ -4645,7 +4645,7 @@
     "DELUX M400 GAMING MOUSE": 1794666009.2783742,
     "HyperX Cloud 2 II Wired Gaming Headset": 1794913965.760056,
     "Baseus Bass EP10 NC": 1796121502.128587,
-    "Kemei KM-679 Professional Hair Trimmer Electric Hair Clipper": 1796046380.4428585,
+    "Kemei KM-679 Professional Hair Trimmer Electric Hair Clipper": 1796130491.5824409,
     "Kemei KM-6630 6631 6632 trimmer": 1794672468.775835,
     "MCHOSE G3 V2 Wireless Gaming Mouse": 1796064213.5230587,
     "مجموعة ENCHEN Beardo 3 للعناية الشخصية": 1794672652.7192543,
@@ -5035,7 +5035,6 @@
     "Walram SSD SATA3 512GB": 1796127730.7795956
   },
   "published_post_keys": [
-    "aniscoupons:35471",
     "aniscoupons:35473",
     "lodydeals:46792",
     "lodydeals:46794",
@@ -6034,11 +6033,12 @@
     "aniscoupons:36208",
     "aniscoupons:36212",
     "zedstoreonline:41197",
-    "aniscoupons:36214"
+    "aniscoupons:36214",
+    "zedstoreonline:41199"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796130307.0377767,
+  "last_run_time": 1796130491.5824409,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6065,8 +6065,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41198,
-      "last_check_time": 1796130084.2444024
+      "last_message_id": 41199,
+      "last_check_time": 1796130493.7276094
     },
     "aniscoupons": {
       "last_message_id": 36214,
@@ -42443,6 +42443,16 @@
       "price": 22.4,
       "timestamp": 1796130307.0377767,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41199": {
+      "channel_msg_id": 4534,
+      "product_id": "1005006904640542",
+      "title": "Kemei KM-679 Professional Hair Trimmer Electric Hair Clipper",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41199,
+      "price": 6.7,
+      "timestamp": 1796130491.5824409,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42451,17 +42461,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796130310.5029845,
+    "last_deal_post_time": 1796130496.3907268,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796130316.2143385,
+    "last_sweep_time": 1796130503.9971547,
     "last_sweep_times": {
-      "algeria": 1796130310.4415824,
-      "france": 1796130316.2143385
+      "algeria": 1796130496.325235,
+      "france": 1796130503.9971547
     },
     "last_deal_post_times": {
-      "algeria": 1796130310.5029845
+      "algeria": 1796130496.3907268
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47723,6 +47733,13 @@
         "channel": "aniscoupons",
         "ts": 1796130304.574954,
         "price": 22.4
+      }
+    ],
+    "1005006904640542": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796130488.4996524,
+        "price": 6.7
       }
     ]
   },
