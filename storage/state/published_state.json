@@ -1952,7 +1952,7 @@
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1796059604.759187,
     "1005013497504096": 1796128786.74889,
-    "1005013482874428": 1796120560.537922,
+    "1005013482874428": 1796138414.5810356,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
     "1005013048908707": 1795183557.3230655,
@@ -4751,7 +4751,7 @@
     "CUSU K5 Portable External SSD 512gb": 1795164006.096927,
     "UGREEN Nexode Air 65W GaN Charger": 1796131392.1160257,
     "Portable Wireless Electric Air Pump with LCD Display": 1795167145.0122104,
-    "Blackview Wave 7C": 1796120560.537922,
+    "Blackview Wave 7C": 1796138414.5810356,
     "لي يحوس على حاجة أصلية ومضمونة": 1795175430.73419,
     "Soundcore by Anker Q20i": 1795180451.4710355,
     "HUAWEI Pura 90s Pro": 1795261651.3173792,
@@ -5039,7 +5039,6 @@
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532
   },
   "published_post_keys": [
-    "zedstoreonline:40565",
     "aniscoupons:35483",
     "lodydeals:46806",
     "zedstoreonline:40570",
@@ -6038,11 +6037,12 @@
     "aniscoupons:36224",
     "zedstoreonline:41207",
     "aniscoupons:36225",
-    "zedstoreonline:41208"
+    "zedstoreonline:41208",
+    "aniscoupons:36227"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796137689.7316592,
+  "last_run_time": 1796138414.5810356,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6199,
@@ -6073,8 +6073,8 @@
       "last_check_time": 1796137691.8786821
     },
     "aniscoupons": {
-      "last_message_id": 36226,
-      "last_check_time": 1796137696.1334617
+      "last_message_id": 36227,
+      "last_check_time": 1796138416.8952413
     },
     "bnddeals": {
       "last_message_id": 51485,
@@ -42598,6 +42598,16 @@
       "price": 20.2,
       "timestamp": 1796137689.7316592,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36227": {
+      "channel_msg_id": 4549,
+      "product_id": "1005013482874428",
+      "title": "Blackview Wave 7C",
+      "channel": "aniscoupons",
+      "source_msg_id": 36227,
+      "price": 79.6,
+      "timestamp": 1796138414.5810356,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42606,17 +42616,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796137697.5523515,
+    "last_deal_post_time": 1796138418.2980955,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796138236.1864502,
+    "last_sweep_time": 1796138426.8574536,
     "last_sweep_times": {
-      "algeria": 1796138229.6719506,
-      "france": 1796138236.1864502
+      "algeria": 1796138418.245331,
+      "france": 1796138426.8574536
     },
     "last_deal_post_times": {
-      "algeria": 1796137697.5523515
+      "algeria": 1796138418.2980955
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47612,6 +47622,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1796138224.3451653,
+        "price": 79.6
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796138411.872236,
         "price": 79.6
       }
     ],
