@@ -1757,7 +1757,7 @@
     "1005007038130594": 1795291550.8320675,
     "1005008248187128": 1794057675.8729835,
     "1005013053381984": 1795184587.079662,
-    "1005008060391372": 1796044913.6575704,
+    "1005008060391372": 1796135531.0412495,
     "1005010209911111": 1794068056.674266,
     "1005008295555234": 1794073127.8664527,
     "1005008645323478": 1796040318.5740793,
@@ -4409,7 +4409,7 @@
     "Redmi Note 17 Pro Max": 1793966798.7696738,
     "CUSU SSD 512GB 1TB 2.5 Inch SATA SATA3 2TB 4TB Hard Drive SSD 240GB 256GB": 1795337450.3762672,
     "Fifine Gaming Headset H9W": 1795003471.3645086,
-    "Fifine Gaming Headset H6": 1796044913.6575704,
+    "Fifine Gaming Headset H6": 1796135531.0412495,
     "HyperX Cloud 3 III Wired Gaming Headset": 1794998780.0409262,
     "KOOTION SSD SATA": 1795259822.787355,
     "ال mouse  الشهيرة رجعت🖱️": 1793966875.5755405,
@@ -5039,7 +5039,6 @@
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532
   },
   "published_post_keys": [
-    "ecksdeal:6121",
     "aniscoupons:35476",
     "ecksdeal:6123",
     "aniscoupons:35480",
@@ -6038,11 +6037,12 @@
     "ecksdeal:6199",
     "aniscoupons:36219",
     "aniscoupons:36220",
-    "aniscoupons:36222"
+    "aniscoupons:36222",
+    "aniscoupons:36223"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796134991.959016,
+  "last_run_time": 1796135531.0412495,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6199,
@@ -6073,8 +6073,8 @@
       "last_check_time": 1796134620.987892
     },
     "aniscoupons": {
-      "last_message_id": 36222,
-      "last_check_time": 1796134994.10142
+      "last_message_id": 36223,
+      "last_check_time": 1796135533.1921911
     },
     "bnddeals": {
       "last_message_id": 51485,
@@ -6633,7 +6633,7 @@
     "1005008636930795": 31.5,
     "1005013083645836": 304.4,
     "1005008703989845": 73.99,
-    "1005008060391372": 30.9,
+    "1005008060391372": 29.9,
     "1005012593794312": 241.5,
     "1005008357913212": 34.8,
     "1005012254132930": 12.6,
@@ -42548,6 +42548,16 @@
       "price": 51.6,
       "timestamp": 1796134991.959016,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36223": {
+      "channel_msg_id": 4544,
+      "product_id": "1005008060391372",
+      "title": "Fifine Gaming Headset H6",
+      "channel": "aniscoupons",
+      "source_msg_id": 36223,
+      "price": 29.9,
+      "timestamp": 1796135531.0412495,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42556,17 +42566,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796134995.2859194,
+    "last_deal_post_time": 1796135534.755768,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796135350.3081088,
+    "last_sweep_time": 1796135539.410056,
     "last_sweep_times": {
-      "algeria": 1796135345.5037992,
-      "france": 1796135350.3081088
+      "algeria": 1796135534.6864238,
+      "france": 1796135539.410056
     },
     "last_deal_post_times": {
-      "algeria": 1796134995.2859194
+      "algeria": 1796135534.755768
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47913,6 +47923,13 @@
         "channel": "aniscoupons",
         "ts": 1796134989.0933642,
         "price": 51.6
+      }
+    ],
+    "1005008060391372": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796135528.5812287,
+        "price": 29.9
       }
     ]
   },
