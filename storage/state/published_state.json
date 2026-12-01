@@ -1877,7 +1877,7 @@
     "1005010218815499": 1795884524.5913568,
     "1005011897409757": 1794593403.339319,
     "1005013203288194": 1796058524.6944332,
-    "1005010305059795": 1796043263.4379387,
+    "1005010305059795": 1796162540.644474,
     "1005013078612320": 1795256152.5715585,
     "1005007010612283": 1794599454.461018,
     "1005010788231460": 1794604060.7762444,
@@ -4719,7 +4719,7 @@
     "Magcubic C Pro Projector": 1794863018.2939777,
     "MSI PRO B650-P WIFI 6E USED": 1794863026.9329176,
     "MSI PRO B850M-VC WIFI 6E": 1794863220.9848075,
-    "HAYLOU S40 ANC": 1796127751.8634467,
+    "HAYLOU S40 ANC": 1796162540.644474,
     "معالج Ryzen 7 5600XT": 1794936833.9811888,
     "معالج بكرت شاشة مدمج Ryzen 5 3400G": 1794936842.146349,
     "QY6 0082 Printhead for Canon IP7210 IP7250 IP7280 MG5420 MG5460": 1795812098.2787094,
@@ -5053,7 +5053,6 @@
     "TCL 60 NEXTPAPER 8/256GB Global Version": 1796160371.0953157
   },
   "published_post_keys": [
-    "zedstoreonline:40583",
     "zedstoreonline:40584",
     "lodydeals:46816",
     "lodydeals:46817",
@@ -6052,11 +6051,12 @@
     "bnddeals:51487",
     "aniscoupons:36244",
     "aniscoupons:36245",
-    "aniscoupons:36246"
+    "aniscoupons:36246",
+    "aniscoupons:36247"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796161627.391502,
+  "last_run_time": 1796162540.644474,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6087,8 +6087,8 @@
       "last_check_time": 1796162172.892725
     },
     "aniscoupons": {
-      "last_message_id": 36246,
-      "last_check_time": 1796161629.4852016
+      "last_message_id": 36247,
+      "last_check_time": 1796162542.7605932
     },
     "bnddeals": {
       "last_message_id": 51487,
@@ -6777,7 +6777,7 @@
     "1005010218815499": 12.9,
     "1005011897409757": 7.07,
     "1005013203288194": 346.3,
-    "1005010305059795": 27.5,
+    "1005010305059795": 27.59,
     "1005013078612320": 23.6,
     "1005007010612283": 23.2,
     "1005010788231460": 178.4,
@@ -42833,6 +42833,16 @@
       "price": 115.9,
       "timestamp": 1796161627.391502,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36247": {
+      "channel_msg_id": 4572,
+      "product_id": "1005010305059795",
+      "title": "HAYLOU S40 ANC",
+      "channel": "aniscoupons",
+      "source_msg_id": 36247,
+      "price": 27.59,
+      "timestamp": 1796162540.644474,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42841,17 +42851,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796161630.6923385,
+    "last_deal_post_time": 1796162544.214351,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796162348.7376487,
+    "last_sweep_time": 1796162550.237149,
     "last_sweep_times": {
-      "algeria": 1796162343.943522,
-      "france": 1796162348.7376487
+      "algeria": 1796162544.1587927,
+      "france": 1796162550.237149
     },
     "last_deal_post_times": {
-      "algeria": 1796161630.6923385
+      "algeria": 1796162544.214351
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43654,7 +43664,7 @@
     "1005010218815499": "aniscoupons",
     "1005011897409757": "lodydeals",
     "1005013203288194": "aniscoupons",
-    "1005010305059795": "zedstoreonline",
+    "1005010305059795": "aniscoupons",
     "1005013078612320": "zedstoreonline",
     "1005007010612283": "zedstoreonline",
     "1005010788231460": "zedstoreonline",
@@ -48376,6 +48386,13 @@
         "channel": "aniscoupons",
         "ts": 1796161623.5622525,
         "price": 115.9
+      }
+    ],
+    "1005010305059795": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796162536.889949,
+        "price": 27.59
       }
     ]
   },
