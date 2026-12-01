@@ -2046,7 +2046,7 @@
     "1005010099024201": 1795862535.9189916,
     "1005009566266039": 1795714790.201703,
     "TAJMI3AT_lodydeals_46917": 1795714990.9149463,
-    "1005013097951450": 1796046386.7161064,
+    "1005013097951450": 1796132116.5966194,
     "1005008413359329": 1795717019.2725039,
     "1005013406777246": 1795976674.8546913,
     "TAJMI3AT_lodydeals_46922": 1795723341.8747523,
@@ -4876,7 +4876,7 @@
     "Ulanzi MA35 MagSafe Smartphone Camera": 1796120502.7654176,
     "NETUM L5 / NT-L8": 1795808964.2742283,
     "العرض الأكثر طلباً": 1795714990.9149463,
-    "16.8V Cordless Drill Driver": 1795989820.979494,
+    "16.8V Cordless Drill Driver": 1796132116.5966194,
     "يد تحكم   Flydigi Dune Wireless Hall Effect": 1795717019.2725039,
     "Realme Adapter SUPERVOOC Charger": 1795722522.4327238,
     "يد تحكم لاسلكية مع شاحن GameSir G7 PRO 8K Global Version": 1795976674.8546913,
@@ -5039,7 +5039,6 @@
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532
   },
   "published_post_keys": [
-    "lodydeals:46797",
     "lodydeals:46798",
     "aniscoupons:35474",
     "bnddeals:51388",
@@ -6038,11 +6037,12 @@
     "aniscoupons:36215",
     "aniscoupons:36216",
     "zedstoreonline:41203",
-    "aniscoupons:36217"
+    "aniscoupons:36217",
+    "zedstoreonline:41204"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796131928.1519258,
+  "last_run_time": 1796132116.5966194,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6069,8 +6069,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41203,
-      "last_check_time": 1796131576.0698025
+      "last_message_id": 41204,
+      "last_check_time": 1796132118.6977715
     },
     "aniscoupons": {
       "last_message_id": 36217,
@@ -42498,6 +42498,16 @@
       "price": 112.0,
       "timestamp": 1796131928.1519258,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41204": {
+      "channel_msg_id": 4539,
+      "product_id": "1005013097951450",
+      "title": "16.8V Cordless Drill Driver",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41204,
+      "price": 17.5,
+      "timestamp": 1796132116.5966194,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42506,17 +42516,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796131931.4991508,
+    "last_deal_post_time": 1796132120.8285604,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796131938.268443,
+    "last_sweep_time": 1796132127.2185078,
     "last_sweep_times": {
-      "algeria": 1796131931.4479873,
-      "france": 1796131938.268443
+      "algeria": 1796132120.7825625,
+      "france": 1796132127.2185078
     },
     "last_deal_post_times": {
-      "algeria": 1796131931.4991508
+      "algeria": 1796132120.8285604
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43488,7 +43498,7 @@
     "1005010099024201": "zedstoreonline",
     "1005009566266039": "zedstoreonline",
     "TAJMI3AT_lodydeals_46917": "lodydeals",
-    "1005013097951450": "aniscoupons",
+    "1005013097951450": "zedstoreonline",
     "1005008413359329": "ecksdeal",
     "1005013406777246": "ecksdeal",
     "TAJMI3AT_lodydeals_46922": "lodydeals",
@@ -47818,6 +47828,13 @@
         "channel": "aniscoupons",
         "ts": 1796131925.6205719,
         "price": 112.0
+      }
+    ],
+    "1005013097951450": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796132113.6865718,
+        "price": 17.5
       }
     ]
   },
