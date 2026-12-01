@@ -1589,7 +1589,7 @@
     "1005012790288780": 1793656271.0286891,
     "1005012345939726": 1793656202.4239671,
     "1005010722422210": 1795888845.641051,
-    "1005012582348584": 1796057596.7296627,
+    "1005012582348584": 1796151192.1959906,
     "1005012529582418": 1795863974.7843153,
     "1005008605565544": 1793543812.9442995,
     "1005009508910625": 1793543817.982839,
@@ -4547,7 +4547,7 @@
     "KOOTION SATA3 SSD 128GB": 1794585682.0605152,
     "Inphic YuanChuang Cyber Gaming Mouse": 1794320674.833981,
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": 1794331533.1223195,
-    "Kootion SSD SATA": 1796057596.7296627,
+    "Kootion SSD SATA": 1796151192.1959906,
     "KOOTION SATA SSD 128GB": 1795768795.3843074,
     "Kingston DataTraveler 128GB": 1795249207.7202265,
     "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
@@ -5047,7 +5047,6 @@
     "✔️": 1796147945.198622
   },
   "published_post_keys": [
-    "aniscoupons:35505",
     "zedstoreonline:40580",
     "aniscoupons:35509",
     "aniscoupons:35510",
@@ -6046,11 +6045,12 @@
     "zedstoreonline:41216",
     "zedstoreonline:41217",
     "aniscoupons:36239",
-    "aniscoupons:36240"
+    "aniscoupons:36240",
+    "aniscoupons:36241"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796149931.3085465,
+  "last_run_time": 1796151192.1959906,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6199,
@@ -6081,8 +6081,8 @@
       "last_check_time": 1796151007.2485304
     },
     "aniscoupons": {
-      "last_message_id": 36240,
-      "last_check_time": 1796149933.4527032
+      "last_message_id": 36241,
+      "last_check_time": 1796151194.3105354
     },
     "bnddeals": {
       "last_message_id": 51486,
@@ -42756,6 +42756,16 @@
       "price": 48.99,
       "timestamp": 1796149931.3085465,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36241": {
+      "channel_msg_id": 4565,
+      "product_id": "1005012582348584",
+      "title": "Kootion SSD SATA",
+      "channel": "aniscoupons",
+      "source_msg_id": 36241,
+      "price": 15.5,
+      "timestamp": 1796151192.1959906,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42764,17 +42774,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796149935.1071498,
+    "last_deal_post_time": 1796151195.741417,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796151018.4305785,
+    "last_sweep_time": 1796151201.7109454,
     "last_sweep_times": {
-      "algeria": 1796151009.7660415,
-      "france": 1796151018.4305785
+      "algeria": 1796151195.6897714,
+      "france": 1796151201.7109454
     },
     "last_deal_post_times": {
-      "algeria": 1796149935.1071498
+      "algeria": 1796151195.741417
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47772,6 +47782,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1796120552.5169477,
+        "price": 15.5
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796151188.9279027,
         "price": 15.5
       }
     ],
