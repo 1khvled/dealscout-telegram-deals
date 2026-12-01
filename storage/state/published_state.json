@@ -1665,7 +1665,7 @@
     "1005007805750092": 1793613900.590816,
     "1005006966360399": 1793613905.8870661,
     "1005010706590867": 1796056484.285143,
-    "1005010428947440": 1796065667.2368474,
+    "1005010428947440": 1796137689.7316592,
     "1005010585654037": 1795088190.1400514,
     "1005013137304827": 1793613926.9213502,
     "1005010355409000": 1793613934.9347482,
@@ -4312,7 +4312,7 @@
     "ONEPLUS 80W CHARGER": 1793613900.590816,
     "GAMINJA WIRELESS CONTROLLER": 1793613905.8870661,
     "ATTACK SHARK R1": 1796051161.4696403,
-    "Soundcore Select 4 Go": 1796065667.2368474,
+    "Soundcore Select 4 Go": 1796137689.7316592,
     "Mortal Android TV Box": 1793613921.841963,
     "HONOR 600s 8/256GB": 1793613926.9213502,
     "Realme GT8 Pro": 1793613934.9347482,
@@ -5039,7 +5039,6 @@
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532
   },
   "published_post_keys": [
-    "aniscoupons:35481",
     "zedstoreonline:40565",
     "aniscoupons:35483",
     "lodydeals:46806",
@@ -6038,11 +6037,12 @@
     "aniscoupons:36223",
     "aniscoupons:36224",
     "zedstoreonline:41207",
-    "aniscoupons:36225"
+    "aniscoupons:36225",
+    "zedstoreonline:41208"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796137148.5733645,
+  "last_run_time": 1796137689.7316592,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6199,
@@ -6069,12 +6069,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41207,
-      "last_check_time": 1796136611.060103
+      "last_message_id": 41208,
+      "last_check_time": 1796137691.8786821
     },
     "aniscoupons": {
-      "last_message_id": 36225,
-      "last_check_time": 1796137150.7181637
+      "last_message_id": 36226,
+      "last_check_time": 1796137696.1334617
     },
     "bnddeals": {
       "last_message_id": 51485,
@@ -42588,6 +42588,16 @@
       "price": 22.49,
       "timestamp": 1796137148.5733645,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41208": {
+      "channel_msg_id": 4548,
+      "product_id": "1005010428947440",
+      "title": "Soundcore Select 4 Go",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41208,
+      "price": 20.2,
+      "timestamp": 1796137689.7316592,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42596,17 +42606,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796137152.303149,
+    "last_deal_post_time": 1796137697.5523515,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796137507.7524476,
+    "last_sweep_time": 1796137704.873442,
     "last_sweep_times": {
-      "algeria": 1796137502.785642,
-      "france": 1796137507.7524476
+      "algeria": 1796137697.4830513,
+      "france": 1796137704.873442
     },
     "last_deal_post_times": {
-      "algeria": 1796137152.303149
+      "algeria": 1796137697.5523515
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -45932,7 +45942,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35335",
     "bnddeals:51358",
     "zedstoreonline:40466",
     "aniscoupons:35336",
@@ -46931,7 +46940,8 @@
     "aniscoupons:36218",
     "zedstoreonline:41205",
     "aniscoupons:36221",
-    "zedstoreonline:41206"
+    "zedstoreonline:41206",
+    "aniscoupons:36226"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47930,6 +47940,11 @@
         "channel": "zedstoreonline",
         "ts": 1796132113.6865718,
         "price": 17.5
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796137695.8808963,
+        "price": 17.5
       }
     ],
     "1005010419207841": [
@@ -47979,6 +47994,13 @@
         "channel": "aniscoupons",
         "ts": 1796137145.730084,
         "price": 22.49
+      }
+    ],
+    "1005010428947440": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796137686.5186663,
+        "price": 20.2
       }
     ]
   },
