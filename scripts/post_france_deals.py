@@ -34,7 +34,8 @@ from app.aliexpress.parser import (
     extract_coupon_list,
     extract_prices,
     is_allowed_category,
-    extract_telegram_html_text
+    extract_telegram_html_text,
+    find_message_text_div,
 )
 from app.aliexpress.promos import promo_tracker
 from app.aliexpress.affiliate import affiliate_service
@@ -821,7 +822,7 @@ async def collect_and_post_france_deals(force: bool = False, force_tajmi3at: boo
                     selected_blocks = fresh_blocks
 
                 for msg_id, block in selected_blocks:
-                    t_div = block.find("div", class_="tgme_widget_message_text")
+                    t_div = find_message_text_div(block)
                     if not t_div:
                         continue
                     source_photo_url = None

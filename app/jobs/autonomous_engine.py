@@ -27,7 +27,7 @@ from app.config.settings import settings
 from app.db.session import init_db, db_context
 from app.db.models import Channel, SourceMessage, Deal, GeneratedPost
 from app.aliexpress.product import product_extractor
-from app.aliexpress.parser import is_spam_or_non_deal, is_allowed_category, detect_deal_type, extract_telegram_html_text, is_coupon_bulletin_post
+from app.aliexpress.parser import is_spam_or_non_deal, is_allowed_category, detect_deal_type, extract_telegram_html_text, find_message_text_div, is_coupon_bulletin_post
 from app.aliexpress.promos import promo_tracker
 from app.aliexpress.affiliate import affiliate_service
 from app.ai.generator import caption_generator
@@ -100,7 +100,7 @@ class AutonomousEngine:
 
             # Scan newest messages first
             for block in reversed(blocks):
-                text_div = block.find("div", class_="tgme_widget_message_text")
+                text_div = find_message_text_div(block)
                 if not text_div:
                     continue
 

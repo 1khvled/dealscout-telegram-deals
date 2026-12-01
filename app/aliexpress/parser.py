@@ -1716,6 +1716,20 @@ def detect_channel_announcement(text: str) -> Tuple[bool, Optional[str], Optiona
     return False, None, None
 
 
+def find_message_text_div(block):
+    """Return the message's own body div, ignoring reply-quote preview snippets (`js-message_reply_text`)."""
+    if not block:
+        return None
+    for div in block.find_all("div", class_="tgme_widget_message_text"):
+        classes = div.get("class") or []
+        if "js-message_reply_text" in classes:
+            continue
+        if div.find_parent(class_="tgme_widget_message_reply"):
+            continue
+        return div
+    return None
+
+
 def extract_telegram_html_text(text_div) -> str:
     """
     Safely extracts text from Telegram web widget message HTML without
@@ -1726,8 +1740,9 @@ def extract_telegram_html_text(text_div) -> str:
         return ""
     from bs4 import BeautifulSoup
     html = text_div.decode_contents() if hasattr(text_div, "decode_contents") else str(text_div)
-    # Replace block breaks and emoji container breaks with newlines
-    html = re.sub(r'<(?:br|/p|/div|/blockquote|/tg-emoji|tg-emoji)[^>]*>', '\n', html, flags=re.IGNORECASE)
+    # Replace block breaks with newlines; unwrap custom <tg-emoji> tags inline without breaking lines
+    html = re.sub(r'<(?:br|/p|/div|/blockquote)[^>]*>', '\n', html, flags=re.IGNORECASE)
+    html = re.sub(r'</?tg-emoji[^>]*>', '', html, flags=re.IGNORECASE)
     soup = BeautifulSoup(html, "html.parser")
     # Preserve inline links (AliExpress or Telegram post links) without duplicating bare scheme-less URLs
     for a in soup.find_all("a", href=True):

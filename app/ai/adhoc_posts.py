@@ -28,15 +28,75 @@ IGNORE_CH_NOISE = (
     "عيدكم", "رمضان", "جمعة مباركة",
 )
 
+# Merchant store showcase / unpriced defect-listing noise — NEVER adhoc news/tips
+STORE_SHOWCASE_NOISE = (
+    "رابط المتجر", "متجر موثوق", "مختص في بيع", "مختصة في بيع",
+    "شاشات اصلية", "شاشات أصلية", "فيها نقاط", "العيوب لي فيها",
+    "تعليقات ايجابية", "تعليقات إيجابية", "لمحة عن المتجر",
+)
+
+COMPETITOR_PROMO_KWS = (
+    "قناتنا", "قناة التليغرام", "قناة التيليغرام", "للمزيد من العروض",
+    "بوت تخفيض", "بوت العملات", "بوت مطور", "بوت الطلب", "بوت الشراء",
+    "تتبع الطرود", "لمحة عن المتجر", "البوت",
+    "coinsdiscountbot", "lodycouponsbot", "ecksdealsbot", "zedstoresve_bot", "bnd_hot_deals",
+    "t.me/lodydeals", "t.me/aniscoupons", "t.me/zedstoreonline",
+    "t.me/ecksdeal", "t.me/bnddeals", "t.me/couponsglobal",
+    "tiktok.com", "facebook.com/share", "instagram.com/reel",
+)
+
 ALI_RELEVANCE_KWS = (
     "aliexpress", "علي إكسبريس", "علي اكسبريس", "علي اكسبرس",
-    "عملات", "نقاط", "coins", "كوبون", "كوبونات", "كود", "قسيمة",
+    "عملات", "العملات", "coins", "خصم النقاط", "تخفيض النقاط", "نقاط العملات", "نقاط علي",
+    "كوبون", "كوبونات", "كود", "قسيمة",
     "تخفيض", "تخفيضات", "السلة", "شحن", "جمارك", "توصيل",
     "choice", "bundle", "باندل", "superdeals",
 )
 
-COINS_TIP_KWS = ("عملات", "نقاط", "coins", "تخفيض العملات", "كندا", "أستراليا", "استراليا", "بلد الحساب")
+COINS_TIP_KWS = (
+    "عملات", "العملات", "coins", "تخفيض العملات", "خصم العملات",
+    "خصم النقاط", "تخفيض النقاط", "نقاط العملات", "نقاط علي",
+    "كندا", "أستراليا", "استراليا", "بلد الحساب", "تغيير البلد",
+)
 SHIPPING_KWS = ("شحن", "جمارك", "توصيل", "طرد", "طرود", "بريد", "الجزائرية", "ecotrack", "yalidine")
+
+
+def _clean_adhoc_lines(raw_text: str, link_mapping: Optional[Dict[str, str]] = None) -> list[str]:
+    """Strip competitor channel/bot promos, social links, tatweel, and repeated filler lines."""
+    mapping = link_mapping or {}
+    lines: list[str] = []
+    seen_non_empty: set[str] = set()
+    for raw_line in (raw_text or "").splitlines():
+        line = re.sub(r'(?<!ل)\u0640+', '', raw_line).strip()
+        if not line:
+            lines.append("")
+            continue
+        low = line.lower()
+        if any(b in low for b in COMPETITOR_PROMO_KWS):
+            continue
+        if re.search(r'(?:https?://)?t\.me/(?!DzAliexpress0|Alilo07BOT)[A-Za-z0-9_]+', line, re.I):
+            # If the previous kept line ended with ':' introducing this dropped bot/channel link, drop it too.
+            while lines and not lines[-1]:
+                lines.pop()
+            if lines and lines[-1].rstrip().endswith(":"):
+                lines.pop()
+            continue
+        line = re.sub(
+            r'@(?:lodydeals|aniscoupons|zedstoreonline|ecksdeal|bnddeals|couponsglobal)\b',
+            '@DzAliexpress0',
+            line,
+            flags=re.IGNORECASE,
+        )
+        for orig_u, new_u in mapping.items():
+            if orig_u in line:
+                line = line.replace(orig_u, new_u)
+        norm_dedup = re.sub(r'\s+', ' ', line).strip()
+        # Deduplicate repeated link-label / filler lines while keeping short numeric/emoji formatting distinct
+        if len(norm_dedup) >= 8 and norm_dedup in seen_non_empty and not re.search(r'https?://', norm_dedup):
+            continue
+        seen_non_empty.add(norm_dedup)
+        lines.append(line)
+    return lines
 
 
 def classify_adhoc_post(raw_text: str) -> Optional[str]:
@@ -47,10 +107,21 @@ def classify_adhoc_post(raw_text: str) -> Optional[str]:
     if is_spam:
         return None
 
-    # Strip URLs BEFORE length/relevance checks so 'https://s.click.aliexpress.com/...'
-    # inside a short 4-word booking stub ('الحق قم بالحجز من هنا') never matches 'aliexpress'.
-    norm = re.sub(r'\u0640', '', raw_text).strip()
-    non_url = re.sub(r'https?://\S+|s\.click\.\S+|t\.me/\S+', '', norm, flags=re.IGNORECASE).strip()
+    norm_full = re.sub(r'(?<!ل)\u0640+', '', raw_text).strip()
+    lower_full = norm_full.lower()
+
+    # Reject truncated Telegram reply-preview snippets or explicit merchant store showcases
+    if norm_full.rstrip().endswith("\u2026") or norm_full.rstrip().endswith("..."):
+        return None
+    if any(k in lower_full for k in STORE_SHOWCASE_NOISE):
+        return None
+    if re.search(r'aliexpress\.com/store/|businesstype=storedetail|vm\.tiktok\.com|instagram\.com/reel', lower_full):
+        return None
+
+    # Strip competitor footers/bot promos AND URLs before length/relevance/kind checks
+    # so competitor footers like "تتبع الطرود" never trigger classification.
+    cleaned_body = "\n".join(_clean_adhoc_lines(norm_full))
+    non_url = re.sub(r'https?://\S+|s\.click\.\S+|a\.aliexpress\.com/\S+|t\.me/\S+', '', cleaned_body, flags=re.IGNORECASE).strip()
     if len(non_url) < 40:
         return None
     lower = non_url.lower()
@@ -60,7 +131,7 @@ def classify_adhoc_post(raw_text: str) -> Optional[str]:
     # Never hijack priced product deals
     if re.search(r'(?:تخفيض|عرض)\s+لـ', non_url) or any(w in lower for w in ("السعر", "prix", "price")):
         return None
-    usd_price, _ = extract_prices(norm)
+    usd_price, _ = extract_prices(norm_full)
     if usd_price is not None:
         return None
 
@@ -86,37 +157,7 @@ def format_adhoc_post(
 ) -> str:
     """Clean competitor mentions/links, wrap promo codes, and format cleanly."""
     mapping = link_mapping or {}
-    lines = []
-    for raw_line in (raw_text or "").splitlines():
-        line = raw_line.strip()
-        if not line:
-            lines.append("")
-            continue
-        low = line.lower()
-        # Strip competitor channel/bot promo lines
-        if any(b in low for b in (
-            "قناتنا", "قناة التليغرام", "قناة التيليغرام", "للمزيد من العروض",
-            "بوت تخفيض", "بوت العملات", "البوت", "coinsdiscountbot",
-            "lodycouponsbot", "ecksdealsbot", "zedstoresve_bot", "bnd_hot_deals",
-            "t.me/lodydeals", "t.me/aniscoupons", "t.me/zedstoreonline",
-            "t.me/ecksdeal", "t.me/bnddeals", "t.me/couponsglobal",
-        )):
-            continue
-        line = re.sub(
-            r'@(?:lodydeals|aniscoupons|zedstoreonline|ecksdeal|bnddeals|couponsglobal)\b',
-            '@DzAliexpress0',
-            line,
-            flags=re.IGNORECASE,
-        )
-        for orig_u, new_u in mapping.items():
-            if orig_u in line:
-                line = line.replace(orig_u, new_u)
-        # Drop any leftover unmapped t.me links
-        if re.search(r'(?:https?://)?t\.me/(?!DzAliexpress0|Alilo07BOT)[A-Za-z0-9_]+', line, re.I):
-            continue
-        # Remove tatweel elongation inside Arabic words while keeping 'لـ'
-        line = re.sub(r'(?<!ل)\u0640+', '', line)
-        lines.append(line)
+    lines = _clean_adhoc_lines(raw_text, link_mapping=mapping)
 
     body = "\n".join(lines).strip()
     body = re.sub(r'\n{3,}', '\n\n', body)
@@ -126,10 +167,12 @@ def format_adhoc_post(
         if not is_competitor_branded_code(code):
             body = re.sub(rf'(?<!<code>)\b{code}\b(?!</code>)', f'<code>{code}</code>', body)
 
-    # Bold the first line as a clean header
-    split_lines = body.splitlines()
+    # Bold the first meaningful text line as a clean header (merging leading emoji-only line if needed)
+    split_lines = [l for l in body.splitlines()]
     if split_lines:
-        first = re.sub(r'^[📢💡📦🔥🚨⚡\s]+', '', split_lines[0]).strip()
+        if len(split_lines) >= 2 and not re.search(r'[A-Za-z0-9\u0600-\u06FF]', split_lines[0]):
+            split_lines = [f"{split_lines[0]} {split_lines[1]}"] + split_lines[2:]
+        first = re.sub(r'^[📢💡📦🔥🚨⚡✔️✅\s]+', '', split_lines[0]).strip()
         icon = {"coins_tip": "💡", "shipping_notice": "📦"}.get(kind, "📢")
         split_lines[0] = f"{icon} <b>{first}</b>"
         body = "\n".join(split_lines)

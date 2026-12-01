@@ -893,8 +893,9 @@ async def refresh_channel_cache(force: bool = False):
                 texts = []
                 text_tuples = []
                 pids = {}
+                from app.aliexpress.parser import find_message_text_div
                 for b in blocks:
-                    t_div = b.find("div", class_="tgme_widget_message_text")
+                    t_div = find_message_text_div(b)
                     t = t_div.get_text(separator=" ").strip() if t_div else ""
                     msg_ts = now
                     time_el = b.find("time")
@@ -1594,26 +1595,48 @@ def record_tajmi3at_published(title: str, link_targets: List[str]) -> None:
     save_persistent_state(state)
 
 
-def is_recent_adhoc_duplicate(title: str, cooldown_hours: float = 24.0) -> Tuple[bool, str]:
+def _adhoc_tokens(text: str) -> Set[str]:
+    cleaned = re.sub(r'https?://\S+|s\.click\.\S+|t\.me/\S+', ' ', text or '', flags=re.IGNORECASE)
+    cleaned = re.sub(r'[\u0640]+', '', cleaned)
+    return {
+        t.lower()
+        for t in re.findall(r'[A-Za-z0-9\u0600-\u06FF]{2,}', cleaned)
+    }
+
+
+def is_recent_adhoc_duplicate(title: str, cooldown_hours: float = 24.0, body: str = "") -> Tuple[bool, str]:
     """Block duplicate ad-hoc news/tips posts across monitored channels within 24h."""
-    if not title:
+    candidate_text = body or title or ""
+    if not candidate_text.strip():
         return False, ""
     state = load_persistent_state()
     cutoff = time.time() - cooldown_hours * 3600
+    toks_cur = _adhoc_tokens(candidate_text)
+    toks_title = _adhoc_tokens(title or "")
     for prev in state.get("published_adhoc_posts", []):
         if not isinstance(prev, dict) or prev.get("timestamp", 0.0) < cutoff:
             continue
         prev_title = prev.get("title", "")
+        prev_body = prev.get("body", "") or prev_title
         if prev_title and is_same_deal_title(title, prev_title):
             return True, f"Duplicate adhoc post '{prev_title}'"
+        prev_toks = _adhoc_tokens(prev_body)
+        cur_cmp = toks_cur or toks_title
+        if cur_cmp and prev_toks:
+            union = cur_cmp | prev_toks
+            if union and (len(cur_cmp & prev_toks) / len(union)) >= 0.55:
+                return True, f"Duplicate adhoc post '{prev_title}'"
     return False, ""
 
 
-def record_adhoc_published(title: str) -> None:
+def record_adhoc_published(title: str, body: str = "") -> None:
     """Record a published ad-hoc news/tip post for 24h cross-channel dedup."""
     state = load_persistent_state()
     entries = state.setdefault("published_adhoc_posts", [])
-    entries.append({"title": (title or "")[:120], "timestamp": time.time()})
+    entry = {"title": (title or "")[:120], "timestamp": time.time()}
+    if body:
+        entry["body"] = body[:400]
+    entries.append(entry)
     state["published_adhoc_posts"] = entries[-100:]
     save_persistent_state(state)
 

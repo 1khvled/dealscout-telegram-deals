@@ -30,7 +30,7 @@ from app.config.settings import settings
 from app.db.session import init_db, db_context
 from app.db.models import Channel, SourceMessage, Deal, GeneratedPost, TelegramPost
 from app.aliexpress.product import product_extractor
-from app.aliexpress.parser import is_spam_or_non_deal, is_allowed_category, detect_deal_type, is_france_deal, extract_telegram_html_text, is_multi_deal_compilation, is_coupon_bulletin_post
+from app.aliexpress.parser import is_spam_or_non_deal, is_allowed_category, detect_deal_type, is_france_deal, extract_telegram_html_text, find_message_text_div, is_multi_deal_compilation, is_coupon_bulletin_post
 from app.aliexpress.promos import promo_tracker
 from app.aliexpress.affiliate import affiliate_service
 from app.ai.generator import caption_generator, format_lodydeals_caption_1to1, format_ecksdeal_caption_1to1, format_competitor_to_lody_1to1, format_multi_deal_tajmi3at_1to1
@@ -516,13 +516,20 @@ async def publish_adhoc_news_post(raw_text: str, source_channel: str, source_msg
             is_recent_adhoc_duplicate, record_adhoc_published, record_post_published,
         )
         from app.aliexpress.urls import extract_all_urls, is_aliexpress_url, is_potential_shortener
+        from app.aliexpress.resolver import url_resolver
         from api.coin_bot import ensure_affiliate
 
         adhoc_kind = classify_adhoc_post(raw_text)
         if not adhoc_kind:
             return False
-        first_line = next((l.strip() for l in raw_text.splitlines() if l.strip()), "")
-        is_adhoc_dup, adhoc_dup_reason = is_recent_adhoc_duplicate(first_line, cooldown_hours=24.0)
+        meaningful_lines = [
+            re.sub(r'(?<!ل)\u0640+', '', l).strip()
+            for l in raw_text.splitlines()
+            if re.search(r'[A-Za-z0-9\u0600-\u06FF]{2,}', l)
+        ]
+        first_line = meaningful_lines[0] if meaningful_lines else next((l.strip() for l in raw_text.splitlines() if l.strip()), "")
+        body_norm = "\n".join(meaningful_lines[:6])
+        is_adhoc_dup, adhoc_dup_reason = is_recent_adhoc_duplicate(first_line, cooldown_hours=24.0, body=body_norm)
         if is_adhoc_dup:
             print(f"  [ADHOC DUPLICATE BLOCKED] {source_channel} #{source_msg_id}: {adhoc_dup_reason}")
             return False
@@ -533,14 +540,25 @@ async def publish_adhoc_news_post(raw_text: str, source_channel: str, source_msg
                 cu = u.rstrip('.,;)"\'')
                 if cu not in adhoc_map:
                     try:
+                        # Skip store-detail / social promo posts disguised as adhoc tips
+                        resolved = await url_resolver.resolve(cu)
+                        resolved_dest = (getattr(resolved, "final_url", None) or "").lower()
+                        if "/store/" in resolved_dest or "businesstype=storedetail" in resolved_dest:
+                            print(f"  [ADHOC STORE SKIPPED] {source_channel} #{source_msg_id}: resolved to store page")
+                            return False
                         adhoc_map[cu] = ensure_affiliate(await affiliate_service.create_affiliate_link(cu))
                     except Exception:
                         adhoc_map[cu] = cu
+
+        has_coupon_news = bool(
+            adhoc_kind == "promo_news"
+            and re.search(r'(?:كوبون|كود|coupon|قسيمة|تخفيضات|black friday|11\.11|choice day)', raw_text, re.IGNORECASE)
+        )
         adhoc_text = format_adhoc_post(
             raw_text,
             adhoc_kind,
             link_mapping=adhoc_map,
-            fallback_url="https://s.click.aliexpress.com/e/_c3OOlDBD",
+            fallback_url="https://s.click.aliexpress.com/e/_c3OOlDBD" if (has_coupon_news and not adhoc_map) else None,
         )
         token_ah = get_bot_token()
         if not token_ah:
@@ -553,7 +571,7 @@ async def publish_adhoc_news_post(raw_text: str, source_channel: str, source_msg
             )
         if r_ah.status_code == 200 and r_ah.json().get("ok"):
             ah_mid = r_ah.json().get("result", {}).get("message_id")
-            record_adhoc_published(first_line)
+            record_adhoc_published(first_line, body=body_norm)
             record_post_published(source_channel, source_msg_id, f"ADHOC_{source_channel}_{source_msg_id}", first_line[:60], channel_msg_id=ah_mid)
             print(f"  [ADHOC {adhoc_kind.upper()} PUBLISHED] {source_channel} #{source_msg_id} -> DzAliexpress0 #{ah_mid}!")
             return True
@@ -877,7 +895,7 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                             msg_dt = datetime.fromisoformat(time_el["datetime"].replace("Z", "+00:00"))
                         except Exception:
                             pass
-                    text_div = b.find("div", class_="tgme_widget_message_text")
+                    text_div = find_message_text_div(b)
                     raw_text = extract_telegram_html_text(text_div) if text_div else ""
                     is_fresh, _ = promo_tracker.validate_deal_freshness(raw_text, msg_dt, max_hours=18)
                     if not is_fresh:
@@ -909,9 +927,10 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                     if len(published_deals) >= MAX_DEALS_PER_RUN:
                         break
 
-                    text_div = block.find("div", class_="tgme_widget_message_text")
+                    text_div = find_message_text_div(block)
                     if not text_div:
                         max_processed_id = max(max_processed_id, msg_id)
+                        record_post_handled(ch, msg_id)
                         continue
 
                     # Extract source post photo if present (competitor's coupon banner)

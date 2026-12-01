@@ -115,8 +115,9 @@ class TelegramPublisher:
 
             soup = BeautifulSoup(resp.text, "html.parser")
             now = datetime.now(timezone.utc)
+            from app.aliexpress.parser import find_message_text_div
             for block in reversed(soup.find_all("div", class_="tgme_widget_message")):
-                text_div = block.find("div", class_="tgme_widget_message_text")
+                text_div = find_message_text_div(block)
                 if not text_div or marker not in text_div.get_text(" ", strip=True):
                     continue
                 time_el = block.find("time")
