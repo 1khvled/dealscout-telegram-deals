@@ -1985,7 +1985,7 @@
     "1005007805749110": 1795290738.086464,
     "1005009319376059": 1796127722.234761,
     "1005011974295002": 1796063837.2071686,
-    "1005010063967666": 1796042147.0536041,
+    "1005010063967666": 1796131928.1519258,
     "1005009873824892": 1795346646.0617936,
     "1005008248024782": 1795353977.3759387,
     "1005002292884528": 1795354738.6784947,
@@ -4794,7 +4794,7 @@
     "WALRAM 2.5  sata 480GB": 1795381363.7169378,
     "Blackview MEGA 5 8/256GB 4G": 1795344827.810419,
     "ViVO X300 Ultra 12/256GB": 1795344836.3762915,
-    "JGINYUE B650M PRO V2": 1796042147.0536041,
+    "JGINYUE B650M PRO V2": 1796131928.1519258,
     "لوووووووووووووووووووز MOTHERBOARD": 1795346646.0617936,
     "كابل USB Type C Coiled Cable 3M For Keyboard": 1795353977.3759387,
     "KingSpec DDR4 8GB 16GB Memoria Ram 2666Mhz 3200 Memory Module 8GBX2 16GBX2": 1795354738.6784947,
@@ -5039,7 +5039,6 @@
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532
   },
   "published_post_keys": [
-    "lodydeals:46796",
     "lodydeals:46797",
     "lodydeals:46798",
     "aniscoupons:35474",
@@ -6038,11 +6037,12 @@
     "zedstoreonline:41199",
     "aniscoupons:36215",
     "aniscoupons:36216",
-    "zedstoreonline:41203"
+    "zedstoreonline:41203",
+    "aniscoupons:36217"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796131573.9198532,
+  "last_run_time": 1796131928.1519258,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6073,8 +6073,8 @@
       "last_check_time": 1796131576.0698025
     },
     "aniscoupons": {
-      "last_message_id": 36216,
-      "last_check_time": 1796131394.215827
+      "last_message_id": 36217,
+      "last_check_time": 1796131930.2615402
     },
     "bnddeals": {
       "last_message_id": 51485,
@@ -6869,7 +6869,7 @@
     "1005007805749110": 4.09,
     "1005009319376059": 45.0,
     "1005011974295002": 876.6,
-    "1005010063967666": 111.9,
+    "1005010063967666": 112.0,
     "1005009873824892": 211.5,
     "1005008248024782": 13.47,
     "1005002292884528": 67.87,
@@ -42488,6 +42488,16 @@
       "price": 9.6,
       "timestamp": 1796131573.9198532,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36217": {
+      "channel_msg_id": 4538,
+      "product_id": "1005010063967666",
+      "title": "JGINYUE B650M PRO V2",
+      "channel": "aniscoupons",
+      "source_msg_id": 36217,
+      "price": 112.0,
+      "timestamp": 1796131928.1519258,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42496,17 +42506,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796131578.9324656,
+    "last_deal_post_time": 1796131931.4991508,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796131759.9699085,
+    "last_sweep_time": 1796131938.268443,
     "last_sweep_times": {
-      "algeria": 1796131755.2123654,
-      "france": 1796131759.9699085
+      "algeria": 1796131931.4479873,
+      "france": 1796131938.268443
     },
     "last_deal_post_times": {
-      "algeria": 1796131578.9324656
+      "algeria": 1796131931.4991508
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47801,6 +47811,13 @@
         "channel": "aniscoupons",
         "ts": 1796131389.9978075,
         "price": 20.9
+      }
+    ],
+    "1005010063967666": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796131925.6205719,
+        "price": 112.0
       }
     ]
   },
