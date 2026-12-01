@@ -1481,7 +1481,7 @@
     "1005013245248248": 1793467100.7719579,
     "1005011790544318": 1795882865.5789862,
     "1005010266614743": 1793380310.000534,
-    "1005006990064696": 1796043083.2940097,
+    "1005006990064696": 1796133193.5466998,
     "1005013254642366": 1795960311.8729954,
     "1005012725188908": 1793467076.3852122,
     "1005013224329670": 1795970037.6672728,
@@ -4695,7 +4695,7 @@
     "Netac NVMe 3500MB/S 500GB": 1794771008.638466,
     "SMAILWOLF L80": 1794998044.6375778,
     "GIGABYTE B550M K Motherboard": 1795008458.7584739,
-    "UGREEN GaN 100W": 1796043083.2940097,
+    "UGREEN GaN 100W": 1796133193.5466998,
     "realme P4 Power 8/256GB": 1796051166.5355685,
     "HONGTOP H20PRO TV Box 2/16GB": 1794845239.5606787,
     "Xiaomi Redmi Note 17 5G Global Version 6/256GB": 1794914021.5924346,
@@ -5039,7 +5039,6 @@
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532
   },
   "published_post_keys": [
-    "aniscoupons:35474",
     "bnddeals:51388",
     "ecksdeal:6120",
     "ecksdeal:6121",
@@ -6038,11 +6037,12 @@
     "zedstoreonline:41203",
     "aniscoupons:36217",
     "zedstoreonline:41204",
-    "ecksdeal:6199"
+    "ecksdeal:6199",
+    "aniscoupons:36219"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796132475.555868,
+  "last_run_time": 1796133193.5466998,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6199,
@@ -6073,8 +6073,8 @@
       "last_check_time": 1796132118.6977715
     },
     "aniscoupons": {
-      "last_message_id": 36218,
-      "last_check_time": 1796132481.0197613
+      "last_message_id": 36219,
+      "last_check_time": 1796133195.6935008
     },
     "bnddeals": {
       "last_message_id": 51485,
@@ -42518,6 +42518,16 @@
       "price": 28.53,
       "timestamp": 1796132475.555868,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36219": {
+      "channel_msg_id": 4541,
+      "product_id": "1005006990064696",
+      "title": "UGREEN GaN 100W",
+      "channel": "aniscoupons",
+      "source_msg_id": 36219,
+      "price": 42.1,
+      "timestamp": 1796133193.5466998,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42526,17 +42536,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796132482.0210238,
+    "last_deal_post_time": 1796133197.251019,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796133012.2844794,
+    "last_sweep_time": 1796133202.366189,
     "last_sweep_times": {
-      "algeria": 1796133007.8074613,
-      "france": 1796133012.2844794
+      "algeria": 1796133197.1824393,
+      "france": 1796133202.366189
     },
     "last_deal_post_times": {
-      "algeria": 1796132482.0210238
+      "algeria": 1796133197.251019
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47857,6 +47867,13 @@
         "channel": "ecksdeal",
         "ts": 1796132472.34931,
         "price": 28.53
+      }
+    ],
+    "1005006990064696": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796133190.978619,
+        "price": 42.1
       }
     ]
   },
