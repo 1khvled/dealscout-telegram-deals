@@ -1070,7 +1070,8 @@
     "TAJMI3AT_zedstoreonline_41150",
     "TAJMI3AT_zedstoreonline_41193",
     "1005008144826688",
-    "ADHOC_zedstoreonline_41216"
+    "ADHOC_zedstoreonline_41216",
+    "ADHOC_zedstoreonline_41217"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2161,7 +2162,8 @@
     "TAJMI3AT_zedstoreonline_41150": 1796076532.1047301,
     "TAJMI3AT_zedstoreonline_41193": 1796126221.944635,
     "1005008144826688": 1796131573.9198532,
-    "ADHOC_zedstoreonline_41216": 1796146877.6371474
+    "ADHOC_zedstoreonline_41216": 1796146877.6371474,
+    "ADHOC_zedstoreonline_41217": 1796147945.198622
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -5042,10 +5044,9 @@
     "Walram SSD SATA3 512GB": 1796127730.7795956,
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532,
     "Magcubic HY350": 1796142556.663519,
-    "✔️": 1796146877.6371474
+    "✔️": 1796147945.198622
   },
   "published_post_keys": [
-    "lodydeals:46815",
     "zedstoreonline:40578",
     "bnddeals:51391",
     "aniscoupons:35505",
@@ -6044,11 +6045,12 @@
     "aniscoupons:36236",
     "aniscoupons:36237",
     "aniscoupons:36238",
-    "zedstoreonline:41216"
+    "zedstoreonline:41216",
+    "zedstoreonline:41217"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796146877.6371474,
+  "last_run_time": 1796147945.198622,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6199,
@@ -6075,8 +6077,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41216,
-      "last_check_time": 1796146877.7790222
+      "last_message_id": 41217,
+      "last_check_time": 1796147945.357308
     },
     "aniscoupons": {
       "last_message_id": 36238,
@@ -42724,6 +42726,16 @@
       "price": null,
       "timestamp": 1796146877.6371474,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41217": {
+      "channel_msg_id": 4562,
+      "product_id": "ADHOC_zedstoreonline_41217",
+      "title": "✔️",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41217,
+      "price": null,
+      "timestamp": 1796147945.198622,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42732,17 +42744,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796146879.5066757,
+    "last_deal_post_time": 1796147947.166397,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796147772.1308825,
+    "last_sweep_time": 1796147952.8773143,
     "last_sweep_times": {
-      "algeria": 1796147768.2092323,
-      "france": 1796147772.1308825
+      "algeria": 1796147947.1152673,
+      "france": 1796147952.8773143
     },
     "last_deal_post_times": {
-      "algeria": 1796146879.5066757
+      "algeria": 1796147947.166397
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43826,7 +43838,8 @@
     "TAJMI3AT_zedstoreonline_41150": "zedstoreonline",
     "TAJMI3AT_zedstoreonline_41193": "zedstoreonline",
     "1005008144826688": "zedstoreonline",
-    "ADHOC_zedstoreonline_41216": "zedstoreonline"
+    "ADHOC_zedstoreonline_41216": "zedstoreonline",
+    "ADHOC_zedstoreonline_41217": "zedstoreonline"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -46071,7 +46084,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35347",
     "zedstoreonline:40473",
     "aniscoupons:35353",
     "aniscoupons:35354",
@@ -47070,7 +47082,8 @@
     "zedstoreonline:41213",
     "zedstoreonline:41214",
     "zedstoreonline:41215",
-    "zedstoreonline:41216"
+    "zedstoreonline:41216",
+    "zedstoreonline:41217"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48567,6 +48580,10 @@
     {
       "title": "✔️",
       "timestamp": 1796146877.588925
+    },
+    {
+      "title": "✔️",
+      "timestamp": 1796147945.1450956
     }
   ]
 }
