@@ -1502,7 +1502,7 @@
     "1005005373032877": 1795950813.30705,
     "1005007869955343": 1796058513.930169,
     "1005012644570693": 1793441338.6619778,
-    "1005003949106838": 1795876851.8979256,
+    "1005003949106838": 1796161627.391502,
     "1005012436082838": 1793733101.535615,
     "1005010716206374": 1795521251.4780498,
     "1005012864273120": 1793399494.1323898,
@@ -4496,7 +4496,7 @@
     "Lenovo LP40 Pro": 1795290134.3000894,
     "Ulanzi ST-06S Smartphone Mount Holder": 1795776544.9214392,
     "WAMRAM SATA SSD 480GB": 1794159522.2930505,
-    "Netac M.2 1TB 7400Mbs Gen 4": 1795256894.3631735,
+    "Netac M.2 1TB 7400Mbs Gen 4": 1796161627.391502,
     "RYZEN 5 5600XT": 1794253893.3396604,
     "OnePlus Turbo 6V": 1795007178.5557232,
     "DJI Mic Mini2  2TX 1RX": 1794216974.0881407,
@@ -5053,7 +5053,6 @@
     "TCL 60 NEXTPAPER 8/256GB Global Version": 1796160371.0953157
   },
   "published_post_keys": [
-    "ecksdeal:6125",
     "zedstoreonline:40583",
     "zedstoreonline:40584",
     "lodydeals:46816",
@@ -6052,11 +6051,12 @@
     "zedstoreonline:41220",
     "bnddeals:51487",
     "aniscoupons:36244",
-    "aniscoupons:36245"
+    "aniscoupons:36245",
+    "aniscoupons:36246"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796161085.2569246,
+  "last_run_time": 1796161627.391502,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6087,8 +6087,8 @@
       "last_check_time": 1796157671.1833482
     },
     "aniscoupons": {
-      "last_message_id": 36245,
-      "last_check_time": 1796161087.4017918
+      "last_message_id": 36246,
+      "last_check_time": 1796161629.4852016
     },
     "bnddeals": {
       "last_message_id": 51487,
@@ -6435,7 +6435,7 @@
     "1005005373032877": 57.03,
     "1005007869955343": 35.9,
     "1005012644570693": 558.0,
-    "1005003949106838": 115.99,
+    "1005003949106838": 115.9,
     "1005012436082838": 123.6,
     "1005010716206374": 307.0,
     "1005012864273120": 154.0,
@@ -42823,6 +42823,16 @@
       "price": 6.5,
       "timestamp": 1796161085.2569246,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36246": {
+      "channel_msg_id": 4571,
+      "product_id": "1005003949106838",
+      "title": "Netac M.2 1TB 7400Mbs Gen 4",
+      "channel": "aniscoupons",
+      "source_msg_id": 36246,
+      "price": 115.9,
+      "timestamp": 1796161627.391502,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42831,17 +42841,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796161088.8967924,
+    "last_deal_post_time": 1796161630.6923385,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796161449.4146836,
+    "last_sweep_time": 1796161636.3531215,
     "last_sweep_times": {
-      "algeria": 1796161443.6116478,
-      "france": 1796161449.4146836
+      "algeria": 1796161630.649592,
+      "france": 1796161636.3531215
     },
     "last_deal_post_times": {
-      "algeria": 1796161088.8967924
+      "algeria": 1796161630.6923385
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43283,7 +43293,7 @@
     "1005007869955343": "zedstoreonline",
     "1005012644570693": "zedstoreonline",
     "1005009118633225": "lodydeals",
-    "1005003949106838": "lodydeals",
+    "1005003949106838": "aniscoupons",
     "1005012436082838": "lodydeals",
     "1005010716206374": "zedstoreonline",
     "1005012864273120": "zedstoreonline",
@@ -48359,6 +48369,13 @@
         "channel": "bnddeals",
         "ts": 1796160367.7707474,
         "price": 129.0
+      }
+    ],
+    "1005003949106838": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796161623.5622525,
+        "price": 115.9
       }
     ]
   },
