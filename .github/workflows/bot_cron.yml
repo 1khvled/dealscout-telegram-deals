@@ -65,10 +65,11 @@ jobs:
           FACEBOOK_APP_ID: ${{ secrets.FACEBOOK_APP_ID }}
           FACEBOOK_AUTO_POST_ENABLED: ${{ secrets.FACEBOOK_AUTO_POST_ENABLED || 'true' }}
         run: |
+          set -o pipefail
           if [ "${{ github.event.inputs.force }}" = "true" ]; then
-            python scripts/post_recent_deals.py --force
+            python scripts/post_recent_deals.py --force 2>&1 | tee "$RUNNER_TEMP/algeria.log"
           else
-            python scripts/post_recent_deals.py
+            python scripts/post_recent_deals.py 2>&1 | tee "$RUNNER_TEMP/algeria.log"
           fi
 
       - name: Run France Deals Publisher (@francedealsdz)
@@ -85,10 +86,11 @@ jobs:
           ADMIN_USER_ID: ${{ secrets.ADMIN_USER_ID }}
           DATABASE_URL: ${{ secrets.DATABASE_URL || 'sqlite+aiosqlite:///deals.db' }}
         run: |
+          set -o pipefail
           if [ "${{ github.event.inputs.force }}" = "true" ]; then
-            python scripts/post_france_deals.py --force
+            python scripts/post_france_deals.py --force 2>&1 | tee "$RUNNER_TEMP/france.log"
           else
-            python scripts/post_france_deals.py
+            python scripts/post_france_deals.py 2>&1 | tee "$RUNNER_TEMP/france.log"
           fi
 
       - name: Send test admin alert (manual verification)
@@ -115,27 +117,45 @@ jobs:
 
       - name: Notify admin on publisher failure
         # Catches what in-process alerts cannot: import-time crashes, missing deps, or any nonzero exit.
+        # Sends the real error tail to the admin bot, then fails the job so the run goes red.
         if: always() && (steps.algeria.outcome == 'failure' || steps.france.outcome == 'failure' || failure())
         env:
           ADMIN_BOT_TOKEN: ${{ secrets.ADMIN_BOT_TOKEN }}
           ADMIN_USER_ID: ${{ secrets.ADMIN_USER_ID }}
         run: |
+          set +e -uo pipefail
           if [ -z "$ADMIN_BOT_TOKEN" ] || [ -z "$ADMIN_USER_ID" ]; then
-            echo "Admin alert skipped: ADMIN_BOT_TOKEN or ADMIN_USER_ID not configured."
-            exit 0
+            echo "::error::ADMIN_BOT_TOKEN or ADMIN_USER_ID not configured; cannot alert."
+            exit 1
           fi
+
           FAILED=""
-          [ "${{ steps.algeria.outcome }}" = "failure" ] && FAILED="Algeria publisher (@DzAliexpress0)"
-          [ "${{ steps.france.outcome }}" = "failure" ] && FAILED="$FAILED France publisher (@francedealsdz)"
-          MSG=$(printf '⚠️ Bot Alert: publisher step failed\nRepo: %s\nRun: #%s (%s)\nSHA: %s\nFailed: %s\nLogs: https://github.com/%s/actions/runs/%s' \
-            "${{ github.repository }}" "${{ github.run_number }}" "${{ github.event_name }}" "${{ github.sha }}" "$FAILED" \
-            "${{ github.repository }}" "${{ github.run_id }}")
-          curl -s -X POST "https://api.telegram.org/bot$ADMIN_BOT_TOKEN/sendMessage" \
+          [ "${{ steps.algeria.outcome }}" = "failure" ] && FAILED="$FAILED Algeria(@DzAliexpress0)"
+          [ "${{ steps.france.outcome }}" = "failure" ] && FAILED="$FAILED France(@francedealsdz)"
+
+          ERR_A=""
+          if [ "${{ steps.algeria.outcome }}" = "failure" ] && [ -f "$RUNNER_TEMP/algeria.log" ]; then
+            ERR_A="$(tail -c 900 "$RUNNER_TEMP/algeria.log")"
+          fi
+          ERR_F=""
+          if [ "${{ steps.france.outcome }}" = "failure" ] && [ -f "$RUNNER_TEMP/france.log" ]; then
+            ERR_F="$(tail -c 900 "$RUNNER_TEMP/france.log")"
+          fi
+
+          MSG="$(printf 'Bot alert: publisher failed\nFailed:%s\nRun: #%s (%s)\nhttps://github.com/%s/actions/runs/%s\n\n--- Algeria ---\n%s\n\n--- France ---\n%s' \
+            "$FAILED" "${{ github.run_number }}" "${{ github.event_name }}" \
+            "${{ github.repository }}" "${{ github.run_id }}" "$ERR_A" "$ERR_F")"
+          MSG="$(printf '%s' "$MSG" | head -c 3500)"
+
+          # No parse_mode: HTML mode rejects any message containing & or <, which
+          # silently dropped earlier alerts. Plain text always delivers.
+          RESP="$(curl -sS --max-time 20 -X POST "https://api.telegram.org/bot$ADMIN_BOT_TOKEN/sendMessage" \
             --data-urlencode "chat_id=$ADMIN_USER_ID" \
             --data-urlencode "text=$MSG" \
-            --data-urlencode "parse_mode=HTML" \
-            --data-urlencode "disable_web_page_preview=true" || true
-
+            --data-urlencode "disable_web_page_preview=true" || true)"
+          echo "telegram: $RESP"
+          echo "$RESP" | grep -q '"ok":true' || echo "::error::Telegram alert was not delivered"
+          exit 1
       - name: Commit and push DB changes (if using local SQLite)
         if: always()
         run: |
@@ -151,3 +171,4 @@ jobs:
             done
           fi
         continue-on-error: true
+
