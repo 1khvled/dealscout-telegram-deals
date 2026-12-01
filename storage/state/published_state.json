@@ -1947,7 +1947,7 @@
     "1005012408109331": 1795102336.0045958,
     "1005013304783085": 1795103262.750217,
     "1005013633649876": 1795104359.6206825,
-    "1005012274502051": 1796041236.4557297,
+    "1005012274502051": 1796131392.1160257,
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1796059604.759187,
     "1005013497504096": 1796128786.74889,
@@ -4746,7 +4746,7 @@
     "MAGCUBIC HY300 PRO Projector": 1795112692.4915283,
     "DIGITAL BATHROOM SCALE": 1795283264.8493018,
     "CUSU K5 Portable External SSD 512gb": 1795164006.096927,
-    "UGREEN Nexode Air 65W GaN Charger": 1796041236.4557297,
+    "UGREEN Nexode Air 65W GaN Charger": 1796131392.1160257,
     "Portable Wireless Electric Air Pump with LCD Display": 1795167145.0122104,
     "Blackview Wave 7C": 1796120560.537922,
     "لي يحوس على حاجة أصلية ومضمونة": 1795175430.73419,
@@ -5035,7 +5035,6 @@
     "Walram SSD SATA3 512GB": 1796127730.7795956
   },
   "published_post_keys": [
-    "lodydeals:46792",
     "lodydeals:46794",
     "lodydeals:46796",
     "lodydeals:46797",
@@ -6034,11 +6033,12 @@
     "zedstoreonline:41197",
     "aniscoupons:36214",
     "zedstoreonline:41199",
-    "aniscoupons:36215"
+    "aniscoupons:36215",
+    "aniscoupons:36216"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796130669.8640509,
+  "last_run_time": 1796131392.1160257,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6065,12 +6065,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41201,
-      "last_check_time": 1796131023.784179
+      "last_message_id": 41202,
+      "last_check_time": 1796131386.6634395
     },
     "aniscoupons": {
-      "last_message_id": 36215,
-      "last_check_time": 1796130671.9811356
+      "last_message_id": 36216,
+      "last_check_time": 1796131394.215827
     },
     "bnddeals": {
       "last_message_id": 51485,
@@ -42463,6 +42463,16 @@
       "price": 43.24,
       "timestamp": 1796130669.8640509,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36216": {
+      "channel_msg_id": 4536,
+      "product_id": "1005012274502051",
+      "title": "UGREEN Nexode Air 65W GaN Charger",
+      "channel": "aniscoupons",
+      "source_msg_id": 36216,
+      "price": 20.9,
+      "timestamp": 1796131392.1160257,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42471,17 +42481,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796130673.465329,
+    "last_deal_post_time": 1796131395.227047,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796131209.0298352,
+    "last_sweep_time": 1796131399.2631822,
     "last_sweep_times": {
-      "algeria": 1796131204.4820042,
-      "france": 1796131209.0298352
+      "algeria": 1796131395.182196,
+      "france": 1796131399.2631822
     },
     "last_deal_post_times": {
-      "algeria": 1796130673.465329
+      "algeria": 1796131395.227047
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -45805,7 +45815,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35332",
     "lodydeals:46712",
     "zedstoreonline:40464",
     "aniscoupons:35333",
@@ -46804,7 +46813,8 @@
     "bnddeals:51484",
     "bnddeals:51485",
     "zedstoreonline:41198",
-    "zedstoreonline:41201"
+    "zedstoreonline:41201",
+    "zedstoreonline:41202"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47506,6 +47516,11 @@
         "channel": "aniscoupons",
         "ts": 1796120939.679571,
         "price": 6.76
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796131386.4961987,
+        "price": 6.7
       }
     ],
     "1005008708333999": [
@@ -47762,6 +47777,13 @@
         "channel": "aniscoupons",
         "ts": 1796130667.0056016,
         "price": 43.24
+      }
+    ],
+    "1005012274502051": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796131389.9978075,
+        "price": 20.9
       }
     ]
   },
