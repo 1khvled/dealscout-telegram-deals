@@ -1933,7 +1933,7 @@
     "1005010538481521": 1795088201.579061,
     "1005009354317262": 1795079588.3610423,
     "1005007721842895": 1795083426.9610174,
-    "1005012325373696": 1796031693.1887207,
+    "1005012325373696": 1796121673.4396899,
     "1005012929627900": 1795283256.2680137,
     "1005009465190932": 1795095306.94495,
     "1005013270397194": 1795948018.4065475,
@@ -4722,7 +4722,7 @@
     "CUSU DDR4 8GBx2 3200MHz": 1795081588.9428203,
     "لأكثر طلباً شاحن": 1795081619.0346873,
     "HOCO CS25A 20W PD": 1795083426.9610174,
-    "Realme P4 (8/256GB)": 1796031693.1887207,
+    "Realme P4 (8/256GB)": 1796121673.4396899,
     "Ulanzi ST-06S ✅": 1795085808.5784442,
     "ESSAGER 45W Car Charger PD Fast Charging with Retractable": 1795086173.3845732,
     "Wireless Car Air Pump": 1795283256.2680137,
@@ -5027,7 +5027,6 @@
     "Baseus Bass E19s True Wireless Earphones": 1796121125.286878
   },
   "published_post_keys": [
-    "aniscoupons:35449",
     "aniscoupons:35451",
     "aniscoupons:35453",
     "aniscoupons:35454",
@@ -6026,11 +6025,12 @@
     "aniscoupons:36191",
     "aniscoupons:36193",
     "aniscoupons:36194",
-    "aniscoupons:36196"
+    "aniscoupons:36196",
+    "aniscoupons:36197"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796121502.128587,
+  "last_run_time": 1796121673.4396899,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6057,12 +6057,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41186,
-      "last_check_time": 1796121497.9593916
+      "last_message_id": 41187,
+      "last_check_time": 1796121669.1795645
     },
     "aniscoupons": {
-      "last_message_id": 36196,
-      "last_check_time": 1796121504.254547
+      "last_message_id": 36197,
+      "last_check_time": 1796121675.5307698
     },
     "bnddeals": {
       "last_message_id": 51479,
@@ -42225,6 +42225,16 @@
       "price": 9.68,
       "timestamp": 1796121502.128587,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36197": {
+      "channel_msg_id": 4513,
+      "product_id": "1005012325373696",
+      "title": "Realme P4 (8/256GB)",
+      "channel": "aniscoupons",
+      "source_msg_id": 36197,
+      "price": 203.3,
+      "timestamp": 1796121673.4396899,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42233,17 +42243,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796121505.377467,
+    "last_deal_post_time": 1796121676.6176174,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796121510.021615,
+    "last_sweep_time": 1796121681.5630112,
     "last_sweep_times": {
-      "algeria": 1796121505.3198674,
-      "france": 1796121510.021615
+      "algeria": 1796121676.5772629,
+      "france": 1796121681.5630112
     },
     "last_deal_post_times": {
-      "algeria": 1796121505.377467
+      "algeria": 1796121676.6176174
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -45563,7 +45573,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35317",
     "zedstoreonline:40449",
     "zedstoreonline:40450",
     "aniscoupons:35322",
@@ -46562,7 +46571,8 @@
     "aniscoupons:36195",
     "zedstoreonline:41184",
     "zedstoreonline:41185",
-    "zedstoreonline:41186"
+    "zedstoreonline:41186",
+    "zedstoreonline:41187"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47313,6 +47323,13 @@
         "channel": "aniscoupons",
         "ts": 1796121499.8470829,
         "price": 9.68
+      }
+    ],
+    "1005012325373696": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796121671.129359,
+        "price": 203.3
       }
     ]
   },
