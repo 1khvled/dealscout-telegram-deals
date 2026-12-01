@@ -1769,7 +1769,7 @@
     "1005008384277561": 1794128872.1451216,
     "1005010155263623": 1794129971.1690388,
     "1005011572208218": 1794471958.5920799,
-    "1005012374550298": 1796032983.9659326,
+    "1005012374550298": 1796124392.6643486,
     "1005009851407234": 1794852909.5572178,
     "1005009738356108": 1794473432.2937162,
     "1005012953027259": 1794133977.9005425,
@@ -4762,7 +4762,7 @@
     "1More HQ20 SonoFlow MINI Hearing": 1795196136.7491949,
     "JGINYUE B650M AURORA": 1795200031.7838972,
     "Redmi Note 17 4G (6/128GB)": 1795338775.7608411,
-    "Machenike G7 Gaming Mouse": 1796032983.9659326,
+    "Machenike G7 Gaming Mouse": 1796124392.6643486,
     "Anker P20i TWS": 1795249022.7985642,
     "Onn 4K Android 13 TV Box": 1795877000.9977648,
     "1More  HQ20 Headphones": 1795249218.8314788,
@@ -5029,7 +5029,6 @@
     "Baseus Enjoyment Pro Car Charger C+Retractable 60W": 1796124021.4306526
   },
   "published_post_keys": [
-    "zedstoreonline:40553",
     "zedstoreonline:40554",
     "aniscoupons:35455",
     "aniscoupons:35456",
@@ -6028,11 +6027,12 @@
     "aniscoupons:36197",
     "aniscoupons:36198",
     "aniscoupons:36199",
-    "aniscoupons:36200"
+    "aniscoupons:36200",
+    "aniscoupons:36201"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796124021.4306526,
+  "last_run_time": 1796124392.6643486,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6059,12 +6059,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41190,
-      "last_check_time": 1796122927.7018583
+      "last_message_id": 41191,
+      "last_check_time": 1796124388.1357932
     },
     "aniscoupons": {
-      "last_message_id": 36200,
-      "last_check_time": 1796124023.5382679
+      "last_message_id": 36201,
+      "last_check_time": 1796124394.7852535
     },
     "bnddeals": {
       "last_message_id": 51479,
@@ -6657,7 +6657,7 @@
     "1005008384277561": 7.3,
     "1005010155263623": 2.4,
     "1005011572208218": 217.8,
-    "1005012374550298": 14.48,
+    "1005012374550298": 14.5,
     "1005009851407234": 149.44,
     "1005012953027259": 279.32,
     "1005012048332402": 193.1,
@@ -42267,6 +42267,16 @@
       "price": 9.92,
       "timestamp": 1796124021.4306526,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36201": {
+      "channel_msg_id": 4517,
+      "product_id": "1005012374550298",
+      "title": "Machenike G7 Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 36201,
+      "price": 14.5,
+      "timestamp": 1796124392.6643486,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42275,17 +42285,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796124024.8854344,
+    "last_deal_post_time": 1796124396.147528,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796124043.1543393,
+    "last_sweep_time": 1796124402.5312467,
     "last_sweep_times": {
-      "algeria": 1796124024.8375256,
-      "france": 1796124043.1543393
+      "algeria": 1796124396.0953524,
+      "france": 1796124402.5312467
     },
     "last_deal_post_times": {
-      "algeria": 1796124024.8854344
+      "algeria": 1796124396.147528
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -45606,7 +45616,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35324",
     "zedstoreonline:40451",
     "zedstoreonline:40453",
     "zedstoreonline:40454",
@@ -46605,7 +46614,8 @@
     "zedstoreonline:41187",
     "zedstoreonline:41188",
     "zedstoreonline:41189",
-    "zedstoreonline:41190"
+    "zedstoreonline:41190",
+    "zedstoreonline:41191"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47379,6 +47389,13 @@
         "channel": "aniscoupons",
         "ts": 1796124018.4583979,
         "price": 9.92
+      }
+    ],
+    "1005012374550298": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796124389.9036334,
+        "price": 14.5
       }
     ]
   },
