@@ -1882,7 +1882,7 @@
     "1005010519693722": 1794680859.9419408,
     "1005010788149535": 1796063483.785618,
     "1005007857182319": 1794666000.5453608,
-    "1005010706574985": 1796025646.460036,
+    "1005010706574985": 1796121502.128587,
     "1005006904640542": 1796046380.4428585,
     "1005010155229810": 1794672468.775835,
     "1005011774259648": 1796064213.5230587,
@@ -4639,7 +4639,7 @@
     "سماعات لاسلكية Binnune BW06 Wireless": 1794666000.5453608,
     "DELUX M400 GAMING MOUSE": 1794666009.2783742,
     "HyperX Cloud 2 II Wired Gaming Headset": 1794913965.760056,
-    "Baseus Bass EP10 NC": 1794731908.1908314,
+    "Baseus Bass EP10 NC": 1796121502.128587,
     "Kemei KM-679 Professional Hair Trimmer Electric Hair Clipper": 1796046380.4428585,
     "Kemei KM-6630 6631 6632 trimmer": 1794672468.775835,
     "MCHOSE G3 V2 Wireless Gaming Mouse": 1796064213.5230587,
@@ -5027,7 +5027,6 @@
     "Baseus Bass E19s True Wireless Earphones": 1796121125.286878
   },
   "published_post_keys": [
-    "aniscoupons:35447",
     "aniscoupons:35449",
     "aniscoupons:35451",
     "aniscoupons:35453",
@@ -6026,11 +6025,12 @@
     "aniscoupons:36190",
     "aniscoupons:36191",
     "aniscoupons:36193",
-    "aniscoupons:36194"
+    "aniscoupons:36194",
+    "aniscoupons:36196"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796121125.286878,
+  "last_run_time": 1796121502.128587,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6198,
@@ -6057,12 +6057,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41183,
-      "last_check_time": 1796121114.3601718
+      "last_message_id": 41186,
+      "last_check_time": 1796121497.9593916
     },
     "aniscoupons": {
-      "last_message_id": 36195,
-      "last_check_time": 1796121130.8342154
+      "last_message_id": 36196,
+      "last_check_time": 1796121504.254547
     },
     "bnddeals": {
       "last_message_id": 51479,
@@ -6761,7 +6761,7 @@
     "1005010519693722": 13.42,
     "1005010788149535": 358.0,
     "1005007857182319": 23.88,
-    "1005010706574985": 9.6,
+    "1005010706574985": 9.68,
     "1005006904640542": 6.7,
     "1005010155229810": 6.1,
     "1005011774259648": 18.92,
@@ -42215,6 +42215,16 @@
       "price": 8.56,
       "timestamp": 1796121125.286878,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36196": {
+      "channel_msg_id": 4512,
+      "product_id": "1005010706574985",
+      "title": "Baseus Bass EP10 NC",
+      "channel": "aniscoupons",
+      "source_msg_id": 36196,
+      "price": 9.68,
+      "timestamp": 1796121502.128587,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42223,17 +42233,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796121132.232592,
+    "last_deal_post_time": 1796121505.377467,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796121154.342145,
+    "last_sweep_time": 1796121510.021615,
     "last_sweep_times": {
-      "algeria": 1796121132.1704383,
-      "france": 1796121154.342145
+      "algeria": 1796121505.3198674,
+      "france": 1796121510.021615
     },
     "last_deal_post_times": {
-      "algeria": 1796121132.232592
+      "algeria": 1796121505.377467
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43046,7 +43056,7 @@
     "1005010519693722": "lodydeals",
     "1005010788149535": "aniscoupons",
     "1005007857182319": "ecksdeal",
-    "1005010706574985": "zedstoreonline",
+    "1005010706574985": "aniscoupons",
     "1005006904640542": "zedstoreonline",
     "1005010155229810": "zedstoreonline",
     "1005011774259648": "aniscoupons",
@@ -45553,9 +45563,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40446",
-    "zedstoreonline:40447",
-    "zedstoreonline:40448",
     "aniscoupons:35317",
     "zedstoreonline:40449",
     "zedstoreonline:40450",
@@ -46552,7 +46559,10 @@
     "zedstoreonline:41180",
     "zedstoreonline:41181",
     "zedstoreonline:41183",
-    "aniscoupons:36195"
+    "aniscoupons:36195",
+    "zedstoreonline:41184",
+    "zedstoreonline:41185",
+    "zedstoreonline:41186"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47151,11 +47161,6 @@
     "1005009313079431": [
       {
         "channel": "aniscoupons",
-        "ts": 1796077989.3455732,
-        "price": 38.9
-      },
-      {
-        "channel": "aniscoupons",
         "ts": 1796120929.456775,
         "price": 38.9
       },
@@ -47301,6 +47306,13 @@
         "channel": "aniscoupons",
         "ts": 1796121122.4547894,
         "price": 8.56
+      }
+    ],
+    "1005010706574985": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796121499.8470829,
+        "price": 9.68
       }
     ]
   },
