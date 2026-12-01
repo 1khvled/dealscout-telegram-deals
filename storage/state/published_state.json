@@ -1513,7 +1513,7 @@
     "1005011820893973": 1793540051.7895243,
     "1005009073904302": 1796073400.178569,
     "1005009916208760": 1795791500.987218,
-    "1005010033441204": 1795969322.928394,
+    "1005010033441204": 1796141294.30571,
     "1005008356663932": 1793707052.9762022,
     "1005010074161953": 1793543659.5887568,
     "1005010498953493": 1795949856.8528087,
@@ -4083,7 +4083,7 @@
     "Soundcore by Anker Life Q30 Hybrid Active Noise Cancelling Headphones": 1793448587.6507976,
     "بروجكتور Magcubic HY300 max – أوتو فوكس، Android 14، إضاءة 400 ANSI": 1793448612.7938895,
     "MAONO PD100X Dynamic Microphone": 1796058513.930169,
-    "Soundcore by Anker P20i": 1795969322.928394,
+    "Soundcore by Anker P20i": 1796141294.30571,
     "CUSU Memory DDR5  32GB(16GBX2) 5600MHz": 1793448632.7055113,
     "OPPO FIND X9 Pro": 1794486542.3386803,
     "OPPO A7 Pro Max CN": 1796056672.3244514,
@@ -5039,7 +5039,6 @@
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532
   },
   "published_post_keys": [
-    "lodydeals:46806",
     "zedstoreonline:40570",
     "aniscoupons:35485",
     "aniscoupons:35486",
@@ -6038,11 +6037,12 @@
     "aniscoupons:36225",
     "zedstoreonline:41208",
     "aniscoupons:36227",
-    "aniscoupons:36229"
+    "aniscoupons:36229",
+    "aniscoupons:36230"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796139489.337741,
+  "last_run_time": 1796141294.30571,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6199,
@@ -6069,12 +6069,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41209,
-      "last_check_time": 1796138590.446336
+      "last_message_id": 41210,
+      "last_check_time": 1796141289.9010687
     },
     "aniscoupons": {
-      "last_message_id": 36229,
-      "last_check_time": 1796139491.4803739
+      "last_message_id": 36230,
+      "last_check_time": 1796141296.4548523
     },
     "bnddeals": {
       "last_message_id": 51485,
@@ -6435,7 +6435,7 @@
     "1005011820893973": 690.0,
     "1005009073904302": 228.3,
     "1005009916208760": 81.9,
-    "1005010033441204": 14.6,
+    "1005010033441204": 13.6,
     "1005008356663932": 355.5,
     "1005010074161953": 130.08,
     "1005010498953493": 51.15,
@@ -42618,6 +42618,16 @@
       "price": 792.2,
       "timestamp": 1796139489.337741,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36230": {
+      "channel_msg_id": 4551,
+      "product_id": "1005010033441204",
+      "title": "Soundcore by Anker P20i",
+      "channel": "aniscoupons",
+      "source_msg_id": 36230,
+      "price": 13.6,
+      "timestamp": 1796141294.30571,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42626,17 +42636,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796139492.8731163,
+    "last_deal_post_time": 1796141297.9711883,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796141112.2795975,
+    "last_sweep_time": 1796141302.5419204,
     "last_sweep_times": {
-      "algeria": 1796141108.039297,
-      "france": 1796141112.2795975
+      "algeria": 1796141297.9024408,
+      "france": 1796141302.5419204
     },
     "last_deal_post_times": {
-      "algeria": 1796139492.8731163
+      "algeria": 1796141297.9711883
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -45962,7 +45972,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35336",
     "lodydeals:46713",
     "aniscoupons:35338",
     "aniscoupons:35339",
@@ -46961,7 +46970,8 @@
     "zedstoreonline:41206",
     "aniscoupons:36226",
     "zedstoreonline:41209",
-    "aniscoupons:36228"
+    "aniscoupons:36228",
+    "zedstoreonline:41210"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48043,6 +48053,13 @@
         "channel": "aniscoupons",
         "ts": 1796139486.943809,
         "price": 792.2
+      }
+    ],
+    "1005010033441204": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796141292.0017982,
+        "price": 13.6
       }
     ]
   },
