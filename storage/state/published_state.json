@@ -1975,7 +1975,7 @@
     "COUPONS_67c5d85c": 1795768421.328644,
     "COUPONS_Black Friday & Cyber Monday": 1795768421.328644,
     "1005013612885095": 1795282393.4390564,
-    "1005009120961416": 1796043809.867116,
+    "1005009120961416": 1796133909.4063566,
     "1005006460821282": 1796120502.7654176,
     "1005007038424043": 1795283249.1787498,
     "1005010439285778": 1795290129.2736075,
@@ -4779,7 +4779,7 @@
     "GIGABYTE B550M K AM4 Motherboard": 1795265573.5780053,
     "KingSpec DDR4 16GB 3200Mhz": 1795546166.1725361,
     "ماوس لاسلكي Aula Kunlun L5 Magnetic": 1795282393.4390564,
-    "ASROCK B850M STEEL LEGEND": 1796043809.867116,
+    "ASROCK B850M STEEL LEGEND": 1796133909.4063566,
     "لوووووووووووووووووووز": 1795282419.1354063,
     "Men's Watch Business": 1795290129.2736075,
     "LAXASFIT Men Watch": 1795290139.8130522,
@@ -5039,7 +5039,6 @@
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532
   },
   "published_post_keys": [
-    "bnddeals:51388",
     "ecksdeal:6120",
     "ecksdeal:6121",
     "aniscoupons:35476",
@@ -6038,11 +6037,12 @@
     "aniscoupons:36217",
     "zedstoreonline:41204",
     "ecksdeal:6199",
-    "aniscoupons:36219"
+    "aniscoupons:36219",
+    "aniscoupons:36220"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796133193.5466998,
+  "last_run_time": 1796133909.4063566,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6199,
@@ -6073,8 +6073,8 @@
       "last_check_time": 1796132118.6977715
     },
     "aniscoupons": {
-      "last_message_id": 36219,
-      "last_check_time": 1796133195.6935008
+      "last_message_id": 36220,
+      "last_check_time": 1796133911.509245
     },
     "bnddeals": {
       "last_message_id": 51485,
@@ -42528,6 +42528,16 @@
       "price": 42.1,
       "timestamp": 1796133193.5466998,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36220": {
+      "channel_msg_id": 4542,
+      "product_id": "1005009120961416",
+      "title": "ASROCK B850M STEEL LEGEND",
+      "channel": "aniscoupons",
+      "source_msg_id": 36220,
+      "price": 212.0,
+      "timestamp": 1796133909.4063566,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42536,17 +42546,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796133197.251019,
+    "last_deal_post_time": 1796133912.579134,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796133743.7960262,
+    "last_sweep_time": 1796133916.5040643,
     "last_sweep_times": {
-      "algeria": 1796133732.8298314,
-      "france": 1796133743.7960262
+      "algeria": 1796133912.5314133,
+      "france": 1796133916.5040643
     },
     "last_deal_post_times": {
-      "algeria": 1796133197.251019
+      "algeria": 1796133912.579134
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47874,6 +47884,13 @@
         "channel": "aniscoupons",
         "ts": 1796133190.978619,
         "price": 42.1
+      }
+    ],
+    "1005009120961416": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796133907.308228,
+        "price": 212.0
       }
     ]
   },
