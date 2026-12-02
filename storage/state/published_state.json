@@ -1449,7 +1449,7 @@
     "9998882843": 1793282843.2823777,
     "9998883032": 1793283032.609285,
     "1005011638526553": 1793543747.3776598,
-    "1005010266487244": 1796052071.2874804,
+    "1005010266487244": 1796211308.7934623,
     "1005010207075594": 1793299454.8390412,
     "1005013351519067": 1793448628.3734028,
     "1005012484784752": 1795869290.2564855,
@@ -4001,7 +4001,7 @@
     "Honor Win RT2 12/256": 1795874619.5761664,
     "ViVO X300E 12/256": 1793282624.5538614,
     "Oneplus 13T 12/256GB": 1795883598.426724,
-    "Anker USB C GaN Charger 30W": 1796052071.2874804,
+    "Anker USB C GaN Charger 30W": 1796211308.7934623,
     "Realme GT8": 1796077259.0050511,
     "Realme C100  6/128GB": 1793448628.3734028,
     "معالج Ryzen 5 5600XT": 1793299476.5930903,
@@ -5075,7 +5075,6 @@
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034
   },
   "published_post_keys": [
-    "lodydeals:46838",
     "zedstoreonline:40601",
     "zedstoreonline:40602",
     "zedstoreonline:40603",
@@ -6074,11 +6073,12 @@
     "lodydeals:47094",
     "aniscoupons:36278",
     "aniscoupons:36279",
-    "aniscoupons:36280"
+    "aniscoupons:36280",
+    "aniscoupons:36281"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796210585.892726,
+  "last_run_time": 1796211308.7934623,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6109,8 +6109,8 @@
       "last_check_time": 1796209503.0112689
     },
     "aniscoupons": {
-      "last_message_id": 36280,
-      "last_check_time": 1796210587.9747577
+      "last_message_id": 36281,
+      "last_check_time": 1796211310.938911
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43248,6 +43248,16 @@
       "price": 33.64,
       "timestamp": 1796210585.892726,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36281": {
+      "channel_msg_id": 4611,
+      "product_id": "1005010266487244",
+      "title": "Anker USB C GaN Charger 30W",
+      "channel": "aniscoupons",
+      "source_msg_id": 36281,
+      "price": 12.9,
+      "timestamp": 1796211308.7934623,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43256,17 +43266,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796210588.8721447,
+    "last_deal_post_time": 1796211312.48161,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796211129.5621233,
+    "last_sweep_time": 1796211319.0869474,
     "last_sweep_times": {
-      "algeria": 1796211124.8499308,
-      "france": 1796211129.5621233
+      "algeria": 1796211312.4141495,
+      "france": 1796211319.0869474
     },
     "last_deal_post_times": {
-      "algeria": 1796210588.8721447
+      "algeria": 1796211312.48161
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48454,6 +48464,13 @@
         "channel": "aniscoupons",
         "ts": 1796210582.8864145,
         "price": 33.64
+      }
+    ],
+    "1005010266487244": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796211305.046766,
+        "price": 12.9
       }
     ]
   },
