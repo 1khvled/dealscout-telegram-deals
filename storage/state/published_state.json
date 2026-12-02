@@ -1094,7 +1094,7 @@
     "9998887952": 1790887952.6119926,
     "9998887972": 1790887972.157133,
     "100500777666555": 1793956903.3513582,
-    "1005011778621042": 1796127706.2633078,
+    "1005011778621042": 1796219970.774377,
     "9998888080": 1790888080.3099577,
     "1005009234854371": 1793543664.66204,
     "1005006533038973": 1791104468.758226,
@@ -3932,7 +3932,7 @@
     "Honor X60 GT 12/256GB": 1792157902.7999656,
     "EasySMX X05 Pro Wireless Gamepad PC Controller": 1795943387.9646018,
     "MACHENIKE G5Pro Max SE Gaming Controller With Charging Dock": 1792157933.6814291,
-    "RYZEN 7 5700X": 1796049692.575841,
+    "RYZEN 7 5700X": 1796219970.774377,
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": 1792160262.8028278,
     "Ⓜ  TCL 60 NXT PAPER 8/256📱": 1792160269.0502243,
     "HAYLOU Mori Pro ANC": 1796120508.8709886,
@@ -5075,7 +5075,6 @@
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034
   },
   "published_post_keys": [
-    "aniscoupons:35547",
     "aniscoupons:35550",
     "aniscoupons:35552",
     "bnddeals:51402",
@@ -6074,11 +6073,12 @@
     "aniscoupons:36292",
     "aniscoupons:36293",
     "aniscoupons:36294",
-    "zedstoreonline:41257"
+    "zedstoreonline:41257",
+    "aniscoupons:36295"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796219588.23447,
+  "last_run_time": 1796219970.774377,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
@@ -6105,12 +6105,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41257,
-      "last_check_time": 1796219590.3285077
+      "last_message_id": 41258,
+      "last_check_time": 1796219951.9410343
     },
     "aniscoupons": {
-      "last_message_id": 36294,
-      "last_check_time": 1796217790.0043814
+      "last_message_id": 36295,
+      "last_check_time": 1796219972.881808
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -6131,7 +6131,7 @@
     "1005007279793099": 13.7,
     "1005008829227075": 24.76,
     "100500777666555": 20.0,
-    "1005011778621042": 119.59,
+    "1005011778621042": 119.5,
     "1005012312990781": 92.31,
     "1005009234854371": 13.3,
     "1005006533038973": 21.81,
@@ -43388,6 +43388,16 @@
       "price": 11.2,
       "timestamp": 1796219588.23447,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36295": {
+      "channel_msg_id": 4625,
+      "product_id": "1005011778621042",
+      "title": "RYZEN 7 5700X",
+      "channel": "aniscoupons",
+      "source_msg_id": 36295,
+      "price": 119.5,
+      "timestamp": 1796219970.774377,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43396,17 +43406,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796219591.976158,
+    "last_deal_post_time": 1796219973.969534,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796219776.336915,
+    "last_sweep_time": 1796219979.069202,
     "last_sweep_times": {
-      "algeria": 1796219772.2323997,
-      "france": 1796219776.336915
+      "algeria": 1796219973.9253466,
+      "france": 1796219979.069202
     },
     "last_deal_post_times": {
-      "algeria": 1796219591.976158
+      "algeria": 1796219973.969534
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43559,7 +43569,7 @@
     "1005007345108759": "ecksdeal",
     "1005007394028808": "aniscoupons",
     "1005007394197021": "lodydeals",
-    "1005011778621042": "lodydeals",
+    "1005011778621042": "aniscoupons",
     "1005012571601398": "aniscoupons",
     "1005013290515237": "aniscoupons",
     "1005012264415744": "megaphonna",
@@ -46750,7 +46760,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "bnddeals:51372",
     "zedstoreonline:40499",
     "aniscoupons:35387",
     "lodydeals:46726",
@@ -47749,7 +47758,8 @@
     "zedstoreonline:41255",
     "lodydeals:47095",
     "ecksdeal:6201",
-    "zedstoreonline:41256"
+    "zedstoreonline:41256",
+    "zedstoreonline:41258"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48698,6 +48708,13 @@
         "channel": "zedstoreonline",
         "ts": 1796219585.0550315,
         "price": 11.2
+      }
+    ],
+    "1005011778621042": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796219956.5378962,
+        "price": 119.5
       }
     ]
   },
