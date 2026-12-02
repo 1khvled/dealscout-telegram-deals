@@ -1300,7 +1300,7 @@
     "1005011557896041": 1796229676.0980482,
     "1005011754993234": 1796127739.473615,
     "1005011735727412": 1791943783.9162278,
-    "1005007916078341": 1796203037.4997563,
+    "1005007916078341": 1796231295.917852,
     "1005006506862816": 1791947519.5815504,
     "1005008072923842": 1791968144.109348,
     "1005013336240375": 1791968149.7952893,
@@ -3820,7 +3820,7 @@
     "ATTACK SHARK L80PRO Ultralight": 1791107750.295487,
     "AMD Ryzen 7 5700X": 1796127706.2633078,
     "هاتف ينسيك في شارجور🤣🤣": 1791109857.5190113,
-    "CMF Smart Watch 3 pro AMOLED": 1796203037.4997563,
+    "CMF Smart Watch 3 pro AMOLED": 1796231295.917852,
     "ATTACK SHARK V6 Tri-Mode": 1791110751.0808105,
     "POCO M7 (6/128)": 1791114651.412541,
     "OPPO A6 Pro 8/256GB": 1794340346.0747576,
@@ -5103,7 +5103,6 @@
     "QCY Buds TWS": 1796230762.29736
   },
   "published_post_keys": [
-    "aniscoupons:35559",
     "aniscoupons:35565",
     "aniscoupons:35567",
     "zedstoreonline:40633",
@@ -6102,19 +6101,20 @@
     "aniscoupons:36311",
     "aniscoupons:36312",
     "zedstoreonline:41276",
-    "aniscoupons:36313"
+    "aniscoupons:36313",
+    "aniscoupons:36314"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796230762.29736,
+  "last_run_time": 1796231295.917852,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
       "last_check_time": 1796213825.7397685
     },
     "lodydeals": {
-      "last_message_id": 47114,
-      "last_check_time": 1796231114.102203
+      "last_message_id": 47116,
+      "last_check_time": 1796231283.7152057
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6133,12 +6133,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41276,
-      "last_check_time": 1796230754.595645
+      "last_message_id": 41277,
+      "last_check_time": 1796231289.5256882
     },
     "aniscoupons": {
-      "last_message_id": 36313,
-      "last_check_time": 1796230764.446631
+      "last_message_id": 36314,
+      "last_check_time": 1796231298.0171473
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43680,6 +43680,16 @@
       "price": 6.76,
       "timestamp": 1796230762.29736,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36314": {
+      "channel_msg_id": 4651,
+      "product_id": "1005007916078341",
+      "title": "CMF Smart Watch 3 pro AMOLED",
+      "channel": "aniscoupons",
+      "source_msg_id": 36314,
+      "price": 48.99,
+      "timestamp": 1796231295.917852,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43688,17 +43698,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796230766.006875,
+    "last_deal_post_time": 1796231299.1228614,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796231126.5952153,
+    "last_sweep_time": 1796231306.8680766,
     "last_sweep_times": {
-      "algeria": 1796231117.8013587,
-      "france": 1796231126.5952153
+      "algeria": 1796231299.0788548,
+      "france": 1796231306.8680766
     },
     "last_deal_post_times": {
-      "algeria": 1796230766.006875
+      "algeria": 1796231299.1228614
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47056,9 +47066,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40516",
-    "zedstoreonline:40517",
-    "lodydeals:46755",
     "zedstoreonline:40518",
     "zedstoreonline:40519",
     "lodydeals:46756",
@@ -48055,7 +48062,10 @@
     "zedstoreonline:41274",
     "zedstoreonline:41275",
     "lodydeals:47113",
-    "lodydeals:47114"
+    "lodydeals:47114",
+    "lodydeals:47115",
+    "lodydeals:47116",
+    "zedstoreonline:41277"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48815,6 +48825,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1796203034.198349,
+        "price": 48.99
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796231292.517852,
         "price": 48.99
       }
     ],
