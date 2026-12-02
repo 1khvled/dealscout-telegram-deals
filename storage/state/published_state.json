@@ -1490,7 +1490,7 @@
     "1005011790544318": 1795882865.5789862,
     "1005010266614743": 1793380310.000534,
     "1005006990064696": 1796133193.5466998,
-    "1005013254642366": 1795960311.8729954,
+    "1005013254642366": 1796222836.8703125,
     "1005012725188908": 1793467076.3852122,
     "1005013224329670": 1795970037.6672728,
     "1005010039614599": 1796208803.5564122,
@@ -1943,7 +1943,7 @@
     "1005010538481521": 1795088201.579061,
     "1005009354317262": 1795079588.3610423,
     "1005007721842895": 1795083426.9610174,
-    "1005012325373696": 1796121673.4396899,
+    "1005012325373696": 1796222827.9513009,
     "1005012929627900": 1795283256.2680137,
     "1005009465190932": 1795095306.94495,
     "1005013270397194": 1795948018.4065475,
@@ -3623,7 +3623,8 @@
     "ORETON DDR4 8GB 3200Mhz",
     "Oreton M.2 2280 NVMe 1TB",
     "تجمييعة أفضل عروض الـ Mouse 🏈",
-    "Blackview WAVE 10"
+    "Blackview WAVE 10",
+    "Realme P4 4G 8/256GB"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4463,7 +4464,7 @@
     "SAMSUNG DDR3 8GB 1600v": 1793987289.8200357,
     "Realme 15 Pro (12/256GB)": 1794508546.500024,
     "SOUNDPEATS C30 ANC Wireless Earphones": 1795885986.266765,
-    "UGREEN 45W GaN Smart Display Charger": 1795960311.8729954,
+    "UGREEN 45W GaN Smart Display Charger": 1796222836.8703125,
     "Inphic PG1 PG9 RGB Wired Gaming Mouse": 1795521964.5931118,
     "realme C100d 4/128GB": 1795961596.6855378,
     "Zeblaze GTS 3 Pro AMOLED": 1796049132.9500477,
@@ -5076,11 +5077,10 @@
     "ORETON DDR4 8GB 3200Mhz": 1796204648.1876926,
     "Oreton M.2 2280 NVMe 1TB": 1796204826.6013842,
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034,
-    "Blackview WAVE 10": 1796221214.594157
+    "Blackview WAVE 10": 1796221214.594157,
+    "Realme P4 4G 8/256GB": 1796222827.9513009
   },
   "published_post_keys": [
-    "zedstoreonline:40617",
-    "zedstoreonline:40618",
     "aniscoupons:35556",
     "aniscoupons:35562",
     "aniscoupons:35566",
@@ -6078,19 +6078,21 @@
     "lodydeals:47097",
     "aniscoupons:36300",
     "lodydeals:47099",
-    "aniscoupons:36301"
+    "aniscoupons:36301",
+    "lodydeals:47101",
+    "aniscoupons:36302"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796222303.336262,
+  "last_run_time": 1796222836.8703125,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
       "last_check_time": 1796213825.7397685
     },
     "lodydeals": {
-      "last_message_id": 47100,
-      "last_check_time": 1796222467.4058
+      "last_message_id": 47101,
+      "last_check_time": 1796222830.0688214
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6113,8 +6115,8 @@
       "last_check_time": 1796220674.0630667
     },
     "aniscoupons": {
-      "last_message_id": 36301,
-      "last_check_time": 1796222305.5354824
+      "last_message_id": 36302,
+      "last_check_time": 1796222838.9931252
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43483,6 +43485,26 @@
       "price": 30.0,
       "timestamp": 1796222303.336262,
       "status": "ACTIVE"
+    },
+    "lodydeals:47101": {
+      "channel_msg_id": 4634,
+      "product_id": "1005012325373696",
+      "title": "Realme P4 4G 8/256GB",
+      "channel": "lodydeals",
+      "source_msg_id": 47101,
+      "price": 203.3,
+      "timestamp": 1796222827.9513009,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36302": {
+      "channel_msg_id": 4635,
+      "product_id": "1005013254642366",
+      "title": "UGREEN 45W GaN Smart Display Charger",
+      "channel": "aniscoupons",
+      "source_msg_id": 36302,
+      "price": 25.5,
+      "timestamp": 1796222836.8703125,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43491,17 +43513,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796222306.8081722,
+    "last_deal_post_time": 1796222840.089486,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796222654.654867,
+    "last_sweep_time": 1796222847.3628664,
     "last_sweep_times": {
-      "algeria": 1796222646.2317078,
-      "france": 1796222654.654867
+      "algeria": 1796222840.0360596,
+      "france": 1796222847.3628664
     },
     "last_deal_post_times": {
-      "algeria": 1796222306.8081722
+      "algeria": 1796222840.089486
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43925,7 +43947,7 @@
     "1005010266614743": "zedstoreonline",
     "1005012741268303": "lodydeals",
     "1005006990064696": "aniscoupons",
-    "1005013254642366": "zedstoreonline",
+    "1005013254642366": "aniscoupons",
     "1005012725188908": "zedstoreonline",
     "1005013224329670": "zedstoreonline",
     "1005010039614599": "aniscoupons",
@@ -44364,7 +44386,7 @@
     "1005010538481521": "aniscoupons",
     "1005009354317262": "bnddeals",
     "1005007721842895": "lodydeals",
-    "1005012325373696": "aniscoupons",
+    "1005012325373696": "lodydeals",
     "1005012929627900": "lodydeals",
     "1005009465190932": "lodydeals",
     "1005013270397194": "zedstoreonline",
@@ -45432,7 +45454,7 @@
     "SAMSUNG DDR3 8GB 1600v": "lodydeals",
     "Realme 15 Pro (12/256GB)": "aniscoupons",
     "SOUNDPEATS C30 ANC Wireless Earphones": "zedstoreonline",
-    "UGREEN 45W GaN Smart Display Charger": "zedstoreonline",
+    "UGREEN 45W GaN Smart Display Charger": "aniscoupons",
     "Inphic PG1 PG9 RGB Wired Gaming Mouse": "zedstoreonline",
     "realme C100d 4/128GB": "zedstoreonline",
     "Zeblaze GTS 3 Pro AMOLED": "lodydeals",
@@ -46048,7 +46070,8 @@
     "ORETON DDR4 8GB 3200Mhz": "lodydeals",
     "Oreton M.2 2280 NVMe 1TB": "aniscoupons",
     "تجمييعة أفضل عروض الـ Mouse 🏈": "lodydeals",
-    "Blackview WAVE 10": "aniscoupons"
+    "Blackview WAVE 10": "aniscoupons",
+    "Realme P4 4G 8/256GB": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -48864,6 +48887,20 @@
         "channel": "aniscoupons",
         "ts": 1796222300.1066318,
         "price": 30.0
+      }
+    ],
+    "1005012325373696": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796222821.891812,
+        "price": 203.3
+      }
+    ],
+    "1005013254642366": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796222833.899242,
+        "price": 25.5
       }
     ]
   },
