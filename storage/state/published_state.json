@@ -1766,7 +1766,7 @@
     "1005008060391372": 1796135531.0412495,
     "1005010209911111": 1794068056.674266,
     "1005008295555234": 1794073127.8664527,
-    "1005008645323478": 1796040318.5740793,
+    "1005008645323478": 1796205910.817278,
     "1005008636930795": 1795169898.6012874,
     "1005006260870758": 1794250569.5221198,
     "1005009759580502": 1794331533.1223195,
@@ -4480,7 +4480,7 @@
     "1MORE SonoFlow Pro HQ51": 1794073127.8664527,
     "Ulanzi ST-06S Vertical Shooting": 1794130692.4786665,
     "ميكروفون MAONO DGM20W لاسلكي للألعاب": 1794074230.5173922,
-    "CUSU 512GB External SSD Drive": 1796040318.5740793,
+    "CUSU 512GB External SSD Drive": 1796205910.817278,
     "Netac M.2 NVME 250GB": 1795169898.6012874,
     "EPOMAKER X AULA F87 Pro": 1794250569.5221198,
     "SIX PCIe 4.0 7350MB/s  1TB": 1794079741.7808652,
@@ -5071,7 +5071,6 @@
     "Oreton M.2 2280 NVMe 1TB": 1796204826.6013842
   },
   "published_post_keys": [
-    "lodydeals:46823",
     "aniscoupons:35539",
     "zedstoreonline:40593",
     "zedstoreonline:40594",
@@ -6070,11 +6069,12 @@
     "aniscoupons:36267",
     "aniscoupons:36269",
     "lodydeals:47091",
-    "aniscoupons:36270"
+    "aniscoupons:36270",
+    "aniscoupons:36272"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796204826.6013842,
+  "last_run_time": 1796205910.817278,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6101,12 +6101,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41243,
-      "last_check_time": 1796205188.1444254
+      "last_message_id": 41244,
+      "last_check_time": 1796205904.8660793
     },
     "aniscoupons": {
-      "last_message_id": 36271,
-      "last_check_time": 1796205190.1133811
+      "last_message_id": 36272,
+      "last_check_time": 1796205913.0070484
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43114,6 +43114,16 @@
       "price": 80.9,
       "timestamp": 1796204826.6013842,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36272": {
+      "channel_msg_id": 4598,
+      "product_id": "1005008645323478",
+      "title": "CUSU 512GB External SSD Drive",
+      "channel": "aniscoupons",
+      "source_msg_id": 36272,
+      "price": 41.8,
+      "timestamp": 1796205910.817278,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43122,17 +43132,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796204830.1629243,
+    "last_deal_post_time": 1796205914.363711,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796205740.873305,
+    "last_sweep_time": 1796205920.314402,
     "last_sweep_times": {
-      "algeria": 1796205734.500635,
-      "france": 1796205740.873305
+      "algeria": 1796205914.3044882,
+      "france": 1796205920.314402
     },
     "last_deal_post_times": {
-      "algeria": 1796204830.1629243
+      "algeria": 1796205914.363711
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46474,7 +46484,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40491",
     "bnddeals:51367",
     "lodydeals:46722",
     "zedstoreonline:40493",
@@ -47473,7 +47482,8 @@
     "zedstoreonline:41241",
     "zedstoreonline:41242",
     "zedstoreonline:41243",
-    "aniscoupons:36271"
+    "aniscoupons:36271",
+    "zedstoreonline:41244"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48086,25 +48096,11 @@
         "price": 6.5
       }
     ],
-    "1005009390995992": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796162706.8228707,
-        "price": 27.1
-      }
-    ],
     "1005003949106838": [
       {
         "channel": "lodydeals",
         "ts": 1796163426.3151703,
         "price": 115.99
-      }
-    ],
-    "1005010305059795": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796162536.889949,
-        "price": 27.59
       }
     ],
     "1005009319376059": [
@@ -48243,6 +48239,13 @@
         "channel": "aniscoupons",
         "ts": 1796204480.251075,
         "price": 20.56
+      }
+    ],
+    "1005008645323478": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796205907.0501187,
+        "price": 41.8
       }
     ]
   },
