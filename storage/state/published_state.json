@@ -1871,7 +1871,7 @@
     "1005013485724377": 1795863465.6979449,
     "1005012783197164": 1794606646.2896297,
     "1005012993724126": 1794515920.3397443,
-    "1005012726037568": 1796199438.3152907,
+    "1005012726037568": 1796230033.1455755,
     "1005011940143389": 1795291139.3742876,
     "1005010374799328": 1794524370.7043138,
     "1005010487219975": 1794524381.8060858,
@@ -4585,7 +4585,7 @@
     "Inphic YuanChuang Cyber Gaming Mouse": 1794320674.833981,
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": 1794331533.1223195,
     "Kootion SSD SATA": 1796199975.500434,
-    "KOOTION SATA SSD 128GB": 1795768795.3843074,
+    "KOOTION SATA SSD 128GB": 1796230033.1455755,
     "Kingston DataTraveler 128GB": 1795249207.7202265,
     "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
     "Kootion X15 M.2 NVMe 256GB": 1794346230.0535362,
@@ -5101,7 +5101,6 @@
     "😍تــجميعة لأفضــل عــــروض الهواتف": 1796227885.2716665
   },
   "published_post_keys": [
-    "zedstoreonline:40631",
     "zedstoreonline:40632",
     "aniscoupons:35557",
     "aniscoupons:35559",
@@ -6100,11 +6099,12 @@
     "aniscoupons:36309",
     "zedstoreonline:41273",
     "aniscoupons:36310",
-    "aniscoupons:36311"
+    "aniscoupons:36311",
+    "aniscoupons:36312"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796229676.0980482,
+  "last_run_time": 1796230033.1455755,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
@@ -6135,8 +6135,8 @@
       "last_check_time": 1796229490.966654
     },
     "aniscoupons": {
-      "last_message_id": 36311,
-      "last_check_time": 1796229678.326961
+      "last_message_id": 36312,
+      "last_check_time": 1796230035.2674582
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43648,6 +43648,16 @@
       "price": 242.7,
       "timestamp": 1796229676.0980482,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36312": {
+      "channel_msg_id": 4648,
+      "product_id": "1005012726037568",
+      "title": "KOOTION SATA SSD 128GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36312,
+      "price": 6.5,
+      "timestamp": 1796230033.1455755,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43656,17 +43666,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796229679.7493594,
+    "last_deal_post_time": 1796230036.412313,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796229849.05988,
+    "last_sweep_time": 1796230049.1374419,
     "last_sweep_times": {
-      "algeria": 1796229842.2807093,
-      "france": 1796229849.05988
+      "algeria": 1796230036.357879,
+      "france": 1796230049.1374419
     },
     "last_deal_post_times": {
-      "algeria": 1796229679.7493594
+      "algeria": 1796230036.412313
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48642,6 +48652,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1796204821.5262032,
+        "price": 6.5
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796230030.0586305,
         "price": 6.5
       }
     ],
