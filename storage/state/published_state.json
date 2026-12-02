@@ -1756,7 +1756,7 @@
     "1005012925301774": 1795862523.7079196,
     "1005012959738411": 1795467282.6052318,
     "1005008357913212": 1795471879.4752672,
-    "1005008703989845": 1796142368.9063447,
+    "1005008703989845": 1796200688.2743886,
     "1005007162099601": 1794524556.2538168,
     "1005007038130594": 1795291550.8320675,
     "1005008248187128": 1794057675.8729835,
@@ -4393,7 +4393,7 @@
     "GameSir T4 Nova Lite": 1795806391.8729615,
     "Xiaoxin Pad Pro GT 8/256GB": 1793737359.999931,
     "EasyThreed 3D Printer Entry": 1793741666.9686077,
-    "CUSU SSD SATA 1TB": 1796142368.9063447,
+    "CUSU SSD SATA 1TB": 1796200688.2743886,
     "MAONO PD400X USB/XLR": 1793742770.1634803,
     "HyperX Cloud 3 DTS": 1794677799.9420233,
     "KOOTION X15 M.2 Nvme 512GB": 1793969920.9023197,
@@ -5061,7 +5061,6 @@
     "WALRAM Nvme 512GB": 1796198171.144658
   },
   "published_post_keys": [
-    "zedstoreonline:40588",
     "bnddeals:51392",
     "aniscoupons:35522",
     "aniscoupons:35523",
@@ -6060,11 +6059,12 @@
     "aniscoupons:36252",
     "aniscoupons:36253",
     "aniscoupons:36254",
-    "aniscoupons:36255"
+    "aniscoupons:36255",
+    "aniscoupons:36256"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796200337.7911894,
+  "last_run_time": 1796200688.2743886,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6091,12 +6091,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41227,
-      "last_check_time": 1796200332.482079
+      "last_message_id": 41228,
+      "last_check_time": 1796200682.916885
     },
     "aniscoupons": {
-      "last_message_id": 36255,
-      "last_check_time": 1796200339.89891
+      "last_message_id": 36256,
+      "last_check_time": 1796200690.3685064
     },
     "bnddeals": {
       "last_message_id": 51488,
@@ -6654,7 +6654,7 @@
     "1005009738356108": 17.2,
     "1005008636930795": 31.5,
     "1005013083645836": 304.4,
-    "1005008703989845": 74.1,
+    "1005008703989845": 73.99,
     "1005008060391372": 29.9,
     "1005012593794312": 241.5,
     "1005008357913212": 34.8,
@@ -42942,6 +42942,16 @@
       "price": 9.92,
       "timestamp": 1796200337.7911894,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36256": {
+      "channel_msg_id": 4582,
+      "product_id": "1005008703989845",
+      "title": "CUSU SSD SATA 1TB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36256,
+      "price": 73.99,
+      "timestamp": 1796200688.2743886,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42950,17 +42960,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796200341.1097264,
+    "last_deal_post_time": 1796200691.5665097,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796200504.3172135,
+    "last_sweep_time": 1796200696.7126236,
     "last_sweep_times": {
-      "algeria": 1796200499.8775604,
-      "france": 1796200504.3172135
+      "algeria": 1796200691.5234857,
+      "france": 1796200696.7126236
     },
     "last_deal_post_times": {
-      "algeria": 1796200341.1097264
+      "algeria": 1796200691.5665097
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46297,7 +46307,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35366",
     "ecksdeal:6111",
     "aniscoupons:35367",
     "lodydeals:46715",
@@ -47296,7 +47305,8 @@
     "zedstoreonline:41224",
     "zedstoreonline:41225",
     "zedstoreonline:41226",
-    "zedstoreonline:41227"
+    "zedstoreonline:41227",
+    "zedstoreonline:41228"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47977,6 +47987,13 @@
         "channel": "aniscoupons",
         "ts": 1796200333.9404418,
         "price": 9.92
+      }
+    ],
+    "1005008703989845": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796200684.8411915,
+        "price": 73.99
       }
     ]
   },
