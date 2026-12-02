@@ -2123,7 +2123,7 @@
     "1005013687327842": 1795986676.67957,
     "1005010487249904": 1795990559.0113108,
     "1005012066096196": 1796024350.7084665,
-    "1005013604778071": 1796121125.286878,
+    "1005013604778071": 1796203393.6345081,
     "ADHOC_lodydeals_47059": 1796026372.2066145,
     "1005006408136075": 1796200337.7911894,
     "1005007010638019": 1796202663.0537963,
@@ -5048,7 +5048,7 @@
     "زيد هاذي POEDAGAR ⏱": 1796073960.4342935,
     "⏺": 1796074870.5746672,
     "📣": 1796076532.1047301,
-    "Baseus Bass E19s True Wireless Earphones": 1796121125.286878,
+    "Baseus Bass E19s True Wireless Earphones": 1796203393.6345081,
     "Baseus Enjoyment Pro Car Charger C+Retractable 60W": 1796200337.7911894,
     "تجميعة عروض معالجات": 1796126221.944635,
     "Walram SSD SATA3 512GB": 1796127730.7795956,
@@ -5063,7 +5063,6 @@
     "SounPeats Air6 HS": 1796202502.2132323
   },
   "published_post_keys": [
-    "bnddeals:51397",
     "bnddeals:51398",
     "aniscoupons:35528",
     "aniscoupons:35535",
@@ -6062,11 +6061,12 @@
     "aniscoupons:36261",
     "bnddeals:51489",
     "aniscoupons:36263",
-    "aniscoupons:36264"
+    "aniscoupons:36264",
+    "aniscoupons:36265"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796203037.4997563,
+  "last_run_time": 1796203393.6345081,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6093,12 +6093,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41234,
-      "last_check_time": 1796203031.9169774
+      "last_message_id": 41235,
+      "last_check_time": 1796203387.9475474
     },
     "aniscoupons": {
-      "last_message_id": 36264,
-      "last_check_time": 1796203039.5947433
+      "last_message_id": 36265,
+      "last_check_time": 1796203395.8826847
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43044,6 +43044,16 @@
       "price": 48.99,
       "timestamp": 1796203037.4997563,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36265": {
+      "channel_msg_id": 4592,
+      "product_id": "1005013604778071",
+      "title": "Baseus Bass E19s True Wireless Earphones",
+      "channel": "aniscoupons",
+      "source_msg_id": 36265,
+      "price": 8.56,
+      "timestamp": 1796203393.6345081,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43052,17 +43062,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796203040.6054513,
+    "last_deal_post_time": 1796203397.0929954,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796203207.5686135,
+    "last_sweep_time": 1796203403.113794,
     "last_sweep_times": {
-      "algeria": 1796203203.114052,
-      "france": 1796203207.5686135
+      "algeria": 1796203397.041243,
+      "france": 1796203403.113794
     },
     "last_deal_post_times": {
-      "algeria": 1796203040.6054513
+      "algeria": 1796203397.0929954
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46400,7 +46410,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46716",
     "ecksdeal:6116",
     "aniscoupons:35371",
     "aniscoupons:35372",
@@ -47399,7 +47408,8 @@
     "aniscoupons:36262",
     "zedstoreonline:41232",
     "zedstoreonline:41233",
-    "zedstoreonline:41234"
+    "zedstoreonline:41234",
+    "zedstoreonline:41235"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48155,6 +48165,13 @@
         "channel": "aniscoupons",
         "ts": 1796203034.198349,
         "price": 48.99
+      }
+    ],
+    "1005013604778071": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796203389.891062,
+        "price": 8.56
       }
     ]
   },
