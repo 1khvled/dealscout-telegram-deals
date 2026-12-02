@@ -2040,7 +2040,7 @@
     "TAJMI3AT_aniscoupons_35628": 1795611185.428156,
     "TAJMI3AT_aniscoupons_35637": 1795620241.490416,
     "1005013418407141": 1795620610.006522,
-    "1005010653156898": 1796049333.3731627,
+    "1005010653156898": 1796229140.4289563,
     "TAJMI3AT_lodydeals_46904": 1795630463.6559675,
     "1005013311318316": 1795642207.2861652,
     "TAJMI3AT_lodydeals_46911": 1795642940.4631746,
@@ -4902,7 +4902,7 @@
     "SoundPEATS C30 ANC -52dB": 1795631730.9372938,
     "📢": 1795709855.0801399,
     "Soundpeats Q3 Pro ANC": 1795620610.006522,
-    "Q86 WIRELESS EARBUDS": 1796049333.3731627,
+    "Q86 WIRELESS EARBUDS": 1796229140.4289563,
     "من أفضل عروض هذه التخفيضات": 1795630463.6559675,
     "Anker 100W USB C Charger": 1795631548.7472386,
     "سماعات اذن فخمة  Moondrop Position IEM": 1795642207.2861652,
@@ -5101,7 +5101,6 @@
     "😍تــجميعة لأفضــل عــــروض الهواتف": 1796227885.2716665
   },
   "published_post_keys": [
-    "zedstoreonline:40629",
     "zedstoreonline:40630",
     "zedstoreonline:40631",
     "zedstoreonline:40632",
@@ -6100,11 +6099,12 @@
     "aniscoupons:36307",
     "aniscoupons:36308",
     "aniscoupons:36309",
-    "zedstoreonline:41273"
+    "zedstoreonline:41273",
+    "aniscoupons:36310"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796228769.5945601,
+  "last_run_time": 1796229140.4289563,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
@@ -6135,8 +6135,8 @@
       "last_check_time": 1796228771.746023
     },
     "aniscoupons": {
-      "last_message_id": 36309,
-      "last_check_time": 1796227885.4460337
+      "last_message_id": 36310,
+      "last_check_time": 1796229142.5423427
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43628,6 +43628,16 @@
       "price": 22.3,
       "timestamp": 1796228769.5945601,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36310": {
+      "channel_msg_id": 4646,
+      "product_id": "1005010653156898",
+      "title": "Q86 WIRELESS EARBUDS",
+      "channel": "aniscoupons",
+      "source_msg_id": 36310,
+      "price": 2.5,
+      "timestamp": 1796229140.4289563,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43636,17 +43646,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796228774.062258,
+    "last_deal_post_time": 1796229143.6861622,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796228954.9650803,
+    "last_sweep_time": 1796229152.3078437,
     "last_sweep_times": {
-      "algeria": 1796228945.8461637,
-      "france": 1796228954.9650803
+      "algeria": 1796229143.635642,
+      "france": 1796229152.3078437
     },
     "last_deal_post_times": {
-      "algeria": 1796228774.062258
+      "algeria": 1796229143.6861622
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -49096,6 +49106,13 @@
         "channel": "zedstoreonline",
         "ts": 1796228766.0867171,
         "price": 22.3
+      }
+    ],
+    "1005010653156898": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796229125.9702082,
+        "price": 2.5
       }
     ]
   },
