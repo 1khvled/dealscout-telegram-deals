@@ -1990,7 +1990,7 @@
     "1005009649241196": 1795290145.0386395,
     "1005007097015654": 1795290732.7583535,
     "1005007805749110": 1795290738.086464,
-    "1005009319376059": 1796198171.144658,
+    "1005009319376059": 1796213833.9834151,
     "1005011974295002": 1796063837.2071686,
     "1005010063967666": 1796131928.1519258,
     "1005009873824892": 1795346646.0617936,
@@ -5068,14 +5068,13 @@
     "TCL 60 NEXTPAPER 8/256GB Global Version": 1796160371.0953157,
     "HAYLOU S40 ANC 50dB": 1796162709.3958473,
     "Vention ECHO LITE E11 Bluetooth Earphones HiFi True Wireless": 1796191868.6950145,
-    "WALRAM Nvme 512GB": 1796198171.144658,
+    "WALRAM Nvme 512GB": 1796213833.9834151,
     "SounPeats Air6 HS": 1796202502.2132323,
     "ORETON DDR4 8GB 3200Mhz": 1796204648.1876926,
     "Oreton M.2 2280 NVMe 1TB": 1796204826.6013842,
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034
   },
   "published_post_keys": [
-    "zedstoreonline:40605",
     "zedstoreonline:40606",
     "zedstoreonline:40608",
     "zedstoreonline:40609",
@@ -6074,15 +6073,16 @@
     "aniscoupons:36283",
     "aniscoupons:36284",
     "aniscoupons:36285",
-    "aniscoupons:36286"
+    "aniscoupons:36286",
+    "aniscoupons:36287"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796213648.4047165,
+  "last_run_time": 1796213833.9834151,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6200,
-      "last_check_time": 1796151904.3898594
+      "last_message_id": 6201,
+      "last_check_time": 1796213825.7397685
     },
     "lodydeals": {
       "last_message_id": 47095,
@@ -6109,8 +6109,8 @@
       "last_check_time": 1796212569.5494626
     },
     "aniscoupons": {
-      "last_message_id": 36286,
-      "last_check_time": 1796213650.5022292
+      "last_message_id": 36287,
+      "last_check_time": 1796213836.08175
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43298,6 +43298,16 @@
       "price": 273.7,
       "timestamp": 1796213648.4047165,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36287": {
+      "channel_msg_id": 4616,
+      "product_id": "1005009319376059",
+      "title": "WALRAM Nvme 512GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36287,
+      "price": 45.67,
+      "timestamp": 1796213833.9834151,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43306,17 +43316,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796213651.721454,
+    "last_deal_post_time": 1796213837.2928746,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796213657.2129636,
+    "last_sweep_time": 1796213842.370702,
     "last_sweep_times": {
-      "algeria": 1796213651.6749976,
-      "france": 1796213657.2129636
+      "algeria": 1796213837.2464771,
+      "france": 1796213842.370702
     },
     "last_deal_post_times": {
-      "algeria": 1796213651.721454
+      "algeria": 1796213837.2928746
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46660,7 +46670,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35385",
     "aniscoupons:35384",
     "bnddeals:51372",
     "zedstoreonline:40499",
@@ -47659,7 +47668,8 @@
     "zedstoreonline:41254",
     "aniscoupons:36282",
     "zedstoreonline:41255",
-    "lodydeals:47095"
+    "lodydeals:47095",
+    "ecksdeal:6201"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48258,6 +48268,11 @@
         "channel": "aniscoupons",
         "ts": 1796213292.8815653,
         "price": 33.38
+      },
+      {
+        "channel": "ecksdeal",
+        "ts": 1796213825.569768,
+        "price": 33.38
       }
     ],
     "1005012726037568": [
@@ -48276,6 +48291,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1796198168.115207,
+        "price": 45.67
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796213830.8401644,
         "price": 45.67
       }
     ],
