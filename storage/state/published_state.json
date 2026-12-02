@@ -1769,7 +1769,7 @@
     "1005006260870758": 1794250569.5221198,
     "1005009759580502": 1794331533.1223195,
     "1005009120888793": 1794998044.6375778,
-    "1005011874310777": 1794087501.0429602,
+    "1005011874310777": 1796202502.2132323,
     "1005008721853055": 1794126663.880001,
     "1005012593794312": 1794301654.5672474,
     "1005008384277561": 1794128872.1451216,
@@ -2116,7 +2116,7 @@
     "1005013566265068": 1796071371.9603288,
     "1005007987894212": 1795969125.1059716,
     "1005012801344678": 1796053367.6015704,
-    "1005006022670718": 1796029678.7978413,
+    "1005006022670718": 1796202494.8068316,
     "1005010759680003": 1796201047.5750105,
     "TAJMI3AT_lodydeals_47054": 1795978136.5399933,
     "1005009354854606": 1795985945.5023303,
@@ -3610,7 +3610,8 @@
     "TCL 60 NEXTPAPER 8/256GB Global Version",
     "HAYLOU S40 ANC 50dB",
     "Vention ECHO LITE E11 Bluetooth Earphones HiFi True Wireless",
-    "WALRAM Nvme 512GB"
+    "WALRAM Nvme 512GB",
+    "SounPeats Air6 HS"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4981,7 +4982,7 @@
     "Ajazz NJ08 PAW3311  12800DPI": 1795968202.9523904,
     "Adapter Type C to A": 1795969125.1059716,
     "Redmi Note 17 4G (8/256GB)": 1795970225.8141196,
-    "Baseus 45W GaN Charger + Cable type C": 1796029678.7978413,
+    "Baseus 45W GaN Charger + Cable type C": 1796202494.8068316,
     "QCY buds Wireless Earphone": 1796067516.722594,
     "QCY Buds ANC 45dB Adaptive Noise Cancelling Wireless Bluetooth 5.4 Earbuds": 1796060154.283731,
     "ACEFAST 4 Mics 40dB ANC+ENC": 1795985945.5023303,
@@ -5058,11 +5059,10 @@
     "TCL 60 NEXTPAPER 8/256GB Global Version": 1796160371.0953157,
     "HAYLOU S40 ANC 50dB": 1796162709.3958473,
     "Vention ECHO LITE E11 Bluetooth Earphones HiFi True Wireless": 1796191868.6950145,
-    "WALRAM Nvme 512GB": 1796198171.144658
+    "WALRAM Nvme 512GB": 1796198171.144658,
+    "SounPeats Air6 HS": 1796202502.2132323
   },
   "published_post_keys": [
-    "zedstoreonline:40591",
-    "aniscoupons:35526",
     "aniscoupons:35527",
     "bnddeals:51395",
     "bnddeals:51397",
@@ -6060,19 +6060,21 @@
     "aniscoupons:36259",
     "aniscoupons:36260",
     "lodydeals:47089",
-    "zedstoreonline:41230"
+    "zedstoreonline:41230",
+    "aniscoupons:36261",
+    "bnddeals:51489"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796202312.1968546,
+  "last_run_time": 1796202502.2132323,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
       "last_check_time": 1796151904.3898594
     },
     "lodydeals": {
-      "last_message_id": 47089,
-      "last_check_time": 1796202127.0721633
+      "last_message_id": 47090,
+      "last_check_time": 1796202482.9431388
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6091,16 +6093,16 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41230,
-      "last_check_time": 1796202314.3455267
+      "last_message_id": 41231,
+      "last_check_time": 1796202488.6844654
     },
     "aniscoupons": {
-      "last_message_id": 36260,
-      "last_check_time": 1796201960.915847
+      "last_message_id": 36262,
+      "last_check_time": 1796202496.931385
     },
     "bnddeals": {
-      "last_message_id": 51488,
-      "last_check_time": 1796191870.841336
+      "last_message_id": 51489,
+      "last_check_time": 1796202504.2977657
     }
   },
   "published_product_prices": {
@@ -6684,7 +6686,7 @@
     "1005006260870758": 41.1,
     "1005009759580502": 101.1,
     "1005009120888793": 22.3,
-    "1005011874310777": 24.2,
+    "1005011874310777": 22.0,
     "1005008721853055": 8.7,
     "1005008384277561": 7.3,
     "1005010155263623": 2.4,
@@ -43002,6 +43004,26 @@
       "price": 15.2,
       "timestamp": 1796202312.1968546,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36261": {
+      "channel_msg_id": 4588,
+      "product_id": "1005006022670718",
+      "title": "Baseus 45W GaN Charger + Cable type C",
+      "channel": "aniscoupons",
+      "source_msg_id": 36261,
+      "price": 13.98,
+      "timestamp": 1796202494.8068316,
+      "status": "ACTIVE"
+    },
+    "bnddeals:51489": {
+      "channel_msg_id": 4589,
+      "product_id": "1005011874310777",
+      "title": "SounPeats Air6 HS",
+      "channel": "bnddeals",
+      "source_msg_id": 51489,
+      "price": 22.0,
+      "timestamp": 1796202502.2132323,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43010,17 +43032,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796202316.54272,
+    "last_deal_post_time": 1796202504.3746798,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796202320.9307477,
+    "last_sweep_time": 1796202516.9422312,
     "last_sweep_times": {
-      "algeria": 1796202316.4784303,
-      "france": 1796202320.9307477
+      "algeria": 1796202504.3367496,
+      "france": 1796202516.9422312
     },
     "last_deal_post_times": {
-      "algeria": 1796202316.54272
+      "algeria": 1796202504.3746798
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43716,7 +43738,7 @@
     "1005006260870758": "aniscoupons",
     "1005009759580502": "bnddeals",
     "1005009120888793": "aniscoupons",
-    "1005011874310777": "lodydeals",
+    "1005011874310777": "bnddeals",
     "1005008721853055": "zedstoreonline",
     "1005012593794312": "aniscoupons",
     "1005008384277561": "zedstoreonline",
@@ -45558,7 +45580,8 @@
     "TCL 60 NEXTPAPER 8/256GB Global Version": "bnddeals",
     "HAYLOU S40 ANC 50dB": "lodydeals",
     "Vention ECHO LITE E11 Bluetooth Earphones HiFi True Wireless": "bnddeals",
-    "WALRAM Nvme 512GB": "aniscoupons"
+    "WALRAM Nvme 512GB": "aniscoupons",
+    "SounPeats Air6 HS": "bnddeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -46357,9 +46380,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46715",
-    "zedstoreonline:40480",
-    "zedstoreonline:40481",
     "aniscoupons:35369",
     "zedstoreonline:40484",
     "aniscoupons:35370",
@@ -47356,7 +47376,10 @@
     "zedstoreonline:41227",
     "zedstoreonline:41228",
     "aniscoupons:36258",
-    "zedstoreonline:41229"
+    "zedstoreonline:41229",
+    "lodydeals:47090",
+    "zedstoreonline:41231",
+    "aniscoupons:36262"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47945,6 +47968,11 @@
         "channel": "aniscoupons",
         "ts": 1796197626.3923273,
         "price": 33.38
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796202482.7899864,
+        "price": 33.38
       }
     ],
     "1005012726037568": [
@@ -48079,6 +48107,20 @@
         "channel": "zedstoreonline",
         "ts": 1796202308.9935913,
         "price": 15.2
+      }
+    ],
+    "1005006022670718": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796202491.5262053,
+        "price": 13.98
+      }
+    ],
+    "1005011874310777": [
+      {
+        "channel": "bnddeals",
+        "ts": 1796202499.0200932,
+        "price": 22.0
       }
     ]
   },
