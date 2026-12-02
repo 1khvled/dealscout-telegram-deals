@@ -1525,7 +1525,7 @@
     "1005012938359476": 1793448722.5382965,
     "1005012931209980": 1796214190.546119,
     "1005011820893973": 1793540051.7895243,
-    "1005009073904302": 1796221395.3952377,
+    "1005009073904302": 1796236696.2919617,
     "1005009916208760": 1795791500.987218,
     "1005010033441204": 1796141294.30571,
     "1005008356663932": 1793707052.9762022,
@@ -4528,7 +4528,7 @@
     "Lenovo LE257 Headphones": 1795627464.675503,
     "Honor 600s CN (8/256)": 1795184432.291171,
     "ويبكام OBSBOT MEET 2 Webcam 4K": 1794140022.1412559,
-    "Blackview Mega 5": 1796073400.178569,
+    "Blackview Mega 5": 1796236696.2919617,
     "Warvank X8 Wireless Gaming Mouse": 1795947469.200164,
     "Xiaoxin Pad Pro 2025 (8/128GB)": 1796155879.5349634,
     "سماعات ONIKUMA T27 لاسلكية بوضعَي اتصال 2.4GHz وBluetooth": 1794145536.5317988,
@@ -5113,7 +5113,6 @@
     "😍😍تــجميعة عــروض علامة HAYLOU": 1796235802.9395425
   },
   "published_post_keys": [
-    "aniscoupons:35581",
     "aniscoupons:35583",
     "aniscoupons:35585",
     "zedstoreonline:40644",
@@ -6112,11 +6111,12 @@
     "zedstoreonline:41288",
     "zedstoreonline:41289",
     "aniscoupons:36322",
-    "aniscoupons:36323"
+    "aniscoupons:36323",
+    "aniscoupons:36324"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796235802.9395425,
+  "last_run_time": 1796236696.2919617,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
@@ -6147,8 +6147,8 @@
       "last_check_time": 1796235963.4307983
     },
     "aniscoupons": {
-      "last_message_id": 36323,
-      "last_check_time": 1796235803.1815412
+      "last_message_id": 36324,
+      "last_check_time": 1796236698.452069
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -6507,7 +6507,7 @@
     "1005012938359476": 123.17,
     "1005012931209980": 275.0,
     "1005011820893973": 690.0,
-    "1005009073904302": 228.32,
+    "1005009073904302": 228.3,
     "1005009916208760": 81.9,
     "1005010033441204": 13.6,
     "1005008356663932": 355.5,
@@ -43831,6 +43831,16 @@
       "price": null,
       "timestamp": 1796235802.9395425,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36324": {
+      "channel_msg_id": 4666,
+      "product_id": "1005009073904302",
+      "title": "Blackview Mega 5",
+      "channel": "aniscoupons",
+      "source_msg_id": 36324,
+      "price": 228.3,
+      "timestamp": 1796236696.2919617,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43839,17 +43849,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796235804.3247948,
+    "last_deal_post_time": 1796236700.0411162,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796236517.754107,
+    "last_sweep_time": 1796236706.1696382,
     "last_sweep_times": {
-      "algeria": 1796236511.6197314,
-      "france": 1796236517.754107
+      "algeria": 1796236699.9686255,
+      "france": 1796236706.1696382
     },
     "last_deal_post_times": {
-      "algeria": 1796235804.3247948
+      "algeria": 1796236700.0411162
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -44303,7 +44313,7 @@
     "1005012938359476": "aniscoupons",
     "1005012931209980": "aniscoupons",
     "1005011820893973": "megaphonna",
-    "1005009073904302": "lodydeals",
+    "1005009073904302": "aniscoupons",
     "1005009916208760": "zedstoreonline",
     "1005010033441204": "aniscoupons",
     "1005008356663932": "lodydeals",
@@ -49263,6 +49273,11 @@
         "channel": "lodydeals",
         "ts": 1796221381.3005257,
         "price": 228.32
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796236692.5726414,
+        "price": 228.3
       }
     ],
     "1005005543641427": [
