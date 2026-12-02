@@ -1720,7 +1720,7 @@
     "1005008429979494": 1793741666.9686077,
     "1005004795387201": 1793742770.1634803,
     "1005010702983351": 1794998780.0409262,
-    "1005008366962319": 1796068428.5607173,
+    "1005008366962319": 1796222303.336262,
     "1005005058037424": 1793779907.9964287,
     "1005012946895000": 1793793714.105913,
     "1005012150344482": 1795943398.4710503,
@@ -1966,7 +1966,7 @@
     "1005013048908707": 1795183557.3230655,
     "1005011955602754": 1796073952.8883085,
     "1005012484548468": 1795185596.5947275,
-    "1005013052070984": 1795185803.549076,
+    "1005013052070984": 1796222294.1234295,
     "1005010340916961": 1795185821.1731942,
     "1005009920180201": 1795195556.2284572,
     "1005008358599837": 1795249218.8314788,
@@ -4270,7 +4270,7 @@
     "Lenovo Legion Y900 8/128GB": 1793738297.0536208,
     "HOCO ANC EQ34 PLUS": 1793566252.8097658,
     "Magcubic 900ANSI HY350 MAX": 1795344822.4527907,
-    "OPPO A7 Pro Max 8/128GB": 1795185803.549076,
+    "OPPO A7 Pro Max 8/128GB": 1796222294.1234295,
     "Realme P4 Power 5G 12/256GB": 1793566295.6489058,
     "iQOO Neo 11 Ultra 12/256": 1795950782.327283,
     "ATTACK SHARK V6 25000DPI": 1795521214.580526,
@@ -4586,7 +4586,7 @@
     "Vivo X300  12/256GB": 1794394604.3664222,
     "CMF Buds 2a Bluetooth 5.4 Up to 31H of playback 12.4mm Driver 42dB ANC 4HD": 1794396619.5833008,
     "Electronic Body Scale": 1794400568.4819298,
-    "Kootiion X15 M.2 SSD NVMe 256GB": 1795960317.5543334,
+    "Kootiion X15 M.2 SSD NVMe 256GB": 1796222303.336262,
     "SoundPEATS C30 Hybrid ANC -52dB": 1794407013.7230165,
     "Somnambulist SSD 120GB": 1794524556.2538168,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 M.2 1TB": 1794492627.75024,
@@ -5079,8 +5079,6 @@
     "Blackview WAVE 10": 1796221214.594157
   },
   "published_post_keys": [
-    "zedstoreonline:40615",
-    "zedstoreonline:40616",
     "zedstoreonline:40617",
     "zedstoreonline:40618",
     "aniscoupons:35556",
@@ -6078,19 +6076,21 @@
     "lodydeals:47096",
     "aniscoupons:36298",
     "lodydeals:47097",
-    "aniscoupons:36300"
+    "aniscoupons:36300",
+    "lodydeals:47099",
+    "aniscoupons:36301"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796221761.73902,
+  "last_run_time": 1796222303.336262,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
       "last_check_time": 1796213825.7397685
     },
     "lodydeals": {
-      "last_message_id": 47098,
-      "last_check_time": 1796221926.105986
+      "last_message_id": 47099,
+      "last_check_time": 1796222296.2663946
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6113,8 +6113,8 @@
       "last_check_time": 1796220674.0630667
     },
     "aniscoupons": {
-      "last_message_id": 36300,
-      "last_check_time": 1796221763.8871572
+      "last_message_id": 36301,
+      "last_check_time": 1796222305.5354824
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -6655,7 +6655,7 @@
     "1005008429979494": 72.7,
     "1005004795387201": 115.5,
     "1005010702983351": 69.6,
-    "1005008366962319": 30.1,
+    "1005008366962319": 30.0,
     "1005005058037424": 34.67,
     "1005012946895000": 142.59,
     "1005006972551834": 31.07,
@@ -43463,6 +43463,26 @@
       "price": 28.0,
       "timestamp": 1796221761.73902,
       "status": "ACTIVE"
+    },
+    "lodydeals:47099": {
+      "channel_msg_id": 4632,
+      "product_id": "1005013052070984",
+      "title": "OPPO A7 Pro Max 8/128GB",
+      "channel": "lodydeals",
+      "source_msg_id": 47099,
+      "price": 275.02,
+      "timestamp": 1796222294.1234295,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36301": {
+      "channel_msg_id": 4633,
+      "product_id": "1005008366962319",
+      "title": "Kootiion X15 M.2 SSD NVMe 256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36301,
+      "price": 30.0,
+      "timestamp": 1796222303.336262,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43471,17 +43491,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796221765.0191987,
+    "last_deal_post_time": 1796222306.8081722,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796222114.7947826,
+    "last_sweep_time": 1796222311.3110948,
     "last_sweep_times": {
-      "algeria": 1796222109.166124,
-      "france": 1796222114.7947826
+      "algeria": 1796222306.7445128,
+      "france": 1796222311.3110948
     },
     "last_deal_post_times": {
-      "algeria": 1796221765.0191987
+      "algeria": 1796222306.8081722
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -44125,7 +44145,7 @@
     "1005008429979494": "lodydeals",
     "1005004795387201": "lodydeals",
     "1005010702983351": "zedstoreonline",
-    "1005008366962319": "zedstoreonline",
+    "1005008366962319": "aniscoupons",
     "1005005058037424": "lodydeals",
     "1005012946895000": "lodydeals",
     "1005006972551834": "lodydeals",
@@ -48825,6 +48845,20 @@
         "channel": "aniscoupons",
         "ts": 1796221745.4264016,
         "price": 28.0
+      }
+    ],
+    "1005013052070984": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796222290.8456855,
+        "price": 275.02
+      }
+    ],
+    "1005008366962319": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796222300.1066318,
+        "price": 30.0
       }
     ]
   },
