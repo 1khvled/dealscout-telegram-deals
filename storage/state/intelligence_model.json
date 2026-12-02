@@ -40,8 +40,8 @@
       "ewma": 0.9986
     },
     "aniscoupons": {
-      "seen": 1192,
-      "published": 1066,
+      "seen": 1193,
+      "published": 1067,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 988,
-      "published": 885,
+      "seen": 989,
+      "published": 886,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -2726,6 +2726,7 @@
       80.9
     ],
     "1005013319158763": [
+      98.8,
       98.8
     ],
     "1005012614920867": [
@@ -2751,23 +2752,15 @@
     ]
   },
   "counters": {
-    "scored": 2597,
-    "verdict_publish": 2502,
+    "scored": 2598,
+    "verdict_publish": 2503,
     "verdict_hold": 94,
     "verdict_skip": 1,
-    "published": 2168,
+    "published": 2169,
     "skipped": 0
   },
-  "score_sum": 191059.38,
+  "score_sum": 191129.15,
   "recent_decisions": [
-    {
-      "ts": 1796064374,
-      "channel": "zedstoreonline",
-      "category": "audio",
-      "product_id": "1005010376374580",
-      "score": 78.01,
-      "verdict": "publish"
-    },
     {
       "ts": 1796064747,
       "channel": "zedstoreonline",
@@ -4359,7 +4352,15 @@
       "product_id": "1005012484784752",
       "score": 79.63,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796239936,
+      "channel": "aniscoupons",
+      "category": "other",
+      "product_id": "1005013319158763",
+      "score": 69.77,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796238672.8494694
+  "updated_at": 1796239941.1997535
 }
