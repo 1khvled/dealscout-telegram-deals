@@ -1789,7 +1789,7 @@
     "1005007038022940": 1794146648.256951,
     "1005007981362777": 1794146655.1062205,
     "1005007097302001": 1795290134.3000894,
-    "1005013361453762": 1796125597.1866312,
+    "1005013361453762": 1796207715.2293124,
     "1005013240296031": 1794216974.0881407,
     "1005012670472055": 1795023369.0864155,
     "1005013476568095": 1794169846.8168333,
@@ -1912,7 +1912,7 @@
     "1005010376374580": 1796064382.4929078,
     "1005010239860751": 1794689616.7178488,
     "1005009278862695": 1796120584.1914723,
-    "1005013005786079": 1795771379.9658713,
+    "1005013005786079": 1796207700.7705872,
     "1005008627811107": 1795863778.4593413,
     "1005012892577195": 1794732862.0085351,
     "1005012594430190": 1795690585.1949098,
@@ -4341,7 +4341,7 @@
     "Oppo Find X8s+": 1793613942.3770478,
     "Xiaoxin Pad Pro 13 (8/128)": 1796037761.964228,
     "Lenovo Legion Y900 11 Tablet CN Version MediaTek Dimensity 9500S CPU 11.1\" 4K 144Hz LCD Display 1100": 1793613951.963987,
-    "Honor Pad V9 (8/256)": 1796125597.1866312,
+    "Honor Pad V9 (8/256)": 1796207715.2293124,
     "HONOR Pad X8b (LTE 6/128GB)": 1794136369.073103,
     "[Clearance] realme 14T 5G Smartphone NFC Dimensity 6300 5G Processor": 1793613966.8608465,
     "RYZEN 5 9600X": 1793613978.6202738,
@@ -4828,7 +4828,7 @@
     "KOOTION SATA3 SSD 256GB": 1795424517.998026,
     "KOOTION SATA 3 SSD": 1795501558.4890077,
     "OPPO A7 Pro Max 8/128": 1795603047.258251,
-    "CMF Buds Neo Titanium": 1795437264.8543983,
+    "CMF Buds Neo Titanium": 1796207700.7705872,
     "WALRAM 2.5  sata 512GB": 1796197629.339301,
     "Zeblaze Btalk 4 Pro": 1796019046.6932592,
     "HONOR Earbuds X10 Play": 1796050419.5155776,
@@ -5071,8 +5071,6 @@
     "Oreton M.2 2280 NVMe 1TB": 1796204826.6013842
   },
   "published_post_keys": [
-    "zedstoreonline:40594",
-    "lodydeals:46826",
     "lodydeals:46827",
     "lodydeals:46828",
     "lodydeals:46831",
@@ -6070,19 +6068,21 @@
     "aniscoupons:36270",
     "aniscoupons:36272",
     "aniscoupons:36273",
-    "aniscoupons:36274"
+    "aniscoupons:36274",
+    "lodydeals:47093",
+    "aniscoupons:36275"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796206990.1091704,
+  "last_run_time": 1796207715.2293124,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
       "last_check_time": 1796151904.3898594
     },
     "lodydeals": {
-      "last_message_id": 47092,
-      "last_check_time": 1796206268.7347977
+      "last_message_id": 47093,
+      "last_check_time": 1796207702.9168627
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6101,12 +6101,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41248,
-      "last_check_time": 1796207169.2409518
+      "last_message_id": 41249,
+      "last_check_time": 1796207709.7629707
     },
     "aniscoupons": {
-      "last_message_id": 36274,
-      "last_check_time": 1796206992.1834264
+      "last_message_id": 36275,
+      "last_check_time": 1796207717.4188993
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43144,6 +43144,26 @@
       "price": 12.74,
       "timestamp": 1796206990.1091704,
       "status": "ACTIVE"
+    },
+    "lodydeals:47093": {
+      "channel_msg_id": 4601,
+      "product_id": "1005013005786079",
+      "title": "CMF Buds Neo Titanium",
+      "channel": "lodydeals",
+      "source_msg_id": 47093,
+      "price": 18.29,
+      "timestamp": 1796207700.7705872,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36275": {
+      "channel_msg_id": 4602,
+      "product_id": "1005013361453762",
+      "title": "Honor Pad V9 (8/256)",
+      "channel": "aniscoupons",
+      "source_msg_id": 36275,
+      "price": 280.0,
+      "timestamp": 1796207715.2293124,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43152,17 +43172,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796206993.2978752,
+    "last_deal_post_time": 1796207718.7384648,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796207546.8848019,
+    "last_sweep_time": 1796207723.06379,
     "last_sweep_times": {
-      "algeria": 1796207539.864176,
-      "france": 1796207546.8848019
+      "algeria": 1796207718.6708536,
+      "france": 1796207723.06379
     },
     "last_deal_post_times": {
-      "algeria": 1796206993.2978752
+      "algeria": 1796207718.7384648
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43997,7 +44017,7 @@
     "1005010376374580": "zedstoreonline",
     "1005010239860751": "zedstoreonline",
     "1005009278862695": "bnddeals",
-    "1005013005786079": "aniscoupons",
+    "1005013005786079": "lodydeals",
     "1005008627811107": "ecksdeal",
     "1005012892577195": "lodydeals",
     "1005012594430190": "bnddeals",
@@ -46504,7 +46524,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40494",
     "bnddeals:51370",
     "lodydeals:46724",
     "lodydeals:46725",
@@ -47503,7 +47522,8 @@
     "lodydeals:47092",
     "zedstoreonline:41246",
     "zedstoreonline:41247",
-    "zedstoreonline:41248"
+    "zedstoreonline:41248",
+    "zedstoreonline:41249"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48285,6 +48305,20 @@
         "channel": "aniscoupons",
         "ts": 1796206986.53844,
         "price": 12.74
+      }
+    ],
+    "1005013005786079": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796207697.760581,
+        "price": 18.29
+      }
+    ],
+    "1005013361453762": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796207711.9617116,
+        "price": 280.0
       }
     ]
   },
