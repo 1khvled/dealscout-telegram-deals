@@ -1074,7 +1074,8 @@
     "ADHOC_zedstoreonline_41217",
     "1005013228555472",
     "1005008830936954",
-    "1005013621343840"
+    "1005013621343840",
+    "1005013582266859"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2169,7 +2170,8 @@
     "ADHOC_zedstoreonline_41217": 1796147945.198622,
     "1005013228555472": 1796155879.5349634,
     "1005008830936954": 1796191868.6950145,
-    "1005013621343840": 1796204648.1876926
+    "1005013621343840": 1796204648.1876926,
+    "1005013582266859": 1796204826.6013842
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -3614,7 +3616,8 @@
     "Vention ECHO LITE E11 Bluetooth Earphones HiFi True Wireless",
     "WALRAM Nvme 512GB",
     "SounPeats Air6 HS",
-    "ORETON DDR4 8GB 3200Mhz"
+    "ORETON DDR4 8GB 3200Mhz",
+    "Oreton M.2 2280 NVMe 1TB"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5064,10 +5067,10 @@
     "Vention ECHO LITE E11 Bluetooth Earphones HiFi True Wireless": 1796191868.6950145,
     "WALRAM Nvme 512GB": 1796198171.144658,
     "SounPeats Air6 HS": 1796202502.2132323,
-    "ORETON DDR4 8GB 3200Mhz": 1796204648.1876926
+    "ORETON DDR4 8GB 3200Mhz": 1796204648.1876926,
+    "Oreton M.2 2280 NVMe 1TB": 1796204826.6013842
   },
   "published_post_keys": [
-    "bnddeals:51401",
     "lodydeals:46823",
     "aniscoupons:35539",
     "zedstoreonline:40593",
@@ -6066,11 +6069,12 @@
     "aniscoupons:36266",
     "aniscoupons:36267",
     "aniscoupons:36269",
-    "lodydeals:47091"
+    "lodydeals:47091",
+    "aniscoupons:36270"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796204648.1876926,
+  "last_run_time": 1796204826.6013842,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6097,12 +6101,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41241,
-      "last_check_time": 1796204478.512006
+      "last_message_id": 41242,
+      "last_check_time": 1796204821.7795913
     },
     "aniscoupons": {
-      "last_message_id": 36269,
-      "last_check_time": 1796204485.829613
+      "last_message_id": 36270,
+      "last_check_time": 1796204828.7465208
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -7034,7 +7038,8 @@
     "1005008144826688": 9.6,
     "1005013228555472": 214.48,
     "1005008830936954": 4.4,
-    "1005013621343840": 39.61
+    "1005013621343840": 39.61,
+    "1005013582266859": 80.9
   },
   "channel_published_deals": {
     "aniscoupons:32590": {
@@ -43099,6 +43104,16 @@
       "price": 39.61,
       "timestamp": 1796204648.1876926,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36270": {
+      "channel_msg_id": 4597,
+      "product_id": "1005013582266859",
+      "title": "Oreton M.2 2280 NVMe 1TB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36270,
+      "price": 80.9,
+      "timestamp": 1796204826.6013842,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43107,17 +43122,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796204655.6306107,
+    "last_deal_post_time": 1796204830.1629243,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796204661.96293,
+    "last_sweep_time": 1796204834.574385,
     "last_sweep_times": {
-      "algeria": 1796204655.559896,
-      "france": 1796204661.96293
+      "algeria": 1796204830.0934896,
+      "france": 1796204834.574385
     },
     "last_deal_post_times": {
-      "algeria": 1796204655.6306107
+      "algeria": 1796204830.1629243
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -44205,7 +44220,8 @@
     "ADHOC_zedstoreonline_41217": "zedstoreonline",
     "1005013228555472": "aniscoupons",
     "1005008830936954": "bnddeals",
-    "1005013621343840": "lodydeals"
+    "1005013621343840": "lodydeals",
+    "1005013582266859": "aniscoupons"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -45658,7 +45674,8 @@
     "Vention ECHO LITE E11 Bluetooth Earphones HiFi True Wireless": "bnddeals",
     "WALRAM Nvme 512GB": "aniscoupons",
     "SounPeats Air6 HS": "bnddeals",
-    "ORETON DDR4 8GB 3200Mhz": "lodydeals"
+    "ORETON DDR4 8GB 3200Mhz": "lodydeals",
+    "Oreton M.2 2280 NVMe 1TB": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -46457,7 +46474,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35376",
     "lodydeals:46720",
     "zedstoreonline:40490",
     "zedstoreonline:40491",
@@ -47456,7 +47472,8 @@
     "zedstoreonline:41239",
     "aniscoupons:36268",
     "zedstoreonline:41240",
-    "zedstoreonline:41241"
+    "zedstoreonline:41241",
+    "zedstoreonline:41242"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48061,6 +48078,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1796199434.9578664,
+        "price": 6.5
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796204821.5262032,
         "price": 6.5
       }
     ],
