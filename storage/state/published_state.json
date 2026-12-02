@@ -2154,7 +2154,7 @@
     "1005011824746294": 1796067334.1210828,
     "TAJMI3AT_zedstoreonline_41136": 1796068830.8283713,
     "ADHOC_aniscoupons_36159": 1796068832.8697164,
-    "1005010088952534": 1796070271.062069,
+    "1005010088952534": 1796202312.1968546,
     "1005012918178910": 1796070638.6784825,
     "1005012427640634": 1796142556.663519,
     "1005011782515000": 1796073574.5668113,
@@ -5039,7 +5039,7 @@
     "POEDAGAR 785    5.4": 1796066787.1772182,
     "👍": 1796068830.8283713,
     "👨‍💻": 1796068832.8697164,
-    "Baseus Eli 2i Fit Open-Ear Earphones": 1796070271.062069,
+    "Baseus Eli 2i Fit Open-Ear Earphones": 1796202312.1968546,
     "Baseus BF1 Lite Open-Ear Sport Wireless Earphones": 1796070638.6784825,
     "Magcubic HY350 580ANSI": 1796072111.8803346,
     "الأناقة من POEDAGAR ⏱": 1796073574.5668113,
@@ -5061,7 +5061,6 @@
     "WALRAM Nvme 512GB": 1796198171.144658
   },
   "published_post_keys": [
-    "aniscoupons:35525",
     "zedstoreonline:40591",
     "aniscoupons:35526",
     "aniscoupons:35527",
@@ -6060,11 +6059,12 @@
     "aniscoupons:36257",
     "aniscoupons:36259",
     "aniscoupons:36260",
-    "lodydeals:47089"
+    "lodydeals:47089",
+    "zedstoreonline:41230"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796202124.9251568,
+  "last_run_time": 1796202312.1968546,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6091,8 +6091,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41229,
-      "last_check_time": 1796201762.8044279
+      "last_message_id": 41230,
+      "last_check_time": 1796202314.3455267
     },
     "aniscoupons": {
       "last_message_id": 36260,
@@ -42992,6 +42992,16 @@
       "price": 19.7,
       "timestamp": 1796202124.9251568,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41230": {
+      "channel_msg_id": 4587,
+      "product_id": "1005010088952534",
+      "title": "Baseus Eli 2i Fit Open-Ear Earphones",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41230,
+      "price": 15.2,
+      "timestamp": 1796202312.1968546,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43000,17 +43010,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796202131.8965015,
+    "last_deal_post_time": 1796202316.54272,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796202136.3357232,
+    "last_sweep_time": 1796202320.9307477,
     "last_sweep_times": {
-      "algeria": 1796202131.8294044,
-      "france": 1796202136.3357232
+      "algeria": 1796202316.4784303,
+      "france": 1796202320.9307477
     },
     "last_deal_post_times": {
-      "algeria": 1796202131.8965015
+      "algeria": 1796202316.54272
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48062,6 +48072,13 @@
         "channel": "lodydeals",
         "ts": 1796202121.727642,
         "price": 19.7
+      }
+    ],
+    "1005010088952534": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796202308.9935913,
+        "price": 15.2
       }
     ]
   },
