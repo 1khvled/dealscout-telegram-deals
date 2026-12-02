@@ -1971,7 +1971,7 @@
     "1005008358599837": 1795249218.8314788,
     "1005010679290254": 1795200031.7838972,
     "1005013063780292": 1795200037.561095,
-    "1005012577991043": 1796055741.8949187,
+    "1005012577991043": 1796213648.4047165,
     "1005005430153846": 1795249207.7202265,
     "1005012663205752": 1795877000.9977648,
     "1005013383203760": 1795338775.7608411,
@@ -4598,7 +4598,7 @@
     "Essager 2in1 USB Type C  60W": 1794420685.287832,
     "GOOJPRT Portable Thermal Printer": 1794420689.8352551,
     "KOOTION M.2 512GB 7200Mbs": 1794430852.2821708,
-    "HONOR X80 PRO MAX": 1796055741.8949187,
+    "HONOR X80 PRO MAX": 1796213648.4047165,
     "DJI Osmo mobile": 1794487260.3295033,
     "OPPO K15 12/256GB": 1795186207.2341003,
     "Lenovo Legion Y70 2026 Gamin(12/512GB)": 1795872411.0429587,
@@ -5075,7 +5075,6 @@
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034
   },
   "published_post_keys": [
-    "zedstoreonline:40604",
     "zedstoreonline:40605",
     "zedstoreonline:40606",
     "zedstoreonline:40608",
@@ -6074,11 +6073,12 @@
     "aniscoupons:36281",
     "aniscoupons:36283",
     "aniscoupons:36284",
-    "aniscoupons:36285"
+    "aniscoupons:36285",
+    "aniscoupons:36286"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796213296.1722121,
+  "last_run_time": 1796213648.4047165,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6109,8 +6109,8 @@
       "last_check_time": 1796212569.5494626
     },
     "aniscoupons": {
-      "last_message_id": 36285,
-      "last_check_time": 1796213298.2689888
+      "last_message_id": 36286,
+      "last_check_time": 1796213650.5022292
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43288,6 +43288,16 @@
       "price": 33.38,
       "timestamp": 1796213296.1722121,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36286": {
+      "channel_msg_id": 4615,
+      "product_id": "1005012577991043",
+      "title": "HONOR X80 PRO MAX",
+      "channel": "aniscoupons",
+      "source_msg_id": 36286,
+      "price": 273.7,
+      "timestamp": 1796213648.4047165,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43296,17 +43306,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796213299.4427156,
+    "last_deal_post_time": 1796213651.721454,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796213468.0750437,
+    "last_sweep_time": 1796213657.2129636,
     "last_sweep_times": {
-      "algeria": 1796213463.0809698,
-      "france": 1796213468.0750437
+      "algeria": 1796213651.6749976,
+      "france": 1796213657.2129636
     },
     "last_deal_post_times": {
-      "algeria": 1796213299.4427156
+      "algeria": 1796213651.721454
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48525,6 +48535,13 @@
         "channel": "aniscoupons",
         "ts": 1796212935.472883,
         "price": 35.0
+      }
+    ],
+    "1005012577991043": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796213645.2333946,
+        "price": 273.7
       }
     ]
   },
