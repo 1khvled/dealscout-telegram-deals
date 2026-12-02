@@ -1636,7 +1636,7 @@
     "1005009916144912": 1793613519.9635994,
     "1005011626282286": 1793613510.8543386,
     "1005007539896812": 1793613546.2533524,
-    "1005009569642817": 1794004758.429218,
+    "1005009569642817": 1796224625.821959,
     "1005013438789813": 1793569553.2022223,
     "1005012823102793": 1793569904.419889,
     "1005012773302941": 1796198537.6693177,
@@ -4285,7 +4285,7 @@
     "SMAILWOLF RS7 PAW3311": 1793567337.0235388,
     "Redmi Buds 6 Active": 1793613510.8543386,
     "Lexar D400 USB3.1 USB-C 128G": 1793567901.942504,
-    "Zeblaze Vibe 8 AMOLED": 1794004758.429218,
+    "Zeblaze Vibe 8 AMOLED": 1796224625.821959,
     "Baseus 20W PD Charger": 1794861693.0207138,
     "Realme Neo 8  12/256GB": 1793569553.2022223,
     "Blackview MEGA 5 AI 8/256GB": 1793569904.419889,
@@ -5087,7 +5087,6 @@
     "HAYLOU Watch Hyper AMOLED": 1796224264.5467677
   },
   "published_post_keys": [
-    "bnddeals:51405",
     "zedstoreonline:40619",
     "zedstoreonline:40622",
     "zedstoreonline:40623",
@@ -6086,19 +6085,20 @@
     "aniscoupons:36302",
     "zedstoreonline:41261",
     "aniscoupons:36304",
-    "lodydeals:47104"
+    "lodydeals:47104",
+    "lodydeals:47105"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796224264.5467677,
+  "last_run_time": 1796224625.821959,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
       "last_check_time": 1796213825.7397685
     },
     "lodydeals": {
-      "last_message_id": 47104,
-      "last_check_time": 1796224266.6318345
+      "last_message_id": 47105,
+      "last_check_time": 1796224627.9705896
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6117,8 +6117,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41264,
-      "last_check_time": 1796224088.0546482
+      "last_message_id": 41265,
+      "last_check_time": 1796224635.6463792
     },
     "aniscoupons": {
       "last_message_id": 36305,
@@ -6593,7 +6593,7 @@
     "1005009916144912": 8.0,
     "1005011626282286": 10.84,
     "1005007539896812": 7.41,
-    "1005009569642817": 28.43,
+    "1005009569642817": 26.43,
     "1005013438789813": 408.02,
     "1005012823102793": 226.25,
     "1005012773302941": 15.5,
@@ -43542,6 +43542,16 @@
       "price": 47.3,
       "timestamp": 1796224264.5467677,
       "status": "ACTIVE"
+    },
+    "lodydeals:47105": {
+      "channel_msg_id": 4639,
+      "product_id": "1005009569642817",
+      "title": "Zeblaze Vibe 8 AMOLED",
+      "channel": "lodydeals",
+      "source_msg_id": 47105,
+      "price": 26.43,
+      "timestamp": 1796224625.821959,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43550,17 +43560,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796224270.0769472,
+    "last_deal_post_time": 1796224637.8683712,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796224462.8921413,
+    "last_sweep_time": 1796224644.6511688,
     "last_sweep_times": {
-      "algeria": 1796224452.694299,
-      "france": 1796224462.8921413
+      "algeria": 1796224637.8027885,
+      "france": 1796224644.6511688
     },
     "last_deal_post_times": {
-      "algeria": 1796224270.0769472
+      "algeria": 1796224637.8683712
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46910,7 +46920,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "bnddeals:51377",
     "bnddeals:51378",
     "zedstoreonline:40504",
     "aniscoupons:35397",
@@ -47909,7 +47918,8 @@
     "zedstoreonline:41262",
     "zedstoreonline:41263",
     "zedstoreonline:41264",
-    "aniscoupons:36305"
+    "aniscoupons:36305",
+    "zedstoreonline:41265"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48975,6 +48985,13 @@
         "channel": "aniscoupons",
         "ts": 1796223371.0058382,
         "price": 177.6
+      }
+    ],
+    "1005009569642817": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796224622.7186775,
+        "price": 26.43
       }
     ]
   },
