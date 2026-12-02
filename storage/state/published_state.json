@@ -2127,7 +2127,7 @@
     "ADHOC_lodydeals_47059": 1796026372.2066145,
     "1005006408136075": 1796200337.7911894,
     "1005007010638019": 1796202663.0537963,
-    "1005012654322816": 1796033161.6078098,
+    "1005012654322816": 1796203929.3728528,
     "1005006727606712": 1796030590.2229488,
     "1005013399580025": 1796033167.829848,
     "1005010594033210": 1796036829.3169985,
@@ -5003,7 +5003,7 @@
     "Baseus 30W GaN PD": 1796202663.0537963,
     "KUULAA USB-C 60W 1.2m Cable": 1796030412.7782784,
     "Toocki 2PCS 3A cable 1M and 2M": 1796030590.2229488,
-    "Baseus 100W Fast Charger": 1796033161.6078098,
+    "Baseus 100W Fast Charger": 1796203929.3728528,
     "NEW Zeblaze VIBE 8 Voice Calling Smart Watch 1.43\" AMOLED Display Built-in": 1796033167.829848,
     "OnePlus Ace 7 Pro 12/256": 1796035729.217162,
     "Cubot KingKong ACE 5 8/256": 1796036829.3169985,
@@ -5063,7 +5063,6 @@
     "SounPeats Air6 HS": 1796202502.2132323
   },
   "published_post_keys": [
-    "aniscoupons:35528",
     "aniscoupons:35535",
     "lodydeals:46821",
     "bnddeals:51401",
@@ -6062,11 +6061,12 @@
     "aniscoupons:36263",
     "aniscoupons:36264",
     "aniscoupons:36265",
-    "aniscoupons:36266"
+    "aniscoupons:36266",
+    "aniscoupons:36267"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796203579.0631127,
+  "last_run_time": 1796203929.3728528,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6093,12 +6093,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41236,
-      "last_check_time": 1796203573.6189618
+      "last_message_id": 41237,
+      "last_check_time": 1796203924.7113292
     },
     "aniscoupons": {
-      "last_message_id": 36266,
-      "last_check_time": 1796203581.209697
+      "last_message_id": 36267,
+      "last_check_time": 1796203931.5212367
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43064,6 +43064,16 @@
       "price": 289.79,
       "timestamp": 1796203579.0631127,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36267": {
+      "channel_msg_id": 4594,
+      "product_id": "1005012654322816",
+      "title": "Baseus 100W Fast Charger",
+      "channel": "aniscoupons",
+      "source_msg_id": 36267,
+      "price": 22.0,
+      "timestamp": 1796203929.3728528,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43072,17 +43082,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796203582.602595,
+    "last_deal_post_time": 1796203932.808314,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796203750.761083,
+    "last_sweep_time": 1796203937.1577754,
     "last_sweep_times": {
-      "algeria": 1796203745.1426802,
-      "france": 1796203750.761083
+      "algeria": 1796203932.7413585,
+      "france": 1796203937.1577754
     },
     "last_deal_post_times": {
-      "algeria": 1796203582.602595
+      "algeria": 1796203932.808314
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46420,7 +46430,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35371",
     "aniscoupons:35372",
     "lodydeals:46719",
     "zedstoreonline:40486",
@@ -47419,7 +47428,8 @@
     "zedstoreonline:41233",
     "zedstoreonline:41234",
     "zedstoreonline:41235",
-    "zedstoreonline:41236"
+    "zedstoreonline:41236",
+    "zedstoreonline:41237"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48032,13 +48042,6 @@
         "price": 6.5
       }
     ],
-    "1005012285327063": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796160541.6902401,
-        "price": 10.6
-      }
-    ],
     "1005009390995992": [
       {
         "channel": "lodydeals",
@@ -48182,6 +48185,13 @@
         "channel": "aniscoupons",
         "ts": 1796203575.838947,
         "price": 289.79
+      }
+    ],
+    "1005012654322816": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796203926.287379,
+        "price": 22.0
       }
     ]
   },
