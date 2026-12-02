@@ -2125,13 +2125,13 @@
     "1005007987894212": 1795969125.1059716,
     "1005012801344678": 1796212387.9206247,
     "1005006022670718": 1796202494.8068316,
-    "1005010759680003": 1796201047.5750105,
+    "1005010759680003": 1796230762.29736,
     "TAJMI3AT_lodydeals_47054": 1795978136.5399933,
     "1005009354854606": 1795985945.5023303,
     "1005013687327842": 1795986676.67957,
     "1005010487249904": 1795990559.0113108,
     "1005012066096196": 1796024350.7084665,
-    "1005013604778071": 1796203393.6345081,
+    "1005013604778071": 1796230752.4450934,
     "ADHOC_lodydeals_47059": 1796026372.2066145,
     "1005006408136075": 1796200337.7911894,
     "1005007010638019": 1796202663.0537963,
@@ -3638,7 +3638,8 @@
     "MEMO CX07",
     "Oneplus Ace 7 5G 12/256GB",
     "MEMO CX21 Semiconductor Phone Cooler Fast Ice Cooling",
-    "😍تــجميعة لأفضــل عــــروض الهواتف"
+    "😍تــجميعة لأفضــل عــــروض الهواتف",
+    "QCY Buds TWS"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5018,7 +5019,7 @@
     "حامل عملي للحاسوب المحمول بتصميم ثلاثي الأبعاد": 1795990559.0113108,
     "ميزان الكتروني Electronic Body Scale": 1796021969.3145278,
     "ACEFAST B1795W Car Charger With Cable 70cm": 1796024350.7084665,
-    "Baseus Bass E19s ENC": 1796025453.3679974,
+    "Baseus Bass E19s ENC": 1796230752.4450934,
     "Baseus Bass EP10 ANC": 1796025646.460036,
     "صباح الخير , ليكيب بالنسبة لهواتف الآيفون , لما تشري أي هاتف": 1796026372.2066145,
     "Baseus Enjoyment Pro Car Charger 60W": 1796026376.9178624,
@@ -5098,11 +5099,10 @@
     "MEMO CX07": 1796224818.767131,
     "Oneplus Ace 7 5G 12/256GB": 1796225537.2065752,
     "MEMO CX21 Semiconductor Phone Cooler Fast Ice Cooling": 1796225551.0021634,
-    "😍تــجميعة لأفضــل عــــروض الهواتف": 1796227885.2716665
+    "😍تــجميعة لأفضــل عــــروض الهواتف": 1796227885.2716665,
+    "QCY Buds TWS": 1796230762.29736
   },
   "published_post_keys": [
-    "zedstoreonline:40632",
-    "aniscoupons:35557",
     "aniscoupons:35559",
     "aniscoupons:35565",
     "aniscoupons:35567",
@@ -6100,11 +6100,13 @@
     "zedstoreonline:41273",
     "aniscoupons:36310",
     "aniscoupons:36311",
-    "aniscoupons:36312"
+    "aniscoupons:36312",
+    "zedstoreonline:41276",
+    "aniscoupons:36313"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796230033.1455755,
+  "last_run_time": 1796230762.29736,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
@@ -6131,12 +6133,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41275,
-      "last_check_time": 1796230208.7396352
+      "last_message_id": 41276,
+      "last_check_time": 1796230754.595645
     },
     "aniscoupons": {
-      "last_message_id": 36312,
-      "last_check_time": 1796230035.2674582
+      "last_message_id": 36313,
+      "last_check_time": 1796230764.446631
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -7031,7 +7033,7 @@
     "1005013687327842": 4.31,
     "1005010487249904": 3.2,
     "1005012066096196": 9.4,
-    "1005013604778071": 8.56,
+    "1005013604778071": 8.5,
     "1005006408136075": 9.92,
     "1005007010638019": 5.45,
     "1005012654322816": 22.0,
@@ -43658,6 +43660,26 @@
       "price": 6.5,
       "timestamp": 1796230033.1455755,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41276": {
+      "channel_msg_id": 4649,
+      "product_id": "1005013604778071",
+      "title": "Baseus Bass E19s ENC",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41276,
+      "price": 8.5,
+      "timestamp": 1796230752.4450934,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36313": {
+      "channel_msg_id": 4650,
+      "product_id": "1005010759680003",
+      "title": "QCY Buds TWS",
+      "channel": "aniscoupons",
+      "source_msg_id": 36313,
+      "price": 6.76,
+      "timestamp": 1796230762.29736,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43666,17 +43688,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796230036.412313,
+    "last_deal_post_time": 1796230766.006875,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796230575.3927612,
+    "last_sweep_time": 1796230774.4444938,
     "last_sweep_times": {
-      "algeria": 1796230566.9324398,
-      "france": 1796230575.3927612
+      "algeria": 1796230765.9371254,
+      "france": 1796230774.4444938
     },
     "last_deal_post_times": {
-      "algeria": 1796230036.412313
+      "algeria": 1796230766.006875
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -44719,7 +44741,7 @@
     "1005013687327842": "lodydeals",
     "1005010487249904": "zedstoreonline",
     "1005012066096196": "zedstoreonline",
-    "1005013604778071": "aniscoupons",
+    "1005013604778071": "zedstoreonline",
     "ADHOC_lodydeals_47059": "lodydeals",
     "1005006408136075": "aniscoupons",
     "1005007010638019": "aniscoupons",
@@ -46234,7 +46256,8 @@
     "MEMO CX07": "aniscoupons",
     "Oneplus Ace 7 5G 12/256GB": "lodydeals",
     "MEMO CX21 Semiconductor Phone Cooler Fast Ice Cooling": "aniscoupons",
-    "😍تــجميعة لأفضــل عــــروض الهواتف": "aniscoupons"
+    "😍تــجميعة لأفضــل عــــروض الهواتف": "aniscoupons",
+    "QCY Buds TWS": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -48722,6 +48745,11 @@
         "channel": "aniscoupons",
         "ts": 1796201043.962588,
         "price": 6.76
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796230759.0909991,
+        "price": 6.76
       }
     ],
     "1005012374550298": [
@@ -48795,6 +48823,11 @@
         "channel": "aniscoupons",
         "ts": 1796203389.891062,
         "price": 8.56
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796230748.9393144,
+        "price": 8.5
       }
     ],
     "1005011557016158": [
