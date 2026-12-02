@@ -46,16 +46,16 @@
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 93,
-      "published": 90,
+      "seen": 95,
+      "published": 92,
       "skipped": 0,
       "ewma": 0.9994
     }
   },
   "category_stats": {
     "other": {
-      "seen": 992,
-      "published": 889,
+      "seen": 993,
+      "published": 890,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 831,
-      "published": 602,
+      "seen": 832,
+      "published": 603,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1015,7 +1015,8 @@
       13.94,
       12.92,
       12.94,
-      12.9
+      12.9,
+      12.99
     ],
     "1005011897409757": [
       7.07
@@ -2284,6 +2285,7 @@
       96.0
     ],
     "1005012649756781": [
+      24.96,
       24.96
     ],
     "1005011559072337": [
@@ -2743,31 +2745,15 @@
     ]
   },
   "counters": {
-    "scored": 2605,
-    "verdict_publish": 2510,
+    "scored": 2607,
+    "verdict_publish": 2512,
     "verdict_hold": 94,
     "verdict_skip": 1,
-    "published": 2176,
+    "published": 2178,
     "skipped": 0
   },
-  "score_sum": 191664.95,
+  "score_sum": 191831.77,
   "recent_decisions": [
-    {
-      "ts": 1796066791,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005007398627941",
-      "score": 65.96,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796067330,
-      "channel": "zedstoreonline",
-      "category": "pc",
-      "product_id": "1005011824746294",
-      "score": 79.1,
-      "verdict": "publish"
-    },
     {
       "ts": 1796067514,
       "channel": "zedstoreonline",
@@ -4351,7 +4337,23 @@
       "product_id": "1005012790844974",
       "score": 83.08,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796249114,
+      "channel": "ecksdeal",
+      "category": "other",
+      "product_id": "1005010218815499",
+      "score": 84.52,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796249122,
+      "channel": "ecksdeal",
+      "category": "phones",
+      "product_id": "1005012649756781",
+      "score": 82.3,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796248758.0157847
+  "updated_at": 1796249126.4651918
 }

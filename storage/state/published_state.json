@@ -1889,7 +1889,7 @@
     "1005011887425776": 1794733838.2777092,
     "1005012547730772": 1795017869.777643,
     "1005012840419521": 1794591008.1982286,
-    "1005010218815499": 1795884524.5913568,
+    "1005010218815499": 1796249118.1559148,
     "1005011897409757": 1794593403.339319,
     "1005013203288194": 1796215092.2247682,
     "1005010305059795": 1796235436.174134,
@@ -2069,7 +2069,7 @@
     "1005013406777246": 1795976674.8546913,
     "TAJMI3AT_lodydeals_46922": 1795723341.8747523,
     "TAJMI3AT_lodydeals_46923": 1795723348.1432872,
-    "1005012649756781": 1795723352.671799,
+    "1005012649756781": 1796249126.352732,
     "TAJMI3AT_lodydeals_46931": 1795725772.5983655,
     "TAJMI3AT_aniscoupons_35714": 1795735545.167229,
     "COUPONBULLETIN_aniscoupons_35715": 1795766374.1148407,
@@ -4692,7 +4692,7 @@
     "Kingston DataTraveler USB 128GB": 1795501553.790957,
     "Honor X80 Pro Max 8/128": 1796208796.7010062,
     "ماوس فخم Logitech G502 Hero": 1794591008.1982286,
-    "ماوس لاسلكي Delux M800 Mini Series": 1795810993.7904139,
+    "ماوس لاسلكي Delux M800 Mini Series": 1796249118.1559148,
     "Lexar V400 USB3.0 64GB": 1794593403.339319,
     "HAYLOU S40 ANC Wireless": 1796043263.4379387,
     "CUSU Memory DDR5 (16GB) 6000MHz": 1796215268.431385,
@@ -4946,7 +4946,7 @@
     "Realme Adapter SUPERVOOC Charger": 1795722522.4327238,
     "يد تحكم لاسلكية مع شاحن GameSir G7 PRO 8K Global Version": 1795976674.8546913,
     "تخفيض AMD Ryzen 5 9600X": 1795723341.8747523,
-    "يد تحكم للهاتف GameSir Pocket Taco": 1795723352.671799,
+    "يد تحكم للهاتف GameSir Pocket Taco": 1796249126.352732,
     "WALRAM SSD M2 512GBx2": 1796127722.234761,
     "OPPO K15 (12/256GB)": 1795725764.1692784,
     "يأتي ببطارية عملاقة 8000mAh": 1795725772.5983655,
@@ -5133,8 +5133,6 @@
     "معالج Ryzen 5 7500F": 1796248751.4710855
   },
   "published_post_keys": [
-    "lodydeals:46853",
-    "aniscoupons:35593",
     "zedstoreonline:40650",
     "aniscoupons:35594",
     "aniscoupons:35595",
@@ -6132,15 +6130,17 @@
     "bnddeals:51491",
     "aniscoupons:36339",
     "ecksdeal:6202",
-    "ecksdeal:6203"
+    "ecksdeal:6203",
+    "ecksdeal:6204",
+    "ecksdeal:6205"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796248757.9042394,
+  "last_run_time": 1796249126.352732,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6203,
-      "last_check_time": 1796248760.0425518
+      "last_message_id": 6205,
+      "last_check_time": 1796249128.4941318
     },
     "lodydeals": {
       "last_message_id": 47141,
@@ -6854,7 +6854,7 @@
     "1005011887425776": 20.48,
     "1005012547730772": 273.5,
     "1005012840419521": 31.63,
-    "1005010218815499": 12.9,
+    "1005010218815499": 12.99,
     "1005011897409757": 7.07,
     "1005013203288194": 346.3,
     "1005010305059795": 27.59,
@@ -43993,6 +43993,26 @@
       "price": 33.47,
       "timestamp": 1796248757.9042394,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6204": {
+      "channel_msg_id": 4680,
+      "product_id": "1005010218815499",
+      "title": "ماوس لاسلكي Delux M800 Mini Series",
+      "channel": "ecksdeal",
+      "source_msg_id": 6204,
+      "price": 12.99,
+      "timestamp": 1796249118.1559148,
+      "status": "ACTIVE"
+    },
+    "ecksdeal:6205": {
+      "channel_msg_id": 4681,
+      "product_id": "1005012649756781",
+      "title": "يد تحكم للهاتف GameSir Pocket Taco",
+      "channel": "ecksdeal",
+      "source_msg_id": 6205,
+      "price": 24.96,
+      "timestamp": 1796249126.352732,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44001,17 +44021,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796248762.8142703,
+    "last_deal_post_time": 1796249131.8803816,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796248926.5724416,
+    "last_sweep_time": 1796249138.5865521,
     "last_sweep_times": {
-      "algeria": 1796248920.8314397,
-      "france": 1796248926.5724416
+      "algeria": 1796249131.8128395,
+      "france": 1796249138.5865521
     },
     "last_deal_post_times": {
-      "algeria": 1796248762.8142703
+      "algeria": 1796249131.8803816
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -44811,7 +44831,7 @@
     "1005011887425776": "aniscoupons",
     "1005012547730772": "aniscoupons",
     "1005012840419521": "ecksdeal",
-    "1005010218815499": "aniscoupons",
+    "1005010218815499": "ecksdeal",
     "1005011897409757": "lodydeals",
     "1005013203288194": "aniscoupons",
     "1005010305059795": "aniscoupons",
@@ -49062,13 +49082,6 @@
         "price": 8.5
       }
     ],
-    "1005008645323478": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796205907.0501187,
-        "price": 41.8
-      }
-    ],
     "1005013582266859": [
       {
         "channel": "lodydeals",
@@ -49531,6 +49544,20 @@
         "channel": "ecksdeal",
         "ts": 1796248754.6858776,
         "price": 33.47
+      }
+    ],
+    "1005010218815499": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1796249114.3342717,
+        "price": 12.99
+      }
+    ],
+    "1005012649756781": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1796249122.8238614,
+        "price": 24.96
       }
     ]
   },
