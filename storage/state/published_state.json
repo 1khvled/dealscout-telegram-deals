@@ -2012,7 +2012,7 @@
     "1005012987957842": 1795878281.7411761,
     "1005012172859239": 1796057222.587311,
     "1005006648408257": 1795521718.768218,
-    "1005005543641427": 1795956097.548226,
+    "1005005543641427": 1796221761.73902,
     "COUPONBULLETIN_zedstoreonline_40618": 1795521740.997882,
     "1005013266074956": 1795521910.0091946,
     "1005013281520484": 1795521926.0889337,
@@ -4855,7 +4855,7 @@
     "POCO Pad X1 8/512": 1795521251.4780498,
     "Fifine H6 Dynamic RGB Gaming": 1795521330.5345721,
     "ميكسر صوت احترافي FIFINE AmpliGame SC3W مع 4 قنوات ومدخل XLR": 1795521718.768218,
-    "FIFINE H3 Gaming Headset": 1795956097.548226,
+    "FIFINE H3 Gaming Headset": 1796221761.73902,
     "🔥": 1795785843.9353843,
     "vivo x500 pro max 12/256": 1795948018.4065475,
     "HUAWEI Pura 90s Pro 12/256": 1795521917.9575388,
@@ -5079,7 +5079,6 @@
     "Blackview WAVE 10": 1796221214.594157
   },
   "published_post_keys": [
-    "zedstoreonline:40613",
     "zedstoreonline:40615",
     "zedstoreonline:40616",
     "zedstoreonline:40617",
@@ -6078,11 +6077,12 @@
     "aniscoupons:36296",
     "lodydeals:47096",
     "aniscoupons:36298",
-    "lodydeals:47097"
+    "lodydeals:47097",
+    "aniscoupons:36300"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796221395.3952377,
+  "last_run_time": 1796221761.73902,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
@@ -6113,8 +6113,8 @@
       "last_check_time": 1796220674.0630667
     },
     "aniscoupons": {
-      "last_message_id": 36299,
-      "last_check_time": 1796221562.829052
+      "last_message_id": 36300,
+      "last_check_time": 1796221763.8871572
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -6927,7 +6927,7 @@
     "1005012987957842": 279.22,
     "1005012172859239": 20.3,
     "1005006648408257": 39.8,
-    "1005005543641427": 29.0,
+    "1005005543641427": 28.0,
     "1005013266074956": 888.0,
     "1005013281520484": 694.3,
     "1005007035077896": 8.4,
@@ -43453,6 +43453,16 @@
       "price": 228.32,
       "timestamp": 1796221395.3952377,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36300": {
+      "channel_msg_id": 4631,
+      "product_id": "1005005543641427",
+      "title": "FIFINE H3 Gaming Headset",
+      "channel": "aniscoupons",
+      "source_msg_id": 36300,
+      "price": 28.0,
+      "timestamp": 1796221761.73902,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43461,17 +43471,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796221402.501154,
+    "last_deal_post_time": 1796221765.0191987,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796221568.4645164,
+    "last_sweep_time": 1796221769.6873286,
     "last_sweep_times": {
-      "algeria": 1796221563.5691073,
-      "france": 1796221568.4645164
+      "algeria": 1796221764.9606938,
+      "france": 1796221769.6873286
     },
     "last_deal_post_times": {
-      "algeria": 1796221402.501154
+      "algeria": 1796221765.0191987
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48803,6 +48813,13 @@
         "channel": "lodydeals",
         "ts": 1796221381.3005257,
         "price": 228.32
+      }
+    ],
+    "1005005543641427": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796221745.4264016,
+        "price": 28.0
       }
     ]
   },
