@@ -1831,7 +1831,7 @@
     "1005009104334975": 1795806397.1514552,
     "1005012474727998": 1794320674.833981,
     "1005006807619368": 1795195549.9206557,
-    "1005010653559191": 1796122307.368973,
+    "1005010653559191": 1796235427.3804698,
     "COUPON_CLAIM_zedstoreonline_39827": 1794363974.314961,
     "1005012197291105": 1796054646.693492,
     "1005010179192246": 1794486542.3386803,
@@ -1887,7 +1887,7 @@
     "1005010218815499": 1795884524.5913568,
     "1005011897409757": 1794593403.339319,
     "1005013203288194": 1796215092.2247682,
-    "1005010305059795": 1796162540.644474,
+    "1005010305059795": 1796235436.174134,
     "1005013078612320": 1795256152.5715585,
     "1005007010612283": 1794599454.461018,
     "1005010788231460": 1794604060.7762444,
@@ -4594,7 +4594,7 @@
     "Kingston DataTraveler 128GB": 1795249207.7202265,
     "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
     "Kootion X15 M.2 NVMe 256GB": 1794346230.0535362,
-    "Baseus BS2 Lite": 1796122307.368973,
+    "Baseus BS2 Lite": 1796235427.3804698,
     "حجز وتجدد كوبونات 11.11": 1794363974.314961,
     "Huawei Pura 90s Pro Max 12/256GB": 1794390200.6061625,
     "OnePlus 13": 1794486549.7011836,
@@ -4757,7 +4757,7 @@
     "Magcubic C Pro Projector": 1794863018.2939777,
     "MSI PRO B650-P WIFI 6E USED": 1794863026.9329176,
     "MSI PRO B850M-VC WIFI 6E": 1794863220.9848075,
-    "HAYLOU S40 ANC": 1796162540.644474,
+    "HAYLOU S40 ANC": 1796235436.174134,
     "معالج Ryzen 7 5600XT": 1794936833.9811888,
     "معالج بكرت شاشة مدمج Ryzen 5 3400G": 1794936842.146349,
     "QY6 0082 Printhead for Canon IP7210 IP7250 IP7280 MG5420 MG5460": 1795812098.2787094,
@@ -5109,8 +5109,6 @@
     "POEDAGAR MEN QUARTZ WATCH": 1796233983.198687
   },
   "published_post_keys": [
-    "aniscoupons:35573",
-    "zedstoreonline:40642",
     "aniscoupons:35576",
     "aniscoupons:35581",
     "aniscoupons:35583",
@@ -6108,19 +6106,21 @@
     "aniscoupons:36318",
     "aniscoupons:36319",
     "aniscoupons:36320",
-    "zedstoreonline:41288"
+    "zedstoreonline:41288",
+    "zedstoreonline:41289",
+    "aniscoupons:36322"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796235067.5470586,
+  "last_run_time": 1796235436.174134,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
       "last_check_time": 1796213825.7397685
     },
     "lodydeals": {
-      "last_message_id": 47124,
-      "last_check_time": 1796235061.071247
+      "last_message_id": 47125,
+      "last_check_time": 1796235420.0787518
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6139,12 +6139,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41288,
-      "last_check_time": 1796235069.6467772
+      "last_message_id": 41289,
+      "last_check_time": 1796235429.4775515
     },
     "aniscoupons": {
-      "last_message_id": 36321,
-      "last_check_time": 1796234890.8454914
+      "last_message_id": 36322,
+      "last_check_time": 1796235438.2704089
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -6781,7 +6781,7 @@
     "1005009104334975": 8.7,
     "1005012474727998": 14.9,
     "1005006807619368": 6.55,
-    "1005010653559191": 8.91,
+    "1005010653559191": 9.0,
     "1005012197291105": 473.0,
     "1005010179192246": 609.9,
     "1005010457635845": 581.4,
@@ -43797,6 +43797,26 @@
       "price": 256.8,
       "timestamp": 1796235067.5470586,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41289": {
+      "channel_msg_id": 4663,
+      "product_id": "1005010653559191",
+      "title": "Baseus BS2 Lite",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41289,
+      "price": 9.0,
+      "timestamp": 1796235427.3804698,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36322": {
+      "channel_msg_id": 4664,
+      "product_id": "1005010305059795",
+      "title": "HAYLOU S40 ANC",
+      "channel": "aniscoupons",
+      "source_msg_id": 36322,
+      "price": 27.59,
+      "timestamp": 1796235436.174134,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43805,17 +43825,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796235071.4975207,
+    "last_deal_post_time": 1796235439.9220421,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796235262.3934355,
+    "last_sweep_time": 1796235444.989106,
     "last_sweep_times": {
-      "algeria": 1796235252.910349,
-      "france": 1796235262.3934355
+      "algeria": 1796235439.8801172,
+      "france": 1796235444.989106
     },
     "last_deal_post_times": {
-      "algeria": 1796235071.4975207
+      "algeria": 1796235439.9220421
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -44564,7 +44584,7 @@
     "1005009104334975": "lodydeals",
     "1005012474727998": "zedstoreonline",
     "1005006807619368": "aniscoupons",
-    "1005010653559191": "aniscoupons",
+    "1005010653559191": "zedstoreonline",
     "COUPON_CLAIM_zedstoreonline_39827": "zedstoreonline",
     "1005012197291105": "zedstoreonline",
     "1005010179192246": "aniscoupons",
@@ -45864,7 +45884,7 @@
     "Kingston DataTraveler 128GB": "lodydeals",
     "CUSU CV3500  M.2 NVMe SSD (1tb)": "aniscoupons",
     "Kootion X15 M.2 NVMe 256GB": "lodydeals",
-    "Baseus BS2 Lite": "aniscoupons",
+    "Baseus BS2 Lite": "zedstoreonline",
     "حجز وتجدد كوبونات 11.11": "zedstoreonline",
     "Huawei Pura 90s Pro Max 12/256GB": "lodydeals",
     "OnePlus 13": "aniscoupons",
@@ -47176,7 +47196,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40529",
     "aniscoupons:35418",
     "zedstoreonline:40533",
     "aniscoupons:35420",
@@ -48175,7 +48194,8 @@
     "lodydeals:47123",
     "zedstoreonline:41287",
     "aniscoupons:36321",
-    "lodydeals:47124"
+    "lodydeals:47124",
+    "lodydeals:47125"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49375,6 +49395,20 @@
         "channel": "zedstoreonline",
         "ts": 1796235064.1439352,
         "price": 256.8
+      }
+    ],
+    "1005010653559191": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796235423.9037502,
+        "price": 9.0
+      }
+    ],
+    "1005010305059795": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796235433.0166771,
+        "price": 27.59
       }
     ]
   },
