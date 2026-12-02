@@ -2118,7 +2118,7 @@
     "1005013511170381": 1795950243.5708447,
     "1005013566265068": 1796071371.9603288,
     "1005007987894212": 1795969125.1059716,
-    "1005012801344678": 1796053367.6015704,
+    "1005012801344678": 1796212387.9206247,
     "1005006022670718": 1796202494.8068316,
     "1005010759680003": 1796201047.5750105,
     "TAJMI3AT_lodydeals_47054": 1795978136.5399933,
@@ -5037,7 +5037,7 @@
     "Ajazz NJ08 RGB PAW3311": 1796049509.0854795,
     "1.8L STEEL ELECTRIC KETTLE": 1796050059.1435208,
     "Zeblaze Btalk 4 Pro AMOLED": 1796050788.5719788,
-    "Redmi Note 17 4G": 1796053367.6015704,
+    "Redmi Note 17 4G": 1796212387.9206247,
     "سيارة سباق صغيرة وتحكم عن بُعد": 1796053641.5934675,
     "جهاز إزالة الشعر بتقنية الضوء النبضي المكثف IPL": 1796056108.1614988,
     "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي": 1796056484.285143,
@@ -5075,7 +5075,6 @@
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034
   },
   "published_post_keys": [
-    "zedstoreonline:40601",
     "zedstoreonline:40602",
     "zedstoreonline:40603",
     "zedstoreonline:40604",
@@ -6074,11 +6073,12 @@
     "aniscoupons:36278",
     "aniscoupons:36279",
     "aniscoupons:36280",
-    "aniscoupons:36281"
+    "aniscoupons:36281",
+    "aniscoupons:36283"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796211308.7934623,
+  "last_run_time": 1796212387.9206247,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6109,8 +6109,8 @@
       "last_check_time": 1796209503.0112689
     },
     "aniscoupons": {
-      "last_message_id": 36282,
-      "last_check_time": 1796211658.3417137
+      "last_message_id": 36283,
+      "last_check_time": 1796212390.0392992
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43258,6 +43258,16 @@
       "price": 12.9,
       "timestamp": 1796211308.7934623,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36283": {
+      "channel_msg_id": 4612,
+      "product_id": "1005012801344678",
+      "title": "Redmi Note 17 4G",
+      "channel": "aniscoupons",
+      "source_msg_id": 36283,
+      "price": 206.16,
+      "timestamp": 1796212387.9206247,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43266,17 +43276,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796211312.48161,
+    "last_deal_post_time": 1796212391.3748562,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796212207.0364985,
+    "last_sweep_time": 1796212397.1079388,
     "last_sweep_times": {
-      "algeria": 1796212202.7247047,
-      "france": 1796212207.0364985
+      "algeria": 1796212391.3200223,
+      "france": 1796212397.1079388
     },
     "last_deal_post_times": {
-      "algeria": 1796211312.48161
+      "algeria": 1796212391.3748562
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48476,6 +48486,13 @@
         "channel": "aniscoupons",
         "ts": 1796211305.046766,
         "price": 12.9
+      }
+    ],
+    "1005012801344678": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796212384.291458,
+        "price": 206.16
       }
     ]
   },
