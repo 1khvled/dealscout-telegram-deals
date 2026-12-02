@@ -2125,7 +2125,7 @@
     "1005012066096196": 1796024350.7084665,
     "1005013604778071": 1796121125.286878,
     "ADHOC_lodydeals_47059": 1796026372.2066145,
-    "1005006408136075": 1796124021.4306526,
+    "1005006408136075": 1796200337.7911894,
     "1005007010638019": 1796121119.2952712,
     "1005012654322816": 1796033161.6078098,
     "1005006727606712": 1796030590.2229488,
@@ -5048,7 +5048,7 @@
     "⏺": 1796074870.5746672,
     "📣": 1796076532.1047301,
     "Baseus Bass E19s True Wireless Earphones": 1796121125.286878,
-    "Baseus Enjoyment Pro Car Charger C+Retractable 60W": 1796124021.4306526,
+    "Baseus Enjoyment Pro Car Charger C+Retractable 60W": 1796200337.7911894,
     "تجميعة عروض معالجات": 1796126221.944635,
     "Walram SSD SATA3 512GB": 1796127730.7795956,
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532,
@@ -5061,7 +5061,6 @@
     "WALRAM Nvme 512GB": 1796198171.144658
   },
   "published_post_keys": [
-    "aniscoupons:35519",
     "zedstoreonline:40588",
     "bnddeals:51392",
     "aniscoupons:35522",
@@ -6060,11 +6059,12 @@
     "aniscoupons:36251",
     "aniscoupons:36252",
     "aniscoupons:36253",
-    "aniscoupons:36254"
+    "aniscoupons:36254",
+    "aniscoupons:36255"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796199975.500434,
+  "last_run_time": 1796200337.7911894,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6091,12 +6091,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41226,
-      "last_check_time": 1796199432.661272
+      "last_message_id": 41227,
+      "last_check_time": 1796200332.482079
     },
     "aniscoupons": {
-      "last_message_id": 36254,
-      "last_check_time": 1796199977.6216884
+      "last_message_id": 36255,
+      "last_check_time": 1796200339.89891
     },
     "bnddeals": {
       "last_message_id": 51488,
@@ -42932,6 +42932,16 @@
       "price": 15.5,
       "timestamp": 1796199975.500434,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36255": {
+      "channel_msg_id": 4581,
+      "product_id": "1005006408136075",
+      "title": "Baseus Enjoyment Pro Car Charger C+Retractable 60W",
+      "channel": "aniscoupons",
+      "source_msg_id": 36255,
+      "price": 9.92,
+      "timestamp": 1796200337.7911894,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42940,17 +42950,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796199978.9790285,
+    "last_deal_post_time": 1796200341.1097264,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796200158.054032,
+    "last_sweep_time": 1796200347.5831,
     "last_sweep_times": {
-      "algeria": 1796200148.2393727,
-      "france": 1796200158.054032
+      "algeria": 1796200341.0621629,
+      "france": 1796200347.5831
     },
     "last_deal_post_times": {
-      "algeria": 1796199978.9790285
+      "algeria": 1796200341.1097264
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46287,7 +46297,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "bnddeals:51365",
     "aniscoupons:35366",
     "ecksdeal:6111",
     "aniscoupons:35367",
@@ -47286,7 +47295,8 @@
     "zedstoreonline:41223",
     "zedstoreonline:41224",
     "zedstoreonline:41225",
-    "zedstoreonline:41226"
+    "zedstoreonline:41226",
+    "zedstoreonline:41227"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -47908,13 +47918,6 @@
         "price": 27.1
       }
     ],
-    "1005011718166414": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796156945.7984912,
-        "price": 5.4
-      }
-    ],
     "1005012575455222": [
       {
         "channel": "bnddeals",
@@ -47967,6 +47970,13 @@
         "channel": "aniscoupons",
         "ts": 1796199971.7670486,
         "price": 15.5
+      }
+    ],
+    "1005006408136075": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796200333.9404418,
+        "price": 9.92
       }
     ]
   },
