@@ -1894,7 +1894,7 @@
     "1005010706574985": 1796121502.128587,
     "1005006904640542": 1796130491.5824409,
     "1005010155229810": 1794672468.775835,
-    "1005011774259648": 1796064213.5230587,
+    "1005011774259648": 1796216711.721661,
     "1005012479648570": 1794672652.7192543,
     "1005006727799127": 1794673385.4725633,
     "1005006882359473": 1794673572.3773744,
@@ -4675,7 +4675,7 @@
     "Baseus Bass EP10 NC": 1796121502.128587,
     "Kemei KM-679 Professional Hair Trimmer Electric Hair Clipper": 1796130491.5824409,
     "Kemei KM-6630 6631 6632 trimmer": 1794672468.775835,
-    "MCHOSE G3 V2 Wireless Gaming Mouse": 1796064213.5230587,
+    "MCHOSE G3 V2 Wireless Gaming Mouse": 1796216711.721661,
     "مجموعة ENCHEN Beardo 3 للعناية الشخصية": 1794672652.7192543,
     "ريموت MX3 لاسلكي 2.4GHz مع ماوس هوائي ولوحة مفاتيح صغيرة": 1794673385.4725633,
     "CHENXI Automatic Mechanical Watch": 1794673572.3773744,
@@ -5075,7 +5075,6 @@
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034
   },
   "published_post_keys": [
-    "aniscoupons:35540",
     "aniscoupons:35543",
     "aniscoupons:35545",
     "aniscoupons:35546",
@@ -6074,11 +6073,12 @@
     "aniscoupons:36288",
     "aniscoupons:36289",
     "aniscoupons:36290",
-    "aniscoupons:36291"
+    "aniscoupons:36291",
+    "aniscoupons:36292"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796216004.0790746,
+  "last_run_time": 1796216711.721661,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
@@ -6109,8 +6109,8 @@
       "last_check_time": 1796215995.4840515
     },
     "aniscoupons": {
-      "last_message_id": 36291,
-      "last_check_time": 1796216006.2264185
+      "last_message_id": 36292,
+      "last_check_time": 1796216713.8275087
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43348,6 +43348,16 @@
       "price": 358.0,
       "timestamp": 1796216004.0790746,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36292": {
+      "channel_msg_id": 4621,
+      "product_id": "1005011774259648",
+      "title": "MCHOSE G3 V2 Wireless Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 36292,
+      "price": 18.92,
+      "timestamp": 1796216711.721661,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43356,17 +43366,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796216007.831279,
+    "last_deal_post_time": 1796216714.8251925,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796216532.96623,
+    "last_sweep_time": 1796216718.970758,
     "last_sweep_times": {
-      "algeria": 1796216528.4172323,
-      "france": 1796216532.96623
+      "algeria": 1796216714.7799942,
+      "france": 1796216718.970758
     },
     "last_deal_post_times": {
-      "algeria": 1796216007.831279
+      "algeria": 1796216714.8251925
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48630,6 +48640,13 @@
         "channel": "aniscoupons",
         "ts": 1796216000.7292447,
         "price": 358.0
+      }
+    ],
+    "1005011774259648": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796216709.0741158,
+        "price": 18.92
       }
     ]
   },
