@@ -2056,7 +2056,7 @@
     "1005004504846008": 1795972064.7172148,
     "1005006150092990": 1796060530.946581,
     "1005005099575844": 1795808964.2742283,
-    "1005010099024201": 1795862535.9189916,
+    "1005010099024201": 1796235067.5470586,
     "1005009566266039": 1795714790.201703,
     "TAJMI3AT_lodydeals_46917": 1795714990.9149463,
     "1005013097951450": 1796132116.5966194,
@@ -4346,7 +4346,7 @@
     "Xiaomi Redmi 17 Smartphone 128G 256G ROM 120Hz 6.9\" Display 50MP 45W Turbo": 1793613465.8475375,
     "AMD Ryzen 5 7500F": 1795872593.5177972,
     "AMD Ryzen R9 9900X": 1795879201.4129264,
-    "Lenovo Xiaoxin Pad Pro GT  8/256": 1795862535.9189916,
+    "Lenovo Xiaoxin Pad Pro GT  8/256": 1796235067.5470586,
     "China Version Xiaomi WiFi Router Amplifier Pro": 1793613515.3490868,
     "SMAILWOLF RS7 Bluetooth wireless gaming mouse PAW3311 macro driver laptop": 1793613519.9635994,
     "Original Xiaomi Mi Small Backpack": 1793613524.8970137,
@@ -5109,7 +5109,6 @@
     "POEDAGAR MEN QUARTZ WATCH": 1796233983.198687
   },
   "published_post_keys": [
-    "zedstoreonline:40640",
     "aniscoupons:35573",
     "zedstoreonline:40642",
     "aniscoupons:35576",
@@ -6108,19 +6107,20 @@
     "zedstoreonline:41284",
     "aniscoupons:36318",
     "aniscoupons:36319",
-    "aniscoupons:36320"
+    "aniscoupons:36320",
+    "zedstoreonline:41288"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796234212.1748636,
+  "last_run_time": 1796235067.5470586,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
       "last_check_time": 1796213825.7397685
     },
     "lodydeals": {
-      "last_message_id": 47123,
-      "last_check_time": 1796234881.3974402
+      "last_message_id": 47124,
+      "last_check_time": 1796235061.071247
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6139,8 +6139,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41287,
-      "last_check_time": 1796234887.5272856
+      "last_message_id": 41288,
+      "last_check_time": 1796235069.6467772
     },
     "aniscoupons": {
       "last_message_id": 36321,
@@ -43787,6 +43787,16 @@
       "price": 15.5,
       "timestamp": 1796234212.1748636,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41288": {
+      "channel_msg_id": 4662,
+      "product_id": "1005010099024201",
+      "title": "Lenovo Xiaoxin Pad Pro GT  8/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41288,
+      "price": 256.8,
+      "timestamp": 1796235067.5470586,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43795,17 +43805,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796234215.8573935,
+    "last_deal_post_time": 1796235071.4975207,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796234899.733445,
+    "last_sweep_time": 1796235076.8643782,
     "last_sweep_times": {
-      "algeria": 1796234892.0360172,
-      "france": 1796234899.733445
+      "algeria": 1796235071.451588,
+      "france": 1796235076.8643782
     },
     "last_deal_post_times": {
-      "algeria": 1796234215.8573935
+      "algeria": 1796235071.4975207
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47166,7 +47176,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35417",
     "zedstoreonline:40529",
     "aniscoupons:35418",
     "zedstoreonline:40533",
@@ -48165,7 +48174,8 @@
     "zedstoreonline:41286",
     "lodydeals:47123",
     "zedstoreonline:41287",
-    "aniscoupons:36321"
+    "aniscoupons:36321",
+    "lodydeals:47124"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49358,6 +49368,13 @@
         "channel": "aniscoupons",
         "ts": 1796233638.0996952,
         "price": 8.7
+      }
+    ],
+    "1005010099024201": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796235064.1439352,
+        "price": 256.8
       }
     ]
   },
