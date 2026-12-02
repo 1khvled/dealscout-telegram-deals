@@ -1889,7 +1889,7 @@
     "1005012138794873": 1795081588.9428203,
     "1005007129557126": 1795271082.5291889,
     "1005010519693722": 1794680859.9419408,
-    "1005010788149535": 1796063483.785618,
+    "1005010788149535": 1796216004.0790746,
     "1005007857182319": 1794666000.5453608,
     "1005010706574985": 1796121502.128587,
     "1005006904640542": 1796130491.5824409,
@@ -4165,7 +4165,7 @@
     "realme Watch S5 – Stunning AMOLED Display, 20-Day Battery Life & 110 Sports Modes": 1793490079.2945042,
     "COLMI i28 Ultra AI Smartwatch – AMOLED Display,": 1793490090.28376,
     "POCO Pad C1 4/64": 1793490102.028307,
-    "IQOO Z11 Turbo": 1796063483.785618,
+    "IQOO Z11 Turbo": 1796216004.0790746,
     "Vivo X300 5G 12/256GB": 1793540023.002178,
     "VIVO X300 Pro China Version 50MP OIS 6.78 Inch AMOLED 120Hz Dimensity9500": 1793540051.7895243,
     "VIVO IQOO Z11 TURBO (12/256)": 1793540059.832893,
@@ -5075,7 +5075,6 @@
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034
   },
   "published_post_keys": [
-    "zedstoreonline:40610",
     "aniscoupons:35540",
     "aniscoupons:35543",
     "aniscoupons:35545",
@@ -6074,11 +6073,12 @@
     "aniscoupons:36287",
     "aniscoupons:36288",
     "aniscoupons:36289",
-    "aniscoupons:36290"
+    "aniscoupons:36290",
+    "aniscoupons:36291"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796215268.431385,
+  "last_run_time": 1796216004.0790746,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
@@ -6105,12 +6105,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41255,
-      "last_check_time": 1796212569.5494626
+      "last_message_id": 41256,
+      "last_check_time": 1796215995.4840515
     },
     "aniscoupons": {
-      "last_message_id": 36290,
-      "last_check_time": 1796215270.5520785
+      "last_message_id": 36291,
+      "last_check_time": 1796216006.2264185
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43338,6 +43338,16 @@
       "price": 177.9,
       "timestamp": 1796215268.431385,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36291": {
+      "channel_msg_id": 4620,
+      "product_id": "1005010788149535",
+      "title": "IQOO Z11 Turbo",
+      "channel": "aniscoupons",
+      "source_msg_id": 36291,
+      "price": 358.0,
+      "timestamp": 1796216004.0790746,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43346,17 +43356,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796215271.930136,
+    "last_deal_post_time": 1796216007.831279,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796215811.0804021,
+    "last_sweep_time": 1796216025.6846735,
     "last_sweep_times": {
-      "algeria": 1796215807.1474454,
-      "france": 1796215811.0804021
+      "algeria": 1796216007.7625556,
+      "france": 1796216025.6846735
     },
     "last_deal_post_times": {
-      "algeria": 1796215271.930136
+      "algeria": 1796216007.831279
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46700,7 +46710,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35384",
     "bnddeals:51372",
     "zedstoreonline:40499",
     "aniscoupons:35387",
@@ -47699,7 +47708,8 @@
     "aniscoupons:36282",
     "zedstoreonline:41255",
     "lodydeals:47095",
-    "ecksdeal:6201"
+    "ecksdeal:6201",
+    "zedstoreonline:41256"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48613,6 +48623,13 @@
         "channel": "aniscoupons",
         "ts": 1796215265.5112956,
         "price": 177.9
+      }
+    ],
+    "1005010788149535": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796216000.7292447,
+        "price": 358.0
       }
     ]
   },
