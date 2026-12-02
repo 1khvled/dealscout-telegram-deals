@@ -1459,7 +1459,7 @@
     "1005010266487244": 1796211308.7934623,
     "1005010207075594": 1793299454.8390412,
     "1005013351519067": 1793448628.3734028,
-    "1005012484784752": 1795869290.2564855,
+    "1005012484784752": 1796238672.757492,
     "1005013222140851": 1794732855.3959744,
     "1005013438245033": 1796077259.0050511,
     "1005008986635164": 1793314892.9200466,
@@ -4980,7 +4980,7 @@
     "سماعات الاذن  TANGZU WAN'ER S.G IEM": 1795863420.683032,
     "لاتنسى تحويل دولة التطبيق الى كندا": 1795863974.7843153,
     "Soundcore by Anker Space One": 1795949308.6434443,
-    "RYZEN 5 5600Xt": 1795869290.2564855,
+    "RYZEN 5 5600Xt": 1796238672.757492,
     "Anker Nano Charger, 65W": 1795947486.2427254,
     "UGREEN Nexode Air 100W GaN Charger": 1795874244.2251217,
     "Realme GT8 12/256": 1795874798.8590598,
@@ -5115,7 +5115,6 @@
     "Ajazz NJ08 Wireless Gaming Mouse PAW3311 Sensor": 1796237234.9035664
   },
   "published_post_keys": [
-    "zedstoreonline:40644",
     "aniscoupons:35589",
     "zedstoreonline:40645",
     "zedstoreonline:40646",
@@ -6114,19 +6113,20 @@
     "aniscoupons:36323",
     "aniscoupons:36324",
     "aniscoupons:36325",
-    "aniscoupons:36327"
+    "aniscoupons:36327",
+    "aniscoupons:36328"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796238495.8462648,
+  "last_run_time": 1796238672.757492,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
       "last_check_time": 1796213825.7397685
     },
     "lodydeals": {
-      "last_message_id": 47128,
-      "last_check_time": 1796237596.5371518
+      "last_message_id": 47129,
+      "last_check_time": 1796238662.057954
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6149,8 +6149,8 @@
       "last_check_time": 1796235963.4307983
     },
     "aniscoupons": {
-      "last_message_id": 36327,
-      "last_check_time": 1796238498.004794
+      "last_message_id": 36328,
+      "last_check_time": 1796238674.879483
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43863,6 +43863,16 @@
       "price": 115.9,
       "timestamp": 1796238495.8462648,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36328": {
+      "channel_msg_id": 4669,
+      "product_id": "1005012484784752",
+      "title": "RYZEN 5 5600Xt",
+      "channel": "aniscoupons",
+      "source_msg_id": 36328,
+      "price": 99.79,
+      "timestamp": 1796238672.757492,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43871,17 +43881,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796238499.6928072,
+    "last_deal_post_time": 1796238676.135234,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796238506.891112,
+    "last_sweep_time": 1796238689.5818682,
     "last_sweep_times": {
-      "algeria": 1796238499.6215138,
-      "france": 1796238506.891112
+      "algeria": 1796238676.0812118,
+      "france": 1796238689.5818682
     },
     "last_deal_post_times": {
-      "algeria": 1796238499.6928072
+      "algeria": 1796238676.135234
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47245,7 +47255,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35426",
     "aniscoupons:35427",
     "zedstoreonline:40538",
     "zedstoreonline:40540",
@@ -48244,7 +48253,8 @@
     "zedstoreonline:41290",
     "lodydeals:47127",
     "lodydeals:47128",
-    "aniscoupons:36326"
+    "aniscoupons:36326",
+    "lodydeals:47129"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49487,6 +49497,13 @@
         "channel": "aniscoupons",
         "ts": 1796238491.8382936,
         "price": 115.9
+      }
+    ],
+    "1005012484784752": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796238668.463256,
+        "price": 99.79
       }
     ]
   },
