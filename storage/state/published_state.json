@@ -2126,7 +2126,7 @@
     "1005013604778071": 1796121125.286878,
     "ADHOC_lodydeals_47059": 1796026372.2066145,
     "1005006408136075": 1796200337.7911894,
-    "1005007010638019": 1796121119.2952712,
+    "1005007010638019": 1796202663.0537963,
     "1005012654322816": 1796033161.6078098,
     "1005006727606712": 1796030590.2229488,
     "1005013399580025": 1796033167.829848,
@@ -5000,7 +5000,7 @@
     "Baseus 100W Fast Charge With Cable": 1796027107.1956697,
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796201047.5750105,
     "KUULAA 35W Mini GaN": 1796071371.9603288,
-    "Baseus 30W GaN PD": 1796121119.2952712,
+    "Baseus 30W GaN PD": 1796202663.0537963,
     "KUULAA USB-C 60W 1.2m Cable": 1796030412.7782784,
     "Toocki 2PCS 3A cable 1M and 2M": 1796030590.2229488,
     "Baseus 100W Fast Charger": 1796033161.6078098,
@@ -5063,7 +5063,6 @@
     "SounPeats Air6 HS": 1796202502.2132323
   },
   "published_post_keys": [
-    "aniscoupons:35527",
     "bnddeals:51395",
     "bnddeals:51397",
     "bnddeals:51398",
@@ -6062,11 +6061,12 @@
     "lodydeals:47089",
     "zedstoreonline:41230",
     "aniscoupons:36261",
-    "bnddeals:51489"
+    "bnddeals:51489",
+    "aniscoupons:36263"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796202502.2132323,
+  "last_run_time": 1796202663.0537963,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6097,8 +6097,8 @@
       "last_check_time": 1796202488.6844654
     },
     "aniscoupons": {
-      "last_message_id": 36262,
-      "last_check_time": 1796202496.931385
+      "last_message_id": 36263,
+      "last_check_time": 1796202665.1545398
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43024,6 +43024,16 @@
       "price": 22.0,
       "timestamp": 1796202502.2132323,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36263": {
+      "channel_msg_id": 4590,
+      "product_id": "1005007010638019",
+      "title": "Baseus 30W GaN PD",
+      "channel": "aniscoupons",
+      "source_msg_id": 36263,
+      "price": 5.45,
+      "timestamp": 1796202663.0537963,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43032,17 +43042,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796202504.3746798,
+    "last_deal_post_time": 1796202666.2049174,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796202516.9422312,
+    "last_sweep_time": 1796202671.0916834,
     "last_sweep_times": {
-      "algeria": 1796202504.3367496,
-      "france": 1796202516.9422312
+      "algeria": 1796202666.1635885,
+      "france": 1796202671.0916834
     },
     "last_deal_post_times": {
-      "algeria": 1796202504.3746798
+      "algeria": 1796202666.2049174
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48121,6 +48131,13 @@
         "channel": "bnddeals",
         "ts": 1796202499.0200932,
         "price": 22.0
+      }
+    ],
+    "1005007010638019": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796202659.8146787,
+        "price": 5.45
       }
     ]
   },
