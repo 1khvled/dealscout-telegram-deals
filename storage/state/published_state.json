@@ -1513,7 +1513,7 @@
     "1005005373032877": 1795950813.30705,
     "1005007869955343": 1796058513.930169,
     "1005012644570693": 1793441338.6619778,
-    "1005003949106838": 1796161627.391502,
+    "1005003949106838": 1796238495.8462648,
     "1005012436082838": 1793733101.535615,
     "1005010716206374": 1795521251.4780498,
     "1005012864273120": 1793399494.1323898,
@@ -4538,7 +4538,7 @@
     "Lenovo LP40 Pro": 1795290134.3000894,
     "Ulanzi ST-06S Smartphone Mount Holder": 1795776544.9214392,
     "WAMRAM SATA SSD 480GB": 1794159522.2930505,
-    "Netac M.2 1TB 7400Mbs Gen 4": 1796161627.391502,
+    "Netac M.2 1TB 7400Mbs Gen 4": 1796238495.8462648,
     "RYZEN 5 5600XT": 1794253893.3396604,
     "OnePlus Turbo 6V": 1795007178.5557232,
     "DJI Mic Mini2  2TX 1RX": 1794216974.0881407,
@@ -5115,7 +5115,6 @@
     "Ajazz NJ08 Wireless Gaming Mouse PAW3311 Sensor": 1796237234.9035664
   },
   "published_post_keys": [
-    "aniscoupons:35585",
     "zedstoreonline:40644",
     "aniscoupons:35589",
     "zedstoreonline:40645",
@@ -6114,11 +6113,12 @@
     "aniscoupons:36322",
     "aniscoupons:36323",
     "aniscoupons:36324",
-    "aniscoupons:36325"
+    "aniscoupons:36325",
+    "aniscoupons:36327"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796237234.9035664,
+  "last_run_time": 1796238495.8462648,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
@@ -6149,8 +6149,8 @@
       "last_check_time": 1796235963.4307983
     },
     "aniscoupons": {
-      "last_message_id": 36326,
-      "last_check_time": 1796237599.6304822
+      "last_message_id": 36327,
+      "last_check_time": 1796238498.004794
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43853,6 +43853,16 @@
       "price": 9.45,
       "timestamp": 1796237234.9035664,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36327": {
+      "channel_msg_id": 4668,
+      "product_id": "1005003949106838",
+      "title": "Netac M.2 1TB 7400Mbs Gen 4",
+      "channel": "aniscoupons",
+      "source_msg_id": 36327,
+      "price": 115.9,
+      "timestamp": 1796238495.8462648,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43861,17 +43871,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796237238.5962365,
+    "last_deal_post_time": 1796238499.6928072,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796238317.191398,
+    "last_sweep_time": 1796238506.891112,
     "last_sweep_times": {
-      "algeria": 1796238309.7019029,
-      "france": 1796238317.191398
+      "algeria": 1796238499.6215138,
+      "france": 1796238506.891112
     },
     "last_deal_post_times": {
-      "algeria": 1796237238.5962365
+      "algeria": 1796238499.6928072
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -49470,6 +49480,13 @@
         "channel": "aniscoupons",
         "ts": 1796237231.3525026,
         "price": 9.45
+      }
+    ],
+    "1005003949106838": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796238491.8382936,
+        "price": 115.9
       }
     ]
   },
