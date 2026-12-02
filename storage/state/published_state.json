@@ -1957,7 +1957,7 @@
     "1005013633649876": 1795104359.6206825,
     "1005012274502051": 1796131392.1160257,
     "1005013603023857": 1795290161.6076646,
-    "1005009693337727": 1796143085.0926151,
+    "1005009693337727": 1796217065.1704047,
     "1005013497504096": 1796128786.74889,
     "1005013482874428": 1796138414.5810356,
     "1005013354356242": 1795182504.6024845,
@@ -4446,7 +4446,7 @@
     "HAYLOU Flowbuds N50 ANC": 1796052986.335522,
     "Honor 600 Pro 12/256": 1795952240.3391898,
     "HONOR Pad X8a (4/64GB)": 1794683885.7547128,
-    "Magcubic HY350 Max 900ANSI": 1796143085.0926151,
+    "Magcubic HY350 Max 900ANSI": 1796217065.1704047,
     "Honor X9d (no charger)": 1794990160.20343,
     "MAONO Wave T1 Mini Pro Wireless Lavalier Microphone": 1796024543.299596,
     "ميكروفون MAONO DGM20W لاسلكي للألعاب – تقليل الضوضاء مع إضاءة RGB، مثالي للبث المباشر والتسجيل والأل": 1793976348.7503736,
@@ -5075,7 +5075,6 @@
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034
   },
   "published_post_keys": [
-    "aniscoupons:35543",
     "aniscoupons:35545",
     "aniscoupons:35546",
     "aniscoupons:35547",
@@ -6074,11 +6073,12 @@
     "aniscoupons:36289",
     "aniscoupons:36290",
     "aniscoupons:36291",
-    "aniscoupons:36292"
+    "aniscoupons:36292",
+    "aniscoupons:36293"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796216711.721661,
+  "last_run_time": 1796217065.1704047,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
@@ -6109,8 +6109,8 @@
       "last_check_time": 1796215995.4840515
     },
     "aniscoupons": {
-      "last_message_id": 36292,
-      "last_check_time": 1796216713.8275087
+      "last_message_id": 36293,
+      "last_check_time": 1796217067.2604134
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43358,6 +43358,16 @@
       "price": 18.92,
       "timestamp": 1796216711.721661,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36293": {
+      "channel_msg_id": 4622,
+      "product_id": "1005009693337727",
+      "title": "Magcubic HY350 Max 900ANSI",
+      "channel": "aniscoupons",
+      "source_msg_id": 36293,
+      "price": 116.4,
+      "timestamp": 1796217065.1704047,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43366,17 +43376,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796216714.8251925,
+    "last_deal_post_time": 1796217068.3589475,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796216902.125372,
+    "last_sweep_time": 1796217073.4611638,
     "last_sweep_times": {
-      "algeria": 1796216895.6105072,
-      "france": 1796216902.125372
+      "algeria": 1796217068.3163135,
+      "france": 1796217073.4611638
     },
     "last_deal_post_times": {
-      "algeria": 1796216714.8251925
+      "algeria": 1796217068.3589475
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48647,6 +48657,13 @@
         "channel": "aniscoupons",
         "ts": 1796216709.0741158,
         "price": 18.92
+      }
+    ],
+    "1005009693337727": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796217061.7744553,
+        "price": 116.4
       }
     ]
   },
