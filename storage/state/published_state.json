@@ -1436,7 +1436,7 @@
     "999888261": 1793280261.0669627,
     "1005008785149427": 1793281845.5693822,
     "1005012766583284": 1793448708.2553535,
-    "1005011557016158": 1796120966.3394423,
+    "1005011557016158": 1796203579.0631127,
     "1005013451224718": 1793281883.4004252,
     "1005009120899585": 1793613389.897003,
     "1005010620332784": 1793467334.18714,
@@ -4578,7 +4578,7 @@
     "SoundPEATS C30 Hybrid ANC -52dB": 1794407013.7230165,
     "Somnambulist SSD 120GB": 1794524556.2538168,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 M.2 1TB": 1794492627.75024,
-    "Realme P4 Power 8/256GB": 1796120966.3394423,
+    "Realme P4 Power 8/256GB": 1796203579.0631127,
     "ASROCK X570M PRO4 MOTHERBOARD": 1794562340.4789197,
     "EASYSMX X05 PRO Controller": 1795799582.844073,
     "ONEPLUS 16 12/256GB": 1796139489.337741,
@@ -5063,7 +5063,6 @@
     "SounPeats Air6 HS": 1796202502.2132323
   },
   "published_post_keys": [
-    "bnddeals:51398",
     "aniscoupons:35528",
     "aniscoupons:35535",
     "lodydeals:46821",
@@ -6062,11 +6061,12 @@
     "bnddeals:51489",
     "aniscoupons:36263",
     "aniscoupons:36264",
-    "aniscoupons:36265"
+    "aniscoupons:36265",
+    "aniscoupons:36266"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796203393.6345081,
+  "last_run_time": 1796203579.0631127,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6093,12 +6093,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41235,
-      "last_check_time": 1796203387.9475474
+      "last_message_id": 41236,
+      "last_check_time": 1796203573.6189618
     },
     "aniscoupons": {
-      "last_message_id": 36265,
-      "last_check_time": 1796203395.8826847
+      "last_message_id": 36266,
+      "last_check_time": 1796203581.209697
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43054,6 +43054,16 @@
       "price": 8.56,
       "timestamp": 1796203393.6345081,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36266": {
+      "channel_msg_id": 4593,
+      "product_id": "1005011557016158",
+      "title": "Realme P4 Power 8/256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36266,
+      "price": 289.79,
+      "timestamp": 1796203579.0631127,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43062,17 +43072,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796203397.0929954,
+    "last_deal_post_time": 1796203582.602595,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796203403.113794,
+    "last_sweep_time": 1796203587.2519958,
     "last_sweep_times": {
-      "algeria": 1796203397.041243,
-      "france": 1796203403.113794
+      "algeria": 1796203582.5363517,
+      "france": 1796203587.2519958
     },
     "last_deal_post_times": {
-      "algeria": 1796203397.0929954
+      "algeria": 1796203582.602595
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46410,7 +46420,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "ecksdeal:6116",
     "aniscoupons:35371",
     "aniscoupons:35372",
     "lodydeals:46719",
@@ -47409,7 +47418,8 @@
     "zedstoreonline:41232",
     "zedstoreonline:41233",
     "zedstoreonline:41234",
-    "zedstoreonline:41235"
+    "zedstoreonline:41235",
+    "zedstoreonline:41236"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48036,13 +48046,6 @@
         "price": 27.1
       }
     ],
-    "1005012575455222": [
-      {
-        "channel": "bnddeals",
-        "ts": 1796160367.7707474,
-        "price": 129.0
-      }
-    ],
     "1005003949106838": [
       {
         "channel": "aniscoupons",
@@ -48172,6 +48175,13 @@
         "channel": "aniscoupons",
         "ts": 1796203389.891062,
         "price": 8.56
+      }
+    ],
+    "1005011557016158": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796203575.838947,
+        "price": 289.79
       }
     ]
   },
