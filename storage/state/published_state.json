@@ -1097,7 +1097,7 @@
     "9998888080": 1790888080.3099577,
     "1005009234854371": 1793543664.66204,
     "1005006533038973": 1791104468.758226,
-    "1005007394028808": 1796129532.9358404,
+    "1005007394028808": 1796206990.1091704,
     "1005012899224314": 1791943825.002781,
     "1005012923660718": 1790888191.2162998,
     "1005012881256093": 1791941229.2882626,
@@ -4973,7 +4973,7 @@
     "SMAILWOLF M3 Gaming Mouse 12000 DPI": 1796068078.107873,
     "Delux M200 24000DPI": 1795887502.6996443,
     "5 TIER STORAGE RACK": 1795887508.85362,
-    "Attack Shark X5 Tri-mode Gaming Mouse": 1796129532.9358404,
+    "Attack Shark X5 Tri-mode Gaming Mouse": 1796206990.1091704,
     "Honor Win RT 12/256": 1795888845.641051,
     "Anker Soundcore C50i": 1795892587.348878,
     "Ajazz NJ08 RGB PAW3311 DPI12800 Wireless Gaming Mouse": 1796120514.5729303,
@@ -5071,7 +5071,6 @@
     "Oreton M.2 2280 NVMe 1TB": 1796204826.6013842
   },
   "published_post_keys": [
-    "zedstoreonline:40593",
     "zedstoreonline:40594",
     "lodydeals:46826",
     "lodydeals:46827",
@@ -6070,11 +6069,12 @@
     "lodydeals:47091",
     "aniscoupons:36270",
     "aniscoupons:36272",
-    "aniscoupons:36273"
+    "aniscoupons:36273",
+    "aniscoupons:36274"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796206277.4969757,
+  "last_run_time": 1796206990.1091704,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6105,8 +6105,8 @@
       "last_check_time": 1796206806.9773424
     },
     "aniscoupons": {
-      "last_message_id": 36273,
-      "last_check_time": 1796206279.6175377
+      "last_message_id": 36274,
+      "last_check_time": 1796206992.1834264
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43134,6 +43134,16 @@
       "price": 22.4,
       "timestamp": 1796206277.4969757,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36274": {
+      "channel_msg_id": 4600,
+      "product_id": "1005007394028808",
+      "title": "Attack Shark X5 Tri-mode Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 36274,
+      "price": 12.74,
+      "timestamp": 1796206990.1091704,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43142,17 +43152,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796206281.0535073,
+    "last_deal_post_time": 1796206993.2978752,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796206813.8328068,
+    "last_sweep_time": 1796206999.0677233,
     "last_sweep_times": {
-      "algeria": 1796206809.0903225,
-      "france": 1796206813.8328068
+      "algeria": 1796206993.26672,
+      "france": 1796206999.0677233
     },
     "last_deal_post_times": {
-      "algeria": 1796206281.0535073
+      "algeria": 1796206993.2978752
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48106,13 +48116,6 @@
         "price": 6.5
       }
     ],
-    "1005003949106838": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796163426.3151703,
-        "price": 115.99
-      }
-    ],
     "1005009319376059": [
       {
         "channel": "aniscoupons",
@@ -48270,6 +48273,13 @@
         "channel": "aniscoupons",
         "ts": 1796206273.4149091,
         "price": 22.4
+      }
+    ],
+    "1005007394028808": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796206986.53844,
+        "price": 12.74
       }
     ]
   },
