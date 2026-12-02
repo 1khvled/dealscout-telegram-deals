@@ -1222,7 +1222,7 @@
     "1005010536089199": 1796051173.4856715,
     "1005012385221205": 1791102050.1835058,
     "1005012743092233": 1791104461.903693,
-    "1005007805497968": 1796128793.2129276,
+    "1005007805497968": 1796202124.9251568,
     "1005007345108759": 1793542577.5838556,
     "1005007394197021": 1792103174.5720932,
     "1005013290515237": 1791110751.0808105,
@@ -4390,7 +4390,7 @@
     "Huawei Pura 90 Pro Max 12/256GB": 1793735141.9083512,
     "سماعات لاسلكية Mchose V9 Pro 2 7.1 Wireless": 1794935185.3140237,
     "OPPO Find X10 Pro Max 12/256GB": 1793736440.319658,
-    "GameSir T4 Nova Lite": 1795806391.8729615,
+    "GameSir T4 Nova Lite": 1796202124.9251568,
     "Xiaoxin Pad Pro GT 8/256GB": 1793737359.999931,
     "EasyThreed 3D Printer Entry": 1793741666.9686077,
     "CUSU SSD SATA 1TB": 1796200688.2743886,
@@ -5061,7 +5061,6 @@
     "WALRAM Nvme 512GB": 1796198171.144658
   },
   "published_post_keys": [
-    "aniscoupons:35524",
     "aniscoupons:35525",
     "zedstoreonline:40591",
     "aniscoupons:35526",
@@ -6060,19 +6059,20 @@
     "aniscoupons:36256",
     "aniscoupons:36257",
     "aniscoupons:36259",
-    "aniscoupons:36260"
+    "aniscoupons:36260",
+    "lodydeals:47089"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796201958.8110087,
+  "last_run_time": 1796202124.9251568,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
       "last_check_time": 1796151904.3898594
     },
     "lodydeals": {
-      "last_message_id": 47088,
-      "last_check_time": 1796163426.566427
+      "last_message_id": 47089,
+      "last_check_time": 1796202127.0721633
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6239,7 +6239,7 @@
     "1005012385221205": 13.27,
     "1005013223462188": 13.5,
     "1005012743092233": 24.37,
-    "1005007805497968": 19.0,
+    "1005007805497968": 19.7,
     "1005007345108759": 19.47,
     "1005007394197021": 14.88,
     "1005012571601398": 273.5,
@@ -42982,6 +42982,16 @@
       "price": 138.7,
       "timestamp": 1796201958.8110087,
       "status": "ACTIVE"
+    },
+    "lodydeals:47089": {
+      "channel_msg_id": 4586,
+      "product_id": "1005007805497968",
+      "title": "GameSir T4 Nova Lite",
+      "channel": "lodydeals",
+      "source_msg_id": 47089,
+      "price": 19.7,
+      "timestamp": 1796202124.9251568,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42990,17 +43000,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796201962.2047136,
+    "last_deal_post_time": 1796202131.8965015,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796201968.7122414,
+    "last_sweep_time": 1796202136.3357232,
     "last_sweep_times": {
-      "algeria": 1796201962.1567562,
-      "france": 1796201968.7122414
+      "algeria": 1796202131.8294044,
+      "france": 1796202136.3357232
     },
     "last_deal_post_times": {
-      "algeria": 1796201962.2047136
+      "algeria": 1796202131.8965015
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43149,7 +43159,7 @@
     "1005005217734986": "pcgamingpart",
     "1005007961216287": "lodydeals",
     "1005012743092233": "pcgamingpart",
-    "1005007805497968": "aniscoupons",
+    "1005007805497968": "lodydeals",
     "1005007345108759": "ecksdeal",
     "1005007394028808": "aniscoupons",
     "1005007394197021": "lodydeals",
@@ -48045,6 +48055,13 @@
         "channel": "aniscoupons",
         "ts": 1796201954.847845,
         "price": 138.7
+      }
+    ],
+    "1005007805497968": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796202121.727642,
+        "price": 19.7
       }
     ]
   },
