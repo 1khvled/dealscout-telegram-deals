@@ -2107,7 +2107,7 @@
     "1005011849981387": 1795950798.5537179,
     "1005013657220016": 1795884701.2310581,
     "1005011620304936": 1795886375.5607054,
-    "1005012807765854": 1796068078.107873,
+    "1005012807765854": 1796223189.8928494,
     "1005012328141367": 1795887502.6996443,
     "1005013622212545": 1795887508.85362,
     "1005011648649269": 1795889840.5986712,
@@ -4977,7 +4977,7 @@
     "Anker 45W Smart Display USB-C Fast Charger": 1795970037.6672728,
     "Honor WIN Turbo 2 8/256": 1795947494.3452861,
     "Wired Microphone 3.5mm Plug Head": 1795884701.2310581,
-    "SMAILWOLF M3 Gaming Mouse 12000 DPI": 1796068078.107873,
+    "SMAILWOLF M3 Gaming Mouse 12000 DPI": 1796223189.8928494,
     "Delux M200 24000DPI": 1795887502.6996443,
     "5 TIER STORAGE RACK": 1795887508.85362,
     "Attack Shark X5 Tri-mode Gaming Mouse": 1796206990.1091704,
@@ -5081,7 +5081,6 @@
     "Realme P4 4G 8/256GB": 1796222827.9513009
   },
   "published_post_keys": [
-    "aniscoupons:35556",
     "aniscoupons:35562",
     "aniscoupons:35566",
     "bnddeals:51405",
@@ -6080,19 +6079,20 @@
     "lodydeals:47099",
     "aniscoupons:36301",
     "lodydeals:47101",
-    "aniscoupons:36302"
+    "aniscoupons:36302",
+    "zedstoreonline:41261"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796222836.8703125,
+  "last_run_time": 1796223189.8928494,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
       "last_check_time": 1796213825.7397685
     },
     "lodydeals": {
-      "last_message_id": 47101,
-      "last_check_time": 1796222830.0688214
+      "last_message_id": 47102,
+      "last_check_time": 1796223182.6093278
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6111,12 +6111,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41260,
-      "last_check_time": 1796223004.4766417
+      "last_message_id": 41261,
+      "last_check_time": 1796223192.0154512
     },
     "aniscoupons": {
-      "last_message_id": 36302,
-      "last_check_time": 1796222838.9931252
+      "last_message_id": 36303,
+      "last_check_time": 1796223197.6799345
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43505,6 +43505,16 @@
       "price": 25.5,
       "timestamp": 1796222836.8703125,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41261": {
+      "channel_msg_id": 4636,
+      "product_id": "1005012807765854",
+      "title": "SMAILWOLF M3 Gaming Mouse 12000 DPI",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41261,
+      "price": 6.9,
+      "timestamp": 1796223189.8928494,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43513,17 +43523,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796222840.089486,
+    "last_deal_post_time": 1796223198.919817,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796223013.0130148,
+    "last_sweep_time": 1796223206.030328,
     "last_sweep_times": {
-      "algeria": 1796223005.8997872,
-      "france": 1796223013.0130148
+      "algeria": 1796223198.8628917,
+      "france": 1796223206.030328
     },
     "last_deal_post_times": {
-      "algeria": 1796222840.089486
+      "algeria": 1796223198.919817
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -44546,7 +44556,7 @@
     "1005011849981387": "lodydeals",
     "1005013657220016": "zedstoreonline",
     "1005011620304936": "zedstoreonline",
-    "1005012807765854": "aniscoupons",
+    "1005012807765854": "zedstoreonline",
     "1005012328141367": "zedstoreonline",
     "1005013622212545": "aniscoupons",
     "1005011648649269": "zedstoreonline",
@@ -45970,7 +45980,7 @@
     "Anker 45W Smart Display USB-C Fast Charger": "zedstoreonline",
     "Honor WIN Turbo 2 8/256": "zedstoreonline",
     "Wired Microphone 3.5mm Plug Head": "zedstoreonline",
-    "SMAILWOLF M3 Gaming Mouse 12000 DPI": "aniscoupons",
+    "SMAILWOLF M3 Gaming Mouse 12000 DPI": "zedstoreonline",
     "Delux M200 24000DPI": "zedstoreonline",
     "5 TIER STORAGE RACK": "aniscoupons",
     "Attack Shark X5 Tri-mode Gaming Mouse": "aniscoupons",
@@ -46870,8 +46880,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35389",
-    "zedstoreonline:40500",
     "bnddeals:51373",
     "bnddeals:51375",
     "zedstoreonline:40501",
@@ -47869,7 +47877,9 @@
     "aniscoupons:36299",
     "lodydeals:47098",
     "lodydeals:47100",
-    "zedstoreonline:41260"
+    "zedstoreonline:41260",
+    "lodydeals:47102",
+    "aniscoupons:36303"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48744,6 +48754,11 @@
         "channel": "aniscoupons",
         "ts": 1796210582.8864145,
         "price": 33.64
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796223182.3505116,
+        "price": 33.64
       }
     ],
     "1005010266487244": [
@@ -48852,6 +48867,11 @@
         "channel": "zedstoreonline",
         "ts": 1796220668.7242234,
         "price": 356.0
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796223197.475626,
+        "price": 356.0
       }
     ],
     "1005010721042860": [
@@ -48901,6 +48921,13 @@
         "channel": "aniscoupons",
         "ts": 1796222833.899242,
         "price": 25.5
+      }
+    ],
+    "1005012807765854": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796223186.645984,
+        "price": 6.9
       }
     ]
   },
