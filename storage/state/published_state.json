@@ -1634,7 +1634,7 @@
     "1005009569642817": 1794004758.429218,
     "1005013438789813": 1793569553.2022223,
     "1005012823102793": 1793569904.419889,
-    "1005012773302941": 1796120576.2037852,
+    "1005012773302941": 1796198537.6693177,
     "1005008430147176": 1796125602.2634423,
     "1005011742851856": 1795948930.8511684,
     "1005006304425302": 1793656107.995781,
@@ -4272,7 +4272,7 @@
     "Realme Neo 8  12/256GB": 1793569553.2022223,
     "Blackview MEGA 5 AI 8/256GB": 1793569904.419889,
     "Anker Nano Smart Display 45W": 1793570287.0210865,
-    "Zeblaze Btalk 4 Pro": 1796120576.2037852,
+    "Zeblaze Btalk 4 Pro": 1796198537.6693177,
     "Anker Soundcore 2": 1793571013.3288968,
     "MACHENIKE G5Pro Max SE": 1793571550.5645735,
     "MACHENIKE G1 Gaming": 1794822583.449546,
@@ -5061,7 +5061,6 @@
     "WALRAM Nvme 512GB": 1796198171.144658
   },
   "published_post_keys": [
-    "aniscoupons:35515",
     "aniscoupons:35517",
     "aniscoupons:35518",
     "zedstoreonline:40586",
@@ -6060,11 +6059,12 @@
     "lodydeals:47087",
     "bnddeals:51488",
     "aniscoupons:36249",
-    "aniscoupons:36250"
+    "aniscoupons:36250",
+    "aniscoupons:36251"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796198171.144658,
+  "last_run_time": 1796198537.6693177,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6095,8 +6095,8 @@
       "last_check_time": 1796169545.7351906
     },
     "aniscoupons": {
-      "last_message_id": 36250,
-      "last_check_time": 1796198173.2921975
+      "last_message_id": 36251,
+      "last_check_time": 1796198539.8040757
     },
     "bnddeals": {
       "last_message_id": 51488,
@@ -42892,6 +42892,16 @@
       "price": 45.67,
       "timestamp": 1796198171.144658,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36251": {
+      "channel_msg_id": 4577,
+      "product_id": "1005012773302941",
+      "title": "Zeblaze Btalk 4 Pro",
+      "channel": "aniscoupons",
+      "source_msg_id": 36251,
+      "price": 15.5,
+      "timestamp": 1796198537.6693177,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42900,17 +42910,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796198174.6740575,
+    "last_deal_post_time": 1796198541.1811647,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796198355.8854845,
+    "last_sweep_time": 1796198546.395399,
     "last_sweep_times": {
-      "algeria": 1796198349.0057695,
-      "france": 1796198355.8854845
+      "algeria": 1796198541.1188786,
+      "france": 1796198546.395399
     },
     "last_deal_post_times": {
-      "algeria": 1796198174.6740575
+      "algeria": 1796198541.1811647
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47901,6 +47911,13 @@
         "channel": "aniscoupons",
         "ts": 1796198168.115207,
         "price": 45.67
+      }
+    ],
+    "1005012773302941": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796198534.3849847,
+        "price": 15.5
       }
     ]
   },
