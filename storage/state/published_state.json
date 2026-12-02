@@ -1479,7 +1479,7 @@
     "1005012382148199": 1793500800.6950834,
     "1005010158485058": 1793543612.279949,
     "1005012910719451": 1795184387.5053294,
-    "1005006307798542": 1796055190.6617765,
+    "1005006307798542": 1796212948.4648871,
     "1005011787296177": 1795615767.5098379,
     "1005007375332966": 1793467173.1692383,
     "1005012543970886": 1793467209.762414,
@@ -4987,7 +4987,7 @@
     "Realme GT8 5G 12/256GB": 1795950774.140443,
     "MAONO T5 Wireless Mic": 1795950803.8092916,
     "Digital Weight Scale": 1795954437.2204785,
-    "SounPeats Space": 1796055190.6617765,
+    "SounPeats Space": 1796212948.4648871,
     "Ajazz NJ08 PAW3311  12800DPI": 1795968202.9523904,
     "Adapter Type C to A": 1795969125.1059716,
     "Redmi Note 17 4G (8/256GB)": 1795970225.8141196,
@@ -5075,7 +5075,6 @@
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034
   },
   "published_post_keys": [
-    "zedstoreonline:40602",
     "zedstoreonline:40603",
     "zedstoreonline:40604",
     "zedstoreonline:40605",
@@ -6074,19 +6073,20 @@
     "aniscoupons:36279",
     "aniscoupons:36280",
     "aniscoupons:36281",
-    "aniscoupons:36283"
+    "aniscoupons:36283",
+    "aniscoupons:36284"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796212387.9206247,
+  "last_run_time": 1796212948.4648871,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
       "last_check_time": 1796151904.3898594
     },
     "lodydeals": {
-      "last_message_id": 47094,
-      "last_check_time": 1796208965.2692087
+      "last_message_id": 47095,
+      "last_check_time": 1796212930.626726
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6109,8 +6109,8 @@
       "last_check_time": 1796212569.5494626
     },
     "aniscoupons": {
-      "last_message_id": 36283,
-      "last_check_time": 1796212390.0392992
+      "last_message_id": 36284,
+      "last_check_time": 1796212950.6133482
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43268,6 +43268,16 @@
       "price": 206.16,
       "timestamp": 1796212387.9206247,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36284": {
+      "channel_msg_id": 4613,
+      "product_id": "1005006307798542",
+      "title": "SounPeats Space",
+      "channel": "aniscoupons",
+      "source_msg_id": 36284,
+      "price": 35.0,
+      "timestamp": 1796212948.4648871,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43276,17 +43286,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796212391.3748562,
+    "last_deal_post_time": 1796212951.9977221,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796212754.710824,
+    "last_sweep_time": 1796212962.8062766,
     "last_sweep_times": {
-      "algeria": 1796212749.2140436,
-      "france": 1796212754.710824
+      "algeria": 1796212951.9287574,
+      "france": 1796212962.8062766
     },
     "last_deal_post_times": {
-      "algeria": 1796212391.3748562
+      "algeria": 1796212951.9977221
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46630,7 +46640,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40498",
     "aniscoupons:35385",
     "aniscoupons:35384",
     "bnddeals:51372",
@@ -47629,7 +47638,8 @@
     "lodydeals:47094",
     "zedstoreonline:41254",
     "aniscoupons:36282",
-    "zedstoreonline:41255"
+    "zedstoreonline:41255",
+    "lodydeals:47095"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48493,6 +48503,13 @@
         "channel": "aniscoupons",
         "ts": 1796212384.291458,
         "price": 206.16
+      }
+    ],
+    "1005006307798542": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796212935.472883,
+        "price": 35.0
       }
     ]
   },
