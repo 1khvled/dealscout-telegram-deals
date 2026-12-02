@@ -1310,7 +1310,7 @@
     "1005007767322935": 1791975934.9659944,
     "1005012571601398": 1794657860.5278585,
     "1005013054007275": 1794946431.3978004,
-    "1005011899097443": 1796126202.6054418,
+    "1005011899097443": 1796233641.8892176,
     "1005012865117890": 1793613385.3577175,
     "1005010733227481": 1792156757.9443583,
     "1005006281667276": 1792157892.9621794,
@@ -1864,7 +1864,7 @@
     "1005013288890301": 1794477157.5349603,
     "1005013089015192": 1795185813.1399975,
     "1005009278114794": 1794647237.7084959,
-    "1005010210432531": 1796149206.3808906,
+    "1005010210432531": 1796233633.6116438,
     "1005013422894128": 1795874619.5761664,
     "1005010297094897": 1794657082.5305285,
     "1005009012821000": 1794502225.0175712,
@@ -3913,7 +3913,7 @@
     "ماوس لاسلكي فخم Scyrox V8S Wireless 8K": 1794946431.3978004,
     "Used AMD Ryzen 5 7600X R5 7600X 4.7GHz CPU Processor 6-Core 12-Thread 5NM": 1791992945.451545,
     "Rocoren 100W Type-C to USB Fast Charging 0.5M": 1791992975.2913277,
-    "Acinaci J11 Gaming Headset": 1796126202.6054418,
+    "Acinaci J11 Gaming Headset": 1796233641.8892176,
     "Realme 14 Pro Global (12/256)": 1792007168.2612865,
     "Anker Soundcore Select 4 Go Bluetooth Speaker": 1792007180.6836498,
     "OnePlus Turbo 6V  8/256": 1796058135.663584,
@@ -4766,7 +4766,7 @@
     "DOOV R77 4G Touch 3/32GB": 1795023205.68955,
     "SOMNAMBULIST SSD 120GB": 1795546171.2788475,
     "Kodak SD Card 128GB": 1795072599.5014904,
-    "realme P4 Lite 4/128GB": 1796053358.8778205,
+    "realme P4 Lite 4/128GB": 1796233633.6116438,
     "12V Cordless Electric Angle Grinder": 1795077186.2578824,
     "Nothing Buds 2a": 1795088201.579061,
     "BASEUS GH02 gaming wireless headphone": 1795078474.5893383,
@@ -5105,8 +5105,6 @@
     "2⃣ Lenovo LE257": 1796233279.3389957
   },
   "published_post_keys": [
-    "aniscoupons:35571",
-    "zedstoreonline:40639",
     "ecksdeal:6129",
     "ecksdeal:6130",
     "zedstoreonline:40640",
@@ -6104,19 +6102,21 @@
     "aniscoupons:36316",
     "zedstoreonline:41282",
     "zedstoreonline:41283",
-    "aniscoupons:36317"
+    "aniscoupons:36317",
+    "zedstoreonline:41284",
+    "aniscoupons:36318"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796233279.3389957,
+  "last_run_time": 1796233641.8892176,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
       "last_check_time": 1796213825.7397685
     },
     "lodydeals": {
-      "last_message_id": 47120,
-      "last_check_time": 1796232181.79806
+      "last_message_id": 47121,
+      "last_check_time": 1796233624.5646758
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6135,12 +6135,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41283,
-      "last_check_time": 1796233271.8011029
+      "last_message_id": 41284,
+      "last_check_time": 1796233635.7603204
     },
     "aniscoupons": {
-      "last_message_id": 36317,
-      "last_check_time": 1796233281.5085359
+      "last_message_id": 36318,
+      "last_check_time": 1796233644.05603
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -6347,7 +6347,7 @@
     "1005009275536960": 14.72,
     "1005007767322935": 21.61,
     "1005013054007275": 53.59,
-    "1005011899097443": 8.72,
+    "1005011899097443": 8.7,
     "1005010428947440": 20.2,
     "1005010733227481": 285.4,
     "1005006281667276": 33.2,
@@ -43742,6 +43742,26 @@
       "price": 6.4,
       "timestamp": 1796233279.3389957,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41284": {
+      "channel_msg_id": 4658,
+      "product_id": "1005010210432531",
+      "title": "realme P4 Lite 4/128GB",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41284,
+      "price": 133.8,
+      "timestamp": 1796233633.6116438,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36318": {
+      "channel_msg_id": 4659,
+      "product_id": "1005011899097443",
+      "title": "Acinaci J11 Gaming Headset",
+      "channel": "aniscoupons",
+      "source_msg_id": 36318,
+      "price": 8.7,
+      "timestamp": 1796233641.8892176,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43750,17 +43770,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796233282.8386374,
+    "last_deal_post_time": 1796233645.1696973,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796233449.1076021,
+    "last_sweep_time": 1796233650.56126,
     "last_sweep_times": {
-      "algeria": 1796233444.5147583,
-      "france": 1796233449.1076021
+      "algeria": 1796233645.1098235,
+      "france": 1796233650.56126
     },
     "last_deal_post_times": {
-      "algeria": 1796233282.8386374
+      "algeria": 1796233645.1696973
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43999,7 +44019,7 @@
     "1005009275536960": "lodydeals",
     "1005007767322935": "lodydeals",
     "1005013054007275": "ecksdeal",
-    "1005011899097443": "lodydeals",
+    "1005011899097443": "aniscoupons",
     "1005010428947440": "zedstoreonline",
     "1005010733227481": "megaphonna",
     "1005006281667276": "zedstoreonline",
@@ -44029,7 +44049,7 @@
     "9998887185": "test_channel",
     "1005013137396211": "bnddeals",
     "1005012575455222": "bnddeals",
-    "1005010210432531": "aniscoupons",
+    "1005010210432531": "zedstoreonline",
     "9998888020": "test_channel",
     "9998888253": "test_channel",
     "1005010266487244": "aniscoupons",
@@ -45129,7 +45149,7 @@
     "ماوس لاسلكي فخم Scyrox V8S Wireless 8K": "ecksdeal",
     "Used AMD Ryzen 5 7600X R5 7600X 4.7GHz CPU Processor 6-Core 12-Thread 5NM": "pcgamingpart",
     "Rocoren 100W Type-C to USB Fast Charging 0.5M": "couponsglobal",
-    "Acinaci J11 Gaming Headset": "lodydeals",
+    "Acinaci J11 Gaming Headset": "aniscoupons",
     "Realme 14 Pro Global (12/256)": "aniscoupons",
     "Anker Soundcore Select 4 Go Bluetooth Speaker": "couponsglobal",
     "OnePlus Turbo 6V  8/256": "zedstoreonline",
@@ -47113,13 +47133,12 @@
     "LAUNCH_ALERT_black_friday_and_cyber_monday_202611",
     "LAUNCH_ALERT_choice_day_d_cembre_202612"
   ],
-  "last_card_affiliate_time_dz": 1796147043.583116,
-  "card_affiliate_variant_idx_dz": 0,
+  "last_card_affiliate_time_dz": 1796233617.8975685,
+  "card_affiliate_variant_idx_dz": 1,
   "last_tajmi3at_published_time": 1793910650.2404215,
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46758",
     "lodydeals:46759",
     "zedstoreonline:40525",
     "zedstoreonline:40526",
@@ -48118,7 +48137,8 @@
     "zedstoreonline:41279",
     "lodydeals:47120",
     "zedstoreonline:41280",
-    "zedstoreonline:41281"
+    "zedstoreonline:41281",
+    "lodydeals:47121"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49277,6 +49297,20 @@
         "channel": "aniscoupons",
         "ts": 1796233275.791407,
         "price": 6.4
+      }
+    ],
+    "1005010210432531": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796233629.8381484,
+        "price": 133.8
+      }
+    ],
+    "1005011899097443": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796233638.0996952,
+        "price": 8.7
       }
     ]
   },
