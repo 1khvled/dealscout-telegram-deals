@@ -1738,7 +1738,7 @@
     "9998887107": 1793967108.0014687,
     "9998887678": 1793967678.8184059,
     "9998887703": 1793967703.2348685,
-    "1005008708333999": 1796120947.0597079,
+    "1005008708333999": 1796201958.8110087,
     "1005012254132930": 1796052986.335522,
     "1005013028124905": 1796054817.5490806,
     "1005012691642623": 1794074230.5173922,
@@ -4714,7 +4714,7 @@
     "realme P4 Power 8/256GB": 1796051166.5355685,
     "HONGTOP H20PRO TV Box 2/16GB": 1794845239.5606787,
     "Xiaomi Redmi Note 17 5G Global Version 6/256GB": 1794914021.5924346,
-    "Realme C100d": 1796120947.0597079,
+    "Realme C100d": 1796201958.8110087,
     "AMD Ryzen 5 5600X": 1794852895.9711866,
     "FIFINE K688 USB/XLR Dynamic": 1794852901.0609643,
     "NEW AMD R5 9600X CPU RYZNE 5 9600X Desktop Game Processor No Fan": 1794852909.5572178,
@@ -5061,7 +5061,6 @@
     "WALRAM Nvme 512GB": 1796198171.144658
   },
   "published_post_keys": [
-    "aniscoupons:35523",
     "aniscoupons:35524",
     "aniscoupons:35525",
     "zedstoreonline:40591",
@@ -6060,11 +6059,12 @@
     "aniscoupons:36255",
     "aniscoupons:36256",
     "aniscoupons:36257",
-    "aniscoupons:36259"
+    "aniscoupons:36259",
+    "aniscoupons:36260"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796201594.9457898,
+  "last_run_time": 1796201958.8110087,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6095,8 +6095,8 @@
       "last_check_time": 1796201762.8044279
     },
     "aniscoupons": {
-      "last_message_id": 36259,
-      "last_check_time": 1796201597.0501235
+      "last_message_id": 36260,
+      "last_check_time": 1796201960.915847
     },
     "bnddeals": {
       "last_message_id": 51488,
@@ -42972,6 +42972,16 @@
       "price": 14.5,
       "timestamp": 1796201594.9457898,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36260": {
+      "channel_msg_id": 4585,
+      "product_id": "1005008708333999",
+      "title": "Realme C100d",
+      "channel": "aniscoupons",
+      "source_msg_id": 36260,
+      "price": 138.7,
+      "timestamp": 1796201958.8110087,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -42980,17 +42990,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796201598.3504431,
+    "last_deal_post_time": 1796201962.2047136,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796201769.2278922,
+    "last_sweep_time": 1796201968.7122414,
     "last_sweep_times": {
-      "algeria": 1796201764.77431,
-      "france": 1796201769.2278922
+      "algeria": 1796201962.1567562,
+      "france": 1796201968.7122414
     },
     "last_deal_post_times": {
-      "algeria": 1796201598.3504431
+      "algeria": 1796201962.2047136
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48028,6 +48038,13 @@
         "channel": "aniscoupons",
         "ts": 1796201591.4687865,
         "price": 14.5
+      }
+    ],
+    "1005008708333999": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796201954.847845,
+        "price": 138.7
       }
     ]
   },
