@@ -2000,7 +2000,7 @@
     "1005007893508418": 1795381174.309368,
     "1005004433755802": 1795382836.9089916,
     "1005013572353302": 1796050419.5155776,
-    "1005012172081619": 1796137148.5733645,
+    "1005012172081619": 1796209868.3835084,
     "1005007869625249": 1795794071.5091987,
     "1005013572273568": 1795951502.8143306,
     "COUPONBULLETIN_lodydeals_46823": 1795474088.8029113,
@@ -4835,7 +4835,7 @@
     "WALRAM 2.5  sata 512GB": 1796197629.339301,
     "Zeblaze Btalk 4 Pro": 1796019046.6932592,
     "HONOR Earbuds X10 Play": 1796050419.5155776,
-    "OPPO Enco Buds3 Pro True Wireless Earbuds": 1796137148.5733645,
+    "OPPO Enco Buds3 Pro True Wireless Earbuds": 1796209868.3835084,
     "Zeblaze Btalk 4 Pro Voice Calling Amoled": 1795463758.3094215,
     "CUSU RAM DDR4 3200MHz 16GB": 1795794071.5091987,
     "BOYA Mini 2 Wireless Lavalier Microphone": 1795466729.299068,
@@ -5075,7 +5075,6 @@
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034
   },
   "published_post_keys": [
-    "lodydeals:46836",
     "lodydeals:46837",
     "lodydeals:46838",
     "zedstoreonline:40601",
@@ -6074,11 +6073,12 @@
     "zedstoreonline:41253",
     "aniscoupons:36277",
     "lodydeals:47094",
-    "aniscoupons:36278"
+    "aniscoupons:36278",
+    "aniscoupons:36279"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796209507.6362078,
+  "last_run_time": 1796209868.3835084,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6109,8 +6109,8 @@
       "last_check_time": 1796209503.0112689
     },
     "aniscoupons": {
-      "last_message_id": 36278,
-      "last_check_time": 1796209509.7535605
+      "last_message_id": 36279,
+      "last_check_time": 1796209870.5272615
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43228,6 +43228,16 @@
       "price": 30.9,
       "timestamp": 1796209507.6362078,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36279": {
+      "channel_msg_id": 4609,
+      "product_id": "1005012172081619",
+      "title": "OPPO Enco Buds3 Pro True Wireless Earbuds",
+      "channel": "aniscoupons",
+      "source_msg_id": 36279,
+      "price": 22.49,
+      "timestamp": 1796209868.3835084,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43236,17 +43246,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796209510.8701499,
+    "last_deal_post_time": 1796209872.0471966,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796209702.8071835,
+    "last_sweep_time": 1796209876.4246938,
     "last_sweep_times": {
-      "algeria": 1796209688.7518034,
-      "france": 1796209702.8071835
+      "algeria": 1796209871.9814596,
+      "france": 1796209876.4246938
     },
     "last_deal_post_times": {
-      "algeria": 1796209510.8701499
+      "algeria": 1796209872.0471966
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48420,6 +48430,13 @@
         "channel": "aniscoupons",
         "ts": 1796209504.7767148,
         "price": 30.9
+      }
+    ],
+    "1005012172081619": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796209865.4164655,
+        "price": 22.49
       }
     ]
   },
