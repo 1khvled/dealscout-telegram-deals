@@ -1130,7 +1130,7 @@
     "9998883531": 1790943531.551938,
     "1005010111014453": 1790943633.9774187,
     "1005009828161174": 1791031550.2120771,
-    "1005009281115306": 1796127712.1722736,
+    "1005009281115306": 1796208067.6378696,
     "1005011797801269": 1791203753.790013,
     "1005007168829266": 1795081619.0346873,
     "1005012406142215": 1796075606.4408033,
@@ -3678,7 +3678,7 @@
     "سماعات اذن فخمة  Moondrop Chu 3 IEM": 1795864338.4983184,
     "4G LTE Wireless USB 150Mbps": 1794057675.8729835,
     "Curren 8455 Men's Quartz": 1790943640.1460688,
-    "ATTACK SHARK X11SE": 1796127712.1722736,
+    "ATTACK SHARK X11SE": 1796208067.6378696,
     "CMF Watch 3 Pro AMOLED": 1795877025.9929085,
     "Redmi Note 17 5G   6/256": 1790943667.90417,
     "Baseus USB Type C Charger 20W": 1791102355.4991398,
@@ -5071,7 +5071,6 @@
     "Oreton M.2 2280 NVMe 1TB": 1796204826.6013842
   },
   "published_post_keys": [
-    "lodydeals:46827",
     "lodydeals:46828",
     "lodydeals:46831",
     "lodydeals:46832",
@@ -6070,11 +6069,12 @@
     "aniscoupons:36273",
     "aniscoupons:36274",
     "lodydeals:47093",
-    "aniscoupons:36275"
+    "aniscoupons:36275",
+    "aniscoupons:36276"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796207715.2293124,
+  "last_run_time": 1796208067.6378696,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6101,12 +6101,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41250,
-      "last_check_time": 1796207889.1177788
+      "last_message_id": 41251,
+      "last_check_time": 1796208062.6052191
     },
     "aniscoupons": {
-      "last_message_id": 36275,
-      "last_check_time": 1796207717.4188993
+      "last_message_id": 36276,
+      "last_check_time": 1796208069.7126803
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43164,6 +43164,16 @@
       "price": 280.0,
       "timestamp": 1796207715.2293124,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36276": {
+      "channel_msg_id": 4603,
+      "product_id": "1005009281115306",
+      "title": "ATTACK SHARK X11SE",
+      "channel": "aniscoupons",
+      "source_msg_id": 36276,
+      "price": 11.75,
+      "timestamp": 1796208067.6378696,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43172,17 +43182,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796207718.7384648,
+    "last_deal_post_time": 1796208070.6468801,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796207897.0727353,
+    "last_sweep_time": 1796208075.6836576,
     "last_sweep_times": {
-      "algeria": 1796207891.3277817,
-      "france": 1796207897.0727353
+      "algeria": 1796208070.6061468,
+      "france": 1796208075.6836576
     },
     "last_deal_post_times": {
-      "algeria": 1796207718.7384648
+      "algeria": 1796208070.6468801
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -43213,7 +43223,7 @@
     "9998883531": "test_channel",
     "1005010111014453": "lodydeals",
     "1005009828161174": "couponsglobal",
-    "1005009281115306": "lodydeals",
+    "1005009281115306": "aniscoupons",
     "1005011797801269": "couponsglobal",
     "1005012973772517": "lodydeals",
     "1005007168829266": "bnddeals",
@@ -44295,7 +44305,7 @@
     "سماعات اذن فخمة  Moondrop Chu 3 IEM": "ecksdeal",
     "4G LTE Wireless USB 150Mbps": "lodydeals",
     "Curren 8455 Men's Quartz": "lodydeals",
-    "ATTACK SHARK X11SE": "lodydeals",
+    "ATTACK SHARK X11SE": "aniscoupons",
     "CMF Watch 3 Pro AMOLED": "lodydeals",
     "Redmi Note 17 5G   6/256": "zedstoreonline",
     "Baseus USB Type C Charger 20W": "aniscoupons",
@@ -46524,7 +46534,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46724",
     "lodydeals:46725",
     "zedstoreonline:40495",
     "bnddeals:51371",
@@ -47523,7 +47532,8 @@
     "zedstoreonline:41247",
     "zedstoreonline:41248",
     "zedstoreonline:41249",
-    "zedstoreonline:41250"
+    "zedstoreonline:41250",
+    "zedstoreonline:41251"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48319,6 +48329,13 @@
         "channel": "aniscoupons",
         "ts": 1796207711.9617116,
         "price": 280.0
+      }
+    ],
+    "1005009281115306": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796208064.0349364,
+        "price": 11.75
       }
     ]
   },
