@@ -1726,7 +1726,7 @@
     "1005006972551834": 1793793774.6743867,
     "1005010169268165": 1795880491.1723037,
     "1005010702038861": 1794935200.9462438,
-    "1005009313079431": 1796197629.339301,
+    "1005009313079431": 1796213296.1722121,
     "1005010702511858": 1795011758.367623,
     "1005008554218453": 1793908979.1776278,
     "1005012499433797": 1794683885.7547128,
@@ -4832,7 +4832,7 @@
     "KOOTION SATA 3 SSD": 1795501558.4890077,
     "OPPO A7 Pro Max 8/128": 1795603047.258251,
     "CMF Buds Neo Titanium": 1796207700.7705872,
-    "WALRAM 2.5  sata 512GB": 1796197629.339301,
+    "WALRAM 2.5  sata 512GB": 1796213296.1722121,
     "Zeblaze Btalk 4 Pro": 1796019046.6932592,
     "HONOR Earbuds X10 Play": 1796050419.5155776,
     "OPPO Enco Buds3 Pro True Wireless Earbuds": 1796209868.3835084,
@@ -5075,7 +5075,6 @@
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034
   },
   "published_post_keys": [
-    "zedstoreonline:40603",
     "zedstoreonline:40604",
     "zedstoreonline:40605",
     "zedstoreonline:40606",
@@ -6074,11 +6073,12 @@
     "aniscoupons:36280",
     "aniscoupons:36281",
     "aniscoupons:36283",
-    "aniscoupons:36284"
+    "aniscoupons:36284",
+    "aniscoupons:36285"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796212948.4648871,
+  "last_run_time": 1796213296.1722121,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6109,8 +6109,8 @@
       "last_check_time": 1796212569.5494626
     },
     "aniscoupons": {
-      "last_message_id": 36284,
-      "last_check_time": 1796212950.6133482
+      "last_message_id": 36285,
+      "last_check_time": 1796213298.2689888
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43278,6 +43278,16 @@
       "price": 35.0,
       "timestamp": 1796212948.4648871,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36285": {
+      "channel_msg_id": 4614,
+      "product_id": "1005009313079431",
+      "title": "WALRAM 2.5  sata 512GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36285,
+      "price": 33.38,
+      "timestamp": 1796213296.1722121,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43286,17 +43296,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796212951.9977221,
+    "last_deal_post_time": 1796213299.4427156,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796213105.7628086,
+    "last_sweep_time": 1796213304.3734486,
     "last_sweep_times": {
-      "algeria": 1796213101.3830276,
-      "france": 1796213105.7628086
+      "algeria": 1796213299.3986106,
+      "france": 1796213304.3734486
     },
     "last_deal_post_times": {
-      "algeria": 1796212951.9977221
+      "algeria": 1796213299.4427156
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48232,6 +48242,11 @@
       {
         "channel": "lodydeals",
         "ts": 1796202482.7899864,
+        "price": 33.38
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796213292.8815653,
         "price": 33.38
       }
     ],
