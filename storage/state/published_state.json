@@ -1749,7 +1749,7 @@
     "1005007469003552": 1795257430.9310815,
     "1005010041181003": 1794994376.6272743,
     "1005010265542567": 1794131426.95932,
-    "1005003156756854": 1796125591.2779176,
+    "1005003156756854": 1796219588.23447,
     "1005010142208108": 1794753124.2973137,
     "1005008534907844": 1795950803.8092916,
     "1005009577554629": 1793987289.8200357,
@@ -4454,7 +4454,7 @@
     "ميكروفون Ulanzi A100 لاسلكي صغير": 1795257430.9310815,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 1TB": 1794994376.6272743,
     "Ulanzi A200 Mini Wireless Lavalier Microphone": 1794131426.95932,
-    "حامل هاتف Ulanzi ST-06S": 1796125591.2779176,
+    "حامل هاتف Ulanzi ST-06S": 1796219588.23447,
     "AULA MINI60 HE PRO": 1794753124.2973137,
     "Maono Wave T5 Wireless Mic": 1793987285.4130383,
     "SAMSUNG DDR3 8GB 1600v": 1793987289.8200357,
@@ -5075,7 +5075,6 @@
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034
   },
   "published_post_keys": [
-    "aniscoupons:35546",
     "aniscoupons:35547",
     "aniscoupons:35550",
     "aniscoupons:35552",
@@ -6074,11 +6073,12 @@
     "aniscoupons:36291",
     "aniscoupons:36292",
     "aniscoupons:36293",
-    "aniscoupons:36294"
+    "aniscoupons:36294",
+    "zedstoreonline:41257"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796217787.8536062,
+  "last_run_time": 1796219588.23447,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6201,
@@ -6105,8 +6105,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41256,
-      "last_check_time": 1796215995.4840515
+      "last_message_id": 41257,
+      "last_check_time": 1796219590.3285077
     },
     "aniscoupons": {
       "last_message_id": 36294,
@@ -43378,6 +43378,16 @@
       "price": 37.57,
       "timestamp": 1796217787.8536062,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41257": {
+      "channel_msg_id": 4624,
+      "product_id": "1005003156756854",
+      "title": "حامل هاتف Ulanzi ST-06S",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41257,
+      "price": 11.2,
+      "timestamp": 1796219588.23447,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43386,17 +43396,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796217791.456407,
+    "last_deal_post_time": 1796219591.976158,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796219418.0520017,
+    "last_sweep_time": 1796219596.7949648,
     "last_sweep_times": {
-      "algeria": 1796219411.7128823,
-      "france": 1796219418.0520017
+      "algeria": 1796219591.9345639,
+      "france": 1796219596.7949648
     },
     "last_deal_post_times": {
-      "algeria": 1796217791.456407
+      "algeria": 1796219591.976158
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -48681,6 +48691,13 @@
         "channel": "aniscoupons",
         "ts": 1796217784.6547685,
         "price": 37.57
+      }
+    ],
+    "1005003156756854": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796219585.0550315,
+        "price": 11.2
       }
     ]
   },
