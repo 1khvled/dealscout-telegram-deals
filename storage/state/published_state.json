@@ -1635,7 +1635,7 @@
     "1005013438789813": 1793569553.2022223,
     "1005012823102793": 1793569904.419889,
     "1005012773302941": 1796198537.6693177,
-    "1005008430147176": 1796125602.2634423,
+    "1005008430147176": 1796204483.694123,
     "1005011742851856": 1795948930.8511684,
     "1005006304425302": 1793656107.995781,
     "1005010487426245": 1793573558.2913802,
@@ -5034,7 +5034,7 @@
     "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي": 1796056484.285143,
     "Lenovo Legion Y70 2026 Gaming 12/512": 1796057589.526915,
     "مقياس حرارة ذكي مزوّد بمسبار معدني يُستخدم لقياس درجة الحرارة": 1796058686.1380436,
-    "MACHENIKE G1 Wireless": 1796125602.2634423,
+    "MACHENIKE G1 Wireless": 1796204483.694123,
     "ساعة من علامة VA VA VOOM⌚": 1796062564.4370735,
     "سماعات احترافية مخصصة للاستماع الدقيق ومراقبة الصوت أثناء": 1796064199.4946666,
     "POEDAGAR 785    5.4": 1796066787.1772182,
@@ -5063,7 +5063,6 @@
     "SounPeats Air6 HS": 1796202502.2132323
   },
   "published_post_keys": [
-    "aniscoupons:35535",
     "lodydeals:46821",
     "bnddeals:51401",
     "lodydeals:46823",
@@ -6062,11 +6061,12 @@
     "aniscoupons:36264",
     "aniscoupons:36265",
     "aniscoupons:36266",
-    "aniscoupons:36267"
+    "aniscoupons:36267",
+    "aniscoupons:36269"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796203929.3728528,
+  "last_run_time": 1796204483.694123,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6200,
@@ -6093,12 +6093,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41239,
-      "last_check_time": 1796204288.1794207
+      "last_message_id": 41241,
+      "last_check_time": 1796204478.512006
     },
     "aniscoupons": {
-      "last_message_id": 36268,
-      "last_check_time": 1796204288.8970554
+      "last_message_id": 36269,
+      "last_check_time": 1796204485.829613
     },
     "bnddeals": {
       "last_message_id": 51489,
@@ -43074,6 +43074,16 @@
       "price": 22.0,
       "timestamp": 1796203929.3728528,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36269": {
+      "channel_msg_id": 4595,
+      "product_id": "1005008430147176",
+      "title": "MACHENIKE G1 Wireless",
+      "channel": "aniscoupons",
+      "source_msg_id": 36269,
+      "price": 20.56,
+      "timestamp": 1796204483.694123,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -43082,17 +43092,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796203932.808314,
+    "last_deal_post_time": 1796204487.2290332,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796204293.599339,
+    "last_sweep_time": 1796204499.697168,
     "last_sweep_times": {
-      "algeria": 1796204289.6451774,
-      "france": 1796204293.599339
+      "algeria": 1796204487.1691256,
+      "france": 1796204499.697168
     },
     "last_deal_post_times": {
-      "algeria": 1796203932.808314
+      "algeria": 1796204487.2290332
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -46430,8 +46440,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40488",
-    "zedstoreonline:40489",
     "aniscoupons:35376",
     "lodydeals:46720",
     "zedstoreonline:40490",
@@ -47429,7 +47437,9 @@
     "zedstoreonline:41237",
     "zedstoreonline:41238",
     "zedstoreonline:41239",
-    "aniscoupons:36268"
+    "aniscoupons:36268",
+    "zedstoreonline:41240",
+    "zedstoreonline:41241"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -48028,11 +48038,6 @@
     "1005012726037568": [
       {
         "channel": "aniscoupons",
-        "ts": 1796161081.9506605,
-        "price": 6.5
-      },
-      {
-        "channel": "aniscoupons",
         "ts": 1796165943.562248,
         "price": 6.5
       },
@@ -48192,6 +48197,13 @@
         "channel": "aniscoupons",
         "ts": 1796203926.287379,
         "price": 22.0
+      }
+    ],
+    "1005008430147176": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796204480.251075,
+        "price": 20.56
       }
     ]
   },
