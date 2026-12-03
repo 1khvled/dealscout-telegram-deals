@@ -2132,7 +2132,7 @@
     "1005013511170381": 1795950243.5708447,
     "1005013566265068": 1796071371.9603288,
     "1005007987894212": 1795969125.1059716,
-    "1005012801344678": 1796212387.9206247,
+    "1005012801344678": 1796294123.5337887,
     "1005006022670718": 1796202494.8068316,
     "1005010759680003": 1796248584.367024,
     "TAJMI3AT_lodydeals_47054": 1795978136.5399933,
@@ -5087,7 +5087,7 @@
     "Ajazz NJ08 RGB PAW3311": 1796049509.0854795,
     "1.8L STEEL ELECTRIC KETTLE": 1796050059.1435208,
     "Zeblaze Btalk 4 Pro AMOLED": 1796050788.5719788,
-    "Redmi Note 17 4G": 1796212387.9206247,
+    "Redmi Note 17 4G": 1796294123.5337887,
     "سيارة سباق صغيرة وتحكم عن بُعد": 1796053641.5934675,
     "جهاز إزالة الشعر بتقنية الضوء النبضي المكثف IPL": 1796056108.1614988,
     "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي": 1796056484.285143,
@@ -5147,7 +5147,6 @@
     "Lenovo LE253 Headphones": 1796293931.155751
   },
   "published_post_keys": [
-    "zedstoreonline:40668",
     "aniscoupons:35606",
     "aniscoupons:35607",
     "aniscoupons:35609",
@@ -6146,11 +6145,12 @@
     "lodydeals:47142",
     "aniscoupons:36363",
     "lodydeals:47143",
-    "lodydeals:47144"
+    "lodydeals:47144",
+    "aniscoupons:36364"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796293931.155751,
+  "last_run_time": 1796294123.5337887,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
@@ -6177,12 +6177,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41327,
-      "last_check_time": 1796293590.3530734
+      "last_message_id": 41328,
+      "last_check_time": 1796294111.598818
     },
     "aniscoupons": {
-      "last_message_id": 36363,
-      "last_check_time": 1796293404.031184
+      "last_message_id": 36364,
+      "last_check_time": 1796294125.682392
     },
     "bnddeals": {
       "last_message_id": 51494,
@@ -44249,6 +44249,16 @@
       "price": 3.78,
       "timestamp": 1796293931.155751,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36364": {
+      "channel_msg_id": 4705,
+      "product_id": "1005012801344678",
+      "title": "Redmi Note 17 4G",
+      "channel": "aniscoupons",
+      "source_msg_id": 36364,
+      "price": 206.16,
+      "timestamp": 1796294123.5337887,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44257,17 +44267,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796293937.6048665,
+    "last_deal_post_time": 1796294127.1950226,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796293954.470166,
+    "last_sweep_time": 1796294133.5113878,
     "last_sweep_times": {
-      "algeria": 1796293937.5459297,
-      "france": 1796293954.470166
+      "algeria": 1796294127.1280065,
+      "france": 1796294133.5113878
     },
     "last_deal_post_times": {
-      "algeria": 1796293937.6048665
+      "algeria": 1796294127.1950226
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -47647,7 +47657,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46803",
     "zedstoreonline:40567",
     "lodydeals:46804",
     "lodydeals:46805",
@@ -48646,7 +48655,8 @@
     "zedstoreonline:41324",
     "zedstoreonline:41325",
     "zedstoreonline:41326",
-    "zedstoreonline:41327"
+    "zedstoreonline:41327",
+    "zedstoreonline:41328"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49376,6 +49386,13 @@
         "channel": "lodydeals",
         "ts": 1796293565.7663014,
         "price": 362.23
+      }
+    ],
+    "1005012801344678": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796294113.6750927,
+        "price": 206.16
       }
     ]
   },
