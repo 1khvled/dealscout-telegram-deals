@@ -1101,7 +1101,8 @@
     "TAJMI3AT_aniscoupons_36401",
     "TAJMI3AT_lodydeals_47161",
     "TAJMI3AT_lodydeals_47164",
-    "1005013523117156"
+    "1005013523117156",
+    "TAJMI3AT_zedstoreonline_41398"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2223,7 +2224,8 @@
     "TAJMI3AT_aniscoupons_36401": 1796323656.8462315,
     "TAJMI3AT_lodydeals_47161": 1796326691.1521914,
     "TAJMI3AT_lodydeals_47164": 1796327424.4896233,
-    "1005013523117156": 1796329403.4031224
+    "1005013523117156": 1796329403.4031224,
+    "TAJMI3AT_zedstoreonline_41398": 1796336588.0814562
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -3712,7 +3714,8 @@
     "جهاز تلحيم     ☄️☄️",
     "⚡️تجميعة معالجات Ryzen 🔥",
     "Delux M800mini",
-    "EasySMX X05 Pro Wireless"
+    "EasySMX X05 Pro Wireless",
+    "📣 تجميعة عروض SSD من علامات مختلفة ."
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5206,10 +5209,10 @@
     "جهاز تلحيم     ☄️☄️": 1796326886.0008085,
     "⚡️تجميعة معالجات Ryzen 🔥": 1796327424.4896233,
     "Delux M800mini": 1796329031.196366,
-    "EasySMX X05 Pro Wireless": 1796330463.3585017
+    "EasySMX X05 Pro Wireless": 1796330463.3585017,
+    "📣 تجميعة عروض SSD من علامات مختلفة .": 1796336588.0814562
   },
   "published_post_keys": [
-    "ecksdeal:6133",
     "ecksdeal:6136",
     "ecksdeal:6137",
     "ecksdeal:6138",
@@ -6208,19 +6211,20 @@
     "aniscoupons:36412",
     "aniscoupons:36413",
     "aniscoupons:36414",
-    "aniscoupons:36415"
+    "aniscoupons:36415",
+    "zedstoreonline:41398"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796334248.8744676,
+  "last_run_time": 1796336588.0814562,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6230,
       "last_check_time": 1796332266.785917
     },
     "lodydeals": {
-      "last_message_id": 47185,
-      "last_check_time": 1796336224.859555
+      "last_message_id": 47186,
+      "last_check_time": 1796336574.9927495
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6239,8 +6243,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41397,
-      "last_check_time": 1796336230.9543767
+      "last_message_id": 41398,
+      "last_check_time": 1796336588.2552006
     },
     "aniscoupons": {
       "last_message_id": 36416,
@@ -45086,6 +45090,16 @@
       "price": 38.9,
       "timestamp": 1796334248.8744676,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41398": {
+      "channel_msg_id": 4782,
+      "product_id": "TAJMI3AT_zedstoreonline_41398",
+      "title": "📣 تجميعة عروض SSD من علامات مختلفة .",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41398,
+      "price": null,
+      "timestamp": 1796336588.0814562,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45094,17 +45108,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796334252.0786743,
+    "last_deal_post_time": 1796336590.0411675,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796336413.104737,
+    "last_sweep_time": 1796336594.6397257,
     "last_sweep_times": {
-      "algeria": 1796336407.926914,
-      "france": 1796336413.104737
+      "algeria": 1796336589.993217,
+      "france": 1796336594.6397257
     },
     "last_deal_post_times": {
-      "algeria": 1796334252.0786743
+      "algeria": 1796336590.0411675
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -46219,7 +46233,8 @@
     "TAJMI3AT_aniscoupons_36401": "aniscoupons",
     "TAJMI3AT_lodydeals_47161": "lodydeals",
     "TAJMI3AT_lodydeals_47164": "lodydeals",
-    "1005013523117156": "aniscoupons"
+    "1005013523117156": "aniscoupons",
+    "TAJMI3AT_zedstoreonline_41398": "zedstoreonline"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -47716,7 +47731,8 @@
     "جهاز تلحيم     ☄️☄️": "aniscoupons",
     "⚡️تجميعة معالجات Ryzen 🔥": "lodydeals",
     "Delux M800mini": "aniscoupons",
-    "EasySMX X05 Pro Wireless": "lodydeals"
+    "EasySMX X05 Pro Wireless": "lodydeals",
+    "📣 تجميعة عروض SSD من علامات مختلفة .": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -48516,8 +48532,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35578",
-    "aniscoupons:35579",
     "aniscoupons:35580",
     "aniscoupons:35582",
     "aniscoupons:35586",
@@ -49515,7 +49529,9 @@
     "aniscoupons:36416",
     "lodydeals:47184",
     "lodydeals:47185",
-    "zedstoreonline:41397"
+    "zedstoreonline:41397",
+    "lodydeals:47186",
+    "zedstoreonline:41398"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -51191,6 +51207,20 @@
         "https://t.me/DzAliexpress0/4527"
       ],
       "timestamp": 1796327424.539893
+    },
+    {
+      "title": "📣 تجميعة عروض SSD من علامات مختلفة .",
+      "links": [
+        "https://s.click.aliexpress.com/e/_c3GDZKct",
+        "https://s.click.aliexpress.com/e/_c3JjHz3F",
+        "https://s.click.aliexpress.com/e/_c3T4Gjo5",
+        "https://s.click.aliexpress.com/e/_c3kK4vtn",
+        "https://s.click.aliexpress.com/e/_c3lLxc5T",
+        "https://s.click.aliexpress.com/e/_c4MECU7X",
+        "https://s.click.aliexpress.com/e/_c4kzLV9n",
+        "https://t.me/DzAliexpress0/4734"
+      ],
+      "timestamp": 1796336588.1257534
     }
   ],
   "published_adhoc_posts": [
