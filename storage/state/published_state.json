@@ -1738,7 +1738,7 @@
     "1005006972551834": 1793793774.6743867,
     "1005010169268165": 1795880491.1723037,
     "1005010702038861": 1794935200.9462438,
-    "1005009313079431": 1796232378.8062384,
+    "1005009313079431": 1796290145.6094618,
     "1005010702511858": 1795011758.367623,
     "1005008554218453": 1793908979.1776278,
     "1005012499433797": 1794683885.7547128,
@@ -4876,7 +4876,7 @@
     "KOOTION SATA 3 SSD": 1795501558.4890077,
     "OPPO A7 Pro Max 8/128": 1795603047.258251,
     "CMF Buds Neo Titanium": 1796207700.7705872,
-    "WALRAM 2.5  sata 512GB": 1796232378.8062384,
+    "WALRAM 2.5  sata 512GB": 1796290145.6094618,
     "Zeblaze Btalk 4 Pro": 1796019046.6932592,
     "HONOR Earbuds X10 Play": 1796050419.5155776,
     "OPPO Enco Buds3 Pro True Wireless Earbuds": 1796209868.3835084,
@@ -5139,7 +5139,6 @@
     "حول البلد الى أستراليا 🇦🇺": 1796256131.7186506
   },
   "published_post_keys": [
-    "zedstoreonline:40656",
     "bnddeals:51410",
     "zedstoreonline:40658",
     "zedstoreonline:40659",
@@ -6138,11 +6137,12 @@
     "aniscoupons:36353",
     "aniscoupons:36354",
     "aniscoupons:36355",
-    "aniscoupons:36356"
+    "aniscoupons:36356",
+    "aniscoupons:36357"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796289076.7714722,
+  "last_run_time": 1796290145.6094618,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
@@ -6173,8 +6173,8 @@
       "last_check_time": 1796289438.4213378
     },
     "aniscoupons": {
-      "last_message_id": 36356,
-      "last_check_time": 1796289078.919302
+      "last_message_id": 36357,
+      "last_check_time": 1796290147.743459
     },
     "bnddeals": {
       "last_message_id": 51493,
@@ -6721,7 +6721,7 @@
     "1005006972551834": 31.07,
     "1005010169268165": 17.3,
     "1005010702038861": 18.12,
-    "1005009313079431": 33.38,
+    "1005009313079431": 38.9,
     "1005010702511858": 59.81,
     "1005008554218453": 52.55,
     "1005012499433797": 134.3,
@@ -44129,6 +44129,16 @@
       "price": 22.4,
       "timestamp": 1796289076.7714722,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36357": {
+      "channel_msg_id": 4693,
+      "product_id": "1005009313079431",
+      "title": "WALRAM 2.5  sata 512GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36357,
+      "price": 38.9,
+      "timestamp": 1796290145.6094618,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44137,17 +44147,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796289083.0918105,
+    "last_deal_post_time": 1796290148.9102273,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796289970.3309164,
+    "last_sweep_time": 1796290153.3095117,
     "last_sweep_times": {
-      "algeria": 1796289966.4517584,
-      "france": 1796289970.3309164
+      "algeria": 1796290148.8517494,
+      "france": 1796290153.3095117
     },
     "last_deal_post_times": {
-      "algeria": 1796289083.0918105
+      "algeria": 1796290148.9102273
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -49219,6 +49229,13 @@
         "channel": "aniscoupons",
         "ts": 1796289073.1291964,
         "price": 22.4
+      }
+    ],
+    "1005009313079431": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796290142.5777333,
+        "price": 38.9
       }
     ]
   },
