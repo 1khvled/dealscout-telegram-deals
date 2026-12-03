@@ -1927,7 +1927,7 @@
     "1005010444603559": 1794675044.3030443,
     "1005012781081420": 1794675219.0916212,
     "1005009806804463": 1794845311.5281317,
-    "1005007096763939": 1795949301.9310791,
+    "1005007096763939": 1796327774.8248172,
     "1005008341428946": 1795023205.68955,
     "1005007173814545": 1794676695.2288063,
     "1005008077424799": 1794748963.317494,
@@ -4772,7 +4772,7 @@
     "Vention Elf E07": 1794675044.3030443,
     "مكبر صوت Awei المغناطيسي اللاسلكي": 1794675219.0916212,
     "HONGTOP P30 PRO Smart Projector": 1794845311.5281317,
-    "H20PRO TV Box 2/16GB": 1795949301.9310791,
+    "H20PRO TV Box 2/16GB": 1796327774.8248172,
     "DOOV R77 4G Touch (3/32GB)": 1794676338.751973,
     "Picun G1 Casque Gaming Sans Fil": 1794676695.2288063,
     "Baseus GH02 Gaming Headphones": 1795116404.8944776,
@@ -5203,7 +5203,6 @@
     "⚡️تجميعة معالجات Ryzen 🔥": 1796327424.4896233
   },
   "published_post_keys": [
-    "aniscoupons:35647",
     "aniscoupons:35648",
     "zedstoreonline:40702",
     "aniscoupons:35650",
@@ -6202,11 +6201,12 @@
     "aniscoupons:36405",
     "aniscoupons:36406",
     "lodydeals:47164",
-    "aniscoupons:36407"
+    "aniscoupons:36407",
+    "aniscoupons:36408"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796327595.0519242,
+  "last_run_time": 1796327774.8248172,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6229,
@@ -6237,8 +6237,8 @@
       "last_check_time": 1796326876.299156
     },
     "aniscoupons": {
-      "last_message_id": 36407,
-      "last_check_time": 1796327597.152391
+      "last_message_id": 36408,
+      "last_check_time": 1796327776.92113
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -44950,6 +44950,16 @@
       "price": 6.0,
       "timestamp": 1796327595.0519242,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36408": {
+      "channel_msg_id": 4772,
+      "product_id": "1005007096763939",
+      "title": "H20PRO TV Box 2/16GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36408,
+      "price": 20.2,
+      "timestamp": 1796327774.8248172,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44958,17 +44968,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796327598.5598304,
+    "last_deal_post_time": 1796327777.7820702,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796327606.4176965,
+    "last_sweep_time": 1796327781.2927794,
     "last_sweep_times": {
-      "algeria": 1796327598.5149384,
-      "france": 1796327606.4176965
+      "algeria": 1796327777.7387388,
+      "france": 1796327781.2927794
     },
     "last_deal_post_times": {
-      "algeria": 1796327598.5598304
+      "algeria": 1796327777.7820702
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -45793,7 +45803,7 @@
     "1005010444603559": "aniscoupons",
     "1005012781081420": "zedstoreonline",
     "1005009806804463": "zedstoreonline",
-    "1005007096763939": "zedstoreonline",
+    "1005007096763939": "aniscoupons",
     "1005008341428946": "lodydeals",
     "1005007173814545": "zedstoreonline",
     "1005008077424799": "zedstoreonline",
@@ -47148,7 +47158,7 @@
     "Vention Elf E07": "aniscoupons",
     "مكبر صوت Awei المغناطيسي اللاسلكي": "zedstoreonline",
     "HONGTOP P30 PRO Smart Projector": "zedstoreonline",
-    "H20PRO TV Box 2/16GB": "zedstoreonline",
+    "H20PRO TV Box 2/16GB": "aniscoupons",
     "DOOV R77 4G Touch (3/32GB)": "aniscoupons",
     "Picun G1 Casque Gaming Sans Fil": "zedstoreonline",
     "Baseus GH02 Gaming Headphones": "aniscoupons",
@@ -50512,6 +50522,13 @@
         "channel": "aniscoupons",
         "ts": 1796327587.1656494,
         "price": 6.0
+      }
+    ],
+    "1005007096763939": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796327769.2570968,
+        "price": 20.2
       }
     ]
   },

@@ -40,8 +40,8 @@
       "ewma": 0.9988
     },
     "aniscoupons": {
-      "seen": 1242,
-      "published": 1116,
+      "seen": 1243,
+      "published": 1117,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1023,
-      "published": 920,
+      "seen": 1024,
+      "published": 921,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1143,6 +1143,7 @@
       19.7,
       19.7,
       19.7,
+      20.2,
       20.2
     ],
     "1005008341428946": [
@@ -2707,23 +2708,15 @@
     ]
   },
   "counters": {
-    "scored": 2687,
-    "verdict_publish": 2591,
+    "scored": 2688,
+    "verdict_publish": 2592,
     "verdict_hold": 95,
     "verdict_skip": 1,
-    "published": 2258,
+    "published": 2259,
     "skipped": 0
   },
-  "score_sum": 197916.19,
+  "score_sum": 197997.98,
   "recent_decisions": [
-    {
-      "ts": 1796142554,
-      "channel": "bnddeals",
-      "category": "other",
-      "product_id": "1005012427640634",
-      "score": 68.91,
-      "verdict": "publish"
-    },
     {
       "ts": 1796143082,
       "channel": "aniscoupons",
@@ -4315,7 +4308,15 @@
       "product_id": "1005006807619368",
       "score": 84.46,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796327769,
+      "channel": "aniscoupons",
+      "category": "other",
+      "product_id": "1005007096763939",
+      "score": 81.79,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796327595.1275516
+  "updated_at": 1796327774.9008734
 }
