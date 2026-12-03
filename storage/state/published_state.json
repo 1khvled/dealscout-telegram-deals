@@ -2194,7 +2194,7 @@
     "1005010706839405": 1796224818.767131,
     "1005012141800074": 1796225551.0021634,
     "TAJMI3AT_aniscoupons_36309": 1796227885.2716665,
-    "1005009806332874": 1796233983.198687,
+    "1005009806332874": 1796309785.141263,
     "TAJMI3AT_aniscoupons_36323": 1796235802.9395425,
     "TAJMI3AT_aniscoupons_36331": 1796240474.515679,
     "TAJMI3AT_zedstoreonline_41298": 1796243529.9431067,
@@ -5139,7 +5139,7 @@
     "😍تــجميعة لأفضــل عــــروض الهواتف": 1796227885.2716665,
     "QCY Buds TWS": 1796230762.29736,
     "2⃣ Lenovo LE257": 1796233279.3389957,
-    "POEDAGAR MEN QUARTZ WATCH": 1796233983.198687,
+    "POEDAGAR MEN QUARTZ WATCH": 1796309785.141263,
     "😍😍تــجميعة عــروض علامة HAYLOU": 1796235802.9395425,
     "Ajazz NJ08 Wireless Gaming Mouse PAW3311 Sensor": 1796237234.9035664,
     "😍تــجميعة عــروض معالجات AMD": 1796240474.515679,
@@ -5157,7 +5157,6 @@
     "Ajazz NJ08 Wireless Gaming Mouse": 1796306720.397392
   },
   "published_post_keys": [
-    "zedstoreonline:40682",
     "aniscoupons:35621",
     "zedstoreonline:40683",
     "zedstoreonline:40684",
@@ -6156,11 +6155,12 @@
     "aniscoupons:36381",
     "aniscoupons:36382",
     "aniscoupons:36385",
-    "aniscoupons:36386"
+    "aniscoupons:36386",
+    "aniscoupons:36388"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796309243.3531282,
+  "last_run_time": 1796309785.141263,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6211,
@@ -6187,12 +6187,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41354,
-      "last_check_time": 1796309589.067646
+      "last_message_id": 41355,
+      "last_check_time": 1796309774.849212
     },
     "aniscoupons": {
-      "last_message_id": 36386,
-      "last_check_time": 1796309245.4483368
+      "last_message_id": 36388,
+      "last_check_time": 1796309787.295736
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -7130,7 +7130,7 @@
     "1005012614920867": 47.3,
     "1005010706839405": 6.5,
     "1005012141800074": 8.85,
-    "1005009806332874": 10.2,
+    "1005009806332874": 10.3,
     "1005013676347075": 4.3,
     "1005007010496211": 4.6,
     "1005007060852078": 6.7,
@@ -44530,6 +44530,16 @@
       "price": 8.7,
       "timestamp": 1796309243.3531282,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36388": {
+      "channel_msg_id": 4732,
+      "product_id": "1005009806332874",
+      "title": "POEDAGAR MEN QUARTZ WATCH",
+      "channel": "aniscoupons",
+      "source_msg_id": 36388,
+      "price": 10.3,
+      "timestamp": 1796309785.141263,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44538,17 +44548,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796309246.3435638,
+    "last_deal_post_time": 1796309788.881421,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796309616.2029989,
+    "last_sweep_time": 1796309794.5584493,
     "last_sweep_times": {
-      "algeria": 1796309594.085542,
-      "france": 1796309616.2029989
+      "algeria": 1796309788.8118515,
+      "france": 1796309794.5584493
     },
     "last_deal_post_times": {
-      "algeria": 1796309246.3435638
+      "algeria": 1796309788.881421
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -47933,7 +47943,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35503",
     "zedstoreonline:40579",
     "aniscoupons:35504",
     "aniscoupons:35506",
@@ -48932,7 +48941,8 @@
     "zedstoreonline:41352",
     "zedstoreonline:41353",
     "aniscoupons:36384",
-    "zedstoreonline:41354"
+    "zedstoreonline:41354",
+    "zedstoreonline:41355"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49860,6 +49870,13 @@
         "channel": "aniscoupons",
         "ts": 1796309230.497042,
         "price": 8.7
+      }
+    ],
+    "1005009806332874": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796309780.145239,
+        "price": 10.3
       }
     ]
   },
