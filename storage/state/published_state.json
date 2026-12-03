@@ -1486,7 +1486,7 @@
     "1005010529440901": 1795889467.708471,
     "1005010035309013": 1793554752.7954907,
     "1005010385472500": 1793448762.165183,
-    "1005011779814585": 1795947478.229915,
+    "1005011779814585": 1796291591.1239097,
     "1005013090910574": 1794340346.0747576,
     "1005012382148199": 1793500800.6950834,
     "1005010158485058": 1793543612.279949,
@@ -4082,7 +4082,7 @@
     "Soundcore by Anker Liberty 4 NC": 1793361932.515627,
     "CUSU SSD SATA 480GB": 1793478749.3947985,
     "New HONOR X9d 12GB+256 Smartphone 6.79'' 120Hz Screen 108MP AI Camera 8300": 1793399585.2177644,
-    "RYZEN 7 9700X": 1795868188.1951969,
+    "RYZEN 7 9700X": 1796291591.1239097,
     "REALME 15T  8/256GB": 1793362007.2094316,
     "HONOR 600 LITE (8/256)": 1793362020.5789406,
     "HONOR 600 (8/256)": 1793467348.0722725,
@@ -5139,7 +5139,6 @@
     "حول البلد الى أستراليا 🇦🇺": 1796256131.7186506
   },
   "published_post_keys": [
-    "zedstoreonline:40659",
     "zedstoreonline:40660",
     "zedstoreonline:40661",
     "zedstoreonline:40663",
@@ -6138,11 +6137,12 @@
     "aniscoupons:36356",
     "aniscoupons:36357",
     "aniscoupons:36358",
-    "aniscoupons:36359"
+    "aniscoupons:36359",
+    "aniscoupons:36360"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796290869.8648849,
+  "last_run_time": 1796291591.1239097,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
@@ -6173,8 +6173,8 @@
       "last_check_time": 1796290679.8944635
     },
     "aniscoupons": {
-      "last_message_id": 36359,
-      "last_check_time": 1796290872.0142682
+      "last_message_id": 36360,
+      "last_check_time": 1796291593.2710147
     },
     "bnddeals": {
       "last_message_id": 51493,
@@ -6488,7 +6488,7 @@
     "1005010529440901": 54.9,
     "1005010035309013": 72.89,
     "1005010385472500": 40.0,
-    "1005011779814585": 191.0,
+    "1005011779814585": 191.7,
     "1005013090910574": 192.7,
     "1005012382148199": 469.0,
     "1005010158485058": 66.5,
@@ -44159,6 +44159,16 @@
       "price": 43.24,
       "timestamp": 1796290869.8648849,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36360": {
+      "channel_msg_id": 4697,
+      "product_id": "1005011779814585",
+      "title": "RYZEN 7 9700X",
+      "channel": "aniscoupons",
+      "source_msg_id": 36360,
+      "price": 191.7,
+      "timestamp": 1796291591.1239097,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44167,17 +44177,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796290873.5284333,
+    "last_deal_post_time": 1796291594.5741713,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796291410.5694172,
+    "last_sweep_time": 1796291599.1150777,
     "last_sweep_times": {
-      "algeria": 1796291404.8358297,
-      "france": 1796291410.5694172
+      "algeria": 1796291594.5074322,
+      "france": 1796291599.1150777
     },
     "last_deal_post_times": {
-      "algeria": 1796290873.5284333
+      "algeria": 1796291594.5741713
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -44585,7 +44595,7 @@
     "1005010529440901": "zedstoreonline",
     "1005010035309013": "lodydeals",
     "1005010385472500": "bnddeals",
-    "1005011779814585": "zedstoreonline",
+    "1005011779814585": "aniscoupons",
     "1005013090910574": "aniscoupons",
     "1005012382148199": "megaphonna",
     "1005010158485058": "lodydeals",
@@ -49270,6 +49280,13 @@
         "channel": "aniscoupons",
         "ts": 1796290865.998895,
         "price": 43.24
+      }
+    ],
+    "1005011779814585": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796291587.970207,
+        "price": 191.7
       }
     ]
   },
