@@ -1763,7 +1763,7 @@
     "9998887107": 1793967108.0014687,
     "9998887678": 1793967678.8184059,
     "9998887703": 1793967703.2348685,
-    "1005008708333999": 1796285464.9949622,
+    "1005008708333999": 1796326336.595812,
     "1005012254132930": 1796052986.335522,
     "1005013028124905": 1796054817.5490806,
     "1005012691642623": 1794074230.5173922,
@@ -4805,7 +4805,7 @@
     "realme P4 Power 8/256GB": 1796051166.5355685,
     "HONGTOP H20PRO TV Box 2/16GB": 1794845239.5606787,
     "Xiaomi Redmi Note 17 5G Global Version 6/256GB": 1794914021.5924346,
-    "Realme C100d": 1796285464.9949622,
+    "Realme C100d": 1796326336.595812,
     "AMD Ryzen 5 5600X": 1794852895.9711866,
     "FIFINE K688 USB/XLR Dynamic": 1794852901.0609643,
     "NEW AMD R5 9600X CPU RYZNE 5 9600X Desktop Game Processor No Fan": 1794852909.5572178,
@@ -5193,7 +5193,6 @@
     "Velec Tv Box Android 14 4/32GB": 1796325065.863065
   },
   "published_post_keys": [
-    "zedstoreonline:40700",
     "aniscoupons:35645",
     "lodydeals:46904",
     "lodydeals:46905",
@@ -6192,11 +6191,12 @@
     "lodydeals:47153",
     "lodydeals:47154",
     "lodydeals:47155",
-    "lodydeals:47156"
+    "lodydeals:47156",
+    "aniscoupons:36404"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796325065.863065,
+  "last_run_time": 1796326336.595812,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6229,
@@ -6223,12 +6223,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41378,
-      "last_check_time": 1796325975.104698
+      "last_message_id": 41379,
+      "last_check_time": 1796326330.5277126
     },
     "aniscoupons": {
-      "last_message_id": 36403,
-      "last_check_time": 1796324896.1720335
+      "last_message_id": 36404,
+      "last_check_time": 1796326338.7507021
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -44870,6 +44870,16 @@
       "price": 25.02,
       "timestamp": 1796325065.863065,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36404": {
+      "channel_msg_id": 4765,
+      "product_id": "1005008708333999",
+      "title": "Realme C100d",
+      "channel": "aniscoupons",
+      "source_msg_id": 36404,
+      "price": 138.7,
+      "timestamp": 1796326336.595812,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44878,17 +44888,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796325075.856267,
+    "last_deal_post_time": 1796326340.234876,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796326150.5973644,
+    "last_sweep_time": 1796326344.3593912,
     "last_sweep_times": {
-      "algeria": 1796326146.329098,
-      "france": 1796326150.5973644
+      "algeria": 1796326340.153759,
+      "france": 1796326344.3593912
     },
     "last_deal_post_times": {
-      "algeria": 1796325075.856267
+      "algeria": 1796326340.234876
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -48291,7 +48301,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40599",
     "zedstoreonline:40600",
     "zedstoreonline:40607",
     "aniscoupons:35541",
@@ -49290,7 +49299,8 @@
     "lodydeals:47158",
     "lodydeals:47159",
     "lodydeals:47160",
-    "zedstoreonline:41378"
+    "zedstoreonline:41378",
+    "zedstoreonline:41379"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49895,6 +49905,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1796285461.4224036,
+        "price": 138.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796326332.9474812,
         "price": 138.7
       }
     ],
