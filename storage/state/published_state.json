@@ -1521,7 +1521,7 @@
     "1005012644570693": 1793441338.6619778,
     "1005003949106838": 1796238495.8462648,
     "1005012436082838": 1793733101.535615,
-    "1005010716206374": 1795521251.4780498,
+    "1005010716206374": 1796293401.9383872,
     "1005012864273120": 1793399494.1323898,
     "1005006967218963": 1793448582.9150612,
     "1005012675968319": 1793399525.3383162,
@@ -4159,7 +4159,7 @@
     "CUSU Memory DDR5  32GB(16GBX2) 5600MHz": 1793448632.7055113,
     "OPPO FIND X9 Pro": 1794486542.3386803,
     "OPPO A7 Pro Max CN": 1796214190.546119,
-    "Poco Pad X1 512GB": 1794990167.2493267,
+    "Poco Pad X1 512GB": 1796293401.9383872,
     "Redmi Pad 2 9.7\"": 1793448729.1572442,
     "Anker 100W Max USB C Charger 3-Port": 1795949856.8528087,
     "Anker Laptop Charger, 140W Max 4-Port GaN": 1793448745.105644,
@@ -5143,7 +5143,6 @@
     "LAXASFIT 2025 Smart Watch": 1796292308.6593554
   },
   "published_post_keys": [
-    "zedstoreonline:40665",
     "zedstoreonline:40666",
     "zedstoreonline:40667",
     "zedstoreonline:40668",
@@ -6142,11 +6141,12 @@
     "aniscoupons:36361",
     "zedstoreonline:41323",
     "aniscoupons:36362",
-    "lodydeals:47142"
+    "lodydeals:47142",
+    "aniscoupons:36363"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796292866.8181195,
+  "last_run_time": 1796293401.9383872,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
@@ -6173,12 +6173,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41325,
-      "last_check_time": 1796293033.015642
+      "last_message_id": 41326,
+      "last_check_time": 1796293394.2416294
     },
     "aniscoupons": {
-      "last_message_id": 36362,
-      "last_check_time": 1796292683.9014277
+      "last_message_id": 36363,
+      "last_check_time": 1796293404.031184
     },
     "bnddeals": {
       "last_message_id": 51494,
@@ -6527,7 +6527,7 @@
     "1005012644570693": 558.0,
     "1005003949106838": 115.9,
     "1005012436082838": 123.6,
-    "1005010716206374": 307.0,
+    "1005010716206374": 308.39,
     "1005012864273120": 154.0,
     "1005006967218963": 17.3,
     "1005012675968319": 30.0,
@@ -44214,6 +44214,16 @@
       "price": 14.48,
       "timestamp": 1796292866.8181195,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36363": {
+      "channel_msg_id": 4702,
+      "product_id": "1005010716206374",
+      "title": "Poco Pad X1 512GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36363,
+      "price": 308.39,
+      "timestamp": 1796293401.9383872,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44222,17 +44232,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796292878.5098064,
+    "last_deal_post_time": 1796293405.1452422,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796293215.9747694,
+    "last_sweep_time": 1796293411.3498447,
     "last_sweep_times": {
-      "algeria": 1796293209.8217118,
-      "france": 1796293215.9747694
+      "algeria": 1796293405.1044328,
+      "france": 1796293411.3498447
     },
     "last_deal_post_times": {
-      "algeria": 1796292878.5098064
+      "algeria": 1796293405.1452422
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -44676,7 +44686,7 @@
     "1005009118633225": "lodydeals",
     "1005003949106838": "aniscoupons",
     "1005012436082838": "lodydeals",
-    "1005010716206374": "zedstoreonline",
+    "1005010716206374": "aniscoupons",
     "1005012864273120": "zedstoreonline",
     "1005006967218963": "zedstoreonline",
     "1005012675968319": "aniscoupons",
@@ -47610,7 +47620,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35482",
     "zedstoreonline:40566",
     "lodydeals:46803",
     "zedstoreonline:40567",
@@ -48609,7 +48618,8 @@
     "zedstoreonline:41322",
     "bnddeals:51494",
     "zedstoreonline:41324",
-    "zedstoreonline:41325"
+    "zedstoreonline:41325",
+    "zedstoreonline:41326"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49325,6 +49335,13 @@
         "channel": "lodydeals",
         "ts": 1796292858.442555,
         "price": 14.48
+      }
+    ],
+    "1005010716206374": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796293398.116678,
+        "price": 308.39
       }
     ]
   },
