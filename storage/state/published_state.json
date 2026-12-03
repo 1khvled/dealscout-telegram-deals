@@ -1848,7 +1848,7 @@
     "1005007495712340": 1794475814.3090613,
     "1005009104334975": 1795806397.1514552,
     "1005012474727998": 1794320674.833981,
-    "1005006807619368": 1795195549.9206557,
+    "1005006807619368": 1796327595.0519242,
     "1005010653559191": 1796235427.3804698,
     "COUPON_CLAIM_zedstoreonline_39827": 1794363974.314961,
     "1005012197291105": 1796054646.693492,
@@ -4656,7 +4656,7 @@
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": 1794331533.1223195,
     "Kootion SSD SATA": 1796199975.500434,
     "KOOTION SATA SSD 128GB": 1796230033.1455755,
-    "Kingston DataTraveler 128GB": 1795249207.7202265,
+    "Kingston DataTraveler 128GB": 1796327595.0519242,
     "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
     "Kootion X15 M.2 NVMe 256GB": 1794346230.0535362,
     "Baseus BS2 Lite": 1796235427.3804698,
@@ -5203,7 +5203,6 @@
     "⚡️تجميعة معالجات Ryzen 🔥": 1796327424.4896233
   },
   "published_post_keys": [
-    "lodydeals:46910",
     "aniscoupons:35647",
     "aniscoupons:35648",
     "zedstoreonline:40702",
@@ -6202,11 +6201,12 @@
     "lodydeals:47162",
     "aniscoupons:36405",
     "aniscoupons:36406",
-    "lodydeals:47164"
+    "lodydeals:47164",
+    "aniscoupons:36407"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796327424.4896233,
+  "last_run_time": 1796327595.0519242,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6229,
@@ -6237,8 +6237,8 @@
       "last_check_time": 1796326876.299156
     },
     "aniscoupons": {
-      "last_message_id": 36406,
-      "last_check_time": 1796326888.1173584
+      "last_message_id": 36407,
+      "last_check_time": 1796327597.152391
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -6874,7 +6874,7 @@
     "1005007495712340": 53.24,
     "1005009104334975": 8.7,
     "1005012474727998": 14.9,
-    "1005006807619368": 6.55,
+    "1005006807619368": 6.0,
     "1005010653559191": 9.0,
     "1005012197291105": 473.0,
     "1005010179192246": 609.9,
@@ -44940,6 +44940,16 @@
       "price": null,
       "timestamp": 1796327424.4896233,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36407": {
+      "channel_msg_id": 4771,
+      "product_id": "1005006807619368",
+      "title": "Kingston DataTraveler 128GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36407,
+      "price": 6.0,
+      "timestamp": 1796327595.0519242,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44948,17 +44958,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796327432.991224,
+    "last_deal_post_time": 1796327598.5598304,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796327438.6512039,
+    "last_sweep_time": 1796327606.4176965,
     "last_sweep_times": {
-      "algeria": 1796327432.9413722,
-      "france": 1796327438.6512039
+      "algeria": 1796327598.5149384,
+      "france": 1796327606.4176965
     },
     "last_deal_post_times": {
-      "algeria": 1796327432.991224
+      "algeria": 1796327598.5598304
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -47022,7 +47032,7 @@
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": "bnddeals",
     "Kootion SSD SATA": "aniscoupons",
     "KOOTION SATA SSD 128GB": "aniscoupons",
-    "Kingston DataTraveler 128GB": "lodydeals",
+    "Kingston DataTraveler 128GB": "aniscoupons",
     "CUSU CV3500  M.2 NVMe SSD (1tb)": "aniscoupons",
     "Kootion X15 M.2 NVMe 256GB": "lodydeals",
     "Baseus BS2 Lite": "zedstoreonline",
@@ -50495,6 +50505,13 @@
         "channel": "aniscoupons",
         "ts": 1796326878.3181806,
         "price": 7.1
+      }
+    ],
+    "1005006807619368": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796327587.1656494,
+        "price": 6.0
       }
     ]
   },
