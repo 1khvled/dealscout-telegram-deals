@@ -1244,7 +1244,7 @@
     "1005009497821240": 1791117948.6585228,
     "1005011925142821": 1794563445.89714,
     "9998883864": 1791063864.5866926,
-    "1005010536089199": 1796210585.892726,
+    "1005010536089199": 1796324347.8754194,
     "1005012385221205": 1791102050.1835058,
     "1005012743092233": 1791104461.903693,
     "1005007805497968": 1796202124.9251568,
@@ -3950,7 +3950,7 @@
     "ATTACK SHARK L90 Tri-mode": 1791942616.1564767,
     "BlackShark Buds 6 ANC": 1792184342.5080757,
     "Attack Shark X2 Pro Magnetic": 1792103174.5720932,
-    "Anker Q20i Hybrid ANC": 1792103187.1376467,
+    "Anker Q20i Hybrid ANC": 1796324347.8754194,
     "HONOR 600 Lite 5G 8/256": 1792061295.4212031,
     "ATTACK SHARK X11SE Wireless Gaming Mouse PixArt PAW3311": 1791942658.9081998,
     "لووووووووووووز controller 🎮": 1791942667.867043,
@@ -5191,7 +5191,6 @@
     "Anker Soundcore Select 4 Go": 1796323996.3099093
   },
   "published_post_keys": [
-    "aniscoupons:35644",
     "lodydeals:46902",
     "lodydeals:46903",
     "zedstoreonline:40700",
@@ -6190,19 +6189,20 @@
     "lodydeals:47150",
     "aniscoupons:36401",
     "lodydeals:47152",
-    "lodydeals:47153"
+    "lodydeals:47153",
+    "lodydeals:47154"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796324014.8709204,
+  "last_run_time": 1796324347.8754194,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6229,
       "last_check_time": 1796321840.000381
     },
     "lodydeals": {
-      "last_message_id": 47153,
-      "last_check_time": 1796324017.0241458
+      "last_message_id": 47154,
+      "last_check_time": 1796324349.9717577
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6221,12 +6221,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41374,
-      "last_check_time": 1796324180.1448293
+      "last_message_id": 41375,
+      "last_check_time": 1796324361.2128801
     },
     "aniscoupons": {
-      "last_message_id": 36401,
-      "last_check_time": 1796323657.1192496
+      "last_message_id": 36402,
+      "last_check_time": 1796324366.1008928
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -44838,6 +44838,16 @@
       "price": 177.01,
       "timestamp": 1796324014.8709204,
       "status": "ACTIVE"
+    },
+    "lodydeals:47154": {
+      "channel_msg_id": 4762,
+      "product_id": "1005010536089199",
+      "title": "Anker Q20i Hybrid ANC",
+      "channel": "lodydeals",
+      "source_msg_id": 47154,
+      "price": 33.64,
+      "timestamp": 1796324347.8754194,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44846,17 +44856,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796324025.7851746,
+    "last_deal_post_time": 1796324366.8011835,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796324188.7437494,
+    "last_sweep_time": 1796324370.3551536,
     "last_sweep_times": {
-      "algeria": 1796324183.528629,
-      "france": 1796324188.7437494
+      "algeria": 1796324366.7585692,
+      "france": 1796324370.3551536
     },
     "last_deal_post_times": {
-      "algeria": 1796324025.7851746
+      "algeria": 1796324366.8011835
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -44999,7 +45009,7 @@
     "1005009497821240": "lodydeals",
     "1005011925142821": "aniscoupons",
     "9998883864": "test_channel",
-    "1005010536089199": "aniscoupons",
+    "1005010536089199": "lodydeals",
     "1005012385221205": "aniscoupons",
     "1005013223462188": "pcgamingpart",
     "1005005217734986": "pcgamingpart",
@@ -48258,8 +48268,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35538",
-    "zedstoreonline:40595",
     "lodydeals:46824",
     "lodydeals:46825",
     "lodydeals:46829",
@@ -49257,7 +49265,9 @@
     "zedstoreonline:41372",
     "aniscoupons:36401",
     "zedstoreonline:41373",
-    "zedstoreonline:41374"
+    "zedstoreonline:41374",
+    "zedstoreonline:41375",
+    "aniscoupons:36402"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49851,6 +49861,11 @@
         "channel": "lodydeals",
         "ts": 1796322548.7160764,
         "price": 22.3
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796324365.9508383,
+        "price": 22.3
       }
     ],
     "1005008708333999": [
@@ -50344,6 +50359,13 @@
         "channel": "lodydeals",
         "ts": 1796323999.1374187,
         "price": 177.01
+      }
+    ],
+    "1005010536089199": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796324345.4220555,
+        "price": 33.64
       }
     ]
   },
