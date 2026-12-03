@@ -1465,7 +1465,7 @@
     "1005010266487244": 1796211308.7934623,
     "1005010207075594": 1793299454.8390412,
     "1005013351519067": 1793448628.3734028,
-    "1005012484784752": 1796238672.757492,
+    "1005012484784752": 1796292681.7505817,
     "1005013222140851": 1794732855.3959744,
     "1005013438245033": 1796077259.0050511,
     "1005008986635164": 1793314892.9200466,
@@ -5000,7 +5000,7 @@
     "سماعات الاذن  TANGZU WAN'ER S.G IEM": 1795863420.683032,
     "لاتنسى تحويل دولة التطبيق الى كندا": 1795863974.7843153,
     "Soundcore by Anker Space One": 1795949308.6434443,
-    "RYZEN 5 5600Xt": 1796238672.757492,
+    "RYZEN 5 5600Xt": 1796292681.7505817,
     "Anker Nano Charger, 65W": 1795947486.2427254,
     "UGREEN Nexode Air 100W GaN Charger": 1795874244.2251217,
     "Realme GT8 12/256": 1795874798.8590598,
@@ -5143,7 +5143,6 @@
     "LAXASFIT 2025 Smart Watch": 1796292308.6593554
   },
   "published_post_keys": [
-    "zedstoreonline:40663",
     "zedstoreonline:40664",
     "zedstoreonline:40665",
     "zedstoreonline:40666",
@@ -6142,11 +6141,12 @@
     "aniscoupons:36359",
     "aniscoupons:36360",
     "aniscoupons:36361",
-    "zedstoreonline:41323"
+    "zedstoreonline:41323",
+    "aniscoupons:36362"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796292308.6593554,
+  "last_run_time": 1796292681.7505817,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
@@ -6177,8 +6177,8 @@
       "last_check_time": 1796292310.8165028
     },
     "aniscoupons": {
-      "last_message_id": 36361,
-      "last_check_time": 1796292139.6430666
+      "last_message_id": 36362,
+      "last_check_time": 1796292683.9014277
     },
     "bnddeals": {
       "last_message_id": 51493,
@@ -44194,6 +44194,16 @@
       "price": 6.7,
       "timestamp": 1796292308.6593554,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36362": {
+      "channel_msg_id": 4700,
+      "product_id": "1005012484784752",
+      "title": "RYZEN 5 5600Xt",
+      "channel": "aniscoupons",
+      "source_msg_id": 36362,
+      "price": 99.79,
+      "timestamp": 1796292681.7505817,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44202,17 +44212,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796292313.1008089,
+    "last_deal_post_time": 1796292685.5926695,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796292486.3659894,
+    "last_sweep_time": 1796292692.7852962,
     "last_sweep_times": {
-      "algeria": 1796292480.8706334,
-      "france": 1796292486.3659894
+      "algeria": 1796292685.522398,
+      "france": 1796292692.7852962
     },
     "last_deal_post_times": {
-      "algeria": 1796292313.1008089
+      "algeria": 1796292685.5926695
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -49173,20 +49183,6 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005010218815499": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1796249114.3342717,
-        "price": 12.99
-      }
-    ],
-    "1005012649756781": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1796249122.8238614,
-        "price": 24.96
-      }
-    ],
     "1005013410683659": [
       {
         "channel": "aniscoupons",
@@ -49300,6 +49296,13 @@
         "channel": "aniscoupons",
         "ts": 1796292133.7087936,
         "price": 29.66
+      }
+    ],
+    "1005012484784752": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796292673.3169305,
+        "price": 99.79
       }
     ]
   },
