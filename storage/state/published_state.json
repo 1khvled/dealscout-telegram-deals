@@ -1521,7 +1521,7 @@
     "1005005373032877": 1795950813.30705,
     "1005007869955343": 1796058513.930169,
     "1005012644570693": 1793441338.6619778,
-    "1005003949106838": 1796238495.8462648,
+    "1005003949106838": 1796301497.646095,
     "1005012436082838": 1793733101.535615,
     "1005010716206374": 1796293401.9383872,
     "1005012864273120": 1793399494.1323898,
@@ -4566,7 +4566,7 @@
     "Lenovo LP40 Pro": 1795290134.3000894,
     "Ulanzi ST-06S Smartphone Mount Holder": 1795776544.9214392,
     "WAMRAM SATA SSD 480GB": 1794159522.2930505,
-    "Netac M.2 1TB 7400Mbs Gen 4": 1796238495.8462648,
+    "Netac M.2 1TB 7400Mbs Gen 4": 1796301497.646095,
     "RYZEN 5 5600XT": 1794253893.3396604,
     "OnePlus Turbo 6V": 1795007178.5557232,
     "DJI Mic Mini2  2TX 1RX": 1794216974.0881407,
@@ -5155,7 +5155,6 @@
     "ماوس لاسلكي مع شاحن Attack Shark V6": 1796299685.7598946
   },
   "published_post_keys": [
-    "lodydeals:46870",
     "lodydeals:46872",
     "lodydeals:46873",
     "lodydeals:46874",
@@ -6154,11 +6153,12 @@
     "ecksdeal:6211",
     "aniscoupons:36372",
     "aniscoupons:36373",
-    "aniscoupons:36374"
+    "aniscoupons:36374",
+    "aniscoupons:36375"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796300598.1552665,
+  "last_run_time": 1796301497.646095,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6211,
@@ -6189,8 +6189,8 @@
       "last_check_time": 1796299510.1322932
     },
     "aniscoupons": {
-      "last_message_id": 36374,
-      "last_check_time": 1796300600.2973552
+      "last_message_id": 36375,
+      "last_check_time": 1796301499.7554991
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -44448,6 +44448,16 @@
       "price": 37.57,
       "timestamp": 1796300598.1552665,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36375": {
+      "channel_msg_id": 4724,
+      "product_id": "1005003949106838",
+      "title": "Netac M.2 1TB 7400Mbs Gen 4",
+      "channel": "aniscoupons",
+      "source_msg_id": 36375,
+      "price": 115.9,
+      "timestamp": 1796301497.646095,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44456,17 +44466,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796300601.876958,
+    "last_deal_post_time": 1796301501.0304248,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796301307.666861,
+    "last_sweep_time": 1796301507.5087414,
     "last_sweep_times": {
-      "algeria": 1796301302.7262828,
-      "france": 1796301307.666861
+      "algeria": 1796301500.982107,
+      "france": 1796301507.5087414
     },
     "last_deal_post_times": {
-      "algeria": 1796300601.876958
+      "algeria": 1796301501.0304248
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -49716,6 +49726,13 @@
         "channel": "aniscoupons",
         "ts": 1796300593.755975,
         "price": 37.57
+      }
+    ],
+    "1005003949106838": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796301491.301099,
+        "price": 115.9
       }
     ]
   },
