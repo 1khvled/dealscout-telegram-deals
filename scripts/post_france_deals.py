@@ -696,6 +696,15 @@ async def collect_and_post_france_deals(force: bool = False, force_tajmi3at: boo
     except Exception as e:
         print(f"  [!] France promo notifiers warning: {e}")
 
+    # 0.2. Ended Promo Concluded Notice & Batch Modification of Old France Posts
+    try:
+        from app.publisher.promo_end_updater import process_ended_promo_lifecycle
+        fr_end_res = await process_ended_promo_lifecycle(channel_kind="france", bot_token=get_bot_token())
+        if fr_end_res.get("edited") or fr_end_res.get("concluded_posted"):
+            print(f"  [FRANCE PROMO END LIFECYCLE] {fr_end_res}")
+    except Exception as e:
+        print(f"  [!] France promo end lifecycle warning: {e}")
+
     # 0.5. Daily France Roundups (Active ONLY during official promotional events at ~10:00 PM CET)
     try:
         from app.publisher.regrouper_fr import check_and_publish_france_regrouped_bulletins

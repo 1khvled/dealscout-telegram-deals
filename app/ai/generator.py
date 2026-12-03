@@ -5,6 +5,20 @@ from typing import Optional, List, Dict
 from app.config.settings import settings
 from app.utils.logger import logger
 
+FINAL_DAY_BANNER_AR = "<b>اليـــوم الأخيـــر للتخفيضـــات 🚨🚨</b>"
+
+
+def _get_final_day_banner_ar(raw_text: Optional[str] = None) -> Optional[str]:
+    """Return final-day urgency banner when active promo is in its final hours or source text flags it."""
+    try:
+        from app.aliexpress.promos import promo_tracker
+        if promo_tracker.is_promo_final_day(raw_text=raw_text):
+            return FINAL_DAY_BANNER_AR
+    except Exception:
+        pass
+    return None
+
+
 class DealCaptionGenerator:
     def __init__(self, api_key: Optional[str] = None, model: Optional[str] = None):
         self.api_key = api_key or settings.OPENAI_API_KEY
@@ -427,6 +441,11 @@ class DealCaptionGenerator:
 
         if taskhinat_header:
             lines.append(taskhinat_header)
+            lines.append("")
+
+        final_day_banner = _get_final_day_banner_ar(raw_text)
+        if final_day_banner:
+            lines.append(final_day_banner)
             lines.append("")
 
         # 1. Clean Lody-style hook
@@ -1148,7 +1167,12 @@ def format_competitor_to_lody_1to1(raw_text: str, affiliate_url: str, coupon_cod
     # 6. Coins (Bundle deals do not use coin discount unless explicitly stated)
     has_coins = bool(re.search(r'(?:العملات|عملات|نقاط|coins)', clean_raw, re.I)) if not is_bundle else False
 
+    final_day_banner = _get_final_day_banner_ar(clean_raw)
+
     lines = []
+    if final_day_banner and "الأخير" not in hook and "آخر يوم" not in hook:
+        lines.append(final_day_banner)
+        lines.append("")
     if hook:
         lines.append(hook)
         lines.append("")

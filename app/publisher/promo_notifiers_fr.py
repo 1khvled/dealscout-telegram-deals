@@ -188,6 +188,28 @@ def build_france_promo_ending_alert(promo: PromoEvent, end_hour_paris: str = "08
     }
     return text, reply_markup
 
+def build_france_promo_concluded_alert(promo: Optional[PromoEvent] = None) -> Tuple[str, Dict[str, Any]]:
+    """Builds the concluded post when a France & Europe promo event officially ends."""
+    promo_label = f" ({promo.name_fr or promo.name})" if promo else ""
+    lines = [
+        f"<blockquote>🛑 <b>Fin officielle des soldes AliExpress{promo_label} 🇫🇷🇪🇸🇮🇹</b></blockquote>",
+        "",
+        "❌ <b>Tous les codes promo de cet événement viennent d'expirer.</b>",
+        "",
+        "💳 <b>Rappel réservation :</b> Si vous avez bloqué une commande en attente de paiement pendant la promo, finalisez-la dans le délai imparti pour conserver le tarif réduit.",
+        "━━━━━━━━━━━━━━━━━",
+        "📢 <b>Canal France & Europe :</b> @francedealsdz",
+        "🤖 <b>Bot Pièces :</b> @Alilo07BOT",
+    ]
+    reply_markup = {
+        "inline_keyboard": [
+            [{"text": "📢 Canal France & Europe", "url": "https://t.me/francedealsdz"}],
+            [{"text": "🪙 Bot Réduction Pièces", "url": "https://t.me/Alilo07BOT"}],
+        ]
+    }
+    return "\n".join(lines), reply_markup
+
+
 def build_france_sunday_alert(promo: Optional[PromoEvent] = None) -> Tuple[str, Dict[str, Any]]:
     """
     Builds the high-converting Sunday Flash promo notification for @francedealsdz:

@@ -133,7 +133,7 @@ KNOWN_EVENT_PATTERNS = [
         "name_fr": "AliExpress Choice Day 🎯",
         "banner_tag": "🎯 Choice Day Sale",
         "is_major": True,
-        "keywords": ["choice day", "شويس داي", "party ready", "شويس داى", "choice"]
+        "keywords": ["choice day", "شويس داي", "party ready", "شويس داى"]
     },
     {
         "key": "super_sunday",
@@ -839,8 +839,8 @@ def sniff_event_from_text(
     # A) Matched a known festival keyword + (dates OR coupons)
     # B) Has explicit date range + sale keywords
     # C) Has 3+ coupon tiers (a full coupon bulletin announcement)
-    # Qualification criteria: Must have explicit dates or a verified known festival pattern
-    if not date_range and not matched_pattern:
+    # Qualification criteria: Must have explicit dates or a verified known festival pattern with promo context
+    if not date_range and not (matched_pattern and (has_coupons or has_sale_keywords)):
         return None
 
     now = datetime.now(timezone.utc)
@@ -1002,12 +1002,111 @@ class PromoTracker:
                 existing.coupon_tiers_fr = list(combined_fr.values())
                 if ev.banner_image_url:
                     existing.banner_image_url = ev.banner_image_url
+                if ev.end_date and ev.end_date > existing.end_date:
+                    existing.end_date = ev.end_date
                 if ev.source == "discovered":
                     existing.source = "discovered"
             else:
                 merged[ev.get_event_key()] = ev
 
         return sorted(merged.values(), key=lambda x: x.start_date)
+
+    @staticmethod
+    def has_final_day_text_signal(text: Optional[str]) -> bool:
+        """Detect explicit competitor final-day / last-hours urgency phrases."""
+        if not text:
+            return False
+        norm = re.sub(r"[\u0640]+", "", text).lower()
+        return bool(
+            re.search(
+                r"(?:اليوم\s*الأخير\s*(?:للتخفيضات|في\s*التخفيضات|للعروض)"
+                r"|[اآأ]خر\s*يوم\s*(?:للتخفيضات|في\s*التخفيضات|من\s*التخفيضات|للعروض)"
+                r"|[اآأ]خر\s*ساعات\s*(?:التخفيضات|العروض)"
+                r"|قبل\s*ساعات\s*من\s*نهاية\s*التخفيضات"
+                r"|تنتهي\s*التخفيضات\s*(?:غد[اًا]|اليوم)"
+                r"|dernier\s+jour\s+des\s+(?:promos|soldes)"
+                r"|derni[eè]res\s+heures)",
+                norm,
+                re.IGNORECASE,
+            )
+        )
+
+    def get_ending_promo(
+        self,
+        now: Optional[datetime] = None,
+        hours: float = 30.0,
+    ) -> Optional[PromoEvent]:
+        """Return an active real promo ending within `hours` (ignoring shadowed placeholders)."""
+        if now is None:
+            now = datetime.now(timezone.utc)
+        all_promos = self.get_all_promos(now)
+        active_real = [
+            ev for ev in all_promos
+            if ev.start_date <= now <= ev.end_date
+            and not (getattr(ev, "source", "") == "recurring" and not ev.coupon_tiers and not ev.coupon_tiers_fr)
+            and not getattr(ev, "is_sunday_flash", False)
+            and not getattr(ev, "is_france_only", False)
+        ]
+        ending: List[PromoEvent] = []
+        for ev in active_real:
+            rem = ev.end_date - now
+            if timedelta(hours=0) < rem <= timedelta(hours=hours):
+                has_longer = any(
+                    other is not ev and other.end_date > ev.end_date + timedelta(hours=36) and (other.is_major or other.coupon_tiers)
+                    for other in active_real
+                )
+                if not has_longer:
+                    ending.append(ev)
+        if not ending:
+            return None
+        ending.sort(key=lambda x: (x.is_major, len(x.coupon_tiers or [])), reverse=True)
+        return ending[0]
+
+    def get_recently_ended_promo(
+        self,
+        now: Optional[datetime] = None,
+        max_hours_after: float = 48.0,
+    ) -> Optional[PromoEvent]:
+        """Return the most recently ended real promo (0 < age <= max_hours_after) when no bigger sale replaced it."""
+        if now is None:
+            now = datetime.now(timezone.utc)
+        all_promos = self.get_all_promos(now)
+        active_real = [
+            ev for ev in all_promos
+            if ev.start_date <= now <= ev.end_date
+            and not (getattr(ev, "source", "") == "recurring" and not ev.coupon_tiers and not ev.coupon_tiers_fr)
+            and not getattr(ev, "is_sunday_flash", False)
+        ]
+        ended: List[PromoEvent] = []
+        for ev in all_promos:
+            if getattr(ev, "source", "") == "recurring" and not ev.coupon_tiers and not ev.coupon_tiers_fr:
+                continue
+            if getattr(ev, "is_sunday_flash", False):
+                continue
+            since_end = now - ev.end_date
+            if timedelta(seconds=1) <= since_end <= timedelta(hours=max_hours_after):
+                # Do not trigger post-expiration cleanup while another real sale continues cleanly past it
+                if any(o.end_date > ev.end_date + timedelta(hours=24) for o in active_real):
+                    continue
+                ended.append(ev)
+        if not ended:
+            return None
+        ended.sort(key=lambda x: x.end_date, reverse=True)
+        return ended[0]
+
+    def is_promo_final_day(
+        self,
+        now: Optional[datetime] = None,
+        raw_text: Optional[str] = None,
+        hours: float = 30.0,
+    ) -> Optional[PromoEvent]:
+        """Return ending PromoEvent if an active promo is in its final `hours` window, or a synthetic indicator on explicit text signal."""
+        ev = self.get_ending_promo(now=now, hours=hours)
+        if ev:
+            return ev
+        if self.has_final_day_text_signal(raw_text):
+            return self.get_active_promo(now=now)
+        return None
 
     def get_active_promo(self, now: Optional[datetime] = None) -> Optional[PromoEvent]:
         """Returns the currently active official AliExpress promo event for Algeria / Global, if any."""

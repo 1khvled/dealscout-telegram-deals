@@ -1,0 +1,228 @@
+"""Tests for final-day urgency hook injection and promo-end post modification lifecycle."""
+
+from datetime import datetime, timezone
+from unittest.mock import AsyncMock, MagicMock, PropertyMock, patch
+
+import pytest
+
+from app.ai.generator import FINAL_DAY_BANNER_AR, caption_generator, format_competitor_to_lody_1to1
+from app.ai.generator_fr import france_caption_generator
+from app.aliexpress.promos import PromoEvent, PromoTracker
+from app.publisher import promo_end_updater, state_tracker
+from app.publisher.promo_end_updater import (
+    build_final_day_tagged_caption,
+    build_promo_ended_caption,
+    process_ended_promo_lifecycle,
+    strip_final_day_urgency_lines,
+)
+
+
+def _sample_promo(ended: bool = False) -> PromoEvent:
+    if ended:
+        return PromoEvent(
+            name="11.11 Global Shopping Festival Novembre 2026",
+            name_ar="تخفيضات الجمعة البيضاء Black Friday 🖤",
+            name_fr="Black Friday & Cyber Monday AliExpress 🖤",
+            start_date=datetime(2026, 11, 19, 8, 0, 0, tzinfo=timezone.utc),
+            end_date=datetime(2026, 12, 4, 7, 59, 59, tzinfo=timezone.utc),
+            banner_tag="Black Friday",
+            is_major=True,
+            coupon_tiers=[{"tier": "4/24$", "code": "OTSBF04"}],
+            source="discovered",
+        )
+    return PromoEvent(
+        name="11.11 Global Shopping Festival Novembre 2026",
+        name_ar="تخفيضات الجمعة البيضاء Black Friday 🖤",
+        name_fr="Black Friday & Cyber Monday AliExpress 🖤",
+        start_date=datetime(2026, 11, 19, 8, 0, 0, tzinfo=timezone.utc),
+        end_date=datetime(2026, 12, 4, 7, 59, 59, tzinfo=timezone.utc),
+        banner_tag="Black Friday",
+        is_major=True,
+        coupon_tiers=[{"tier": "4/24$", "code": "OTSBF04"}],
+        source="discovered",
+    )
+
+
+def test_promo_tracker_final_day_and_recently_ended():
+    promo = _sample_promo()
+    recurring_choice = PromoEvent(
+        name="Choice Day Décembre 2026",
+        name_ar="تخفيضات Choice Day",
+        start_date=datetime(2026, 12, 1, 7, 0, 0, tzinfo=timezone.utc),
+        end_date=datetime(2026, 12, 8, 6, 59, 59, tzinfo=timezone.utc),
+        banner_tag="Choice",
+        is_major=True,
+        coupon_tiers=[],
+        source="recurring",
+    )
+    tracker = PromoTracker()
+    with patch.object(PromoTracker, "get_all_promos", return_value=[promo, recurring_choice]):
+        now_final_day = datetime(2026, 12, 3, 18, 30, 0, tzinfo=timezone.utc)
+        ending = tracker.get_ending_promo(now=now_final_day)
+        assert ending is not None
+        assert ending.name == promo.name
+        assert tracker.is_promo_final_day(now=now_final_day) is not None
+        assert tracker.get_recently_ended_promo(now=now_final_day) is None
+
+        now_after_end = datetime(2026, 12, 4, 8, 5, 0, tzinfo=timezone.utc)
+        assert tracker.get_ending_promo(now=now_after_end) is None
+        ended = tracker.get_recently_ended_promo(now=now_after_end)
+        assert ended is not None
+        assert ended.name == promo.name
+
+
+@pytest.mark.asyncio
+async def test_final_day_banner_added_to_dz_and_fr_captions():
+    promo = _sample_promo()
+    with patch("app.aliexpress.promos.promo_tracker.is_promo_final_day", return_value=promo):
+        cap_dz = format_competitor_to_lody_1to1(
+            raw_text="اليـــوم الأخيـــر للتخفيضـــات 🚨🚨\nتخفيض لـ Kootion SSD 256GB\nالسعر: 22.3$\nكوبون 4/24$ : OTSBF04",
+            affiliate_url="https://s.click.aliexpress.com/e/_cOUR1",
+            coupon_code="OTSBF04",
+            extracted_title="Kootion SSD 256GB",
+            usd_price=22.3,
+        )
+        assert "اليـــوم الأخيـــر للتخفيضـــات 🚨🚨" in cap_dz
+
+        cap_gen = await caption_generator.generate(
+            title="ORETON M.2 SSD 256GB",
+            usd_price=22.3,
+            affiliate_url="https://s.click.aliexpress.com/e/_cOUR2",
+            coupon_code="OTSBF04",
+            raw_text="تخفيض لـ ORETON M.2 SSD 256GB",
+        )
+        assert FINAL_DAY_BANNER_AR in cap_gen
+
+        cap_fr = await france_caption_generator.generate(
+            title="Nubia Pad Pro Snapdragon",
+            eur_price=249.0,
+            usd_price=None,
+            affiliate_url="https://s.click.aliexpress.com/e/_cOURFR",
+            coupon_code="FRBF40",
+            raw_text="اخر ساعات التخفيضات Nubia Pad Pro",
+        )
+        assert "Dernier jour des promos" in cap_fr
+
+
+def test_build_promo_ended_caption_replaces_final_day_tag():
+    live_tagged = build_final_day_tagged_caption(
+        "تخفيض ممتاز لـ Kootion SSD 256GB\nالسعر : 22.3$\nكوبون 4/24$ : OTSBF04\nhttps://s.click.aliexpress.com/e/_c1",
+        is_french=False,
+    )
+    assert live_tagged is not None
+    assert "اليـــوم الأخيـــر للتخفيضـــات" in live_tagged
+
+    stripped = strip_final_day_urgency_lines(live_tagged)
+    assert "اليـــوم الأخيـــر" not in stripped
+
+    ended_ar = build_promo_ended_caption(live_tagged, title="Kootion SSD 256GB", price=22.3, is_french=False)
+    assert "[انتهت فترة التخفيضات / انتهى العرض]" in ended_ar
+    assert "اليـــوم الأخيـــر" not in ended_ar
+    assert "Kootion SSD 256GB" in ended_ar
+    assert len(ended_ar) <= 985
+
+    ended_fr = build_promo_ended_caption(
+        "⏳ Dernier jour des promos — Fin demain matin 🚨🚨\n✅ Nubia Pad Pro\n💰 Prix : 249.00€",
+        title="Nubia Pad Pro",
+        price=249.0,
+        is_french=True,
+    )
+    assert "[Fin des soldes / Offre terminée]" in ended_fr
+    assert "Dernier jour des promos" not in ended_fr
+    assert "Nubia Pad Pro" in ended_fr
+
+
+@pytest.mark.asyncio
+async def test_process_ended_promo_lifecycle_modifies_dz_and_fr_old_posts(tmp_path, monkeypatch):
+    dz_state_file = tmp_path / "published_state.json"
+    fr_state_file = tmp_path / "france_published_state.json"
+    monkeypatch.setattr(state_tracker, "STATE_FILE_PATH", str(dz_state_file))
+    monkeypatch.setattr(promo_end_updater, "load_persistent_state", state_tracker.load_persistent_state)
+    monkeypatch.setattr(promo_end_updater, "save_persistent_state", state_tracker.save_persistent_state)
+
+    from app.publisher import promo_notifiers_fr
+    monkeypatch.setattr(promo_notifiers_fr, "FRANCE_STATE_FILE_PATH", str(fr_state_file))
+
+    ts_active = datetime(2026, 12, 3, 18, 0, 0, tzinfo=timezone.utc).timestamp()
+    ts_old_other_month = datetime(2026, 11, 2, 12, 0, 0, tzinfo=timezone.utc).timestamp()
+
+    state_tracker.save_persistent_state(
+        {
+            "sent_promo_notifiers": [],
+            "channel_published_deals": {
+                "aniscoupons:36400": {
+                    "channel_msg_id": 4754,
+                    "product_id": "1005008518280704",
+                    "title": "CUSU CV3500 1TB",
+                    "price": 177.6,
+                    "timestamp": ts_active,
+                    "status": "ACTIVE",
+                },
+                "lodydeals:46000": {
+                    "channel_msg_id": 3100,
+                    "product_id": "1005000000000001",
+                    "title": "Very Old Deal",
+                    "price": 10.0,
+                    "timestamp": ts_old_other_month,
+                    "status": "ACTIVE",
+                },
+            },
+        }
+    )
+    promo_notifiers_fr.save_france_state(
+        {
+            "sent_promo_notifiers": [],
+            "published_deals_history": {
+                "1005012:france": {
+                    "channel_msg_id": 634,
+                    "title": "Nubia Pad Pro",
+                    "price_eur": 249.0,
+                    "timestamp": ts_active,
+                    "region": "france",
+                }
+            },
+        }
+    )
+
+    ended_promo = _sample_promo(ended=True)
+    now_after = datetime(2026, 12, 4, 8, 5, 0, tzinfo=timezone.utc)
+
+    with patch.object(promo_end_updater.promo_tracker, "get_recently_ended_promo", return_value=ended_promo), \
+         patch.object(promo_end_updater, "send_promo_alert_to_channel", new=AsyncMock(return_value=(True, None, 4760))) as mock_dz_concl, \
+         patch.object(promo_end_updater, "send_france_promo_alert", new=AsyncMock(return_value=(True, None, 636))) as mock_fr_concl, \
+         patch.object(promo_end_updater, "unpin_france_expired_bulletins", new=AsyncMock(return_value=0)), \
+         patch.object(promo_end_updater, "fetch_live_post_text_and_buttons", new=AsyncMock(return_value=("اليـــوم الأخيـــر للتخفيضـــات 🚨🚨\nتخفيض ممتاز لـ CUSU CV3500", None))), \
+         patch.object(promo_end_updater, "_edit_telegram_post", new=AsyncMock(return_value="ok")) as mock_edit:
+
+        res_dz = await process_ended_promo_lifecycle(
+            channel_kind="algeria", now=now_after, bot_token="TOK", channel_id="@DzAliexpress0"
+        )
+        assert res_dz["concluded_posted"] is True
+        assert res_dz["edited"] == 1
+        assert res_dz["remaining"] == 0
+        mock_dz_concl.assert_called_once()
+        # Only #4754 (within lookback) edited, NOT #3100 from Nov 2
+        edited_args = mock_edit.call_args_list[0][0]
+        assert edited_args[3] == 4754
+        assert "[انتهت فترة التخفيضات / انتهى العرض]" in edited_args[4]
+        assert "اليـــوم الأخيـــر" not in edited_args[4]
+
+        dz_after = state_tracker.load_persistent_state()
+        assert dz_after["channel_published_deals"]["aniscoupons:36400"]["status"] == "PROMO_ENDED"
+        assert dz_after["channel_published_deals"]["lodydeals:46000"]["status"] == "ACTIVE"
+
+        # Second run is idempotent (no duplicate concluded post or edits)
+        res_dz_2 = await process_ended_promo_lifecycle(
+            channel_kind="algeria", now=now_after, bot_token="TOK", channel_id="@DzAliexpress0"
+        )
+        assert res_dz_2["concluded_posted"] is False
+        assert res_dz_2["edited"] == 0
+
+        res_fr = await process_ended_promo_lifecycle(
+            channel_kind="france", now=now_after, bot_token="TOK", channel_id="@francedealsdz"
+        )
+        assert res_fr["concluded_posted"] is True
+        assert res_fr["edited"] == 1
+        mock_fr_concl.assert_called_once()
+        fr_after = promo_notifiers_fr.load_france_state()
+        assert fr_after["published_deals_history"]["1005012:france"]["status"] == "PROMO_ENDED"

@@ -235,6 +235,14 @@ class FranceDealCaptionGenerator:
         clean_hook = re.sub(r'</?b>', '', hook).strip()
         lines.append(f"<blockquote>🔥 <b>{clean_hook}</b></blockquote>")
 
+        # 1.5 Final-day sale countdown banner (when active sale ends within 30h or source flags it)
+        try:
+            from app.aliexpress.promos import promo_tracker
+            if promo_tracker.is_promo_final_day(raw_text=raw_text):
+                lines.append("<blockquote>⏳ <b>Dernier jour des promos — Fin demain matin 🚨🚨</b></blockquote>")
+        except Exception:
+            pass
+
         # 2. Choice Bundle Alert in blockquote
         if deal_type == "bundle":
             lines.append("<blockquote>📦 <b>Alerte Choice Bundle :</b> Ajoutez 3 articles au panier pour profiter de ce prix et de la livraison gratuite ! 🛍️</blockquote>")

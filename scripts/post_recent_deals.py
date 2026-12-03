@@ -726,6 +726,15 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
     except Exception as e:
         print(f"[!] Expired deals updater check error: {e}")
 
+    # Automated Check: Ended Promo Concluded Notice & Batch Modification of Old Promo Posts
+    try:
+        from app.publisher.promo_end_updater import process_ended_promo_lifecycle
+        promo_end_res = await process_ended_promo_lifecycle(channel_kind="algeria", bot_token=get_bot_token())
+        if promo_end_res.get("edited") or promo_end_res.get("concluded_posted"):
+            print(f"[PROMO END LIFECYCLE] {promo_end_res}")
+    except Exception as e:
+        print(f"[!] Promo end lifecycle check error: {e}")
+
     # Automated Check: Pre-11.11 & Black Friday Currency & Warm-up Advisory (Strictly Oct 10 - Nov 10, 3-4 days randomized)
     try:
         from app.publisher.pre_11_11_advisory import check_and_auto_post_pre_11_11_advisory
