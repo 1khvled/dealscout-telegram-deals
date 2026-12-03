@@ -1451,7 +1451,7 @@
     "999888261": 1793280261.0669627,
     "1005008785149427": 1793281845.5693822,
     "1005012766583284": 1793448708.2553535,
-    "1005011557016158": 1796203579.0631127,
+    "1005011557016158": 1796287272.662114,
     "1005013451224718": 1793281883.4004252,
     "1005009120899585": 1793613389.897003,
     "1005010620332784": 1793467334.18714,
@@ -4631,7 +4631,7 @@
     "SoundPEATS C30 Hybrid ANC -52dB": 1794407013.7230165,
     "Somnambulist SSD 120GB": 1794524556.2538168,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 M.2 1TB": 1794492627.75024,
-    "Realme P4 Power 8/256GB": 1796203579.0631127,
+    "Realme P4 Power 8/256GB": 1796287272.662114,
     "ASROCK X570M PRO4 MOTHERBOARD": 1794562340.4789197,
     "EASYSMX X05 PRO Controller": 1795799582.844073,
     "ONEPLUS 16 12/256GB": 1796139489.337741,
@@ -5139,7 +5139,6 @@
     "حول البلد الى أستراليا 🇦🇺": 1796256131.7186506
   },
   "published_post_keys": [
-    "zedstoreonline:40654",
     "aniscoupons:35601",
     "aniscoupons:35602",
     "zedstoreonline:40655",
@@ -6138,11 +6137,12 @@
     "aniscoupons:36348",
     "aniscoupons:36349",
     "aniscoupons:36351",
-    "aniscoupons:36352"
+    "aniscoupons:36352",
+    "aniscoupons:36353"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796286906.5648198,
+  "last_run_time": 1796287272.662114,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
@@ -6173,8 +6173,8 @@
       "last_check_time": 1796282941.4715853
     },
     "aniscoupons": {
-      "last_message_id": 36352,
-      "last_check_time": 1796286908.7044313
+      "last_message_id": 36353,
+      "last_check_time": 1796287274.8087556
     },
     "bnddeals": {
       "last_message_id": 51491,
@@ -44089,6 +44089,16 @@
       "price": 48.99,
       "timestamp": 1796286906.5648198,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36353": {
+      "channel_msg_id": 4689,
+      "product_id": "1005011557016158",
+      "title": "Realme P4 Power 8/256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36353,
+      "price": 289.79,
+      "timestamp": 1796287272.662114,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44097,17 +44107,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796286909.910089,
+    "last_deal_post_time": 1796287276.3711736,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796287086.7810009,
+    "last_sweep_time": 1796287283.2150376,
     "last_sweep_times": {
-      "algeria": 1796287082.467148,
-      "france": 1796287086.7810009
+      "algeria": 1796287276.305358,
+      "france": 1796287283.2150376
     },
     "last_deal_post_times": {
-      "algeria": 1796286909.910089
+      "algeria": 1796287276.3711736
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -49141,6 +49151,13 @@
         "channel": "aniscoupons",
         "ts": 1796286903.168815,
         "price": 48.99
+      }
+    ],
+    "1005011557016158": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796287268.8746738,
+        "price": 289.79
       }
     ]
   },
