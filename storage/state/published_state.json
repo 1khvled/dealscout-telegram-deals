@@ -1744,7 +1744,7 @@
     "1005008429979494": 1793741666.9686077,
     "1005004795387201": 1793742770.1634803,
     "1005010702983351": 1794998780.0409262,
-    "1005008366962319": 1796313733.5414946,
+    "1005008366962319": 1796333719.1030324,
     "1005005058037424": 1793779907.9964287,
     "1005012946895000": 1793793714.105913,
     "1005012150344482": 1795943398.4710503,
@@ -4675,7 +4675,7 @@
     "Vivo X300  12/256GB": 1794394604.3664222,
     "CMF Buds 2a Bluetooth 5.4 Up to 31H of playback 12.4mm Driver 42dB ANC 4HD": 1794396619.5833008,
     "Electronic Body Scale": 1794400568.4819298,
-    "Kootiion X15 M.2 SSD NVMe 256GB": 1796285830.6676595,
+    "Kootiion X15 M.2 SSD NVMe 256GB": 1796333719.1030324,
     "SoundPEATS C30 Hybrid ANC -52dB": 1794407013.7230165,
     "Somnambulist SSD 120GB": 1794524556.2538168,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 M.2 1TB": 1794492627.75024,
@@ -5209,7 +5209,6 @@
     "EasySMX X05 Pro Wireless": 1796330463.3585017
   },
   "published_post_keys": [
-    "ecksdeal:6132",
     "aniscoupons:35654",
     "ecksdeal:6133",
     "ecksdeal:6136",
@@ -6208,19 +6207,20 @@
     "lodydeals:47171",
     "lodydeals:47173",
     "aniscoupons:36412",
-    "aniscoupons:36413"
+    "aniscoupons:36413",
+    "aniscoupons:36414"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796332279.7327652,
+  "last_run_time": 1796333719.1030324,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6230,
       "last_check_time": 1796332266.785917
     },
     "lodydeals": {
-      "last_message_id": 47176,
-      "last_check_time": 1796333161.5891707
+      "last_message_id": 47177,
+      "last_check_time": 1796333706.142796
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6243,8 +6243,8 @@
       "last_check_time": 1796332991.65294
     },
     "aniscoupons": {
-      "last_message_id": 36413,
-      "last_check_time": 1796332281.882171
+      "last_message_id": 36414,
+      "last_check_time": 1796333721.2131329
     },
     "bnddeals": {
       "last_message_id": 51496,
@@ -45066,6 +45066,16 @@
       "timestamp": 1796332279.7327652,
       "status": "ACTIVE",
       "final_day_tagged": true
+    },
+    "aniscoupons:36414": {
+      "channel_msg_id": 4780,
+      "product_id": "1005008366962319",
+      "title": "Kootiion X15 M.2 SSD NVMe 256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36414,
+      "price": 25.8,
+      "timestamp": 1796333719.1030324,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45074,17 +45084,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796332283.2177052,
+    "last_deal_post_time": 1796333722.1809478,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796333531.1297467,
+    "last_sweep_time": 1796333725.7070763,
     "last_sweep_times": {
-      "algeria": 1796333527.101509,
-      "france": 1796333531.1297467
+      "algeria": 1796333722.1309125,
+      "france": 1796333725.7070763
     },
     "last_deal_post_times": {
-      "algeria": 1796332283.2177052
+      "algeria": 1796333722.1809478
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -45728,7 +45738,7 @@
     "1005008429979494": "lodydeals",
     "1005004795387201": "lodydeals",
     "1005010702983351": "zedstoreonline",
-    "1005008366962319": "zedstoreonline",
+    "1005008366962319": "aniscoupons",
     "1005005058037424": "lodydeals",
     "1005012946895000": "lodydeals",
     "1005006972551834": "lodydeals",
@@ -48496,7 +48506,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "bnddeals:51403",
     "bnddeals:51404",
     "zedstoreonline:40628",
     "aniscoupons:35569",
@@ -49495,7 +49504,8 @@
     "zedstoreonline:41389",
     "lodydeals:47175",
     "zedstoreonline:41390",
-    "lodydeals:47176"
+    "lodydeals:47176",
+    "lodydeals:47177"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -50100,11 +50110,6 @@
     ],
     "1005008366962319": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1796289438.1595967,
-        "price": 25.8
-      },
-      {
         "channel": "lodydeals",
         "ts": 1796294466.2430515,
         "price": 25.88
@@ -50117,6 +50122,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1796313729.0520136,
+        "price": 25.8
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796333713.4870365,
         "price": 25.8
       }
     ],
@@ -50136,11 +50146,6 @@
     ],
     "1005013319158763": [
       {
-        "channel": "bnddeals",
-        "ts": 1796289082.6406062,
-        "price": 97.8
-      },
-      {
         "channel": "lodydeals",
         "ts": 1796295187.0685346,
         "price": 97.8
@@ -50156,20 +50161,6 @@
         "channel": "zedstoreonline",
         "ts": 1796314271.5915098,
         "price": 21.4
-      }
-    ],
-    "1005009313079431": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796290142.5777333,
-        "price": 38.9
-      }
-    ],
-    "1005013583987856": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796290504.9712386,
-        "price": 22.59
       }
     ],
     "1005010039614599": [
