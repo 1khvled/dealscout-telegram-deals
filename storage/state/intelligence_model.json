@@ -46,16 +46,16 @@
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 95,
-      "published": 92,
+      "seen": 96,
+      "published": 93,
       "skipped": 0,
       "ewma": 0.9994
     }
   },
   "category_stats": {
     "other": {
-      "seen": 1003,
-      "published": 900,
+      "seen": 1004,
+      "published": 901,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -2715,7 +2715,8 @@
       4.6
     ],
     "1005008366962319": [
-      25.8
+      25.8,
+      25.88
     ],
     "1005007060852078": [
       6.7
@@ -2728,23 +2729,15 @@
     ]
   },
   "counters": {
-    "scored": 2634,
-    "verdict_publish": 2539,
+    "scored": 2635,
+    "verdict_publish": 2540,
     "verdict_hold": 94,
     "verdict_skip": 1,
-    "published": 2205,
+    "published": 2206,
     "skipped": 0
   },
-  "score_sum": 193872.51,
+  "score_sum": 193956.03,
   "recent_decisions": [
-    {
-      "ts": 1796120556,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005013482874428",
-      "score": 71.56,
-      "verdict": "publish"
-    },
     {
       "ts": 1796120567,
       "channel": "aniscoupons",
@@ -4336,7 +4329,15 @@
       "product_id": "1005013361453762",
       "score": 64.82,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796296086,
+      "channel": "ecksdeal",
+      "category": "other",
+      "product_id": "1005008366962319",
+      "score": 83.52,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796295734.2960498
+  "updated_at": 1796296092.6194263
 }
