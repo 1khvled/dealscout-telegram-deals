@@ -1771,7 +1771,7 @@
     "1005008534907844": 1795950803.8092916,
     "1005009577554629": 1793987289.8200357,
     "1005010656922924": 1795885986.266765,
-    "1005008077441711": 1795259816.8338442,
+    "1005008077441711": 1796319678.2839117,
     "1005006411483066": 1796242636.7665715,
     "1005012925301774": 1795862523.7079196,
     "1005012959738411": 1795467282.6052318,
@@ -4611,7 +4611,7 @@
     "Fashion Square Watches": 1794741938.4262142,
     "Bicycle Pump 80 PSI": 1794263702.59817,
     "Portable Hair Clipper": 1795364091.7842977,
-    "Inphic PG1 RGB Wired Gaming Mouse": 1794742126.4762356,
+    "Inphic PG1 RGB Wired Gaming Mouse": 1796319678.2839117,
     "Anker Q20i Hybrid Active": 1796210585.892726,
     "CUSU CV3500Q 2TB M.2": 1794305012.9961731,
     "MACHENIKE G5Pro Max SE With Charging Dock": 1794999150.7012253,
@@ -5165,7 +5165,6 @@
     "سماعات الاذن Simgot EW300 IEM": 1796319136.7725945
   },
   "published_post_keys": [
-    "aniscoupons:35628",
     "zedstoreonline:40690",
     "zedstoreonline:40691",
     "zedstoreonline:40692",
@@ -6164,11 +6163,12 @@
     "aniscoupons:36393",
     "zedstoreonline:41369",
     "aniscoupons:36395",
-    "ecksdeal:6216"
+    "ecksdeal:6216",
+    "aniscoupons:36398"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796319136.7725945,
+  "last_run_time": 1796319678.2839117,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6216,
@@ -6199,8 +6199,8 @@
       "last_check_time": 1796318246.4775155
     },
     "aniscoupons": {
-      "last_message_id": 36397,
-      "last_check_time": 1796319143.0536795
+      "last_message_id": 36398,
+      "last_check_time": 1796319680.4324634
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -6775,7 +6775,7 @@
     "1005008534907844": 48.98,
     "1005009577554629": 10.55,
     "1005010656922924": 23.0,
-    "1005008077441711": 8.5,
+    "1005008077441711": 7.1,
     "1005012925301774": 11.0,
     "1005012959738411": 70.0,
     "1005007162099601": 29.21,
@@ -44659,6 +44659,16 @@
       "price": 51.2,
       "timestamp": 1796319136.7725945,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36398": {
+      "channel_msg_id": 4744,
+      "product_id": "1005008077441711",
+      "title": "Inphic PG1 RGB Wired Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 36398,
+      "price": 7.1,
+      "timestamp": 1796319678.2839117,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44667,17 +44677,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796319143.9241543,
+    "last_deal_post_time": 1796319681.941282,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796319490.122619,
+    "last_sweep_time": 1796319688.154383,
     "last_sweep_times": {
-      "algeria": 1796319485.1377046,
-      "france": 1796319490.122619
+      "algeria": 1796319681.8674512,
+      "france": 1796319688.154383
     },
     "last_deal_post_times": {
-      "algeria": 1796319143.9241543
+      "algeria": 1796319681.941282
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -45355,7 +45365,7 @@
     "1005008534907844": "lodydeals",
     "1005009577554629": "lodydeals",
     "1005010656922924": "zedstoreonline",
-    "1005008077441711": "zedstoreonline",
+    "1005008077441711": "aniscoupons",
     "1005006411483066": "aniscoupons",
     "1005012925301774": "zedstoreonline",
     "1005012959738411": "bnddeals",
@@ -50069,6 +50079,13 @@
         "channel": "aniscoupons",
         "ts": 1796318414.673043,
         "price": 29.9
+      }
+    ],
+    "1005008077441711": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796319674.8330002,
+        "price": 7.1
       }
     ]
   },
