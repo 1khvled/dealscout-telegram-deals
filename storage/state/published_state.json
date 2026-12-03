@@ -1985,7 +1985,7 @@
     "1005008358599837": 1795249218.8314788,
     "1005010679290254": 1795200031.7838972,
     "1005013063780292": 1795200037.561095,
-    "1005012577991043": 1796213648.4047165,
+    "1005012577991043": 1796297725.7021072,
     "1005005430153846": 1795249207.7202265,
     "1005012663205752": 1795877000.9977648,
     "1005013383203760": 1795338775.7608411,
@@ -4649,7 +4649,7 @@
     "Essager 2in1 USB Type C  60W": 1794420685.287832,
     "GOOJPRT Portable Thermal Printer": 1794420689.8352551,
     "KOOTION M.2 512GB 7200Mbs": 1794430852.2821708,
-    "HONOR X80 PRO MAX": 1796213648.4047165,
+    "HONOR X80 PRO MAX": 1796297725.7021072,
     "DJI Osmo mobile": 1794487260.3295033,
     "OPPO K15 12/256GB": 1795186207.2341003,
     "Lenovo Legion Y70 2026 Gamin(12/512GB)": 1795872411.0429587,
@@ -5149,7 +5149,6 @@
     "تخزين Kootion X15 Lite 256GB Gen 3": 1796296092.4646215
   },
   "published_post_keys": [
-    "zedstoreonline:40671",
     "zedstoreonline:40672",
     "zedstoreonline:40675",
     "zedstoreonline:40676",
@@ -6148,11 +6147,12 @@
     "zedstoreonline:41332",
     "zedstoreonline:41334",
     "ecksdeal:6206",
-    "aniscoupons:36369"
+    "aniscoupons:36369",
+    "aniscoupons:36368"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796297534.0567253,
+  "last_run_time": 1796297725.7021072,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6206,
@@ -6179,12 +6179,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41338,
-      "last_check_time": 1796297175.591638
+      "last_message_id": 41339,
+      "last_check_time": 1796297717.8411057
     },
     "aniscoupons": {
       "last_message_id": 36369,
-      "last_check_time": 1796297536.2055967
+      "last_check_time": 1796297725.7021072
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -44331,6 +44331,16 @@
       "price": 177.6,
       "timestamp": 1796297534.0567253,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36368": {
+      "channel_msg_id": 4713,
+      "product_id": "1005012577991043",
+      "title": "HONOR X80 PRO MAX",
+      "channel": "aniscoupons",
+      "source_msg_id": 36368,
+      "price": 273.7,
+      "timestamp": 1796297725.7021072,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44339,17 +44349,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796297537.6279678,
+    "last_deal_post_time": 1796297729.031017,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796297543.0256875,
+    "last_sweep_time": 1796297744.2649662,
     "last_sweep_times": {
-      "algeria": 1796297537.5599127,
-      "france": 1796297543.0256875
+      "algeria": 1796297728.9754386,
+      "france": 1796297744.2649662
     },
     "last_deal_post_times": {
-      "algeria": 1796297537.6279678
+      "algeria": 1796297729.031017
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -47730,7 +47740,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46812",
     "lodydeals:46813",
     "lodydeals:46814",
     "aniscoupons:35491",
@@ -48729,7 +48738,8 @@
     "zedstoreonline:41336",
     "zedstoreonline:41337",
     "aniscoupons:36367",
-    "zedstoreonline:41338"
+    "zedstoreonline:41338",
+    "zedstoreonline:41339"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49533,6 +49543,13 @@
         "channel": "aniscoupons",
         "ts": 1796297529.8048759,
         "price": 177.6
+      }
+    ],
+    "1005012577991043": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796297721.9652798,
+        "price": 273.7
       }
     ]
   },
