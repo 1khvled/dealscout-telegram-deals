@@ -1564,7 +1564,7 @@
     "COUPONS_d131dda7a0e3": 1793478717.5768087,
     "COUPONS_d131dda7": 1793478717.5923967,
     "COUPONS_11.11 Global Shopping Festival Warm-Up": 1793478717.5923967,
-    "1005008518280704": 1796223374.3441985,
+    "1005008518280704": 1796297534.0567253,
     "1005010527736444": 1793478769.6023057,
     "1005013450996845": 1794995476.4520917,
     "1005013144753309": 1794771014.8038359,
@@ -5126,7 +5126,7 @@
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034,
     "Blackview WAVE 10": 1796287809.5422027,
     "Realme P4 4G 8/256GB": 1796222827.9513009,
-    "2⃣CUSU CV3500  M.2 NVMe SSD (1tb)": 1796223374.3441985,
+    "2⃣CUSU CV3500  M.2 NVMe SSD (1tb)": 1796297534.0567253,
     "HAYLOU Watch Hyper AMOLED": 1796224264.5467677,
     "MEMO CX07": 1796224818.767131,
     "Oneplus Ace 7 5G 12/256GB": 1796225537.2065752,
@@ -5149,7 +5149,6 @@
     "تخزين Kootion X15 Lite 256GB Gen 3": 1796296092.4646215
   },
   "published_post_keys": [
-    "zedstoreonline:40670",
     "zedstoreonline:40671",
     "zedstoreonline:40672",
     "zedstoreonline:40675",
@@ -6148,11 +6147,12 @@
     "lodydeals:47146",
     "zedstoreonline:41332",
     "zedstoreonline:41334",
-    "ecksdeal:6206"
+    "ecksdeal:6206",
+    "aniscoupons:36369"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796296092.4646215,
+  "last_run_time": 1796297534.0567253,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6206,
@@ -6183,8 +6183,8 @@
       "last_check_time": 1796297175.591638
     },
     "aniscoupons": {
-      "last_message_id": 36367,
-      "last_check_time": 1796296633.0335972
+      "last_message_id": 36369,
+      "last_check_time": 1796297536.2055967
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -44321,6 +44321,16 @@
       "price": 25.88,
       "timestamp": 1796296092.4646215,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36369": {
+      "channel_msg_id": 4712,
+      "product_id": "1005008518280704",
+      "title": "2⃣CUSU CV3500  M.2 NVMe SSD (1tb)",
+      "channel": "aniscoupons",
+      "source_msg_id": 36369,
+      "price": 177.6,
+      "timestamp": 1796297534.0567253,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44329,17 +44339,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796296099.292167,
+    "last_deal_post_time": 1796297537.6279678,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796297367.1909661,
+    "last_sweep_time": 1796297543.0256875,
     "last_sweep_times": {
-      "algeria": 1796297354.6248763,
-      "france": 1796297367.1909661
+      "algeria": 1796297537.5599127,
+      "france": 1796297543.0256875
     },
     "last_deal_post_times": {
-      "algeria": 1796296099.292167
+      "algeria": 1796297537.6279678
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -49516,6 +49526,13 @@
         "channel": "aniscoupons",
         "ts": 1796296632.800517,
         "price": 280.0
+      }
+    ],
+    "1005008518280704": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796297529.8048759,
+        "price": 177.6
       }
     ]
   },
