@@ -40,8 +40,8 @@
       "ewma": 0.9988
     },
     "aniscoupons": {
-      "seen": 1229,
-      "published": 1103,
+      "seen": 1230,
+      "published": 1104,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -84,8 +84,8 @@
       "ewma": 0.9994
     },
     "audio": {
-      "seen": 100,
-      "published": 96,
+      "seen": 101,
+      "published": 97,
       "skipped": 0,
       "ewma": 0.9994
     }
@@ -1074,6 +1074,7 @@
       8.72,
       8.7,
       8.72,
+      8.7,
       8.7
     ],
     "1005010519693722": [
@@ -2724,23 +2725,15 @@
     ]
   },
   "counters": {
-    "scored": 2654,
-    "verdict_publish": 2559,
+    "scored": 2655,
+    "verdict_publish": 2560,
     "verdict_hold": 94,
     "verdict_skip": 1,
-    "published": 2225,
+    "published": 2226,
     "skipped": 0
   },
-  "score_sum": 195388.39,
+  "score_sum": 195459.39,
   "recent_decisions": [
-    {
-      "ts": 1796125600,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005008430147176",
-      "score": 70.13,
-      "verdict": "publish"
-    },
     {
       "ts": 1796126199,
       "channel": "lodydeals",
@@ -4332,7 +4325,15 @@
       "product_id": "1005012209011239",
       "score": 91.19,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796309230,
+      "channel": "aniscoupons",
+      "category": "audio",
+      "product_id": "1005011899097443",
+      "score": 71.0,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796308876.5188475
+  "updated_at": 1796309243.4284627
 }
