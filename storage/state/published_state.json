@@ -1491,7 +1491,7 @@
     "1005012382148199": 1793500800.6950834,
     "1005010158485058": 1793543612.279949,
     "1005012910719451": 1795184387.5053294,
-    "1005006307798542": 1796212948.4648871,
+    "1005006307798542": 1796292137.5356364,
     "1005011787296177": 1795615767.5098379,
     "1005007375332966": 1793467173.1692383,
     "1005012543970886": 1793467209.762414,
@@ -5031,7 +5031,7 @@
     "Realme GT8 5G 12/256GB": 1795950774.140443,
     "MAONO T5 Wireless Mic": 1795950803.8092916,
     "Digital Weight Scale": 1795954437.2204785,
-    "SounPeats Space": 1796212948.4648871,
+    "SounPeats Space": 1796292137.5356364,
     "Ajazz NJ08 PAW3311  12800DPI": 1795968202.9523904,
     "Adapter Type C to A": 1795969125.1059716,
     "Redmi Note 17 4G (8/256GB)": 1795970225.8141196,
@@ -5139,7 +5139,6 @@
     "حول البلد الى أستراليا 🇦🇺": 1796256131.7186506
   },
   "published_post_keys": [
-    "zedstoreonline:40660",
     "zedstoreonline:40661",
     "zedstoreonline:40663",
     "zedstoreonline:40664",
@@ -6138,11 +6137,12 @@
     "aniscoupons:36357",
     "aniscoupons:36358",
     "aniscoupons:36359",
-    "aniscoupons:36360"
+    "aniscoupons:36360",
+    "aniscoupons:36361"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796291591.1239097,
+  "last_run_time": 1796292137.5356364,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
@@ -6173,8 +6173,8 @@
       "last_check_time": 1796290679.8944635
     },
     "aniscoupons": {
-      "last_message_id": 36360,
-      "last_check_time": 1796291593.2710147
+      "last_message_id": 36361,
+      "last_check_time": 1796292139.6430666
     },
     "bnddeals": {
       "last_message_id": 51493,
@@ -6493,7 +6493,7 @@
     "1005012382148199": 469.0,
     "1005010158485058": 66.5,
     "1005012910719451": 278.44,
-    "1005006307798542": 35.0,
+    "1005006307798542": 29.66,
     "1005011787296177": 28.7,
     "1005007375332966": 52.8,
     "1005012543970886": 12.3,
@@ -44169,6 +44169,16 @@
       "price": 191.7,
       "timestamp": 1796291591.1239097,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36361": {
+      "channel_msg_id": 4698,
+      "product_id": "1005006307798542",
+      "title": "SounPeats Space",
+      "channel": "aniscoupons",
+      "source_msg_id": 36361,
+      "price": 29.66,
+      "timestamp": 1796292137.5356364,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44177,17 +44187,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796291594.5741713,
+    "last_deal_post_time": 1796292140.8943052,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796291953.3920197,
+    "last_sweep_time": 1796292159.7714689,
     "last_sweep_times": {
-      "algeria": 1796291947.193102,
-      "france": 1796291953.3920197
+      "algeria": 1796292140.8448212,
+      "france": 1796292159.7714689
     },
     "last_deal_post_times": {
-      "algeria": 1796291594.5741713
+      "algeria": 1796292140.8943052
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -49146,27 +49156,6 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005010759680003": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796248581.093471,
-        "price": 6.76
-      }
-    ],
-    "1005011778223630": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1796248748.071125,
-        "price": 98.79
-      }
-    ],
-    "1005012790844974": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1796248754.6858776,
-        "price": 33.47
-      }
-    ],
     "1005010218815499": [
       {
         "channel": "ecksdeal",
@@ -49287,6 +49276,13 @@
         "channel": "aniscoupons",
         "ts": 1796291587.970207,
         "price": 191.7
+      }
+    ],
+    "1005006307798542": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796292133.7087936,
+        "price": 29.66
       }
     ]
   },
