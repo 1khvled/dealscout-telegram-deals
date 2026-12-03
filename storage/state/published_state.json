@@ -1791,7 +1791,7 @@
     "1005008384277561": 1794128872.1451216,
     "1005010155263623": 1794129971.1690388,
     "1005011572208218": 1794471958.5920799,
-    "1005012374550298": 1796201594.9457898,
+    "1005012374550298": 1796292866.8181195,
     "1005009851407234": 1794852909.5572178,
     "1005009738356108": 1794473432.2937162,
     "1005012953027259": 1794133977.9005425,
@@ -4565,7 +4565,7 @@
     "Magcubic HY350Max 900 ANSI": 1794164675.8426867,
     "Warvank X8 Wireless Gaming": 1794164680.2575803,
     "GameSir X5 Lite Mobile Controller": 1794164684.9082866,
-    "Machenike G7 56g RGB": 1795249224.1580532,
+    "Machenike G7 56g RGB": 1796292866.8181195,
     "ضف 4 قطع ثم أدفع": 1794165031.7231321,
     "iQOO Z11 Turbo 12/256GB": 1795776467.35243,
     "CMF Buds 2a ANC": 1794166876.875887,
@@ -5143,7 +5143,6 @@
     "LAXASFIT 2025 Smart Watch": 1796292308.6593554
   },
   "published_post_keys": [
-    "zedstoreonline:40664",
     "zedstoreonline:40665",
     "zedstoreonline:40666",
     "zedstoreonline:40667",
@@ -6142,19 +6141,20 @@
     "aniscoupons:36360",
     "aniscoupons:36361",
     "zedstoreonline:41323",
-    "aniscoupons:36362"
+    "aniscoupons:36362",
+    "lodydeals:47142"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796292681.7505817,
+  "last_run_time": 1796292866.8181195,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
       "last_check_time": 1796249128.4941318
     },
     "lodydeals": {
-      "last_message_id": 47141,
-      "last_check_time": 1796242807.7770984
+      "last_message_id": 47142,
+      "last_check_time": 1796292868.929346
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6181,8 +6181,8 @@
       "last_check_time": 1796292683.9014277
     },
     "bnddeals": {
-      "last_message_id": 51493,
-      "last_check_time": 1796289082.9591181
+      "last_message_id": 51494,
+      "last_check_time": 1796292878.4096272
     }
   },
   "published_product_prices": {
@@ -6771,7 +6771,7 @@
     "1005008384277561": 7.3,
     "1005010155263623": 2.4,
     "1005011572208218": 217.8,
-    "1005012374550298": 14.5,
+    "1005012374550298": 14.48,
     "1005009851407234": 149.44,
     "1005012953027259": 279.32,
     "1005012048332402": 193.1,
@@ -44204,6 +44204,16 @@
       "price": 99.79,
       "timestamp": 1796292681.7505817,
       "status": "ACTIVE"
+    },
+    "lodydeals:47142": {
+      "channel_msg_id": 4701,
+      "product_id": "1005012374550298",
+      "title": "Machenike G7 56g RGB",
+      "channel": "lodydeals",
+      "source_msg_id": 47142,
+      "price": 14.48,
+      "timestamp": 1796292866.8181195,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44212,17 +44222,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796292685.5926695,
+    "last_deal_post_time": 1796292878.5098064,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796292692.7852962,
+    "last_sweep_time": 1796292885.037891,
     "last_sweep_times": {
-      "algeria": 1796292685.522398,
-      "france": 1796292692.7852962
+      "algeria": 1796292878.4597304,
+      "france": 1796292885.037891
     },
     "last_deal_post_times": {
-      "algeria": 1796292685.5926695
+      "algeria": 1796292878.5098064
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -44924,7 +44934,7 @@
     "1005008384277561": "zedstoreonline",
     "1005010155263623": "zedstoreonline",
     "1005011572208218": "aniscoupons",
-    "1005012374550298": "aniscoupons",
+    "1005012374550298": "lodydeals",
     "1005009851407234": "lodydeals",
     "1005009738356108": "zedstoreonline",
     "1005012953027259": "aniscoupons",
@@ -47600,7 +47610,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "ecksdeal:6122",
     "zedstoreonline:40564",
     "bnddeals:51389",
     "aniscoupons:35482",
@@ -48599,7 +48608,8 @@
     "bnddeals:51492",
     "bnddeals:51493",
     "zedstoreonline:41321",
-    "zedstoreonline:41322"
+    "zedstoreonline:41322",
+    "bnddeals:51494"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49296,6 +49306,11 @@
         "channel": "aniscoupons",
         "ts": 1796292133.7087936,
         "price": 29.66
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1796292878.2211385,
+        "price": 29.66
       }
     ],
     "1005012484784752": [
@@ -49303,6 +49318,13 @@
         "channel": "aniscoupons",
         "ts": 1796292673.3169305,
         "price": 99.79
+      }
+    ],
+    "1005012374550298": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796292858.442555,
+        "price": 14.48
       }
     ]
   },
