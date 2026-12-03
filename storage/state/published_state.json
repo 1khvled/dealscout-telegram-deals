@@ -2154,7 +2154,7 @@
     "1005009403864217": 1796037944.0143335,
     "1005009569801122": 1796039947.875236,
     "1005009993326943": 1796041053.9037812,
-    "1005012209011239": 1796136071.918793,
+    "1005012209011239": 1796308876.4077735,
     "1005012191493600": 1796041966.5252275,
     "1005010376509125": 1796045092.0195217,
     "1005007124752526": 1796046740.3111641,
@@ -5080,7 +5080,7 @@
     "Cubot King Kong ES 3  6/256gb": 1796039947.875236,
     "Baseus Charger 25W With Cable": 1796040497.8671563,
     "Unihertz 8849 Hike  12/512GB": 1796041053.9037812,
-    "Hagibis Retractable 70W GaN Charger": 1796136071.918793,
+    "Hagibis Retractable 70W GaN Charger": 1796308876.4077735,
     "Unihertz SHARK  12/256GB": 1796041966.5252275,
     "Baseus 70W Fast Charger": 1796043076.2178516,
     "OnePlus ACE 7 12/256": 1796136608.966269,
@@ -5157,7 +5157,6 @@
     "Ajazz NJ08 Wireless Gaming Mouse": 1796306720.397392
   },
   "published_post_keys": [
-    "lodydeals:46889",
     "lodydeals:46891",
     "zedstoreonline:40682",
     "aniscoupons:35621",
@@ -6156,11 +6155,12 @@
     "aniscoupons:36379",
     "aniscoupons:36380",
     "aniscoupons:36381",
-    "aniscoupons:36382"
+    "aniscoupons:36382",
+    "aniscoupons:36385"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796307082.9084697,
+  "last_run_time": 1796308876.4077735,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6211,
@@ -6191,8 +6191,8 @@
       "last_check_time": 1796307433.9220822
     },
     "aniscoupons": {
-      "last_message_id": 36384,
-      "last_check_time": 1796308509.9111438
+      "last_message_id": 36385,
+      "last_check_time": 1796308878.5532458
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -7099,7 +7099,7 @@
     "1005009403864217": 352.0,
     "1005009569801122": 133.0,
     "1005009993326943": 252.0,
-    "1005012209011239": 21.8,
+    "1005012209011239": 16.0,
     "1005012191493600": 257.1,
     "1005010376509125": 7.2,
     "1005007124752526": 5.9,
@@ -44510,6 +44510,16 @@
       "price": 35.9,
       "timestamp": 1796307082.9084697,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36385": {
+      "channel_msg_id": 4730,
+      "product_id": "1005012209011239",
+      "title": "Hagibis Retractable 70W GaN Charger",
+      "channel": "aniscoupons",
+      "source_msg_id": 36385,
+      "price": 16.0,
+      "timestamp": 1796308876.4077735,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44518,17 +44528,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796307086.7453911,
+    "last_deal_post_time": 1796308880.0582364,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796308707.7185502,
+    "last_sweep_time": 1796308885.5720067,
     "last_sweep_times": {
-      "algeria": 1796308701.8221297,
-      "france": 1796308707.7185502
+      "algeria": 1796308879.9918506,
+      "france": 1796308885.5720067
     },
     "last_deal_post_times": {
-      "algeria": 1796307086.7453911
+      "algeria": 1796308880.0582364
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -49826,6 +49836,13 @@
         "channel": "aniscoupons",
         "ts": 1796307073.0223937,
         "price": 35.9
+      }
+    ],
+    "1005012209011239": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796308872.8035457,
+        "price": 16.0
       }
     ]
   },
