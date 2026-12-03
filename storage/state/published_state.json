@@ -1582,7 +1582,7 @@
     "9998881955": 1793541955.4874578,
     "9998882236": 1793542236.891774,
     "1005012401488201": 1793542360.268408,
-    "1005012135177627": 1796215268.431385,
+    "1005012135177627": 1796299701.7518456,
     "1005013455514231": 1793542445.2859337,
     "1005009578274758": 1793542479.8362749,
     "1005010413332383": 1795976683.538166,
@@ -2024,7 +2024,7 @@
     "1005012927159948": 1796026555.8166873,
     "1005012971094543": 1796027284.3052793,
     "1005012987957842": 1795878281.7411761,
-    "1005012172859239": 1796233102.1131034,
+    "1005012172859239": 1796299685.7598946,
     "1005006648408257": 1795521718.768218,
     "1005005543641427": 1796221761.73902,
     "COUPONBULLETIN_zedstoreonline_40618": 1795521740.997882,
@@ -3674,7 +3674,8 @@
     "LAXASFIT 2025 Smart Watch",
     "Lenovo LE253 Headphones",
     "تخزين Kootion X15 Lite 256GB Gen 3",
-    "كيبورد ميكانيكي Ajazz NK68 Red Switch"
+    "كيبورد ميكانيكي Ajazz NK68 Red Switch",
+    "ماوس لاسلكي مع شاحن Attack Shark V6"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4709,7 +4710,7 @@
     "ماوس لاسلكي Delux M800 Mini Series": 1796249118.1559148,
     "Lexar V400 USB3.0 64GB": 1794593403.339319,
     "HAYLOU S40 ANC Wireless": 1796043263.4379387,
-    "CUSU Memory DDR5 (16GB) 6000MHz": 1796215268.431385,
+    "CUSU Memory DDR5 (16GB) 6000MHz": 1796299701.7518456,
     "Realme 15 Pro (12/512GB)": 1794998227.2322433,
     "MAONO T1 Plus Dual-Capsule Wireless Lavalier Microphone Lapel Microphone": 1794599278.9506347,
     "Blackview OSCAL PILOT 5  8/256": 1794604060.7762444,
@@ -5150,11 +5151,10 @@
     "LAXASFIT 2025 Smart Watch": 1796292308.6593554,
     "Lenovo LE253 Headphones": 1796293931.155751,
     "تخزين Kootion X15 Lite 256GB Gen 3": 1796296092.4646215,
-    "كيبورد ميكانيكي Ajazz NK68 Red Switch": 1796299502.0622551
+    "كيبورد ميكانيكي Ajazz NK68 Red Switch": 1796299502.0622551,
+    "ماوس لاسلكي مع شاحن Attack Shark V6": 1796299685.7598946
   },
   "published_post_keys": [
-    "zedstoreonline:40679",
-    "zedstoreonline:40680",
     "aniscoupons:35618",
     "zedstoreonline:40681",
     "lodydeals:46870",
@@ -6152,15 +6152,17 @@
     "aniscoupons:36370",
     "aniscoupons:36371",
     "ecksdeal:6209",
-    "ecksdeal:6210"
+    "ecksdeal:6210",
+    "ecksdeal:6211",
+    "aniscoupons:36372"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796299502.0622551,
+  "last_run_time": 1796299701.7518456,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6210,
-      "last_check_time": 1796299504.1427872
+      "last_message_id": 6211,
+      "last_check_time": 1796299687.8543475
     },
     "lodydeals": {
       "last_message_id": 47147,
@@ -6187,8 +6189,8 @@
       "last_check_time": 1796299510.1322932
     },
     "aniscoupons": {
-      "last_message_id": 36371,
-      "last_check_time": 1796298800.0975678
+      "last_message_id": 36372,
+      "last_check_time": 1796299703.851945
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -6999,7 +7001,7 @@
     "1005012927159948": 188.71,
     "1005012971094543": 206.5,
     "1005012987957842": 279.22,
-    "1005012172859239": 20.3,
+    "1005012172859239": 20.32,
     "1005006648408257": 39.8,
     "1005005543641427": 28.0,
     "1005013266074956": 888.0,
@@ -44406,6 +44408,26 @@
       "price": 23.97,
       "timestamp": 1796299502.0622551,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6211": {
+      "channel_msg_id": 4720,
+      "product_id": "1005012172859239",
+      "title": "ماوس لاسلكي مع شاحن Attack Shark V6",
+      "channel": "ecksdeal",
+      "source_msg_id": 6211,
+      "price": 20.32,
+      "timestamp": 1796299685.7598946,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36372": {
+      "channel_msg_id": 4721,
+      "product_id": "1005012135177627",
+      "title": "CUSU Memory DDR5 (16GB) 6000MHz",
+      "channel": "aniscoupons",
+      "source_msg_id": 36372,
+      "price": 177.9,
+      "timestamp": 1796299701.7518456,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44414,17 +44436,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796299515.7411416,
+    "last_deal_post_time": 1796299704.9253397,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796299520.6913648,
+    "last_sweep_time": 1796299710.073211,
     "last_sweep_times": {
-      "algeria": 1796299515.708572,
-      "france": 1796299520.6913648
+      "algeria": 1796299704.883558,
+      "france": 1796299710.073211
     },
     "last_deal_post_times": {
-      "algeria": 1796299515.7411416
+      "algeria": 1796299704.9253397
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -45352,7 +45374,7 @@
     "1005012927159948": "lodydeals",
     "1005012971094543": "lodydeals",
     "1005012987957842": "lodydeals",
-    "1005012172859239": "zedstoreonline",
+    "1005012172859239": "ecksdeal",
     "1005006648408257": "zedstoreonline",
     "1005005543641427": "aniscoupons",
     "COUPONBULLETIN_zedstoreonline_40618": "zedstoreonline",
@@ -47008,7 +47030,8 @@
     "LAXASFIT 2025 Smart Watch": "zedstoreonline",
     "Lenovo LE253 Headphones": "lodydeals",
     "تخزين Kootion X15 Lite 256GB Gen 3": "ecksdeal",
-    "كيبورد ميكانيكي Ajazz NK68 Red Switch": "ecksdeal"
+    "كيبورد ميكانيكي Ajazz NK68 Red Switch": "ecksdeal",
+    "ماوس لاسلكي مع شاحن Attack Shark V6": "ecksdeal"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -49645,6 +49668,20 @@
         "channel": "ecksdeal",
         "ts": 1796299329.594188,
         "price": 34.47
+      }
+    ],
+    "1005012172859239": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1796299680.0589335,
+        "price": 20.32
+      }
+    ],
+    "1005012135177627": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796299692.966403,
+        "price": 177.9
       }
     ]
   },
