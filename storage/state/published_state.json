@@ -1530,7 +1530,7 @@
     "1005010141682336": 1796038854.4420907,
     "1005006782790827": 1794993100.653145,
     "1005012938359476": 1793448722.5382965,
-    "1005012931209980": 1796214190.546119,
+    "1005012931209980": 1796298797.946622,
     "1005011820893973": 1793540051.7895243,
     "1005009073904302": 1796236696.2919617,
     "1005009916208760": 1795791500.987218,
@@ -4162,7 +4162,7 @@
     "Soundcore by Anker P20i": 1796141294.30571,
     "CUSU Memory DDR5  32GB(16GBX2) 5600MHz": 1793448632.7055113,
     "OPPO FIND X9 Pro": 1794486542.3386803,
-    "OPPO A7 Pro Max CN": 1796214190.546119,
+    "OPPO A7 Pro Max CN": 1796298797.946622,
     "Poco Pad X1 512GB": 1796293401.9383872,
     "Redmi Pad 2 9.7\"": 1793448729.1572442,
     "Anker 100W Max USB C Charger 3-Port": 1795949856.8528087,
@@ -5149,7 +5149,6 @@
     "تخزين Kootion X15 Lite 256GB Gen 3": 1796296092.4646215
   },
   "published_post_keys": [
-    "zedstoreonline:40677",
     "aniscoupons:35616",
     "aniscoupons:35617",
     "zedstoreonline:40679",
@@ -6148,11 +6147,12 @@
     "aniscoupons:36368",
     "ecksdeal:6207",
     "ecksdeal:6208",
-    "aniscoupons:36370"
+    "aniscoupons:36370",
+    "aniscoupons:36371"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796298453.244194,
+  "last_run_time": 1796298797.946622,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6208,
@@ -6183,8 +6183,8 @@
       "last_check_time": 1796298443.8686786
     },
     "aniscoupons": {
-      "last_message_id": 36370,
-      "last_check_time": 1796298455.4026055
+      "last_message_id": 36371,
+      "last_check_time": 1796298800.0975678
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -44371,6 +44371,16 @@
       "price": 358.0,
       "timestamp": 1796298453.244194,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36371": {
+      "channel_msg_id": 4717,
+      "product_id": "1005012931209980",
+      "title": "OPPO A7 Pro Max CN",
+      "channel": "aniscoupons",
+      "source_msg_id": 36371,
+      "price": 275.0,
+      "timestamp": 1796298797.946622,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44379,17 +44389,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796298456.82235,
+    "last_deal_post_time": 1796298801.6070495,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796298607.5200732,
+    "last_sweep_time": 1796298808.5066018,
     "last_sweep_times": {
-      "algeria": 1796298603.1288745,
-      "france": 1796298607.5200732
+      "algeria": 1796298801.5384893,
+      "france": 1796298808.5066018
     },
     "last_deal_post_times": {
-      "algeria": 1796298456.82235
+      "algeria": 1796298801.6070495
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -49601,6 +49611,13 @@
         "channel": "aniscoupons",
         "ts": 1796298448.3553443,
         "price": 358.0
+      }
+    ],
+    "1005012931209980": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796298792.1863265,
+        "price": 275.0
       }
     ]
   },
