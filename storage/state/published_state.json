@@ -1504,7 +1504,7 @@
     "1005013254642366": 1796222836.8703125,
     "1005012725188908": 1793467076.3852122,
     "1005013224329670": 1795970037.6672728,
-    "1005010039614599": 1796208803.5564122,
+    "1005010039614599": 1796290869.8648849,
     "1005004828097942": 1793380362.9885337,
     "1005006495503659": 1796061084.2553728,
     "1005013205488777": 1793380404.996831,
@@ -4102,7 +4102,7 @@
     "UGREEN 150W Car Charger – Dual Retractable Cables, 3 USB-C + 1 USB-A": 1793467076.3852122,
     "Anker 45W Smart Display USB-C Fast Charger – PD Quick Charge": 1793380335.1434295,
     "IQOO 15T": 1793380343.534803,
-    "Soundcore by Anker Life Q30": 1796208803.5564122,
+    "Soundcore by Anker Life Q30": 1796290869.8648849,
     "FIFINE AM8 USB/XLR Dynamic Microphone": 1796134991.959016,
     "MAONO DGM20 USB Gaming Microphone": 1796061084.2553728,
     "MAONO PD100W USB Wireless Dynamic Microphone Cardioid Mic 50m Range": 1793380404.996831,
@@ -5139,7 +5139,6 @@
     "حول البلد الى أستراليا 🇦🇺": 1796256131.7186506
   },
   "published_post_keys": [
-    "zedstoreonline:40658",
     "zedstoreonline:40659",
     "zedstoreonline:40660",
     "zedstoreonline:40661",
@@ -6138,11 +6137,12 @@
     "aniscoupons:36355",
     "aniscoupons:36356",
     "aniscoupons:36357",
-    "aniscoupons:36358"
+    "aniscoupons:36358",
+    "aniscoupons:36359"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796290509.955266,
+  "last_run_time": 1796290869.8648849,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
@@ -6173,8 +6173,8 @@
       "last_check_time": 1796290679.8944635
     },
     "aniscoupons": {
-      "last_message_id": 36358,
-      "last_check_time": 1796290512.0779543
+      "last_message_id": 36359,
+      "last_check_time": 1796290872.0142682
     },
     "bnddeals": {
       "last_message_id": 51493,
@@ -44149,6 +44149,16 @@
       "price": 22.59,
       "timestamp": 1796290509.955266,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36359": {
+      "channel_msg_id": 4695,
+      "product_id": "1005010039614599",
+      "title": "Soundcore by Anker Life Q30",
+      "channel": "aniscoupons",
+      "source_msg_id": 36359,
+      "price": 43.24,
+      "timestamp": 1796290869.8648849,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44157,17 +44167,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796290513.3668113,
+    "last_deal_post_time": 1796290873.5284333,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796290686.4883509,
+    "last_sweep_time": 1796290880.4590693,
     "last_sweep_times": {
-      "algeria": 1796290681.3515599,
-      "france": 1796290686.4883509
+      "algeria": 1796290873.4596052,
+      "france": 1796290880.4590693
     },
     "last_deal_post_times": {
-      "algeria": 1796290513.3668113
+      "algeria": 1796290873.5284333
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -49253,6 +49263,13 @@
         "channel": "aniscoupons",
         "ts": 1796290504.9712386,
         "price": 22.59
+      }
+    ],
+    "1005010039614599": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796290865.998895,
+        "price": 43.24
       }
     ]
   },
