@@ -1964,7 +1964,7 @@
     "1005003624789670": 1795812667.0298257,
     "1005008644346729": 1795256894.3631735,
     "1005008723396190": 1795072599.5014904,
-    "1005011729105677": 1795876081.8335326,
+    "1005011729105677": 1796337143.2204034,
     "1005010538481521": 1795088201.579061,
     "1005009354317262": 1795079588.3610423,
     "1005007721842895": 1795083426.9610174,
@@ -4703,7 +4703,7 @@
     "Kingston DataTraveler Exodia S USB Flash (128g)": 1794439539.8661358,
     "FIFINE K688W USB XLR MIC": 1794439743.6258593,
     "ATK Blazing Sky Z1 V2 Ultimate Wireless Mouse PAW3950 Ultra": 1794439916.4928079,
-    "12V CORDLESS ELECTRIC DRILL": 1795876081.8335326,
+    "12V CORDLESS ELECTRIC DRILL": 1796337143.2204034,
     "FORSINING MECHANICAL SKELETON WATCH": 1794471412.477501,
     "ميزان رقمي محمول لحقائب السفر": 1794472329.794574,
     "ميكروفون لاسلكي احترافي MAONO PD100W بمدى 50 متر مع تقليل": 1796208788.7188103,
@@ -5213,7 +5213,6 @@
     "📣 تجميعة عروض SSD من علامات مختلفة .": 1796336588.0814562
   },
   "published_post_keys": [
-    "ecksdeal:6137",
     "ecksdeal:6138",
     "aniscoupons:35655",
     "ecksdeal:6139",
@@ -6212,11 +6211,12 @@
     "aniscoupons:36414",
     "aniscoupons:36415",
     "zedstoreonline:41398",
-    "aniscoupons:36422"
+    "aniscoupons:36422",
+    "aniscoupons:36423"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796336962.0025444,
+  "last_run_time": 1796337143.2204034,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6230,
@@ -6247,8 +6247,8 @@
       "last_check_time": 1796336588.2552006
     },
     "aniscoupons": {
-      "last_message_id": 36422,
-      "last_check_time": 1796336964.156967
+      "last_message_id": 36423,
+      "last_check_time": 1796337145.418484
     },
     "bnddeals": {
       "last_message_id": 51496,
@@ -6992,7 +6992,7 @@
     "1005003624789670": 16.19,
     "1005008644346729": 115.9,
     "1005008723396190": 9.2,
-    "1005011729105677": 13.8,
+    "1005011729105677": 11.8,
     "1005010538481521": 11.3,
     "1005009354317262": 6.4,
     "1005007721842895": 1.21,
@@ -45110,6 +45110,16 @@
       "price": 6.78,
       "timestamp": 1796336962.0025444,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36423": {
+      "channel_msg_id": 4784,
+      "product_id": "1005011729105677",
+      "title": "12V CORDLESS ELECTRIC DRILL",
+      "channel": "aniscoupons",
+      "source_msg_id": 36423,
+      "price": 11.8,
+      "timestamp": 1796337143.2204034,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45118,17 +45128,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796336965.6379197,
+    "last_deal_post_time": 1796337146.867268,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796336970.6616125,
+    "last_sweep_time": 1796337152.7511353,
     "last_sweep_times": {
-      "algeria": 1796336965.5689936,
-      "france": 1796336970.6616125
+      "algeria": 1796337146.8094568,
+      "france": 1796337152.7511353
     },
     "last_deal_post_times": {
-      "algeria": 1796336965.6379197
+      "algeria": 1796337146.867268
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -50634,6 +50644,13 @@
         "channel": "aniscoupons",
         "ts": 1796334243.623761,
         "price": 38.9
+      }
+    ],
+    "1005011729105677": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796337136.0216951,
+        "price": 11.8
       }
     ]
   },
