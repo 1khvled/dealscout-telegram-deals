@@ -1514,7 +1514,7 @@
     "1005011790544318": 1795882865.5789862,
     "1005010266614743": 1793380310.000534,
     "1005006990064696": 1796133193.5466998,
-    "1005013254642366": 1796222836.8703125,
+    "1005013254642366": 1796330101.7372923,
     "1005012725188908": 1793467076.3852122,
     "1005013224329670": 1795970037.6672728,
     "1005010039614599": 1796290869.8648849,
@@ -4363,7 +4363,7 @@
     "iQOO Neo 11 Ultra 12/256": 1795950782.327283,
     "ATTACK SHARK V6 25000DPI": 1795521214.580526,
     "UGREEN FitBuds Bluetooth 6.0": 1793613871.2148516,
-    "Ugreen Smart Display 45W": 1795877726.6965332,
+    "Ugreen Smart Display 45W": 1796330101.7372923,
     "Ugreen Nexode Air 100W": 1795987223.6942928,
     "SMAILWOLF RS7 PAW3311": 1793567337.0235388,
     "Redmi Buds 6 Active": 1793613510.8543386,
@@ -5207,7 +5207,6 @@
     "Delux M800mini": 1796329031.196366
   },
   "published_post_keys": [
-    "aniscoupons:35650",
     "aniscoupons:35651",
     "aniscoupons:35652",
     "aniscoupons:35653",
@@ -6206,19 +6205,20 @@
     "aniscoupons:36407",
     "aniscoupons:36408",
     "aniscoupons:36409",
-    "aniscoupons:36410"
+    "aniscoupons:36410",
+    "lodydeals:47170"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796329403.4031224,
+  "last_run_time": 1796330101.7372923,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6229,
       "last_check_time": 1796321840.000381
     },
     "lodydeals": {
-      "last_message_id": 47169,
-      "last_check_time": 1796329389.332047
+      "last_message_id": 47170,
+      "last_check_time": 1796330103.8888705
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6572,7 +6572,7 @@
     "1005010266614743": 57.8,
     "1005012741268303": 33.75,
     "1005006990064696": 42.1,
-    "1005013254642366": 25.5,
+    "1005013254642366": 25.51,
     "1005012725188908": 35.4,
     "1005013224329670": 22.0,
     "1005010039614599": 43.24,
@@ -44985,6 +44985,16 @@
       "price": 491.0,
       "timestamp": 1796329403.4031224,
       "status": "ACTIVE"
+    },
+    "lodydeals:47170": {
+      "channel_msg_id": 4775,
+      "product_id": "1005013254642366",
+      "title": "Ugreen Smart Display 45W",
+      "channel": "lodydeals",
+      "source_msg_id": 47170,
+      "price": 25.51,
+      "timestamp": 1796330101.7372923,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44993,17 +45003,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796329407.4390285,
+    "last_deal_post_time": 1796330108.4558628,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796329942.5572891,
+    "last_sweep_time": 1796330112.4561412,
     "last_sweep_times": {
-      "algeria": 1796329929.96425,
-      "france": 1796329942.5572891
+      "algeria": 1796330108.3851075,
+      "france": 1796330112.4561412
     },
     "last_deal_post_times": {
-      "algeria": 1796329407.4390285
+      "algeria": 1796330108.4558628
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -45427,7 +45437,7 @@
     "1005010266614743": "zedstoreonline",
     "1005012741268303": "lodydeals",
     "1005006990064696": "aniscoupons",
-    "1005013254642366": "aniscoupons",
+    "1005013254642366": "lodydeals",
     "1005012725188908": "zedstoreonline",
     "1005013224329670": "zedstoreonline",
     "1005010039614599": "aniscoupons",
@@ -50017,11 +50027,6 @@
     ],
     "1005008366962319": [
       {
-        "channel": "aniscoupons",
-        "ts": 1796285827.9141808,
-        "price": 25.8
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1796289438.1595967,
         "price": 25.8
@@ -50043,11 +50048,6 @@
       }
     ],
     "1005010210432531": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796286186.9768732,
-        "price": 133.8
-      },
       {
         "channel": "aniscoupons",
         "ts": 1796326704.6939657,
@@ -50565,6 +50565,13 @@
         "channel": "aniscoupons",
         "ts": 1796329027.1031191,
         "price": 13.0
+      }
+    ],
+    "1005013254642366": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796330098.584439,
+        "price": 25.51
       }
     ]
   },
