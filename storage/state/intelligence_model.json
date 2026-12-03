@@ -40,8 +40,8 @@
       "ewma": 0.9988
     },
     "aniscoupons": {
-      "seen": 1227,
-      "published": 1101,
+      "seen": 1228,
+      "published": 1102,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 847,
-      "published": 618,
+      "seen": 848,
+      "published": 619,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -484,8 +484,8 @@
       37.5,
       37.5,
       37.5,
-      37.5,
       34.92,
+      35.9,
       35.9,
       35.9,
       35.9
@@ -2723,23 +2723,15 @@
     ]
   },
   "counters": {
-    "scored": 2652,
-    "verdict_publish": 2557,
+    "scored": 2653,
+    "verdict_publish": 2558,
     "verdict_hold": 94,
     "verdict_skip": 1,
-    "published": 2223,
+    "published": 2224,
     "skipped": 0
   },
-  "score_sum": 195213.3,
+  "score_sum": 195297.2,
   "recent_decisions": [
-    {
-      "ts": 1796125588,
-      "channel": "zedstoreonline",
-      "category": "phones",
-      "product_id": "1005003156756854",
-      "score": 65.25,
-      "verdict": "publish"
-    },
     {
       "ts": 1796125594,
       "channel": "aniscoupons",
@@ -4331,7 +4323,15 @@
       "product_id": "1005011824838108",
       "score": 76.81,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796307073,
+      "channel": "aniscoupons",
+      "category": "phones",
+      "product_id": "1005007869955343",
+      "score": 83.9,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796306720.4887908
+  "updated_at": 1796307083.0260422
 }

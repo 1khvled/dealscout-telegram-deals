@@ -1519,7 +1519,7 @@
     "1005012839355198": 1794822570.4027405,
     "1005010133081414": 1793467151.9364934,
     "1005005373032877": 1795950813.30705,
-    "1005007869955343": 1796058513.930169,
+    "1005007869955343": 1796307082.9084697,
     "1005012644570693": 1793441338.6619778,
     "1005003949106838": 1796301497.646095,
     "1005012436082838": 1793733101.535615,
@@ -4163,7 +4163,7 @@
     "OnePlus Turbo 6X Pro 8/128": 1795650497.61249,
     "Soundcore by Anker Life Q30 Hybrid Active Noise Cancelling Headphones": 1793448587.6507976,
     "بروجكتور Magcubic HY300 max – أوتو فوكس، Android 14، إضاءة 400 ANSI": 1793448612.7938895,
-    "MAONO PD100X Dynamic Microphone": 1796058513.930169,
+    "MAONO PD100X Dynamic Microphone": 1796307082.9084697,
     "Soundcore by Anker P20i": 1796141294.30571,
     "CUSU Memory DDR5  32GB(16GBX2) 5600MHz": 1793448632.7055113,
     "OPPO FIND X9 Pro": 1794486542.3386803,
@@ -5157,7 +5157,6 @@
     "Ajazz NJ08 Wireless Gaming Mouse": 1796306720.397392
   },
   "published_post_keys": [
-    "zedstoreonline:40678",
     "lodydeals:46889",
     "lodydeals:46891",
     "zedstoreonline:40682",
@@ -6156,11 +6155,12 @@
     "aniscoupons:36378",
     "aniscoupons:36379",
     "aniscoupons:36380",
-    "aniscoupons:36381"
+    "aniscoupons:36381",
+    "aniscoupons:36382"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796306720.397392,
+  "last_run_time": 1796307082.9084697,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6211,
@@ -6191,8 +6191,8 @@
       "last_check_time": 1796306898.8071492
     },
     "aniscoupons": {
-      "last_message_id": 36381,
-      "last_check_time": 1796306722.5192218
+      "last_message_id": 36382,
+      "last_check_time": 1796307085.062673
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -44500,6 +44500,16 @@
       "price": 9.4,
       "timestamp": 1796306720.397392,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36382": {
+      "channel_msg_id": 4729,
+      "product_id": "1005007869955343",
+      "title": "MAONO PD100X Dynamic Microphone",
+      "channel": "aniscoupons",
+      "source_msg_id": 36382,
+      "price": 35.9,
+      "timestamp": 1796307082.9084697,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44508,17 +44518,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796306723.754141,
+    "last_deal_post_time": 1796307086.7453911,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796306905.1328213,
+    "last_sweep_time": 1796307093.4119318,
     "last_sweep_times": {
-      "algeria": 1796306901.0223706,
-      "france": 1796306905.1328213
+      "algeria": 1796307086.6708255,
+      "france": 1796307093.4119318
     },
     "last_deal_post_times": {
-      "algeria": 1796306723.754141
+      "algeria": 1796307086.7453911
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -44957,7 +44967,7 @@
     "1005012839355198": "lodydeals",
     "1005010133081414": "aniscoupons",
     "1005005373032877": "lodydeals",
-    "1005007869955343": "zedstoreonline",
+    "1005007869955343": "aniscoupons",
     "1005012644570693": "zedstoreonline",
     "1005009118633225": "lodydeals",
     "1005003949106838": "aniscoupons",
@@ -46116,7 +46126,7 @@
     "HONOR 600S 8/256": "zedstoreonline",
     "Soundcore by Anker Life Q30 Hybrid Active Noise Cancelling Headphones": "zedstoreonline",
     "بروجكتور Magcubic HY300 max – أوتو فوكس، Android 14، إضاءة 400 ANSI": "zedstoreonline",
-    "MAONO PD100X Dynamic Microphone": "zedstoreonline",
+    "MAONO PD100X Dynamic Microphone": "aniscoupons",
     "Soundcore by Anker P20i": "aniscoupons",
     "CUSU Memory DDR5  32GB(16GBX2) 5600MHz": "aniscoupons",
     "OPPO FIND X9 Pro": "aniscoupons",
@@ -49809,6 +49819,13 @@
         "channel": "aniscoupons",
         "ts": 1796306713.7907329,
         "price": 9.4
+      }
+    ],
+    "1005007869955343": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796307073.0223937,
+        "price": 35.9
       }
     ]
   },
