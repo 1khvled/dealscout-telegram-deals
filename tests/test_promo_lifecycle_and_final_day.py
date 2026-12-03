@@ -226,3 +226,36 @@ async def test_process_ended_promo_lifecycle_modifies_dz_and_fr_old_posts(tmp_pa
         mock_fr_concl.assert_called_once()
         fr_after = promo_notifiers_fr.load_france_state()
         assert fr_after["published_deals_history"]["1005012:france"]["status"] == "PROMO_ENDED"
+
+
+def test_tajmi3at_4759_clickable_links_and_broken_brand_logo_recovery():
+    from app.ai.generator import format_multi_deal_tajmi3at_1to1
+
+    raw = (
+        "اليـــوم الأخيـــر للتخفيضـــات 🚨🚨\n"
+        "😍 تــجميعة لأفضــل عــــروض الهواتف\n"
+        "✅ هـــــــواتف علامــة ❤️ ❤️ ❤️ 🔤\n"
+        "✅ Realme P4 Power\n"
+        "https://t.me/aniscoupons/36300\n"
+        "289\n💲\n"
+        "✅ هـــــــواتف علامــة 📱 📱 📱 📱\n"
+        "✅ OnePlus ACE 6\n"
+        "https://s.click.aliexpress.com/e/_cCOMP\n"
+        "423\n💲\n"
+        "قناتنا: t.me/aniscoupons"
+    )
+    cap = format_multi_deal_tajmi3at_1to1(
+        raw,
+        {
+            "https://t.me/aniscoupons/36300": "https://t.me/DzAliexpress0/4593",
+            "https://s.click.aliexpress.com/e/_cCOMP": "https://s.click.aliexpress.com/e/_cOUR6",
+        },
+    )
+    assert "❤️ ❤️ ❤️ 🔤" not in cap
+    assert "📱 📱 📱 📱" not in cap
+    assert "هواتف Realme" in cap
+    assert "هواتف OnePlus" in cap
+    assert '<a href="https://t.me/DzAliexpress0/4593">Realme P4 Power</a> — <b>289$</b>' in cap
+    assert '<a href="https://s.click.aliexpress.com/e/_cOUR6">OnePlus ACE 6</a> — <b>423$</b>' in cap
+    assert "aniscoupons" not in cap.lower()
+    assert "@DzAliexpress0" in cap

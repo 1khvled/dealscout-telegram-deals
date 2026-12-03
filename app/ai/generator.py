@@ -785,10 +785,11 @@ def format_multi_deal_tajmi3at_1to1(raw_text: str, link_mapping: Dict[str, str])
             if "t.me/" in orig_u.lower() and orig_u in line:
                 line = line.replace(orig_u, mapped_u)
 
-        # Clean any leftover tatweel + optional space glued to a mapped URL ('ـ https://...')
+        # Clean any leftover tatweel elongation (preserving 'لـ' and 'بـ') and scheme-glued kashida
         if re.fullmatch(r'[\u0640\s]+', line):
             continue
         line = re.sub(r'(^|\s)\u0640+[ \t]*(https?://)', r'\1\2', line)
+        line = re.sub(r'(?<![لب])\u0640+', '', line)
         line = re.sub(r'(^|[\s⚡◀️📣✅▫️])\u200f?الـ?\s+(?=[A-Za-z])', r'\1', line)
 
         # Skip direct competitor channel links & scam disclaimers
@@ -843,7 +844,113 @@ def format_multi_deal_tajmi3at_1to1(raw_text: str, link_mapping: Dict[str, str])
     # 2. Merge floating/isolated emojis so they never sit alone on empty lines
     merged_lines = merge_floating_emoji_lines(clean_lines)
 
-    caption = "\n".join(merged_lines)
+    # 2b. Rejoin orphaned currency symbols ('273\n💲' -> '273$') and repair emoji-corrupted
+    # brand section headers (e.g. custom <tg-emoji> brand logos falling back to ❤️❤️❤️🔤 / 📱📱📱)
+    _KNOWN_TAJMI3A_BRANDS = (
+        "HONOR", "Realme", "OnePlus", "OPPO", "VIVO", "iQOO", "Xiaomi",
+        "Redmi", "POCO", "Samsung", "Apple", "iPhone", "Nothing", "Infinix", "Tecno",
+    )
+    normalized_lines: List[str] = []
+    idx = 0
+    while idx < len(merged_lines):
+        cur = merged_lines[idx].strip()
+        # Collapse '273' + '💲' / '$' on next line
+        if (
+            re.fullmatch(r'\d+(?:[.,]\d+)?', cur)
+            and idx + 1 < len(merged_lines)
+            and merged_lines[idx + 1].strip() in ("💲", "$", "€")
+        ):
+            sym = "$" if merged_lines[idx + 1].strip() == "💲" else merged_lines[idx + 1].strip()
+            normalized_lines.append(f"{cur}{sym}")
+            idx += 2
+            continue
+        normalized_lines.append(merged_lines[idx])
+        idx += 1
+
+    # Collapse <ItemTitle>\n<URL> [Price] (when title has no price and URL isn't a standalone 'رابط ...' line)
+    collapsed_lines: List[str] = []
+    i = 0
+    while i < len(normalized_lines):
+        cur = normalized_lines[i].strip()
+        # Fix broken brand section headers like '✅ هواتف علامة ❤️ ❤️ ❤️ 🔤' or '✅ هواتف علامة 📱 📱 📱 📱'
+        if "علامة" in cur and (not re.search(r'[A-Za-z]{2,}', cur)):
+            inferred_brand = None
+            for look in range(i + 1, min(i + 5, len(normalized_lines))):
+                cand_low = normalized_lines[look].lower()
+                for b in _KNOWN_TAJMI3A_BRANDS:
+                    if re.search(rf'\b{re.escape(b.lower())}\b', cand_low):
+                        inferred_brand = b
+                        break
+                if inferred_brand:
+                    break
+            if inferred_brand:
+                if collapsed_lines and collapsed_lines[-1] != "":
+                    collapsed_lines.append("")
+                collapsed_lines.append(f"📱 <b>هواتف {inferred_brand}</b>")
+                i += 1
+                continue
+        if re.match(r'^(?:✅|📱)?\s*هواتف\s+علامة\s+([A-Za-z0-9+]+)\b', cur):
+            m_br = re.match(r'^(?:✅|📱)?\s*هواتف\s+علامة\s+([A-Za-z0-9+]+)\b', cur)
+            if collapsed_lines and collapsed_lines[-1] != "":
+                collapsed_lines.append("")
+            collapsed_lines.append(f"📱 <b>هواتف {m_br.group(1)}</b>")
+            i += 1
+            continue
+
+        # Check clickable-title pattern:
+        # Line i:   '✅ Honor X80 pro max' (has product title, no URL, no price, not 'تخفيض لـ' / 'رابط')
+        # Line i+1: 'https://t.me/DzAliexpress0/4615' or 'https://s.click.aliexpress.com/...' [optional price]
+        # Line i+2 (optional): '273$' or '273💲' or '273'
+        next_line = normalized_lines[i + 1].strip() if i + 1 < len(normalized_lines) else ""
+        is_title_cand = (
+            bool(cur)
+            and re.search(r'[A-Za-z0-9\u0600-\u06FF]{3,}', cur)
+            and "http" not in cur.lower()
+            and "t.me/" not in cur.lower()
+            and not re.search(r'[$💲€]|تخفيض\s*ل|عرض\s*ل|السعر|⤵️|رابط|بوت|إضغط|اضغط|تجميعة', cur)
+        )
+        m_next_url = re.match(
+            r'^(https://(?:t\.me/DzAliexpress0/\d+|s\.click\.aliexpress\.com/\S+))(?:\s+(.*))?$',
+            next_line,
+            re.IGNORECASE,
+        )
+        if is_title_cand and m_next_url:
+            item_url = m_next_url.group(1).strip()
+            trailing = (m_next_url.group(2) or "").strip()
+            step = 2
+            price_tok = ""
+            if trailing:
+                m_p = re.search(r'(\d+(?:[.,]\d+)?)\s*[$💲€]?', trailing)
+                if m_p:
+                    price_tok = f"{m_p.group(1)}$" if "€" not in trailing else f"{m_p.group(1)}€"
+            elif i + 2 < len(normalized_lines):
+                p_cand = normalized_lines[i + 2].strip()
+                m_p2 = re.fullmatch(r'(\d+(?:[.,]\d+)?)\s*([$💲€])?', p_cand)
+                if m_p2:
+                    sym2 = "€" if m_p2.group(2) == "€" else "$"
+                    price_tok = f"{m_p2.group(1)}{sym2}"
+                    step = 3
+            m_bullet = re.match(r'^([✅◀️🔹🔸▪️▫️⚡]+)\s*(.+)$', cur)
+            bullet = m_bullet.group(1) if m_bullet else "✅"
+            raw_item_title = (m_bullet.group(2) if m_bullet else cur).strip()
+            safe_item_title = html.escape(raw_item_title)
+            price_suffix = f" — <b>{price_tok}</b>" if price_tok else ""
+            collapsed_lines.append(f'{bullet} <a href="{item_url}">{safe_item_title}</a>{price_suffix}')
+            i += step
+            continue
+
+        collapsed_lines.append(normalized_lines[i])
+        i += 1
+
+    # Also format standalone final-day urgency line nicely
+    final_collapsed: List[str] = []
+    for ln in collapsed_lines:
+        if "اليوم الأخير للتخفيضات" in re.sub(r'\u0640+', '', ln) and not ln.strip().startswith("<b>"):
+            final_collapsed.append("<b>اليـــوم الأخيـــر للتخفيضـــات 🚨🚨</b>")
+        else:
+            final_collapsed.append(ln)
+
+    caption = "\n".join(final_collapsed)
 
     # 3. Clean up version prices (e.g. 'بـ : $43.7' -> 'بسعر: 43.7$ 🔥')
     caption = re.sub(r'بـ[ \t]*:[ \t]*\$[ \t]*(\d+(?:\.\d+)?)', r'بسعر: \1$ 🔥', caption)
@@ -881,8 +988,8 @@ def format_multi_deal_tajmi3at_1to1(raw_text: str, link_mapping: Dict[str, str])
         flags=re.MULTILINE,
     )
 
-    # 8. Separate product blocks with a blank line before ◀️ / 📣 / ✅ / ⚡ and before bot footer
-    caption = re.sub(r'([^\n])\n((?:◀️|📣|✅|⚡)[^\n]+)', r'\1\n\n\2', caption)
+    # 8. Separate product blocks with a blank line before ◀️ / 📣 / ⚡ / non-compact ✅ lines and before bot footer
+    caption = re.sub(r'([^\n])\n((?:◀️|📣|⚡|(?:✅(?![^\n]*<a\s+href=)))[^\n]+)', r'\1\n\n\2', caption)
     caption = re.sub(r'([^\n])\n(🤖\s*بوت تخفيض النقاط:)', r'\1\n\n\2', caption)
 
     # 9. Ensure official footer attribution (post links like t.me/DzAliexpress0/1234 don't satisfy the channel footer)
