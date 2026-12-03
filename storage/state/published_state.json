@@ -1149,7 +1149,7 @@
     "1005009281115306": 1796298428.4929972,
     "1005011797801269": 1791203753.790013,
     "1005007168829266": 1795081619.0346873,
-    "1005012406142215": 1796220671.9425392,
+    "1005012406142215": 1796306176.2276685,
     "1005007345398413": 1790943717.3545928,
     "1005012504076921": 1791236011.4353654,
     "1005008715050858": 1791033345.3970714,
@@ -4578,7 +4578,7 @@
     "iQOO Z11 Turbo 12/256GB": 1795776467.35243,
     "CMF Buds 2a ANC": 1794166876.875887,
     "Ajazz NK61 Wired Mechanical Keyboard": 1794167239.3538153,
-    "Honor Win Turbo": 1796075606.4408033,
+    "Honor Win Turbo": 1796306176.2276685,
     "POCO PAD C1 4/64": 1794171698.893023,
     "Smailwolf L80 Wireless Headset": 1794171706.368645,
     "KOOTION SSD SATA3 480GB": 1794503164.1120768,
@@ -5155,7 +5155,6 @@
     "ماوس لاسلكي مع شاحن Attack Shark V6": 1796299685.7598946
   },
   "published_post_keys": [
-    "lodydeals:46874",
     "lodydeals:46876",
     "zedstoreonline:40678",
     "lodydeals:46889",
@@ -6154,11 +6153,12 @@
     "aniscoupons:36374",
     "aniscoupons:36375",
     "aniscoupons:36378",
-    "aniscoupons:36379"
+    "aniscoupons:36379",
+    "aniscoupons:36380"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796305297.0277143,
+  "last_run_time": 1796306176.2276685,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6211,
@@ -6185,12 +6185,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41348,
-      "last_check_time": 1796305630.9737413
+      "last_message_id": 41350,
+      "last_check_time": 1796306168.0932941
     },
     "aniscoupons": {
-      "last_message_id": 36379,
-      "last_check_time": 1796305299.1777353
+      "last_message_id": 36380,
+      "last_check_time": 1796306178.3521671
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -6251,7 +6251,7 @@
     "1005009281115306": 10.84,
     "1005011797801269": 55.78,
     "1005007168829266": 16.5,
-    "1005012406142215": 356.0,
+    "1005012406142215": 358.0,
     "1005008390562391": 11.79,
     "1005007345398413": 14.3,
     "1005012504076921": 257.4,
@@ -44478,6 +44478,16 @@
       "price": 13.18,
       "timestamp": 1796305297.0277143,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36380": {
+      "channel_msg_id": 4727,
+      "product_id": "1005012406142215",
+      "title": "Honor Win Turbo",
+      "channel": "aniscoupons",
+      "source_msg_id": 36380,
+      "price": 358.0,
+      "timestamp": 1796306176.2276685,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44486,17 +44496,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796305300.5109475,
+    "last_deal_post_time": 1796306179.6011107,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796305998.4490826,
+    "last_sweep_time": 1796306191.698947,
     "last_sweep_times": {
-      "algeria": 1796305993.1088326,
-      "france": 1796305998.4490826
+      "algeria": 1796306179.552204,
+      "france": 1796306191.698947
     },
     "last_deal_post_times": {
-      "algeria": 1796305300.5109475
+      "algeria": 1796306179.6011107
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -44533,7 +44543,7 @@
     "1005007168829266": "bnddeals",
     "1005008880082336": "zedstoreonline",
     "1005010453516983": "megaphonna",
-    "1005012406142215": "zedstoreonline",
+    "1005012406142215": "aniscoupons",
     "1005008390562391": "lodydeals",
     "1005007345398413": "bnddeals",
     "1005012504076921": "megaphonna",
@@ -47880,7 +47890,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35496",
     "zedstoreonline:40577",
     "aniscoupons:35497",
     "aniscoupons:35498",
@@ -48879,7 +48888,8 @@
     "zedstoreonline:41346",
     "lodydeals:47148",
     "zedstoreonline:41347",
-    "zedstoreonline:41348"
+    "zedstoreonline:41348",
+    "zedstoreonline:41350"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49772,6 +49782,13 @@
         "channel": "aniscoupons",
         "ts": 1796305293.787127,
         "price": 13.18
+      }
+    ],
+    "1005012406142215": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796306172.9426994,
+        "price": 358.0
       }
     ]
   },
