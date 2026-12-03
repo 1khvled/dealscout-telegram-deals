@@ -1731,7 +1731,7 @@
     "1005008429979494": 1793741666.9686077,
     "1005004795387201": 1793742770.1634803,
     "1005010702983351": 1794998780.0409262,
-    "1005008366962319": 1796222303.336262,
+    "1005008366962319": 1796285830.6676595,
     "1005005058037424": 1793779907.9964287,
     "1005012946895000": 1793793714.105913,
     "1005012150344482": 1795943398.4710503,
@@ -4627,7 +4627,7 @@
     "Vivo X300  12/256GB": 1794394604.3664222,
     "CMF Buds 2a Bluetooth 5.4 Up to 31H of playback 12.4mm Driver 42dB ANC 4HD": 1794396619.5833008,
     "Electronic Body Scale": 1794400568.4819298,
-    "Kootiion X15 M.2 SSD NVMe 256GB": 1796222303.336262,
+    "Kootiion X15 M.2 SSD NVMe 256GB": 1796285830.6676595,
     "SoundPEATS C30 Hybrid ANC -52dB": 1794407013.7230165,
     "Somnambulist SSD 120GB": 1794524556.2538168,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 M.2 1TB": 1794492627.75024,
@@ -5139,7 +5139,6 @@
     "حول البلد الى أستراليا 🇦🇺": 1796256131.7186506
   },
   "published_post_keys": [
-    "aniscoupons:35597",
     "aniscoupons:35599",
     "zedstoreonline:40653",
     "zedstoreonline:40654",
@@ -6138,11 +6137,12 @@
     "aniscoupons:36341",
     "aniscoupons:36343",
     "aniscoupons:36346",
-    "aniscoupons:36348"
+    "aniscoupons:36348",
+    "aniscoupons:36349"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796285464.9949622,
+  "last_run_time": 1796285830.6676595,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
@@ -6173,8 +6173,8 @@
       "last_check_time": 1796282941.4715853
     },
     "aniscoupons": {
-      "last_message_id": 36348,
-      "last_check_time": 1796285467.149665
+      "last_message_id": 36350,
+      "last_check_time": 1796285832.8232634
     },
     "bnddeals": {
       "last_message_id": 51491,
@@ -6715,7 +6715,7 @@
     "1005008429979494": 72.7,
     "1005004795387201": 115.5,
     "1005010702983351": 69.6,
-    "1005008366962319": 30.0,
+    "1005008366962319": 25.8,
     "1005005058037424": 34.67,
     "1005012946895000": 142.59,
     "1005006972551834": 31.07,
@@ -44059,6 +44059,16 @@
       "price": 138.7,
       "timestamp": 1796285464.9949622,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36349": {
+      "channel_msg_id": 4686,
+      "product_id": "1005008366962319",
+      "title": "Kootiion X15 M.2 SSD NVMe 256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36349,
+      "price": 25.8,
+      "timestamp": 1796285830.6676595,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44067,17 +44077,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796285468.6103256,
+    "last_deal_post_time": 1796285833.7610943,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796285667.9266584,
+    "last_sweep_time": 1796285843.573202,
     "last_sweep_times": {
-      "algeria": 1796285661.1796336,
-      "france": 1796285667.9266584
+      "algeria": 1796285833.7137694,
+      "france": 1796285843.573202
     },
     "last_deal_post_times": {
-      "algeria": 1796285468.6103256
+      "algeria": 1796285833.7610943
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47453,7 +47463,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46802",
     "aniscoupons:35475",
     "zedstoreonline:40563",
     "aniscoupons:35477",
@@ -48452,7 +48461,8 @@
     "aniscoupons:36345",
     "zedstoreonline:41318",
     "zedstoreonline:41319",
-    "aniscoupons:36347"
+    "aniscoupons:36347",
+    "aniscoupons:36350"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49097,6 +49107,13 @@
         "channel": "aniscoupons",
         "ts": 1796285461.4224036,
         "price": 138.7
+      }
+    ],
+    "1005008366962319": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796285827.9141808,
+        "price": 25.8
       }
     ]
   },
