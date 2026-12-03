@@ -1496,7 +1496,7 @@
     "1005007375332966": 1793467173.1692383,
     "1005012543970886": 1793467209.762414,
     "1005013222073946": 1794492985.70064,
-    "1005010485068924": 1796206277.4969757,
+    "1005010485068924": 1796289076.7714722,
     "1005013245248248": 1793467100.7719579,
     "1005011790544318": 1795882865.5789862,
     "1005010266614743": 1793380310.000534,
@@ -4184,7 +4184,7 @@
     "TicWatch Pro 5 Wear OS Smartwatch NFC 5ATM (Refurbished)": 1793467173.1692383,
     "Redmi Pad 2 Pro (8/256GB)": 1793467181.5819678,
     "Poco Pad M1 (8/256GB)": 1793467199.494143,
-    "Soundcore P30i by Anker": 1796206277.4969757,
+    "Soundcore P30i by Anker": 1796289076.7714722,
     "Black Shark Neo2": 1793467209.762414,
     "MSI PRO X870E-P WIFI AM5 Motherboard used": 1793467230.0211325,
     "Soundcore by Anker Space One Pro": 1793467240.7535586,
@@ -5139,7 +5139,6 @@
     "حول البلد الى أستراليا 🇦🇺": 1796256131.7186506
   },
   "published_post_keys": [
-    "zedstoreonline:40655",
     "zedstoreonline:40656",
     "bnddeals:51410",
     "zedstoreonline:40658",
@@ -6138,11 +6137,12 @@
     "aniscoupons:36352",
     "aniscoupons:36353",
     "aniscoupons:36354",
-    "aniscoupons:36355"
+    "aniscoupons:36355",
+    "aniscoupons:36356"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796288713.5612886,
+  "last_run_time": 1796289076.7714722,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
@@ -6173,12 +6173,12 @@
       "last_check_time": 1796287629.6248033
     },
     "aniscoupons": {
-      "last_message_id": 36355,
-      "last_check_time": 1796288715.6846404
+      "last_message_id": 36356,
+      "last_check_time": 1796289078.919302
     },
     "bnddeals": {
-      "last_message_id": 51491,
-      "last_check_time": 1796247317.2692342
+      "last_message_id": 51493,
+      "last_check_time": 1796289082.9591181
     }
   },
   "published_product_prices": {
@@ -44119,6 +44119,16 @@
       "price": 41.8,
       "timestamp": 1796288713.5612886,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36356": {
+      "channel_msg_id": 4692,
+      "product_id": "1005010485068924",
+      "title": "Soundcore P30i by Anker",
+      "channel": "aniscoupons",
+      "source_msg_id": 36356,
+      "price": 22.4,
+      "timestamp": 1796289076.7714722,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44127,17 +44137,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796288717.0652645,
+    "last_deal_post_time": 1796289083.0918105,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796288898.2627037,
+    "last_sweep_time": 1796289091.4865937,
     "last_sweep_times": {
-      "algeria": 1796288887.5370204,
-      "france": 1796288898.2627037
+      "algeria": 1796289083.0254536,
+      "france": 1796289091.4865937
     },
     "last_deal_post_times": {
-      "algeria": 1796288717.0652645
+      "algeria": 1796289083.0918105
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -47513,8 +47523,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40563",
-    "aniscoupons:35477",
     "aniscoupons:35478",
     "aniscoupons:35479",
     "ecksdeal:6122",
@@ -48512,7 +48520,9 @@
     "zedstoreonline:41319",
     "aniscoupons:36347",
     "aniscoupons:36350",
-    "zedstoreonline:41320"
+    "zedstoreonline:41320",
+    "bnddeals:51492",
+    "bnddeals:51493"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49185,6 +49195,11 @@
         "channel": "aniscoupons",
         "ts": 1796287806.0468032,
         "price": 97.8
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1796289082.6406062,
+        "price": 97.8
       }
     ],
     "1005008645323478": [
@@ -49192,6 +49207,13 @@
         "channel": "aniscoupons",
         "ts": 1796288709.87184,
         "price": 41.8
+      }
+    ],
+    "1005010485068924": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796289073.1291964,
+        "price": 22.4
       }
     ]
   },
