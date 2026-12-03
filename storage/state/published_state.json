@@ -2037,7 +2037,7 @@
     "1005013519635614": 1795546736.9831076,
     "33061115247": 1795547454.3449724,
     "1005012374298987": 1795725779.0574965,
-    "1005013583987856": 1795955720.9758224,
+    "1005013583987856": 1796290509.955266,
     "1005013621783525": 1795863448.9318726,
     "1005010637751071": 1795970777.3197114,
     "COUPONBULLETIN_zedstoreonline_40658": 1795561391.491517,
@@ -4913,7 +4913,7 @@
     "Lefon F35 Wireless Mouse Vertical": 1795547454.3449724,
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
     "Velec Tv Box 4/32GB": 1795725779.0574965,
-    "HONOR Watch X5 Play": 1795955720.9758224,
+    "HONOR Watch X5 Play": 1796290509.955266,
     "HONOR CHOICE Watch 6i": 1795863448.9318726,
     "Godox C01 Kit 2 Microphone Lavalier": 1795970777.3197114,
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": 1795718888.2253578,
@@ -5139,7 +5139,6 @@
     "حول البلد الى أستراليا 🇦🇺": 1796256131.7186506
   },
   "published_post_keys": [
-    "bnddeals:51410",
     "zedstoreonline:40658",
     "zedstoreonline:40659",
     "zedstoreonline:40660",
@@ -6138,11 +6137,12 @@
     "aniscoupons:36354",
     "aniscoupons:36355",
     "aniscoupons:36356",
-    "aniscoupons:36357"
+    "aniscoupons:36357",
+    "aniscoupons:36358"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796290145.6094618,
+  "last_run_time": 1796290509.955266,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
@@ -6173,8 +6173,8 @@
       "last_check_time": 1796289438.4213378
     },
     "aniscoupons": {
-      "last_message_id": 36357,
-      "last_check_time": 1796290147.743459
+      "last_message_id": 36358,
+      "last_check_time": 1796290512.0779543
     },
     "bnddeals": {
       "last_message_id": 51493,
@@ -6999,7 +6999,7 @@
     "1005013519635614": 273.26,
     "33061115247": 10.09,
     "1005012374298987": 26.6,
-    "1005013583987856": 22.6,
+    "1005013583987856": 22.59,
     "1005013621783525": 29.9,
     "1005010637751071": 24.1,
     "1005006678271047": 6.09,
@@ -44139,6 +44139,16 @@
       "price": 38.9,
       "timestamp": 1796290145.6094618,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36358": {
+      "channel_msg_id": 4694,
+      "product_id": "1005013583987856",
+      "title": "HONOR Watch X5 Play",
+      "channel": "aniscoupons",
+      "source_msg_id": 36358,
+      "price": 22.59,
+      "timestamp": 1796290509.955266,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44147,17 +44157,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796290148.9102273,
+    "last_deal_post_time": 1796290513.3668113,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796290326.978092,
+    "last_sweep_time": 1796290519.2282622,
     "last_sweep_times": {
-      "algeria": 1796290322.4344294,
-      "france": 1796290326.978092
+      "algeria": 1796290513.290013,
+      "france": 1796290519.2282622
     },
     "last_deal_post_times": {
-      "algeria": 1796290148.9102273
+      "algeria": 1796290513.3668113
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -45101,7 +45111,7 @@
     "1005013519635614": "aniscoupons",
     "33061115247": "lodydeals",
     "1005012374298987": "zedstoreonline",
-    "1005013583987856": "zedstoreonline",
+    "1005013583987856": "aniscoupons",
     "1005013621783525": "aniscoupons",
     "1005010637751071": "zedstoreonline",
     "COUPONBULLETIN_zedstoreonline_40658": "zedstoreonline",
@@ -46509,7 +46519,7 @@
     "Lefon F35 Wireless Mouse Vertical": "lodydeals",
     "SoundPEATS Space Hybrid ANC": "lodydeals",
     "Velec Tv Box 4/32GB": "zedstoreonline",
-    "HONOR Watch X5 Play": "zedstoreonline",
+    "HONOR Watch X5 Play": "aniscoupons",
     "HONOR CHOICE Watch 6i": "aniscoupons",
     "Godox C01 Kit 2 Microphone Lavalier": "zedstoreonline",
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": "zedstoreonline",
@@ -49236,6 +49246,13 @@
         "channel": "aniscoupons",
         "ts": 1796290142.5777333,
         "price": 38.9
+      }
+    ],
+    "1005013583987856": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796290504.9712386,
+        "price": 22.59
       }
     ]
   },
