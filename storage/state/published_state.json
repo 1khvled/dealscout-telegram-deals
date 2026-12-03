@@ -1763,7 +1763,7 @@
     "1005007469003552": 1795257430.9310815,
     "1005010041181003": 1794994376.6272743,
     "1005010265542567": 1794131426.95932,
-    "1005003156756854": 1796219588.23447,
+    "1005003156756854": 1796295193.3072748,
     "1005010142208108": 1794753124.2973137,
     "1005008534907844": 1795950803.8092916,
     "1005009577554629": 1793987289.8200357,
@@ -4504,7 +4504,7 @@
     "ميكروفون Ulanzi A100 لاسلكي صغير": 1795257430.9310815,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 1TB": 1794994376.6272743,
     "Ulanzi A200 Mini Wireless Lavalier Microphone": 1794131426.95932,
-    "حامل هاتف Ulanzi ST-06S": 1796219588.23447,
+    "حامل هاتف Ulanzi ST-06S": 1796295193.3072748,
     "AULA MINI60 HE PRO": 1794753124.2973137,
     "Maono Wave T5 Wireless Mic": 1793987285.4130383,
     "SAMSUNG DDR3 8GB 1600v": 1793987289.8200357,
@@ -5147,7 +5147,6 @@
     "Lenovo LE253 Headphones": 1796293931.155751
   },
   "published_post_keys": [
-    "aniscoupons:35610",
     "aniscoupons:35613",
     "aniscoupons:35614",
     "zedstoreonline:40670",
@@ -6146,19 +6145,20 @@
     "aniscoupons:36364",
     "zedstoreonline:41330",
     "aniscoupons:36365",
-    "lodydeals:47146"
+    "lodydeals:47146",
+    "zedstoreonline:41332"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796294837.6587865,
+  "last_run_time": 1796295193.3072748,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
       "last_check_time": 1796249128.4941318
     },
     "lodydeals": {
-      "last_message_id": 47146,
-      "last_check_time": 1796294839.8068326
+      "last_message_id": 47147,
+      "last_check_time": 1796295187.267014
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6177,8 +6177,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41331,
-      "last_check_time": 1796294843.801191
+      "last_message_id": 41332,
+      "last_check_time": 1796295195.4296176
     },
     "aniscoupons": {
       "last_message_id": 36365,
@@ -44289,6 +44289,16 @@
       "price": 3.2,
       "timestamp": 1796294837.6587865,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41332": {
+      "channel_msg_id": 4709,
+      "product_id": "1005003156756854",
+      "title": "حامل هاتف Ulanzi ST-06S",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41332,
+      "price": 11.2,
+      "timestamp": 1796295193.3072748,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44297,17 +44307,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796294846.0921185,
+    "last_deal_post_time": 1796295197.1029468,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796295017.302419,
+    "last_sweep_time": 1796295201.0182889,
     "last_sweep_times": {
-      "algeria": 1796295010.8636951,
-      "france": 1796295017.302419
+      "algeria": 1796295197.0477057,
+      "france": 1796295201.0182889
     },
     "last_deal_post_times": {
-      "algeria": 1796294846.0921185
+      "algeria": 1796295197.1029468
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -47687,7 +47697,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40569",
     "aniscoupons:35484",
     "lodydeals:46807",
     "lodydeals:46808",
@@ -48686,7 +48695,8 @@
     "zedstoreonline:41329",
     "lodydeals:47145",
     "bnddeals:51495",
-    "zedstoreonline:41331"
+    "zedstoreonline:41331",
+    "lodydeals:47147"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49339,6 +49349,11 @@
         "channel": "bnddeals",
         "ts": 1796289082.6406062,
         "price": 97.8
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796295187.0685346,
+        "price": 97.8
       }
     ],
     "1005008645323478": [
@@ -49454,6 +49469,13 @@
         "channel": "lodydeals",
         "ts": 1796294830.428121,
         "price": 3.2
+      }
+    ],
+    "1005003156756854": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796295189.864971,
+        "price": 11.2
       }
     ]
   },
