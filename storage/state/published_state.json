@@ -1704,7 +1704,7 @@
     "1005010289640412": 1793649086.527061,
     "1005012287238561": 1793649096.7166712,
     "1005012533449539": 1795870211.7179306,
-    "1005009178167326": 1793650772.8370051,
+    "1005009178167326": 1796299335.3453133,
     "1005011742640729": 1794845615.4252245,
     "1005013154935332": 1795870571.7183485,
     "1005012774075728": 1793656103.0944026,
@@ -4410,7 +4410,7 @@
     "يد تحكم فخمة  Flydigi Direwolf 4 Wireless Hall Effect": 1793649086.527061,
     "يد تحكم بالذكاء الاصطناعي 😂  LeadJoy Xeno Plus AI TMR": 1793649096.7166712,
     "كيبورد ميكانيكي لاسلكي فخم  EPOMAKER x Aproz TH108 Wireless": 1795870211.7179306,
-    "كيبورد مغناطيسي فخم Epomaker HE68 Lite Magnetic 8K": 1793650772.8370051,
+    "كيبورد مغناطيسي فخم Epomaker HE68 Lite Magnetic 8K": 1796299335.3453133,
     "كيبورد مغناطيسي لاسلكي فخم Epomaker HE108 Wireless Magnetic 8K": 1794845615.4252245,
     "ماوسباد زجاجي Epomaker GP1 Tempered Glass": 1795870571.7183485,
     "TCL Alcatel 3023": 1796051526.2848911,
@@ -5149,7 +5149,6 @@
     "تخزين Kootion X15 Lite 256GB Gen 3": 1796296092.4646215
   },
   "published_post_keys": [
-    "aniscoupons:35616",
     "aniscoupons:35617",
     "zedstoreonline:40679",
     "zedstoreonline:40680",
@@ -6148,15 +6147,16 @@
     "ecksdeal:6207",
     "ecksdeal:6208",
     "aniscoupons:36370",
-    "aniscoupons:36371"
+    "aniscoupons:36371",
+    "ecksdeal:6209"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796298797.946622,
+  "last_run_time": 1796299335.3453133,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6208,
-      "last_check_time": 1796298430.6477163
+      "last_message_id": 6209,
+      "last_check_time": 1796299337.569931
     },
     "lodydeals": {
       "last_message_id": 47147,
@@ -6698,7 +6698,7 @@
     "1005012267973092": 58.3,
     "1005012287238561": 44.5,
     "1005012533449539": 38.11,
-    "1005009178167326": 36.96,
+    "1005009178167326": 34.47,
     "1005011742640729": 75.8,
     "1005013154935332": 30.4,
     "1005012774075728": 6.81,
@@ -44381,6 +44381,16 @@
       "price": 275.0,
       "timestamp": 1796298797.946622,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6209": {
+      "channel_msg_id": 4718,
+      "product_id": "1005009178167326",
+      "title": "كيبورد مغناطيسي فخم Epomaker HE68 Lite Magnetic 8K",
+      "channel": "ecksdeal",
+      "source_msg_id": 6209,
+      "price": 34.47,
+      "timestamp": 1796299335.3453133,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44389,17 +44399,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796298801.6070495,
+    "last_deal_post_time": 1796299340.1130445,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796299148.6658375,
+    "last_sweep_time": 1796299346.6242213,
     "last_sweep_times": {
-      "algeria": 1796299143.7392924,
-      "france": 1796299148.6658375
+      "algeria": 1796299340.0657928,
+      "france": 1796299346.6242213
     },
     "last_deal_post_times": {
-      "algeria": 1796298801.6070495
+      "algeria": 1796299340.1130445
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -49363,13 +49373,6 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005013410683659": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796256128.8036957,
-        "price": 5.17
-      }
-    ],
     "1005013582266859": [
       {
         "channel": "aniscoupons",
@@ -49618,6 +49621,13 @@
         "channel": "aniscoupons",
         "ts": 1796298792.1863265,
         "price": 275.0
+      }
+    ],
+    "1005009178167326": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1796299329.594188,
+        "price": 34.47
       }
     ]
   },
