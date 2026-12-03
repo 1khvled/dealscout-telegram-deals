@@ -1109,7 +1109,7 @@
     "9998887952": 1790887952.6119926,
     "9998887972": 1790887972.157133,
     "100500777666555": 1793956903.3513582,
-    "1005011778621042": 1796219970.774377,
+    "1005011778621042": 1796304912.7773497,
     "9998888080": 1790888080.3099577,
     "1005009234854371": 1793543664.66204,
     "1005006533038973": 1791104468.758226,
@@ -3987,7 +3987,7 @@
     "Honor X60 GT 12/256GB": 1792157902.7999656,
     "EasySMX X05 Pro Wireless Gamepad PC Controller": 1795943387.9646018,
     "MACHENIKE G5Pro Max SE Gaming Controller With Charging Dock": 1792157933.6814291,
-    "RYZEN 7 5700X": 1796219970.774377,
+    "RYZEN 7 5700X": 1796304912.7773497,
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": 1792160262.8028278,
     "Ⓜ  TCL 60 NXT PAPER 8/256📱": 1792160269.0502243,
     "HAYLOU Mori Pro ANC": 1796120508.8709886,
@@ -5155,7 +5155,6 @@
     "ماوس لاسلكي مع شاحن Attack Shark V6": 1796299685.7598946
   },
   "published_post_keys": [
-    "lodydeals:46872",
     "lodydeals:46873",
     "lodydeals:46874",
     "lodydeals:46876",
@@ -6154,11 +6153,12 @@
     "aniscoupons:36372",
     "aniscoupons:36373",
     "aniscoupons:36374",
-    "aniscoupons:36375"
+    "aniscoupons:36375",
+    "aniscoupons:36378"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796301497.646095,
+  "last_run_time": 1796304912.7773497,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6211,
@@ -6189,8 +6189,8 @@
       "last_check_time": 1796304734.3783264
     },
     "aniscoupons": {
-      "last_message_id": 36377,
-      "last_check_time": 1796304381.2123728
+      "last_message_id": 36378,
+      "last_check_time": 1796304914.9222865
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -44458,6 +44458,16 @@
       "price": 115.9,
       "timestamp": 1796301497.646095,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36378": {
+      "channel_msg_id": 4725,
+      "product_id": "1005011778621042",
+      "title": "RYZEN 7 5700X",
+      "channel": "aniscoupons",
+      "source_msg_id": 36378,
+      "price": 119.5,
+      "timestamp": 1796304912.7773497,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44466,17 +44476,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796301501.0304248,
+    "last_deal_post_time": 1796304916.095617,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796304745.329743,
+    "last_sweep_time": 1796304920.131513,
     "last_sweep_times": {
-      "algeria": 1796304739.7018266,
-      "france": 1796304745.329743
+      "algeria": 1796304916.0311356,
+      "france": 1796304920.131513
     },
     "last_deal_post_times": {
-      "algeria": 1796301501.0304248
+      "algeria": 1796304916.095617
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -49733,6 +49743,13 @@
         "channel": "aniscoupons",
         "ts": 1796301491.301099,
         "price": 115.9
+      }
+    ],
+    "1005011778621042": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796304908.0618987,
+        "price": 119.5
       }
     ]
   },
