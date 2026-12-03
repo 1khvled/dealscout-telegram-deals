@@ -1779,7 +1779,7 @@
     "1005008060391372": 1796209507.6362078,
     "1005010209911111": 1794068056.674266,
     "1005008295555234": 1794073127.8664527,
-    "1005008645323478": 1796205910.817278,
+    "1005008645323478": 1796288713.5612886,
     "1005008636930795": 1795169898.6012874,
     "1005006260870758": 1794250569.5221198,
     "1005009759580502": 1794331533.1223195,
@@ -4527,7 +4527,7 @@
     "1MORE SonoFlow Pro HQ51": 1794073127.8664527,
     "Ulanzi ST-06S Vertical Shooting": 1794130692.4786665,
     "ميكروفون MAONO DGM20W لاسلكي للألعاب": 1794074230.5173922,
-    "CUSU 512GB External SSD Drive": 1796205910.817278,
+    "CUSU 512GB External SSD Drive": 1796288713.5612886,
     "Netac M.2 NVME 250GB": 1795169898.6012874,
     "EPOMAKER X AULA F87 Pro": 1794250569.5221198,
     "SIX PCIe 4.0 7350MB/s  1TB": 1794079741.7808652,
@@ -5139,7 +5139,6 @@
     "حول البلد الى أستراليا 🇦🇺": 1796256131.7186506
   },
   "published_post_keys": [
-    "aniscoupons:35602",
     "zedstoreonline:40655",
     "zedstoreonline:40656",
     "bnddeals:51410",
@@ -6138,11 +6137,12 @@
     "aniscoupons:36351",
     "aniscoupons:36352",
     "aniscoupons:36353",
-    "aniscoupons:36354"
+    "aniscoupons:36354",
+    "aniscoupons:36355"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796287809.5422027,
+  "last_run_time": 1796288713.5612886,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6205,
@@ -6173,8 +6173,8 @@
       "last_check_time": 1796287629.6248033
     },
     "aniscoupons": {
-      "last_message_id": 36354,
-      "last_check_time": 1796287811.6364293
+      "last_message_id": 36355,
+      "last_check_time": 1796288715.6846404
     },
     "bnddeals": {
       "last_message_id": 51491,
@@ -44109,6 +44109,16 @@
       "price": 97.8,
       "timestamp": 1796287809.5422027,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36355": {
+      "channel_msg_id": 4691,
+      "product_id": "1005008645323478",
+      "title": "CUSU 512GB External SSD Drive",
+      "channel": "aniscoupons",
+      "source_msg_id": 36355,
+      "price": 41.8,
+      "timestamp": 1796288713.5612886,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44117,17 +44127,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796287812.8158734,
+    "last_deal_post_time": 1796288717.0652645,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796288528.2562273,
+    "last_sweep_time": 1796288724.328122,
     "last_sweep_times": {
-      "algeria": 1796288523.149749,
-      "france": 1796288528.2562273
+      "algeria": 1796288717.005761,
+      "france": 1796288724.328122
     },
     "last_deal_post_times": {
-      "algeria": 1796287812.8158734
+      "algeria": 1796288717.0652645
     }
   },
   "last_coin_reminder_time": 1796057764.3356702,
@@ -49175,6 +49185,13 @@
         "channel": "aniscoupons",
         "ts": 1796287806.0468032,
         "price": 97.8
+      }
+    ],
+    "1005008645323478": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796288709.87184,
+        "price": 41.8
       }
     ]
   },
