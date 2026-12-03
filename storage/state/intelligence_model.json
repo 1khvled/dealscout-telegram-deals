@@ -46,16 +46,16 @@
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 106,
-      "published": 103,
+      "seen": 108,
+      "published": 105,
       "skipped": 0,
       "ewma": 0.9994
     }
   },
   "category_stats": {
     "other": {
-      "seen": 1013,
-      "published": 910,
+      "seen": 1014,
+      "published": 911,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -84,8 +84,8 @@
       "ewma": 0.9994
     },
     "audio": {
-      "seen": 107,
-      "published": 103,
+      "seen": 108,
+      "published": 104,
       "skipped": 0,
       "ewma": 0.9994
     }
@@ -1398,6 +1398,7 @@
       35.46,
       35.46,
       33.47,
+      33.47,
       33.47
     ],
     "1005007168829266": [
@@ -1493,6 +1494,7 @@
     "1005013154935332": [
       33.75,
       32.41,
+      30.4,
       30.4
     ],
     "1005012529582418": [
@@ -2714,31 +2716,15 @@
     ]
   },
   "counters": {
-    "scored": 2669,
-    "verdict_publish": 2573,
+    "scored": 2671,
+    "verdict_publish": 2575,
     "verdict_hold": 95,
     "verdict_skip": 1,
-    "published": 2240,
+    "published": 2242,
     "skipped": 0
   },
-  "score_sum": 196547.19,
+  "score_sum": 196704.65,
   "recent_decisions": [
-    {
-      "ts": 1796131390,
-      "channel": "aniscoupons",
-      "category": "accessories",
-      "product_id": "1005012274502051",
-      "score": 83.3,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796131570,
-      "channel": "zedstoreonline",
-      "category": "other",
-      "product_id": "1005008144826688",
-      "score": 69.57,
-      "verdict": "publish"
-    },
     {
       "ts": 1796131925,
       "channel": "aniscoupons",
@@ -4322,7 +4308,23 @@
       "product_id": "1005012913883306",
       "score": 82.04,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796320752,
+      "channel": "ecksdeal",
+      "category": "other",
+      "product_id": "1005013154935332",
+      "score": 85.19,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796320758,
+      "channel": "ecksdeal",
+      "category": "audio",
+      "product_id": "1005012790844974",
+      "score": 72.27,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796320594.8819916
+  "updated_at": 1796320762.1761785
 }

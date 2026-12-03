@@ -1601,7 +1601,7 @@
     "1005009916209766": 1794167239.3538153,
     "1005012537594921": 1793542611.8880281,
     "1005009963377960": 1794312953.1830955,
-    "1005012790844974": 1796248757.9042394,
+    "1005012790844974": 1796320762.0922348,
     "1005010354926803": 1793542626.5536122,
     "1005009621100138": 1793542634.9331498,
     "1005004905380908": 1795863420.683032,
@@ -1711,7 +1711,7 @@
     "1005012533449539": 1795870211.7179306,
     "1005009178167326": 1796299335.3453133,
     "1005011742640729": 1794845615.4252245,
-    "1005013154935332": 1795870571.7183485,
+    "1005013154935332": 1796320755.6496696,
     "1005012774075728": 1793656103.0944026,
     "1005006783028347": 1794771190.3471751,
     "1005007010104970": 1796040497.8671563,
@@ -4270,7 +4270,7 @@
     "كيبورد ميكانيكي Ajazz NK61 Red Switch": 1793542607.3688066,
     "كيبورد ميكانيكي لاسلكي فخم بشاشة Aula F75 Max Wireless": 1793542611.8880281,
     "كيبورد مغناطيسي AULA Win68 HE 8K Magnetic Switch": 1795526475.8421245,
-    "سماعات لاسلكية Epomaker GX1 Wireless": 1796248757.9042394,
+    "سماعات لاسلكية Epomaker GX1 Wireless": 1796320762.0922348,
     "سماعات لاسلكية Aula G7 7.1 Wireless": 1793542626.5536122,
     "كيبورد مغناطيسي AULA Hero68 HE 8K Magnetic Switch": 1793542634.9331498,
     "سماعات الاذن  TANGZU WAN'ER S.G  IEM": 1793542639.2483642,
@@ -4429,7 +4429,7 @@
     "كيبورد ميكانيكي لاسلكي فخم  EPOMAKER x Aproz TH108 Wireless": 1795870211.7179306,
     "كيبورد مغناطيسي فخم Epomaker HE68 Lite Magnetic 8K": 1796299335.3453133,
     "كيبورد مغناطيسي لاسلكي فخم Epomaker HE108 Wireless Magnetic 8K": 1794845615.4252245,
-    "ماوسباد زجاجي Epomaker GP1 Tempered Glass": 1795870571.7183485,
+    "ماوسباد زجاجي Epomaker GP1 Tempered Glass": 1796320755.6496696,
     "TCL Alcatel 3023": 1796051526.2848911,
     "Toocki PD Cable 100W": 1793656107.995781,
     "Toocki 60W Car Charger": 1793656112.890115,
@@ -5173,8 +5173,6 @@
     "OnePlus Nord Buds 4": 1796320594.7987163
   },
   "published_post_keys": [
-    "zedstoreonline:40692",
-    "zedstoreonline:40694",
     "zedstoreonline:40695",
     "zedstoreonline:40696",
     "aniscoupons:35632",
@@ -6172,15 +6170,17 @@
     "ecksdeal:6216",
     "aniscoupons:36398",
     "ecksdeal:6219",
-    "aniscoupons:36399"
+    "aniscoupons:36399",
+    "ecksdeal:6226",
+    "ecksdeal:6227"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796320594.7987163,
+  "last_run_time": 1796320762.0922348,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6225,
-      "last_check_time": 1796320386.6513028
+      "last_message_id": 6227,
+      "last_check_time": 1796320767.653144
     },
     "lodydeals": {
       "last_message_id": 47148,
@@ -44699,6 +44699,26 @@
       "price": 31.7,
       "timestamp": 1796320594.7987163,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6226": {
+      "channel_msg_id": 4748,
+      "product_id": "1005013154935332",
+      "title": "ماوسباد زجاجي Epomaker GP1 Tempered Glass",
+      "channel": "ecksdeal",
+      "source_msg_id": 6226,
+      "price": 30.4,
+      "timestamp": 1796320755.6496696,
+      "status": "ACTIVE"
+    },
+    "ecksdeal:6227": {
+      "channel_msg_id": 4749,
+      "product_id": "1005012790844974",
+      "title": "سماعات لاسلكية Epomaker GX1 Wireless",
+      "channel": "ecksdeal",
+      "source_msg_id": 6227,
+      "price": 33.47,
+      "timestamp": 1796320762.0922348,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44707,17 +44727,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796320598.1748412,
+    "last_deal_post_time": 1796320772.9041262,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796320604.0359762,
+    "last_sweep_time": 1796320778.449357,
     "last_sweep_times": {
-      "algeria": 1796320598.1277366,
-      "france": 1796320604.0359762
+      "algeria": 1796320772.8563404,
+      "france": 1796320778.449357
     },
     "last_deal_post_times": {
-      "algeria": 1796320598.1748412
+      "algeria": 1796320772.9041262
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -50134,6 +50154,20 @@
         "channel": "ecksdeal",
         "ts": 1796320219.1828914,
         "price": 7.6
+      }
+    ],
+    "1005013154935332": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1796320751.977344,
+        "price": 30.4
+      }
+    ],
+    "1005012790844974": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1796320758.6367872,
+        "price": 33.47
       }
     ]
   },
