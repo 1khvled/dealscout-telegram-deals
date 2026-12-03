@@ -40,22 +40,22 @@
       "ewma": 0.9988
     },
     "aniscoupons": {
-      "seen": 1217,
-      "published": 1091,
+      "seen": 1218,
+      "published": 1092,
       "skipped": 0,
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 97,
-      "published": 94,
+      "seen": 98,
+      "published": 95,
       "skipped": 0,
       "ewma": 0.9994
     }
   },
   "category_stats": {
     "other": {
-      "seen": 1004,
-      "published": 901,
+      "seen": 1006,
+      "published": 903,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1108,6 +1108,7 @@
       364.9,
       356.59,
       358.0,
+      358.0,
       358.0
     ],
     "1005010498953493": [
@@ -1672,7 +1673,6 @@
       116.4
     ],
     "1005009281115306": [
-      13.64,
       11.75,
       13.64,
       11.75,
@@ -1681,7 +1681,8 @@
       10.84,
       11.75,
       11.75,
-      11.75
+      11.75,
+      10.84
     ],
     "1005013497504096": [
       3.2,
@@ -2730,31 +2731,15 @@
     ]
   },
   "counters": {
-    "scored": 2638,
-    "verdict_publish": 2543,
+    "scored": 2640,
+    "verdict_publish": 2545,
     "verdict_hold": 94,
     "verdict_skip": 1,
-    "published": 2209,
+    "published": 2211,
     "skipped": 0
   },
-  "score_sum": 194165.65,
+  "score_sum": 194312.69,
   "recent_decisions": [
-    {
-      "ts": 1796120929,
-      "channel": "aniscoupons",
-      "category": "pc",
-      "product_id": "1005009313079431",
-      "score": 71.49,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796120939,
-      "channel": "aniscoupons",
-      "category": "phones",
-      "product_id": "1005010759680003",
-      "score": 82.94,
-      "verdict": "publish"
-    },
     {
       "ts": 1796120944,
       "channel": "aniscoupons",
@@ -4338,7 +4323,23 @@
       "product_id": "1005012726037568",
       "score": 72.36,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796298425,
+      "channel": "ecksdeal",
+      "category": "other",
+      "product_id": "1005009281115306",
+      "score": 77.76,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796298448,
+      "channel": "aniscoupons",
+      "category": "other",
+      "product_id": "1005010788149535",
+      "score": 69.28,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796297885.7487702
+  "updated_at": 1796298453.3646924
 }

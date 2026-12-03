@@ -1145,7 +1145,7 @@
     "9998883531": 1790943531.551938,
     "1005010111014453": 1790943633.9774187,
     "1005009828161174": 1791031550.2120771,
-    "1005009281115306": 1796208067.6378696,
+    "1005009281115306": 1796298428.4929972,
     "1005011797801269": 1791203753.790013,
     "1005007168829266": 1795081619.0346873,
     "1005012406142215": 1796220671.9425392,
@@ -1903,7 +1903,7 @@
     "1005012138794873": 1795081588.9428203,
     "1005007129557126": 1795271082.5291889,
     "1005010519693722": 1794680859.9419408,
-    "1005010788149535": 1796216004.0790746,
+    "1005010788149535": 1796298453.244194,
     "1005007857182319": 1794666000.5453608,
     "1005010706574985": 1796121502.128587,
     "1005006904640542": 1796130491.5824409,
@@ -4216,7 +4216,7 @@
     "realme Watch S5 – Stunning AMOLED Display, 20-Day Battery Life & 110 Sports Modes": 1793490079.2945042,
     "COLMI i28 Ultra AI Smartwatch – AMOLED Display,": 1793490090.28376,
     "POCO Pad C1 4/64": 1793490102.028307,
-    "IQOO Z11 Turbo": 1796216004.0790746,
+    "IQOO Z11 Turbo": 1796298453.244194,
     "Vivo X300 5G 12/256GB": 1793540023.002178,
     "VIVO X300 Pro China Version 50MP OIS 6.78 Inch AMOLED 120Hz Dimensity9500": 1793540051.7895243,
     "VIVO IQOO Z11 TURBO (12/256)": 1793540059.832893,
@@ -4831,7 +4831,7 @@
     "لي يحوس على حاجة أصلية ومضمونة": 1795175430.73419,
     "Soundcore by Anker Q20i": 1795180451.4710355,
     "HUAWEI Pura 90s Pro": 1795261651.3173792,
-    "ماوس لاسلكي Attack Shark X11SE Wireless": 1795977588.6701221,
+    "ماوس لاسلكي Attack Shark X11SE Wireless": 1796298428.4929972,
     "ميزان ذكي يعمل بالبلوتوث لقياس الوزن": 1795182504.6024845,
     "TCL 60 NXTPAPER 8/256": 1795182900.2959979,
     "ماوس لاسلكي بألياف الكربون Attack Shark RS6 Ultra 8K Carbon": 1795183540.495267,
@@ -5149,8 +5149,6 @@
     "تخزين Kootion X15 Lite 256GB Gen 3": 1796296092.4646215
   },
   "published_post_keys": [
-    "zedstoreonline:40675",
-    "zedstoreonline:40676",
     "zedstoreonline:40677",
     "aniscoupons:35616",
     "aniscoupons:35617",
@@ -6148,15 +6146,17 @@
     "ecksdeal:6206",
     "aniscoupons:36369",
     "aniscoupons:36368",
-    "ecksdeal:6207"
+    "ecksdeal:6207",
+    "ecksdeal:6208",
+    "aniscoupons:36370"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796297885.683793,
+  "last_run_time": 1796298453.244194,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6207,
-      "last_check_time": 1796297887.7694988
+      "last_message_id": 6208,
+      "last_check_time": 1796298430.6477163
     },
     "lodydeals": {
       "last_message_id": 47147,
@@ -6179,12 +6179,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41339,
-      "last_check_time": 1796297717.8411057
+      "last_message_id": 41341,
+      "last_check_time": 1796298443.8686786
     },
     "aniscoupons": {
-      "last_message_id": 36369,
-      "last_check_time": 1796297725.7021072
+      "last_message_id": 36370,
+      "last_check_time": 1796298455.4026055
     },
     "bnddeals": {
       "last_message_id": 51495,
@@ -6242,7 +6242,7 @@
     "1005012968221708": 20.2,
     "1005010111014453": 6.09,
     "1005009828161174": 7.62,
-    "1005009281115306": 11.75,
+    "1005009281115306": 10.84,
     "1005011797801269": 55.78,
     "1005007168829266": 16.5,
     "1005012406142215": 356.0,
@@ -44351,6 +44351,26 @@
       "price": 6.5,
       "timestamp": 1796297885.683793,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6208": {
+      "channel_msg_id": 4715,
+      "product_id": "1005009281115306",
+      "title": "ماوس لاسلكي Attack Shark X11SE Wireless",
+      "channel": "ecksdeal",
+      "source_msg_id": 6208,
+      "price": 10.84,
+      "timestamp": 1796298428.4929972,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36370": {
+      "channel_msg_id": 4716,
+      "product_id": "1005010788149535",
+      "title": "IQOO Z11 Turbo",
+      "channel": "aniscoupons",
+      "source_msg_id": 36370,
+      "price": 358.0,
+      "timestamp": 1796298453.244194,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -44359,17 +44379,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796297890.152826,
+    "last_deal_post_time": 1796298456.82235,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796298256.1912165,
+    "last_sweep_time": 1796298461.4314501,
     "last_sweep_times": {
-      "algeria": 1796298252.3468375,
-      "france": 1796298256.1912165
+      "algeria": 1796298456.75095,
+      "france": 1796298461.4314501
     },
     "last_deal_post_times": {
-      "algeria": 1796297890.152826
+      "algeria": 1796298456.82235
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -44400,7 +44420,7 @@
     "9998883531": "test_channel",
     "1005010111014453": "lodydeals",
     "1005009828161174": "couponsglobal",
-    "1005009281115306": "aniscoupons",
+    "1005009281115306": "ecksdeal",
     "1005011797801269": "couponsglobal",
     "1005012973772517": "lodydeals",
     "1005007168829266": "bnddeals",
@@ -47750,8 +47770,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46813",
-    "lodydeals:46814",
     "aniscoupons:35491",
     "aniscoupons:35492",
     "zedstoreonline:40573",
@@ -48749,7 +48767,9 @@
     "zedstoreonline:41337",
     "aniscoupons:36367",
     "zedstoreonline:41338",
-    "zedstoreonline:41339"
+    "zedstoreonline:41339",
+    "zedstoreonline:41340",
+    "zedstoreonline:41341"
   ],
   "last_france_cross_promo_time": 1796018656.040384,
   "next_france_cross_promo_interval_seconds": 302216,
@@ -49567,6 +49587,20 @@
         "channel": "ecksdeal",
         "ts": 1796297878.6775153,
         "price": 6.5
+      }
+    ],
+    "1005009281115306": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1796298425.4660726,
+        "price": 10.84
+      }
+    ],
+    "1005010788149535": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796298448.3553443,
+        "price": 358.0
       }
     ]
   },
