@@ -259,3 +259,45 @@ def test_tajmi3at_4759_clickable_links_and_broken_brand_logo_recovery():
     assert '<a href="https://s.click.aliexpress.com/e/_cOUR6">OnePlus ACE 6</a> — <b>423$</b>' in cap
     assert "aniscoupons" not in cap.lower()
     assert "@DzAliexpress0" in cap
+
+
+def test_unmapped_index_label_dropped_and_ended_preserves_html_and_long_text():
+    from app.ai.generator import format_multi_deal_tajmi3at_1to1
+    from app.publisher.promo_end_updater import _extract_safe_telegram_html
+    from bs4 import BeautifulSoup
+
+    # 1. Orphaned "من هناااا" lines without a mapped URL must be stripped cleanly
+    index_raw = (
+        "📣 فهرس العروض\n"
+        "📍 تجميعة عروض الهواتف المدرعة من هناااا\n"
+        "https://t.me/zedstoreonline/41402\n"
+        "📍 تجميعة عروض هواتف HONOR من هنااااا\n"
+        "https://t.me/zedstoreonline/41408\n"
+    )
+    out = format_multi_deal_tajmi3at_1to1(
+        index_raw,
+        {"https://t.me/zedstoreonline/41408": "https://t.me/DzAliexpress0/4788"},
+    )
+    assert "الهواتف المدرعة من هنا" not in out
+    assert "https://t.me/DzAliexpress0/4788" in out
+
+    # 2. _extract_safe_telegram_html + build_promo_ended_caption preserve clickable links & long text-only posts
+    sample_html = (
+        '<div class="tgme_widget_message_text">'
+        '<b>اليـــوم الأخيـــر للتخفيضـــات 🚨🚨</b><br/><br/>'
+        '📱 <b>هواتف HONOR</b><br/>'
+        '✅ <a href="https://t.me/DzAliexpress0/4615">Honor X80 pro max</a> — <b>273$</b><br/>'
+        + ("✅ Test Item " * 80)
+        + '</div>'
+    )
+    t_div = BeautifulSoup(sample_html, "html.parser").find("div")
+    safe_body = _extract_safe_telegram_html(t_div)
+    assert '<a href="https://t.me/DzAliexpress0/4615">Honor X80 pro max</a>' in safe_body
+
+    ended_full = build_promo_ended_caption(
+        safe_body, title="Phone Roundup", price=None, is_french=False, max_len=3900, preserve_html=True
+    )
+    assert "[انتهت فترة التخفيضات / انتهى العرض]" in ended_full
+    assert "اليـــوم الأخيـــر" not in ended_full
+    assert '<a href="https://t.me/DzAliexpress0/4615">Honor X80 pro max</a>' in ended_full
+    assert len(ended_full) > 1024  # text-only roundup not crushed to 980 chars!

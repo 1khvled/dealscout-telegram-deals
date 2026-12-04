@@ -792,8 +792,12 @@ def format_multi_deal_tajmi3at_1to1(raw_text: str, link_mapping: Dict[str, str])
         line = re.sub(r'(?<![لب])\u0640+', '', line)
         line = re.sub(r'(^|[\s⚡◀️📣✅▫️])\u200f?الـ?\s+(?=[A-Za-z])', r'\1', line)
 
-        # Skip direct competitor channel links & scam disclaimers
+        # Skip direct competitor channel links & scam disclaimers; drop preceding dangling "من هنا" label
         if any(b in line.lower() for b in ["t.me/lodydeals", "t.me/ecksdeal", "t.me/zedstoreonline", "t.me/aniscoupons", "t.me/bnddeals"]):
+            while clean_lines and not clean_lines[-1]:
+                clean_lines.pop()
+            if clean_lines and re.search(r'(?:من\s*هنا+|هنا\s*⤵️|هنا)\s*$', re.sub(r'\u0640+', '', clean_lines[-1])):
+                clean_lines.pop()
             continue
         if any(w in line.lower() for w in ["ابلوكيه", "نصاب", "zed store", "zedstore"]):
             continue

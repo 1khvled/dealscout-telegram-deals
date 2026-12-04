@@ -159,7 +159,13 @@ async def publish_incoming_multi_deal_post(raw_text: str, source_channel: str, s
                 except Exception as ref_err:
                     logger.warning(f"Failed resolving tajmi3a ref {full_ref}: {ref_err}")
 
+        monitored_refs = [ref for ref in tg_refs if ref[1].lower() in monitored_set]
+        total_refs = len(set(ali_urls)) + len({r[0] for r in monitored_refs})
         if not link_mapping:
+            return False
+        # Never publish a partial "فهرس العروض" / index post whose cross-links failed to resolve
+        if monitored_refs and (len(link_mapping) < 2 or (total_refs >= 3 and (len(link_mapping) / total_refs) < 0.7)):
+            print(f"  [INDEX LINKS INCOMPLETE] Skipping {source_channel} #{source_msg_id}: resolved {len(link_mapping)}/{total_refs} links")
             return False
 
         first_line = raw_text.splitlines()[0].strip() if raw_text.splitlines() else "تجميعة عروض"

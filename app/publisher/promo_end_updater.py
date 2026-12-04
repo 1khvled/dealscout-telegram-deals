@@ -88,15 +88,67 @@ def _format_preserved_body(raw_text: str) -> str:
     return "\n".join(lines_out)
 
 
+def _extract_safe_telegram_html(t_div) -> str:
+    """Extract safe Telegram HTML preserving inline <a href>, <b>, <i>, <code> without breaking links."""
+    if not t_div:
+        return ""
+    html_raw = t_div.decode_contents() if hasattr(t_div, "decode_contents") else str(t_div)
+    html_raw = re.sub(r"<(?:br|/p|/div|/blockquote)[^>]*>", "\n", html_raw, flags=re.IGNORECASE)
+    html_raw = re.sub(r"</?tg-emoji[^>]*>", "", html_raw, flags=re.IGNORECASE)
+    soup = BeautifulSoup(html_raw, "html.parser")
+
+    ALLOWED_TAGS = {"a", "b", "i", "code"}
+
+    def _render(node) -> str:
+        if getattr(node, "name", None) is None:
+            return html.escape(str(node))
+        name = node.name.lower()
+        inner = "".join(_render(c) for c in node.children)
+        if name == "a" and node.get("href"):
+            href = re.sub(r"(?:%D9%80|\u0640)+", "", node["href"].strip(), flags=re.IGNORECASE)
+            if href.startswith(("http://", "https://")):
+                return f'<a href="{html.escape(href, quote=True)}">{inner}</a>'
+            return inner
+        if name in ALLOWED_TAGS and name != "a":
+            return f"<{name}>{inner}</{name}>"
+        return inner
+
+    out = "".join(_render(c) for c in soup.contents)
+    out = re.sub(r"\n{3,}", "\n\n", out)
+    return out.strip()
+
+
+def _truncate_safe_html(text: str, max_len: int) -> str:
+    """Truncate HTML cleanly at `max_len` without splitting tags or leaving unclosed <a>/<b>/<i>/<code>."""
+    if len(text) <= max_len:
+        return text
+    cut = text[: max(1, max_len - 3)].rstrip()
+    # Do not cut inside an open '<...>' tag
+    last_lt = cut.rfind("<")
+    last_gt = cut.rfind(">")
+    if last_lt > last_gt:
+        cut = cut[:last_lt].rstrip()
+    for tag in ("a", "b", "i", "code"):
+        opens = len(re.findall(rf"<{tag}(?:\s[^>]*)?>", cut, re.IGNORECASE))
+        closes = len(re.findall(rf"</{tag}>", cut, re.IGNORECASE))
+        if opens > closes:
+            last_open = cut.rfind(f"<{tag}")
+            if last_open != -1:
+                cut = cut[:last_open].rstrip()
+    return cut + "..."
+
+
 def build_promo_ended_caption(
     existing_text: Optional[str],
     title: str = "",
     price: Optional[float] = None,
     is_french: bool = False,
+    max_len: int = 980,
+    preserve_html: bool = False,
 ) -> str:
-    """Build updated ended-sale caption preserving existing deal details under 1024 chars."""
+    """Build updated ended-sale caption preserving existing deal details within `max_len`."""
     if existing_text and any(m in existing_text for m in ENDED_MARKERS):
-        return existing_text[:1000]
+        return _truncate_safe_html(existing_text, max_len)
 
     if is_french:
         header = (
@@ -120,24 +172,19 @@ def build_promo_ended_caption(
         body_source = f"{safe_title}\n{p_line}\n{fallback_footer}".strip()
         combined = f"{header}\n\n{body_source}"
     elif body_source:
-        preserved = _format_preserved_body(body_source)
+        preserved = body_source if preserve_html else _format_preserved_body(body_source)
         combined = f"{header}\n\n{preserved}"
     else:
         combined = f"{header}\n\n{fallback_footer}"
 
-    if len(combined) > 980:
-        combined = combined[:977].rstrip()
-        # Ensure we never leave a half-open <code> tag after truncation
-        if combined.count("<code>") > combined.count("</code>"):
-            last_open = combined.rfind("<code>")
-            combined = combined[:last_open].rstrip()
-        combined += "..."
-    return combined
+    return _truncate_safe_html(combined, max_len)
 
 
 def build_final_day_tagged_caption(
     existing_text: str,
     is_french: bool = False,
+    max_len: int = 980,
+    preserve_html: bool = False,
 ) -> Optional[str]:
     """Prepend today's final-day banner to an active post caption if missing."""
     if not existing_text or any(m in existing_text for m in ENDED_MARKERS):
@@ -149,31 +196,27 @@ def build_final_day_tagged_caption(
         if is_french
         else "<b>اليـــوم الأخيـــر للتخفيضـــات 🚨🚨</b>"
     )
-    preserved = _format_preserved_body(existing_text)
+    preserved = existing_text if preserve_html else _format_preserved_body(existing_text)
     combined = f"{banner}\n\n{preserved}"
-    if len(combined) > 980:
-        combined = combined[:977].rstrip()
-        if combined.count("<code>") > combined.count("</code>"):
-            combined = combined[: combined.rfind("<code>")].rstrip()
-        combined += "..."
-    return combined
+    return _truncate_safe_html(combined, max_len)
 
 
 async def fetch_live_post_text_and_buttons(
     client: httpx.AsyncClient,
     channel: str,
     msg_id: int,
-) -> Tuple[Optional[str], Optional[Dict[str, Any]]]:
-    """Fetch existing post text and optional inline keyboard via Telegram web embed."""
+) -> Tuple[Optional[str], bool, Optional[Dict[str, Any]]]:
+    """Fetch existing post safe HTML, media-caption flag, and optional inline keyboard via embed."""
     clean_ch = channel.lstrip("@")
     try:
         resp = await client.get(f"https://t.me/{clean_ch}/{msg_id}?embed=1", timeout=12.0)
         if resp.status_code != 200:
-            return None, None
+            return None, True, None
         soup = BeautifulSoup(resp.text, "html.parser")
         block = soup.select_one("div.tgme_widget_message") or soup
         t_div = find_message_text_div(block)
-        raw_text = extract_telegram_html_text(t_div) if t_div else None
+        has_photo = bool(block.select_one(".tgme_widget_message_photo_wrap, .tgme_widget_message_video_player"))
+        raw_html = _extract_safe_telegram_html(t_div) if t_div else None
 
         rows: List[List[Dict[str, str]]] = []
         for row_el in soup.select(".tgme_widget_message_inline_row"):
@@ -186,10 +229,10 @@ async def fetch_live_post_text_and_buttons(
             if row_btns:
                 rows.append(row_btns)
         markup = {"inline_keyboard": rows} if rows else None
-        return raw_text, markup
+        return raw_html, has_photo, markup
     except Exception as exc:
         logger.debug(f"Could not fetch live embed for {clean_ch}/{msg_id}: {exc}")
-        return None, None
+        return None, True, None
 
 
 async def _edit_telegram_post(
@@ -382,13 +425,22 @@ async def process_ended_promo_lifecycle(
         async with httpx.AsyncClient(headers={"User-Agent": "Mozilla/5.0"}, follow_redirects=True, timeout=15.0) as client:
             for key, info in batch:
                 mid = int(info["channel_msg_id"])
-                live_text, markup = await fetch_live_post_text_and_buttons(client, target_ch, mid)
+                fetched = await fetch_live_post_text_and_buttons(client, target_ch, mid)
+                if isinstance(fetched, tuple) and len(fetched) == 3:
+                    live_text, has_photo, markup = fetched
+                    preserve_html = True
+                else:
+                    live_text, markup = fetched
+                    has_photo = True
+                    preserve_html = False
                 price_val = info.get("price_eur") if is_french else info.get("price")
                 new_caption = build_promo_ended_caption(
                     existing_text=live_text,
                     title=str(info.get("title") or ""),
                     price=price_val,
                     is_french=is_french,
+                    max_len=980 if has_photo else 3900,
+                    preserve_html=preserve_html,
                 )
                 outcome = await _edit_telegram_post(
                     client, token, target_ch, mid, new_caption, reply_markup=markup
@@ -479,10 +531,22 @@ async def tag_recent_active_posts_final_day(
     async with httpx.AsyncClient(headers={"User-Agent": "Mozilla/5.0"}, follow_redirects=True, timeout=15.0) as client:
         for _, info in candidates[:max_edits]:
             mid = int(info["channel_msg_id"])
-            live_text, markup = await fetch_live_post_text_and_buttons(client, target_ch, mid)
+            fetched = await fetch_live_post_text_and_buttons(client, target_ch, mid)
+            if isinstance(fetched, tuple) and len(fetched) == 3:
+                live_text, has_photo, markup = fetched
+                preserve_html = True
+            else:
+                live_text, markup = fetched
+                has_photo = True
+                preserve_html = False
             if not live_text:
                 continue
-            new_cap = build_final_day_tagged_caption(live_text, is_french=is_french)
+            new_cap = build_final_day_tagged_caption(
+                live_text,
+                is_french=is_french,
+                max_len=980 if has_photo else 3900,
+                preserve_html=preserve_html,
+            )
             if not new_cap:
                 info["final_day_tagged"] = True
                 continue
