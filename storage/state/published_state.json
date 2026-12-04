@@ -2182,7 +2182,7 @@
     "1005012390254669": 1796058686.1380436,
     "1005006995001858": 1796062564.4370735,
     "1005012443132628": 1796064199.4946666,
-    "1005011718166414": 1796156960.156033,
+    "1005011718166414": 1796342527.6634612,
     "1005011824746294": 1796067334.1210828,
     "TAJMI3AT_zedstoreonline_41136": 1796068830.8283713,
     "ADHOC_aniscoupons_36159": 1796068832.8697164,
@@ -5168,7 +5168,7 @@
     "سيارة تسلق وتحكم عن بُعد": 1796131573.9198532,
     "Magcubic HY350": 1796142556.663519,
     "✔️": 1796147945.198622,
-    "1️⃣ POEDAGAR 785    5.4 💵⤵️": 1796156960.156033,
+    "1️⃣ POEDAGAR 785    5.4 💵⤵️": 1796342527.6634612,
     "TCL 60 NEXTPAPER 8/256GB Global Version": 1796160371.0953157,
     "HAYLOU S40 ANC 50dB": 1796162709.3958473,
     "Vention ECHO LITE E11 Bluetooth Earphones HiFi True Wireless": 1796191868.6950145,
@@ -5225,7 +5225,6 @@
     "⏺تجميعة عروض هواتف  🤗😌☺️": 1796340906.2541616
   },
   "published_post_keys": [
-    "lodydeals:46911",
     "aniscoupons:35658",
     "zedstoreonline:40706",
     "zedstoreonline:40707",
@@ -6224,11 +6223,12 @@
     "aniscoupons:36425",
     "aniscoupons:36427",
     "aniscoupons:36428",
-    "zedstoreonline:41408"
+    "zedstoreonline:41408",
+    "zedstoreonline:41411"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1795782506.7435975,
-  "last_run_time": 1796340906.2541616,
+  "last_run_time": 1796342527.6634612,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6230,
@@ -6255,8 +6255,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41410,
-      "last_check_time": 1796341983.1796768
+      "last_message_id": 41411,
+      "last_check_time": 1796342529.8013194
     },
     "aniscoupons": {
       "last_message_id": 36435,
@@ -45172,6 +45172,16 @@
       "price": null,
       "timestamp": 1796340906.2541616,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41411": {
+      "channel_msg_id": 4789,
+      "product_id": "1005011718166414",
+      "title": "1️⃣ POEDAGAR 785    5.4 💵⤵️",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41411,
+      "price": 5.4,
+      "timestamp": 1796342527.6634612,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45180,17 +45190,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796340908.608666,
+    "last_deal_post_time": 1796342531.5955133,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796342349.6775076,
+    "last_sweep_time": 1796342536.208874,
     "last_sweep_times": {
-      "algeria": 1796342346.257035,
-      "france": 1796342349.6775076
+      "algeria": 1796342531.5394304,
+      "france": 1796342536.208874
     },
     "last_deal_post_times": {
-      "algeria": 1796340908.608666
+      "algeria": 1796342531.5955133
     }
   },
   "last_coin_reminder_time": 1796291217.800938,
@@ -50252,19 +50262,7 @@
         "price": 21.4
       }
     ],
-    "1005013361453762": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796296632.800517,
-        "price": 280.0
-      }
-    ],
     "1005008518280704": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796297529.8048759,
-        "price": 177.6
-      },
       {
         "channel": "lodydeals",
         "ts": 1796305280.0239115,
@@ -50274,41 +50272,6 @@
         "channel": "aniscoupons",
         "ts": 1796322378.572379,
         "price": 177.6
-      }
-    ],
-    "1005012577991043": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796297721.9652798,
-        "price": 273.7
-      }
-    ],
-    "1005012726037568": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1796297878.6775153,
-        "price": 6.5
-      }
-    ],
-    "1005009281115306": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1796298425.4660726,
-        "price": 10.84
-      }
-    ],
-    "1005010788149535": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796298448.3553443,
-        "price": 358.0
-      }
-    ],
-    "1005012931209980": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796298792.1863265,
-        "price": 275.0
       }
     ],
     "1005009178167326": [
@@ -50654,6 +50617,13 @@
         "channel": "aniscoupons",
         "ts": 1796337136.0216951,
         "price": 11.8
+      }
+    ],
+    "1005011718166414": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796342521.1361063,
+        "price": 5.4
       }
     ]
   },
