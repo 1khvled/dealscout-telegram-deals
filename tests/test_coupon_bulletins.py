@@ -288,3 +288,24 @@ def test_full_coupon_wall_not_blocked_by_small_partial_or_single_bulletin(tmp_pa
         channel_id="@DzAliexpress0",
     )
     assert is_dup is False
+
+
+def test_gift_season_preview_differentiated_from_launch():
+    raw_ecks = (
+        "🎉 ظهور كوبونات تخفيضات علي اكسبراس Gift Season\n"
+        "✅ التخفيضات من 7 الى 13 ديسمبر\n"
+        "🎟 كوبون 02/18$ : OTUCS02\n"
+        "🎟 كوبون 06/49$ : OTUCS06\n"
+        "🎟 كوبون 51/460$ : OTUCS51\n"
+        "🔗 رابط التخفيضات : https://s.click.aliexpress.com/e/_c3elVp17"
+    )
+    assert detect_bulletin_kind(raw_ecks) == "normal"
+    assert event_from_text(raw_ecks) == "Gift Season"
+    cap = build_bulletin_caption(raw_ecks, ["https://s.click.aliexpress.com/e/_c3EYtjfT"])
+    assert cap is not None
+    assert "ظهور كوبونات تخفيضات Gift Season" in cap
+    assert "انطلاق تخفيضات" not in cap
+    assert "تعمل الآن" not in cap
+    assert "7 الى 13 ديسمبر" in cap or "7 إلى 13 ديسمبر" in cap
+    assert "<code>OTUCS02</code>" in cap
+    assert "https://s.click.aliexpress.com/e/_c3EYtjfT" in cap

@@ -161,11 +161,12 @@ def event_from_text(raw_text: str) -> Optional[str]:
     )[0]
     # Strip announcement scaffolding, keep only the actual event name.
     first = re.sub(
-        r'^(?:ظهور|إطلاق|انطلاق)?\s*(?:كوبونات|الكوبونات)\s+خاصة\s+'
-        r'(?:بمناسبة\s+|بـ\s+|بتخفيضات\s+)?(?:تخفيضات\s+)?',
+        r'^(?:ظهور|إطلاق|انطلاق)?\s*(?:كوبونات|الكوبونات)\s+(?:خاصة\s+)?'
+        r'(?:بمناسبة\s+|بـ\s+|بتخفيضات\s+)?(?:تخفيضات\s+)?'
+        r'(?:(?:علي\s*[اإأ]كسبر[يا]س|aliexpress)\s+)?',
         '', first, flags=re.IGNORECASE,
     )
-    first = re.sub(r'^(?:انطلاق|إطلاق)\s+(?:تخفيضات\s+)?', '', first)
+    first = re.sub(r'^(?:انطلاق|إطلاق|ظهور)\s+(?:تخفيضات\s+)?', '', first)
     first = first.strip(' !!.؟:،-')
     return first or None
 
@@ -239,6 +240,29 @@ def format_business_coupon_bulletin(
     ]).strip()
 
 
+def _classify_bulletin_phase(norm_raw: str) -> str:
+    """Differentiate 'preview' (upcoming/surfaced coupons), 'launch' (live kickoff), and 'active' (ongoing list)."""
+    has_active_now = bool(re.search(r'(?:تعمل\s+ال[اآ]ن|شغالة\s+ال[اآ]ن|رسمي[اًا]\s+ال[اآ]ن)', norm_raw))
+    has_preview_cue = bool(
+        re.search(
+            r'(?:ظهور|قابلة\s+للحجز|حجز\s+الكوبونات\s+يكون|تعمل\s+يوم\s+\d|قريب[اًا])',
+            norm_raw,
+        )
+        or (
+            re.search(r'(?:التخفيضات|تعمل)\s+(?:من|يوم)\s+\d{1,2}\s*(?:الى|إلى)', norm_raw)
+            and not has_active_now
+        )
+    )
+    if has_preview_cue and not has_active_now:
+        return "preview"
+    has_launch_cue = bool(
+        re.search(r'(?:انطلاق|انطلقت|إطلاق|بدأت|تشتغل\s+على\s+الساعة|0[789]:00)', norm_raw)
+    )
+    if has_launch_cue:
+        return "launch"
+    return "active"
+
+
 def format_normal_coupon_bulletin(
     coupons: Sequence[Coupon],
     apply_url: str,
@@ -246,13 +270,13 @@ def format_normal_coupon_bulletin(
     start_time: Optional[str] = None,
     valid_until: Optional[str] = None,
     raw_text: str = "",
+    date_period: Optional[str] = None,
 ) -> str:
     """Our NORMAL (and combined Normal + Business) coupon-wall layout, filled from the source post."""
     if not coupons:
         raise ValueError("normal bulletin needs coupons")
     event = event_name or "كوبونات AliExpress"
     when = f" ({start_time})" if start_time else ""
-    until_line = f"\n🗓 <b>تعمل الآن إلى غاية {valid_until}</b>" if valid_until else ""
 
     normal_list, biz_list = _split_normal_and_business_coupons(coupons, raw_text=raw_text)
     if normal_list and biz_list:
@@ -264,36 +288,49 @@ def format_normal_coupon_bulletin(
         coupons_block = _coupon_lines(coupons)
 
     norm_raw = re.sub(r'\u0640', '', raw_text or "")
-    has_launch_cue = bool(
-        re.search(r'(?:انطلاق|انطلقت|إطلاق|بدأت|ظهور|تشتغل\s+على\s+الساعة|0[789]:00)', norm_raw)
-    )
+    phase = _classify_bulletin_phase(norm_raw)
     has_auto_reserve_tip = bool(re.search(r'(?:تلقائياً|تلقائيا|طريقة\s+حجز|صفحة\s+الدفع)', norm_raw))
-    if has_auto_reserve_tip:
+
+    if phase == "preview":
+        period_line = f"\n🗓 <b>فترة التخفيضات: {date_period}</b>" if date_period else ""
         reserve_block = (
-            "⭕️ <b>طريقة تثبيت الكوبونات تلقائياً:</b>\n"
-            f"ادخل للرابط ← اضغط «دفع» ← طبّق كل كود (ابدأ بـ ${_max_spend(coupons)}) لتثبيته في حسابك ✅\n"
-            f"🔗 {apply_url}"
-        )
-    else:
-        reserve_block = (
-            "⭕️ طريقة حجز الكوبونات وتثبيتها في حسابك الآن 🔥👌🏽:\n"
-            f"⚠️ ابدأ دائماً بالكوبونات الكبيرة (${_max_spend(coupons)} ...) ثم البقية واحداً تلو الآخر "
-            "باه يبقاو في حسابك طيلة التخفيضات وما يهربلكش الستوك ✅\n"
-            "🔹 طبّقوا الآن كامل الكوبونات على هذا المنتج باه تبقالكم في الحساب ⤵️\n"
+            "⭕️ <b>استعدوا لحجز الكوبونات وتثبيتها فور التفعيل:</b>\n"
+            f"⚠️ ابدأ دائماً بالكوبونات الكبيرة (${_max_spend(coupons)} ...) ثم البقية لحفظها في حسابك.\n"
+            "🔗 صفحة الكوبونات والعروض ⤵️\n"
             f"{apply_url}"
         )
-
-    if has_launch_cue:
         header = (
-            f"🚀 انطلاق تخفيضات {event} رسمياً الآن! 🛍️🔥{until_line}\n"
-            f"⏰ سارعوا بحجزها قبل نفاد الكمية{when} 🏃💨"
+            f"🎉 <b>ظهور كوبونات تخفيضات {event}!</b> ⏳🔥{period_line}\n"
+            f"📌 الكوبونات ظهرت مبكراً — استعدوا واحفظوها عند فتح الحجز{when} 🏃💨"
         )
     else:
-        ev_label = f"قائمة كوبونات {event} الشغالة الآن" if event_name else "قائمة الكوبونات الشغالة الآن"
-        header = (
-            f"🔥 <b>{ev_label}!</b> 🛍️{until_line}\n"
-            "⏰ الكوبونات متوفرة وشغالة الآن، احجزها في حسابك قبل نفاد الكمية 🏃💨"
-        )
+        until_line = f"\n🗓 <b>تعمل الآن إلى غاية {valid_until}</b>" if valid_until else ""
+        if has_auto_reserve_tip:
+            reserve_block = (
+                "⭕️ <b>طريقة تثبيت الكوبونات تلقائياً:</b>\n"
+                f"ادخل للرابط ← اضغط «دفع» ← طبّق كل كود (ابدأ بـ ${_max_spend(coupons)}) لتثبيته في حسابك ✅\n"
+                f"🔗 {apply_url}"
+            )
+        else:
+            reserve_block = (
+                "⭕️ طريقة حجز الكوبونات وتثبيتها في حسابك الآن 🔥👌🏽:\n"
+                f"⚠️ ابدأ دائماً بالكوبونات الكبيرة (${_max_spend(coupons)} ...) ثم البقية واحداً تلو الآخر "
+                "باه يبقاو في حسابك طيلة التخفيضات وما يهربلكش الستوك ✅\n"
+                "🔹 طبّقوا الآن كامل الكوبونات على هذا المنتج باه تبقالكم في الحساب ⤵️\n"
+                f"{apply_url}"
+            )
+
+        if phase == "launch":
+            header = (
+                f"🚀 انطلاق تخفيضات {event} رسمياً الآن! 🛍️🔥{until_line}\n"
+                f"⏰ سارعوا بحجزها قبل نفاد الكمية{when} 🏃💨"
+            )
+        else:
+            ev_label = f"قائمة كوبونات {event} الشغالة الآن" if event_name else "قائمة الكوبونات الشغالة الآن"
+            header = (
+                f"🔥 <b>{ev_label}!</b> 🛍️{until_line}\n"
+                "⏰ الكوبونات متوفرة وشغالة الآن، احجزها في حسابك قبل نفاد الكمية 🏃💨"
+            )
     return "\n\n".join([
         header,
         coupons_block,
@@ -397,12 +434,22 @@ def build_bulletin_caption(raw_text: str, our_links: Sequence[str]) -> Optional[
     norm_raw = re.sub(r'\u0640', '', raw_text)
     m_time = re.search(r'([0-9]{1,2}:[0-9]{2}\s*(?:صباحاً|مساءً)?)', norm_raw)
     m_until = re.search(r'إلى\s+غاية\s+([^\r\n📢🗓]+)', norm_raw)
+    m_period = re.search(
+        r'(?:من|يوم)\s*([0-9]{1,2}(?:\s+[^\s\r\n]+)?\s*(?:إلى\s*غاية|إلى|الى)\s*[0-9]{1,2}\s*[^\r\n📢🗓✅]+)',
+        norm_raw,
+    )
+    date_period = None
+    if m_period:
+        date_period = re.sub(r'\s+', ' ', m_period.group(1)).strip()
+        if not date_period.startswith("من"):
+            date_period = f"من {date_period}"
     return format_normal_coupon_bulletin(
         coupons, apply_url=our_links[0],
         event_name=event,
         start_time=m_time.group(1) if m_time else None,
         valid_until=m_until.group(1).strip() if m_until else None,
         raw_text=raw_text,
+        date_period=date_period,
     )
 
 
@@ -415,7 +462,8 @@ def compact_photo_caption(caption: str, limit: int = 1000) -> str:
         s = line.strip()
         if not s:
             continue
-        if (s.startswith("🎟️ كوبون") or s.startswith("🚀") or s.startswith("🔥 <b>قائمة") or s.startswith("🗓")
+        if (s.startswith("🎟️ كوبون") or s.startswith("🚀") or s.startswith("🎉") or s.startswith("📌")
+                or s.startswith("🔥 <b>قائمة") or s.startswith("🗓")
                 or s.startswith("✅") or s.startswith("💼") or s.startswith("⭕️")
                 or s.startswith("ادخل للرابط") or s.startswith("🔗")
                 or s.startswith("https://s.click.aliexpress.com")
@@ -429,8 +477,8 @@ def compact_photo_caption(caption: str, limit: int = 1000) -> str:
         prev = kept[idx - 1] if idx > 0 else ""
         if idx > 0 and not (
             (s.startswith("🎟️") and prev.startswith(("🎟️", "✅", "💼")))
-            or (s.startswith(("ادخل للرابط", "🔗", "https://s.click.")) and prev.startswith(("⭕️", "ادخل للرابط")))
-            or (s.startswith("🗓") and prev.startswith(("🚀", "🔥 <b>قائمة")))
+            or (s.startswith(("ادخل للرابط", "🔗", "https://s.click.")) and prev.startswith(("⭕️", "ادخل للرابط", "🔗")))
+            or (s.startswith(("🗓", "📌")) and prev.startswith(("🚀", "🎉", "🗓", "🔥 <b>قائمة")))
             or ("@DzAliexpress0" in s and "dealscoutgreen" in prev)
         ):
             out_lines.append("")
