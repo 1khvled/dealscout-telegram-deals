@@ -1760,7 +1760,7 @@
     "1005008429979494": 1793741666.9686077,
     "1005004795387201": 1793742770.1634803,
     "1005010702983351": 1794998780.0409262,
-    "1005008366962319": 1796643141.115538,
+    "1005008366962319": 1796659150.7121665,
     "1005005058037424": 1793779907.9964287,
     "1005012946895000": 1793793714.105913,
     "1005012150344482": 1795943398.4710503,
@@ -4868,7 +4868,7 @@
     "Anker Soundcore P30i ANC": 1795249198.9372864,
     "Anker 735 GaN 3 Port 65W": 1795022632.7994065,
     "سماعات الاذن  TANGZU WAN'ER S.G 2 IEM": 1795863778.4593413,
-    "Kootion X15 M.2 SSD 256GB": 1795521699.517949,
+    "Kootion X15 M.2 SSD 256GB": 1796659150.7121665,
     "Ajazz  AJ179 V2 PAW3311": 1794732848.3286283,
     "Backpack With Rod Holder": 1794732862.0085351,
     "Basues Encok HZ11": 1794741950.275824,
@@ -5319,7 +5319,6 @@
     "TCL Alcatel 5041": 1796656279.5293756
   },
   "published_post_keys": [
-    "ecksdeal:6144",
     "aniscoupons:35711",
     "lodydeals:46921",
     "lodydeals:46924",
@@ -6318,19 +6317,20 @@
     "aniscoupons:36503",
     "lodydeals:47222",
     "aniscoupons:36504",
-    "lodydeals:47223"
+    "lodydeals:47223",
+    "lodydeals:47224"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796658070.2427936,
+  "last_run_time": 1796659150.7121665,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6243,
       "last_check_time": 1796658240.7708344
     },
     "lodydeals": {
-      "last_message_id": 47223,
-      "last_check_time": 1796658072.4181616
+      "last_message_id": 47224,
+      "last_check_time": 1796659152.8378
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6895,7 +6895,7 @@
     "1005008429979494": 72.7,
     "1005004795387201": 115.5,
     "1005010702983351": 69.6,
-    "1005008366962319": 25.84,
+    "1005008366962319": 25.88,
     "1005005058037424": 34.67,
     "1005012946895000": 142.59,
     "1005006972551834": 31.07,
@@ -46272,6 +46272,16 @@
       "price": 71.31,
       "timestamp": 1796658070.2427936,
       "status": "ACTIVE"
+    },
+    "lodydeals:47224": {
+      "channel_msg_id": 4879,
+      "product_id": "1005008366962319",
+      "title": "Kootion X15 M.2 SSD 256GB",
+      "channel": "lodydeals",
+      "source_msg_id": 47224,
+      "price": 25.88,
+      "timestamp": 1796659150.7121665,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46280,17 +46290,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796658076.2227268,
+    "last_deal_post_time": 1796659157.0337803,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796658970.6062443,
+    "last_sweep_time": 1796659162.0503623,
     "last_sweep_times": {
-      "algeria": 1796658966.6033125,
-      "france": 1796658970.6062443
+      "algeria": 1796659156.97533,
+      "france": 1796659162.0503623
     },
     "last_deal_post_times": {
-      "algeria": 1796658076.2227268
+      "algeria": 1796659157.0337803
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -46934,7 +46944,7 @@
     "1005008429979494": "lodydeals",
     "1005004795387201": "lodydeals",
     "1005010702983351": "zedstoreonline",
-    "1005008366962319": "ecksdeal",
+    "1005008366962319": "lodydeals",
     "1005005058037424": "lodydeals",
     "1005012946895000": "lodydeals",
     "1005006972551834": "lodydeals",
@@ -51461,6 +51471,11 @@
         "channel": "ecksdeal",
         "ts": 1796643126.5165706,
         "price": 25.84
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796659147.1075504,
+        "price": 25.88
       }
     ],
     "1005013583987856": [
