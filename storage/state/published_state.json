@@ -2166,7 +2166,7 @@
     "ADHOC_lodydeals_47059": 1796026372.2066145,
     "1005006408136075": 1796200337.7911894,
     "1005007010638019": 1796294474.7294862,
-    "1005012654322816": 1796203929.3728528,
+    "1005012654322816": 1796636296.2900004,
     "1005006727606712": 1796030590.2229488,
     "1005013399580025": 1796033167.829848,
     "1005010594033210": 1796036829.3169985,
@@ -5150,7 +5150,7 @@
     "Baseus 30W GaN PD": 1796202663.0537963,
     "KUULAA USB-C 60W 1.2m Cable": 1796030412.7782784,
     "Toocki 2PCS 3A cable 1M and 2M": 1796030590.2229488,
-    "Baseus 100W Fast Charger": 1796203929.3728528,
+    "Baseus 100W Fast Charger": 1796636296.2900004,
     "NEW Zeblaze VIBE 8 Voice Calling Smart Watch 1.43\" AMOLED Display Built-in": 1796033167.829848,
     "OnePlus Ace 7 Pro 12/256": 1796035729.217162,
     "Cubot KingKong ACE 5 8/256": 1796036829.3169985,
@@ -5275,7 +5275,6 @@
     "INPHIC PG1 Wired Gaming Mouse Ergonomic E-sports Macro": 1796636115.9531257
   },
   "published_post_keys": [
-    "aniscoupons:35663",
     "aniscoupons:35670",
     "aniscoupons:35672",
     "aniscoupons:35674",
@@ -6274,11 +6273,12 @@
     "bnddeals:51517",
     "bnddeals:51518",
     "aniscoupons:36474",
-    "bnddeals:51521"
+    "bnddeals:51521",
+    "aniscoupons:36476"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796636115.9531257,
+  "last_run_time": 1796636296.2900004,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6237,
@@ -6305,12 +6305,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41454,
-      "last_check_time": 1796636109.7068887
+      "last_message_id": 41455,
+      "last_check_time": 1796636290.4269488
     },
     "aniscoupons": {
-      "last_message_id": 36475,
-      "last_check_time": 1796635395.439936
+      "last_message_id": 36476,
+      "last_check_time": 1796636298.4435537
     },
     "bnddeals": {
       "last_message_id": 51521,
@@ -7208,7 +7208,7 @@
     "1005013604778071": 8.5,
     "1005006408136075": 9.92,
     "1005007010638019": 5.4,
-    "1005012654322816": 22.0,
+    "1005012654322816": 25.9,
     "1005006727606712": 2.9,
     "1005013399580025": 26.0,
     "1005010594033210": 163.6,
@@ -45713,6 +45713,16 @@
       "price": 8.0,
       "timestamp": 1796636115.9531257,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36476": {
+      "channel_msg_id": 4828,
+      "product_id": "1005012654322816",
+      "title": "Baseus 100W Fast Charger",
+      "channel": "aniscoupons",
+      "source_msg_id": 36476,
+      "price": 25.9,
+      "timestamp": 1796636296.2900004,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45721,17 +45731,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796636118.2093046,
+    "last_deal_post_time": 1796636300.11683,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796636123.6046598,
+    "last_sweep_time": 1796636305.591017,
     "last_sweep_times": {
-      "algeria": 1796636118.1487107,
-      "france": 1796636123.6046598
+      "algeria": 1796636300.045552,
+      "france": 1796636305.591017
     },
     "last_deal_post_times": {
-      "algeria": 1796636118.2093046
+      "algeria": 1796636300.11683
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -49177,7 +49187,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46919",
     "lodydeals:46922",
     "lodydeals:46923",
     "lodydeals:46928",
@@ -50176,7 +50185,8 @@
     "zedstoreonline:41452",
     "zedstoreonline:41453",
     "bnddeals:51520",
-    "zedstoreonline:41454"
+    "zedstoreonline:41454",
+    "zedstoreonline:41455"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -50981,6 +50991,11 @@
         "channel": "aniscoupons",
         "ts": 1796634492.8441646,
         "price": 19.29
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796636290.1574392,
+        "price": 19.2
       }
     ],
     "1005007805497968": [
@@ -51002,6 +51017,13 @@
         "channel": "bnddeals",
         "ts": 1796636112.66534,
         "price": 8.0
+      }
+    ],
+    "1005012654322816": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796636292.793677,
+        "price": 25.9
       }
     ]
   },
