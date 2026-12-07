@@ -1901,7 +1901,7 @@
     "1005013422894128": 1795874619.5761664,
     "1005010297094897": 1794657082.5305285,
     "1005009012821000": 1794502225.0175712,
-    "1005013485724377": 1795863465.6979449,
+    "1005013485724377": 1796647268.4583836,
     "1005012783197164": 1794606646.2896297,
     "1005012993724126": 1794515920.3397443,
     "1005012726037568": 1796368091.7190444,
@@ -3775,7 +3775,8 @@
     "MACHENIKE G1 Gaming Controller",
     "لوووووووووووووووووووز BASEUS ⚡️",
     "شاحن بقوة 140W من BASEUS⚡️⚡️⚡️",
-    "المايك الأسطوري ما تراطيش🛫🛫"
+    "المايك الأسطوري ما تراطيش🛫🛫",
+    "Realme 80W SUPERVOOC EU"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5302,10 +5303,10 @@
     "MACHENIKE G1 Gaming Controller": 1796639529.9321132,
     "لوووووووووووووووووووز BASEUS ⚡️": 1796639907.2762153,
     "شاحن بقوة 140W من BASEUS⚡️⚡️⚡️": 1796640253.4276516,
-    "المايك الأسطوري ما تراطيش🛫🛫": 1796642049.099968
+    "المايك الأسطوري ما تراطيش🛫🛫": 1796642049.099968,
+    "Realme 80W SUPERVOOC EU": 1796647268.4583836
   },
   "published_post_keys": [
-    "lodydeals:46917",
     "aniscoupons:35701",
     "aniscoupons:35702",
     "zedstoreonline:40744",
@@ -6304,11 +6305,12 @@
     "zedstoreonline:41477",
     "aniscoupons:36493",
     "aniscoupons:36495",
-    "aniscoupons:36496"
+    "aniscoupons:36496",
+    "aniscoupons:36497"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796646911.5458353,
+  "last_run_time": 1796647268.4583836,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6241,
@@ -6339,8 +6341,8 @@
       "last_check_time": 1796647082.1963592
     },
     "aniscoupons": {
-      "last_message_id": 36496,
-      "last_check_time": 1796646913.6581
+      "last_message_id": 36497,
+      "last_check_time": 1796647270.600862
     },
     "bnddeals": {
       "last_message_id": 51542,
@@ -7011,7 +7013,7 @@
     "1005013422894128": 531.0,
     "1005010297094897": 44.8,
     "1005009012821000": 87.8,
-    "1005013485724377": 11.5,
+    "1005013485724377": 15.5,
     "1005012783197164": 36.46,
     "1005012993724126": 15.6,
     "1005012726037568": 6.5,
@@ -46085,6 +46087,16 @@
       "price": 83.64,
       "timestamp": 1796646911.5458353,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36497": {
+      "channel_msg_id": 4862,
+      "product_id": "1005013485724377",
+      "title": "Realme 80W SUPERVOOC EU",
+      "channel": "aniscoupons",
+      "source_msg_id": 36497,
+      "price": 15.5,
+      "timestamp": 1796647268.4583836,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46093,17 +46105,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796646914.5828145,
+    "last_deal_post_time": 1796647271.851267,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796647096.9095008,
+    "last_sweep_time": 1796647275.8457537,
     "last_sweep_times": {
-      "algeria": 1796647083.811011,
-      "france": 1796647096.9095008
+      "algeria": 1796647271.7861197,
+      "france": 1796647275.8457537
     },
     "last_deal_post_times": {
-      "algeria": 1796646914.5828145
+      "algeria": 1796647271.851267
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -48761,7 +48773,8 @@
     "MACHENIKE G1 Gaming Controller": "bnddeals",
     "لوووووووووووووووووووز BASEUS ⚡️": "bnddeals",
     "شاحن بقوة 140W من BASEUS⚡️⚡️⚡️": "bnddeals",
-    "المايك الأسطوري ما تراطيش🛫🛫": "bnddeals"
+    "المايك الأسطوري ما تراطيش🛫🛫": "bnddeals",
+    "Realme 80W SUPERVOOC EU": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -51739,6 +51752,13 @@
         "channel": "aniscoupons",
         "ts": 1796646908.0322871,
         "price": 83.64
+      }
+    ],
+    "1005013485724377": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796647264.315437,
+        "price": 15.5
       }
     ]
   },
