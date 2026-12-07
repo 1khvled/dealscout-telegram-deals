@@ -492,7 +492,7 @@ async def check_and_publish_france_regrouped_bulletins(
         return []
 
     from app.aliexpress.promos import promo_tracker
-    active_promo = promo_tracker.get_active_promo()
+    active_promo = getattr(promo_tracker, "get_active_france_promo", promo_tracker.get_active_promo)()
 
     # 1. France Roundups are strictly active ONLY during official promotional events!
     if not active_promo and not force:

@@ -1031,12 +1031,14 @@ class PromoTracker:
             else:
                 merged[ev.get_event_key()] = ev
 
-        # Remove any untouched recurring placeholders shadowed by real baseline/discovered events
+        # Remove any untouched recurring placeholders whose window is covered by a real baseline/discovered event
         real_events = [v for v in merged.values() if v.source in ("baseline", "discovered")]
         filtered: List[PromoEvent] = []
         for ev in merged.values():
             if ev.source == "recurring" and any(
-                r.start_date < ev.end_date and r.end_date > ev.start_date for r in real_events
+                r.start_date <= ev.start_date + timedelta(hours=36)
+                and r.end_date >= ev.end_date - timedelta(hours=36)
+                for r in real_events
             ):
                 continue
             filtered.append(ev)
@@ -1153,8 +1155,16 @@ class PromoTracker:
         active = [ev for ev in promos if ev.start_date <= now <= ev.end_date and not getattr(ev, "is_france_only", False)]
         if not active:
             return None
-        # Prioritize major events and events with coupon tiers
-        active.sort(key=lambda x: (x.is_major, len(x.coupon_tiers) + len(x.coupon_tiers_fr or [])), reverse=True)
+        # Prioritize real (discovered/baseline) events over recurring placeholders, then major & coupon count
+        active.sort(
+            key=lambda x: (
+                getattr(x, "source", "") in ("discovered", "baseline"),
+                x.is_major,
+                len(x.coupon_tiers) + len(x.coupon_tiers_fr or []),
+                x.end_date,
+            ),
+            reverse=True,
+        )
         return active[0]
 
     def get_active_france_promo(self, now: Optional[datetime] = None) -> Optional[PromoEvent]:
@@ -1174,7 +1184,16 @@ class PromoTracker:
             if ev.start_date <= now <= ev.end_date and (ev.coupon_tiers_fr or ev.is_major) and not getattr(ev, "is_sunday_flash", False)
         ]
         if active_festivals:
-            active_festivals.sort(key=lambda x: (x.is_major, len(x.coupon_tiers_fr or [])), reverse=True)
+            active_festivals.sort(
+                key=lambda x: (
+                    getattr(x, "source", "") in ("discovered", "baseline"),
+                    x.is_major,
+                    len(x.coupon_tiers_fr or []),
+                    len(x.coupon_tiers or []),
+                    x.end_date,
+                ),
+                reverse=True,
+            )
             return active_festivals[0]
 
         # 2. Check for Sunday Flash Promo ("Super Sunday / Offres du Dimanche")
@@ -1215,14 +1234,21 @@ class PromoTracker:
                 return ev, days_left
         return None
 
-    def validate_deal_freshness(self, text: str, msg_datetime: Optional[datetime] = None, max_hours: Optional[int] = None) -> Tuple[bool, Optional[str]]:
+    def validate_deal_freshness(
+        self,
+        text: str,
+        msg_datetime: Optional[datetime] = None,
+        max_hours: Optional[int] = None,
+        now: Optional[datetime] = None,
+    ) -> Tuple[bool, Optional[str]]:
         """
         Validates that a deal is fresh and not an expired promo from past campaigns:
         1. Checks message age (within last 24 hours normally, or 72 hours during active promos).
         2. Detects expired date mentions (e.g. Sept 20 coupons or past dates).
         3. Detects expired campaign names.
         """
-        now = datetime.now(timezone.utc)
+        if now is None:
+            now = datetime.now(timezone.utc)
 
         # 1. Message age check (strictly within 18 hours max under all circumstances)
         if max_hours is None:
@@ -1240,8 +1266,9 @@ class PromoTracker:
                 return False, f"Mention of expired campaign/date detected: '{m.group(0)}'"
 
         # Collect all active and upcoming festival codes so they are NEVER falsely treated as expired
+        all_known = self.get_all_promos(now)
         active_codes = set()
-        for ev in PROMO_CALENDAR:
+        for ev in all_known:
             if now <= ev.end_date:
                 for t in (ev.coupon_tiers or []):
                     if t.get("code"):
@@ -1251,7 +1278,7 @@ class PromoTracker:
                         active_codes.add(t.get("code").upper())
 
         # 3. Reject any posts containing expired festival codes from ended promo events
-        for event in PROMO_CALENDAR:
+        for event in all_known:
             if now > event.end_date:
                 # If the message is freshly posted (within 18h), don't mark as expired
                 if msg_datetime and (now - msg_datetime) < timedelta(hours=18):

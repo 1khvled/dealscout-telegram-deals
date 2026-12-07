@@ -428,6 +428,7 @@ async def test_france_roundup_skips_when_no_promo_event_active():
     """Verifies that France roundups are strictly OFF when no promo event is ongoing."""
     from app.publisher.regrouper_fr import check_and_publish_france_regrouped_bulletins
     with patch("app.aliexpress.promos.promo_tracker.get_active_promo", return_value=None), \
+         patch("app.aliexpress.promos.promo_tracker.get_active_france_promo", return_value=None), \
          patch("app.publisher.regrouper_fr.is_france_roundup_time_window", return_value=True), \
          patch("app.publisher.regrouper_fr.is_france_roundup_eligible", return_value=(True, "Eligible")):
         res = await check_and_publish_france_regrouped_bulletins(force=False)

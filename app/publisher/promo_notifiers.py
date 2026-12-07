@@ -87,13 +87,16 @@ def _is_placeholder_promo(promo: PromoEvent) -> bool:
 
 
 def _is_shadowed_placeholder(promo: PromoEvent, calendar: List[PromoEvent]) -> bool:
-    """A recurring placeholder is shadowed when a real baseline/discovered event covers its dates."""
+    """A recurring placeholder is shadowed when a real baseline/discovered event covers its window."""
     if not _is_placeholder_promo(promo):
         return False
     for other in calendar:
         if other is promo or getattr(other, "source", "") not in ("baseline", "discovered"):
             continue
-        if other.start_date < promo.end_date and other.end_date > promo.start_date:
+        if (
+            other.start_date <= promo.start_date + timedelta(hours=36)
+            and other.end_date >= promo.end_date - timedelta(hours=36)
+        ):
             return True
     return False
 
@@ -488,9 +491,16 @@ async def send_promo_alert_to_channel(
             is_french=False
         )
     if not card_path or not os.path.exists(card_path):
-        banner_candidate = os.path.join(os.path.dirname(__file__), "..", "assets", "official_calendar_october_2026.jpg")
-        if os.path.exists(banner_candidate):
-            card_path = banner_candidate
+        assets_dir = os.path.join(os.path.dirname(__file__), "..", "assets")
+        for candidate_name in (
+            "dealscout_event_started.png",
+            "official_calendar_november_2026.jpg",
+            "official_calendar_october_2026.jpg",
+        ):
+            banner_candidate = os.path.join(assets_dir, candidate_name)
+            if os.path.exists(banner_candidate):
+                card_path = banner_candidate
+                break
 
     try:
         async with httpx.AsyncClient(timeout=25.0) as client:
@@ -570,9 +580,14 @@ async def check_and_auto_post_promo_notifiers(
                 )
                 continue
 
+            promo_duration = promo.end_date - promo.start_date
+            time_since_start = now - promo.start_date
             time_until_end = promo.end_date - now
+            # Day-1 Guard: multi-day promos (>36h) must NEVER warn about ending during their first 24h.
+            if promo_duration > timedelta(hours=36) and time_since_start < timedelta(hours=24):
+                logger.info(f"[PROMO NOTIFIER] Day-1 guard suppressed ending alert for '{promo.name}'")
             # Within ~24-30 hours before end (between 0h and 30h)
-            if timedelta(hours=0) < time_until_end <= timedelta(hours=30):
+            elif timedelta(hours=0) < time_until_end <= timedelta(hours=30):
                 continuing = _promo_that_keeps_sale_running(promo, active_promos)
                 notifier_key = _campaign_notifier_key("END_ALERT", promo)
                 if continuing:
@@ -625,25 +640,43 @@ async def check_and_auto_post_promo_notifiers(
                     else:
                         logger.error(f"Failed to post promo launch alert: {err}")
 
-        # --- 1B. CLEAN UP PINNED COUPONS ONCE EVENT ENDS ---
+        # --- 1B. CLEAN UP PINNED COUPONS ONCE EVENT ENDS (INCLUDING ORPHANED PAST PINS) ---
         elif now > promo.end_date:
             try:
                 state = load_persistent_state()
                 pinned_promos = state.get("pinned_promo_events", {})
                 promo_key = f"{promo.name}_{promo.start_date.strftime('%Y%m%d')}"
-                pinned_id = pinned_promos.get(promo_key)
-                if pinned_id:
+                keys_to_unpin = [promo_key] if promo_key in pinned_promos else []
+                active_keys = {f"{p.name}_{p.start_date.strftime('%Y%m%d')}" for p in active_promos}
+                for pk in list(pinned_promos.keys()):
+                    if pk in active_keys or pk in keys_to_unpin:
+                        continue
+                    m_dt = re.search(r'_(\d{8})$', pk)
+                    if m_dt:
+                        try:
+                            dt_start = datetime.strptime(m_dt.group(1), "%Y%m%d").replace(tzinfo=timezone.utc)
+                            if (now - dt_start) > timedelta(days=14):
+                                keys_to_unpin.append(pk)
+                        except ValueError:
+                            pass
+                if keys_to_unpin:
                     token = bot_token or ADMIN_BOT_TOKEN or TELEGRAM_BOT_TOKEN
                     target = channel_id or TARGET_CHANNEL_ID
                     api_url = f"https://api.telegram.org/bot{token}"
                     async with httpx.AsyncClient(timeout=10.0) as client:
-                        await client.post(
-                            f"{api_url}/unpinChatMessage",
-                            json={"chat_id": target, "message_id": pinned_id}
-                        )
-                    del pinned_promos[promo_key]
+                        for pk in keys_to_unpin:
+                            pinned_id = pinned_promos.get(pk)
+                            if pinned_id and token and target:
+                                try:
+                                    await client.post(
+                                        f"{api_url}/unpinChatMessage",
+                                        json={"chat_id": target, "message_id": pinned_id}
+                                    )
+                                except Exception:
+                                    pass
+                            del pinned_promos[pk]
+                            logger.info(f"Unpinned expired coupon bulletin #{pinned_id} for ended promo {pk}")
                     save_persistent_state(state)
-                    logger.info(f"Unpinned expired coupon bulletin #{pinned_id} for ended promo {promo.name}")
             except Exception as ue:
                 logger.debug(f"Unpin expired coupons check: {ue}")
 
@@ -750,17 +783,20 @@ async def check_and_auto_post_coupon_restock_alert(
 
     logger.info(f"[COUPON RESTOCK] Triggering official 09:00 AM coupon restock alert for {today_str}...")
 
-    # Verified official affiliate links for Coupon Center and 11.11 Top Deals
+    active_p = promo_tracker.get_active_promo(now_dz.astimezone(timezone.utc))
+    event_label = (active_p.name_ar or active_p.name) if active_p else "تخفيضات AliExpress"
+
+    # Verified official affiliate links for Coupon Center and active promo Top Deals
     claim_url = "https://s.click.aliexpress.com/e/_c3OOlDBD"
     deals_url = "https://s.click.aliexpress.com/e/_c30KcdBp"
 
     text = (
         "<blockquote>🔥 <b>تجدد الكوبونات وتوفرها رسمياً الآن! سارعوا بالحجز ⤵️</b></blockquote>\n\n"
-        "تتوفر الكوبونات الآن لحسابات الجزائر بكميات محدودة جداً على الساعة <b>09:00 صباحاً</b> مع انطلاق تحديثات وتخفيضات 11.11! ⏰\n\n"
+        f"تتوفر الكوبونات الآن لحسابات الجزائر بكميات محدودة جداً على الساعة <b>09:00 صباحاً</b> ضمن فعاليات {event_label}! ⏰\n\n"
         "🇩🇿 <b>ضع البلد الجزائر</b> من إعدادات التطبيق قبل الدخول للرابط.\n\n"
         "🎟️ <b>رابط صفحة حجز وجمع الكوبونات المباشر:</b>\n"
         f"👉 {claim_url}\n\n"
-        "🔥 <b>رابط أقوى عروض وتخفيضات 11.11:</b>\n"
+        f"🔥 <b>رابط أقوى عروض {event_label}:</b>\n"
         f"👉 {deals_url}\n\n"
         "💡 <b>ادخلوا للرابط وقوموا بتحصيل (Collect) لجميع الكوبونات فوراً لتثبيتها في حساباتكم قبل نفاد الكمية! ⚡</b>\n\n"
         "لا تنسى استخدام البوت للشراء بأقل الأسعار ومضاعفة خصم العملات :\n"

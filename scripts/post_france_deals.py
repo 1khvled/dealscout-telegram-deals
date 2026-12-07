@@ -451,8 +451,8 @@ async def publish_extracted_deal_to_france(
     img_url = extracted.image_url
     if extracted.is_coupon_list:
         if extracted.coupon_list:
-            active_p = promo_tracker.get_active_promo()
-            promo_title = active_p.name if active_p else "Brand Day"
+            active_p = getattr(promo_tracker, "get_active_france_promo", promo_tracker.get_active_promo)()
+            promo_title = active_p.name if active_p else "AliExpress Promo"
             local_img_file = media_renderer.render_coupon_bulletin_card(
                 extracted.coupon_list,
                 promo_title=promo_title,
@@ -933,7 +933,7 @@ async def collect_and_post_france_deals(force: bool = False, force_tajmi3at: boo
 
                 # 5. Category whitelist & Coupon bulletin check
                 if extracted.is_coupon_list:
-                    active_promo = promo_tracker.get_active_promo()
+                    active_promo = getattr(promo_tracker, "get_active_france_promo", promo_tracker.get_active_promo)()
                     if not active_promo:
                         print(f"  [COUPON BULLETIN BLOCKED] No active promo. Skipping coupon list: #{msg_id}")
                         published_keys.add(post_key)
@@ -1058,8 +1058,8 @@ async def collect_and_post_france_deals(force: bool = False, force_tajmi3at: boo
                 local_img_file = None
                 if extracted.is_coupon_list:
                     if extracted.coupon_list:
-                        active_p = promo_tracker.get_active_promo()
-                        promo_title = active_p.name if active_p else "Brand Day"
+                        active_p = getattr(promo_tracker, "get_active_france_promo", promo_tracker.get_active_promo)()
+                        promo_title = active_p.name if active_p else "AliExpress Promo"
                         local_img_file = media_renderer.render_coupon_bulletin_card(
                             extracted.coupon_list,
                             promo_title=promo_title,
@@ -1113,7 +1113,7 @@ async def collect_and_post_france_deals(force: bool = False, force_tajmi3at: boo
                     )
                     if extracted.is_coupon_list:
                         from app.publisher.state_tracker import record_coupon_bulletin_published
-                        active_p = promo_tracker.get_active_promo()
+                        active_p = getattr(promo_tracker, "get_active_france_promo", promo_tracker.get_active_promo)()
                         record_coupon_bulletin_published(
                             promo_name=active_p.name if active_p else "Promo",
                             coupon_list=extracted.coupon_list,

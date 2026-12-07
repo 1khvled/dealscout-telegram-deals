@@ -138,8 +138,11 @@ def build_promo_calendar_post(now: Optional[datetime] = None) -> Tuple[str, Dict
             label = p.name_ar or p.name
             date_range = _format_ar_range(p.start_date, p.end_date)
             if p.start_date <= now_utc <= p.end_date:
-                days_left = max(0, (p.end_date.astimezone(DZ_TZ).date() - now_dz.date()).days)
+                end_dz = p.end_date.astimezone(DZ_TZ)
+                days_left = max(0, (end_dz.date() - now_dz.date()).days)
                 if days_left == 0:
+                    status = "تنتهي اليوم صباحاً" if end_dz.hour <= 12 else "تنتهي اليوم"
+                elif days_left == 1 and end_dz.hour <= 12:
                     status = "تنتهي غداً صباحاً"
                 else:
                     status = f"شغالة الآن • يتبقى {_format_days_ar(days_left)}"

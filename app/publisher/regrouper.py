@@ -560,7 +560,15 @@ def build_category_bulletin_text(
     }
     category_ar = cat_labels.get(category_name) or cat_config.get("name_ar") or category_name
     part_suffix = f" (الجزء {part})" if (part and total_parts and total_parts > 1) else ""
-    header_text = f"<blockquote><b>❗️ فهرس لافضل عروض {category_ar}{part_suffix} لتخفيضات 11.11</b></blockquote>"
+    sale_label = "تخفيضات علي إكسبريس"
+    try:
+        from app.aliexpress.promos import promo_tracker
+        active_p = promo_tracker.get_active_promo()
+        if active_p and (active_p.name_ar or active_p.name):
+            sale_label = (active_p.name_ar or active_p.name).strip()
+    except Exception:
+        pass
+    header_text = f"<blockquote><b>❗️ فهرس لافضل عروض {category_ar}{part_suffix} — {sale_label}</b></blockquote>"
 
     header_lines = [
         header_text,
@@ -645,8 +653,16 @@ def build_master_daily_roundup_text(deals: List[Dict[str, Any]], channel_usernam
     Sub-groups items across categories cleanly with clickable direct links.
     """
     clean_ch = channel_username.replace("@", "")
+    sale_label = "تخفيضات علي إكسبريس"
+    try:
+        from app.aliexpress.promos import promo_tracker
+        active_p = promo_tracker.get_active_promo()
+        if active_p and (active_p.name_ar or active_p.name):
+            sale_label = (active_p.name_ar or active_p.name).strip()
+    except Exception:
+        pass
     header_lines = [
-        "<blockquote><b>❗️ فهرس لافضل عروض وتخفيضات 11.11 اليومية</b></blockquote>",
+        f"<blockquote><b>❗️ فهرس لافضل عروض {sale_label} اليومية</b></blockquote>",
         "",
         "🆕 جميع هذه القطع جديدة و غير مستعملة",
         "",

@@ -418,8 +418,11 @@ async def check_and_auto_post_france_promo_notifiers(now: Optional[datetime] = N
                     else:
                         logger.error(f"Failed to post France promo launch alert: {err}")
 
+            promo_duration = promo.end_date - promo.start_date
             time_until_end = promo.end_date - now
-            if timedelta(hours=6) <= time_until_end <= timedelta(hours=36):
+            if promo_duration > timedelta(hours=36) and time_since_start < timedelta(hours=24):
+                logger.info(f"[FR PROMO NOTIFIER] Day-1 guard suppressed ending alert for '{promo.name}'")
+            elif timedelta(hours=0) < time_until_end <= timedelta(hours=30):
                 continuing = _promo_that_keeps_sale_running(promo, active_promos)
                 notifier_key = _campaign_notifier_key("FR_END_ALERT", promo)
                 if continuing:

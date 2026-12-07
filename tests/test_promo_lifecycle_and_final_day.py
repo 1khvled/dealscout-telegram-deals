@@ -340,3 +340,143 @@ def test_dec_7_gift_season_not_swallowed_by_brand_day_or_choice_placeholder(tmp_
     assert active.end_date.day == 14
     assert tracker.get_ending_promo(now=now_dec7) is None
     assert tracker.is_promo_final_day(now=now_dec7) is None
+
+
+@pytest.mark.asyncio
+async def test_promo_notifiers_day1_guard_blocks_short_promo_end_alert():
+    """Both DZ and FR ending alerts must stay silent in the first 24h of any >36h promo."""
+    from unittest.mock import AsyncMock, PropertyMock, patch
+    from app.aliexpress.promos import PromoTracker
+    from app.publisher.promo_notifiers import check_and_auto_post_promo_notifiers
+    from app.publisher.promo_notifiers_fr import check_and_auto_post_france_promo_notifiers
+
+    now = datetime(2026, 12, 10, 22, 0, tzinfo=timezone.utc)
+    two_day_sale = PromoEvent(
+        name="Flash Mega 48h",
+        name_ar="تخفيضات 48 ساعة",
+        name_fr="Vente Flash 48h",
+        start_date=datetime(2026, 12, 10, 8, 0, tzinfo=timezone.utc),
+        end_date=datetime(2026, 12, 12, 7, 59, 59, tzinfo=timezone.utc),
+        banner_tag="Flash",
+        is_major=True,
+        coupon_tiers=[{"tier": "3/25$", "code": "FLASH03"}],
+        coupon_tiers_fr=[{"tier": "-3€ dès 25€", "code": "FRFL03"}],
+        source="discovered",
+    )
+
+    with patch.object(PromoTracker, "calendar", new_callable=PropertyMock, return_value=[two_day_sale]), \
+         patch("app.publisher.promo_notifiers.is_promo_notifier_already_sent", return_value=False), \
+         patch("app.publisher.promo_notifiers.record_promo_notifier_sent"), \
+         patch("app.publisher.promo_notifiers.send_promo_alert_to_channel", new=AsyncMock(return_value=(True, None, 1))) as mock_dz, \
+         patch("app.publisher.promo_notifiers.ensure_active_promo_coupons_pinned", new=AsyncMock(return_value=None)), \
+         patch("app.publisher.promo_notifiers_fr.is_france_notifier_already_sent", return_value=False), \
+         patch("app.publisher.promo_notifiers_fr.record_france_notifier_sent"), \
+         patch("app.publisher.promo_notifiers_fr.send_france_promo_alert", new=AsyncMock(return_value=(True, None, 2))) as mock_fr, \
+         patch("app.publisher.promo_notifiers_fr.ensure_france_active_promo_coupons_pinned", new=AsyncMock(return_value=None)), \
+         patch("app.publisher.promo_notifiers_fr.unpin_france_expired_bulletins", new=AsyncMock(return_value=[])):
+        res_dz = await check_and_auto_post_promo_notifiers(now=now, bot_token="T", channel_id="@DZ")
+        res_fr = await check_and_auto_post_france_promo_notifiers(now=now)
+
+    assert not any(r.get("type") == "promo_ending_alert" for r in res_dz)
+    assert not any(r.get("type") == "france_promo_ending_alert" for r in res_fr)
+    mock_dz.assert_not_called()
+    mock_fr.assert_not_called()
+
+
+def test_promo_calendar_post_same_day_morning_says_today_not_tomorrow():
+    """On the morning a promo expires (days_left == 0), calendar must say اليوم صباحاً not غداً صباحاً."""
+    from unittest.mock import PropertyMock, patch
+    from app.aliexpress.promos import PromoTracker
+    from app.publisher.promo_calendar import build_promo_calendar_post
+
+    gift_season = PromoEvent(
+        name="Gift Season Décembre 2026",
+        name_ar="تخفيضات Gift Season 🎁",
+        start_date=datetime(2026, 12, 7, 8, 0, tzinfo=timezone.utc),
+        end_date=datetime(2026, 12, 14, 7, 59, 59, tzinfo=timezone.utc),
+        banner_tag="Gift Season",
+        is_major=True,
+        coupon_tiers=[],
+        source="discovered",
+    )
+
+    # Dec 14 07:15 UTC = 08:15 DZ (44 mins before 08:59 DZ expiry)
+    now_same_morning = datetime(2026, 12, 14, 7, 15, tzinfo=timezone.utc)
+    with patch.object(PromoTracker, "calendar", new_callable=PropertyMock, return_value=[gift_season]):
+        cap, _ = build_promo_calendar_post(now=now_same_morning)
+
+    assert "تنتهي اليوم صباحاً" in cap
+    assert "تنتهي غداً صباحاً" not in cap
+
+
+def test_generator_and_regrouper_no_hardcoded_11_11_or_nov1():
+    """Warmup parser, coupon claim template, and regrouper roundups must adapt dynamically to active promo."""
+    from unittest.mock import patch
+    from app.ai.generator import DealCaptionGenerator, format_coupon_claim_caption
+    from app.publisher.regrouper import build_master_daily_roundup_text
+
+    gift_season = PromoEvent(
+        name="Gift Season Décembre 2026",
+        name_ar="تخفيضات Gift Season 🎁",
+        start_date=datetime(2026, 12, 7, 8, 0, tzinfo=timezone.utc),
+        end_date=datetime(2026, 12, 14, 7, 59, 59, tzinfo=timezone.utc),
+        banner_tag="Gift Season",
+        is_major=True,
+        coupon_tiers=[],
+        source="discovered",
+    )
+    with patch("app.aliexpress.promos.promo_tracker.get_active_promo", return_value=gift_season):
+        claim_cap = format_coupon_claim_caption("عودة الكوبونات", {"https://a": "https://s.click.aliexpress.com/e/_abc"})
+        roundup_cap, _ = build_master_daily_roundup_text(
+            [{"title": "Redmi Buds", "price": 15.0, "link": "https://s.click.aliexpress.com/e/_xyz"}],
+            "@DzAliexpress0",
+        )
+        gen = DealCaptionGenerator()
+        warmup_cap = gen._format_deterministic(
+            title="Test Mouse",
+            usd_price=12.0,
+            eur_price=11.0,
+            affiliate_url="https://s.click.aliexpress.com/e/_xyz",
+            raw_text="أضف للسلة البيع يوم 15 جانفي",
+        )
+
+    assert "11.11" not in claim_cap
+    assert "Gift Season" in claim_cap
+    assert "11.11" not in roundup_cap
+    assert "Gift Season" in roundup_cap
+    assert "1 نوفمبر" not in warmup_cap
+    assert "15 جانفي" in warmup_cap
+
+
+def test_validate_deal_freshness_rejects_expired_dynamic_event_code(tmp_path, monkeypatch):
+    """Expired codes from dynamic_events.json must be caught on stale reposts."""
+    from app.aliexpress import promos as promos_mod
+    from app.aliexpress.promos import PromoTracker
+
+    dyn_file = tmp_path / "dynamic_events.json"
+    monkeypatch.setattr(promos_mod, "DYNAMIC_EVENTS_FILE", dyn_file)
+
+    ended_bf = PromoEvent(
+        name="Black Friday Novembre 2026",
+        name_ar="تخفيضات الجمعة البيضاء 🖤",
+        start_date=datetime(2026, 11, 20, 8, 0, tzinfo=timezone.utc),
+        end_date=datetime(2026, 12, 4, 7, 59, 59, tzinfo=timezone.utc),
+        banner_tag="Black Friday",
+        is_major=True,
+        coupon_tiers=[{"tier": "10/69$", "code": "OTSBF10"}],
+        source="discovered",
+    )
+    promos_mod.save_dynamic_events([ended_bf])
+
+    tracker = PromoTracker()
+    now_dec7 = datetime(2026, 12, 7, 17, 0, tzinfo=timezone.utc)
+    old_msg = datetime(2026, 12, 6, 10, 0, tzinfo=timezone.utc)
+    ok, reason = tracker.validate_deal_freshness(
+        "خصم قوي بكوبون OTSBF10 متاح الآن",
+        msg_datetime=old_msg,
+        max_hours=72,
+        now=now_dec7,
+    )
+    assert ok is False
+    assert "OTSBF10" in (reason or "")
+

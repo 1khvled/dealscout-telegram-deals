@@ -127,9 +127,13 @@ def test_promo_calendar_and_announcement_rejection():
     assert "رزنامة" in USER_WEBSITE_HTML
 
 
-def test_promo_calendar_post_excludes_ended_events_and_includes_upcoming_december():
+def test_promo_calendar_post_excludes_ended_events_and_includes_upcoming_december(tmp_path, monkeypatch):
     from datetime import datetime, timezone
+    from app.aliexpress import promos as promos_mod
     from app.publisher.promo_calendar import build_promo_calendar_post
+
+    monkeypatch.setattr(promos_mod, "DYNAMIC_EVENTS_FILE", tmp_path / "dynamic_events.json")
+    monkeypatch.setattr(promos_mod.promo_tracker, "dynamic_events", [])
 
     now = datetime(2026, 11, 27, 13, 0, tzinfo=timezone.utc)
     cap, _ = build_promo_calendar_post(now)

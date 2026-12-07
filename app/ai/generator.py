@@ -164,12 +164,14 @@ class DealCaptionGenerator:
         - General Site-Wide Promo Events (Choice Day / 11.11 site-wide booking tutorial).
         """
         is_live = False
-        start_day_str = "12 أكتوبر"
+        start_day_str = "أول أيام التخفيضات"
+        months_ar = {1: "جانفي", 2: "فيفري", 3: "مارس", 4: "أفريل", 5: "ماي", 6: "جوان", 7: "جويلية", 8: "أوت", 9: "سبتمبر", 10: "أكتوبر", 11: "نوفمبر", 12: "ديسمبر"}
         try:
             from app.aliexpress.promos import promo_tracker
             active_promo = promo_tracker.get_active_promo()
             if active_promo:
                 is_live = True
+                start_day_str = f"{active_promo.start_date.day} {months_ar.get(active_promo.start_date.month, '')}".strip()
                 if not promo_name or promo_name == "Party Ready Sale":
                     promo_name = active_promo.name_ar or active_promo.name
             else:
@@ -178,9 +180,8 @@ class DealCaptionGenerator:
                     target_promo = next_p[0]
                     if not promo_name or promo_name == "Party Ready Sale":
                         promo_name = target_promo.name_ar or target_promo.name
-                    months_ar = {1: "جانفي", 2: "فيفري", 3: "مارس", 4: "أفريل", 5: "ماي", 6: "جوان", 7: "جويلية", 8: "أوت", 9: "سبتمبر", 10: "أكتوبر", 11: "نوفمبر", 12: "ديسمبر"}
-                    month_name = months_ar.get(target_promo.start_date.month, "نوفمبر")
-                    start_day_str = f"{target_promo.start_date.day} {month_name}"
+                    month_name = months_ar.get(target_promo.start_date.month, "")
+                    start_day_str = f"{target_promo.start_date.day} {month_name}".strip()
                 else:
                     if not promo_name or promo_name == "Party Ready Sale":
                         promo_name = "تخفيضات AliExpress"
@@ -249,10 +250,16 @@ class DealCaptionGenerator:
                 "📢 <b>قناة الصفقات الرسمية:</b> @DzAliexpress0"
             ])
         else:
+            top_tiers = [
+                f"${c.get('tier', '').split('/')[0].replace('$', '').strip()}"
+                for c in reversed(coupon_items[-2:])
+                if c.get("tier")
+            ]
+            big_hint = f" ({' ثم '.join(top_tiers)}...)" if top_tiers else ""
             lines.extend([
                 "",
                 "⭕️ <b>طريقة حجز الكوبونات وتثبيتها في حسابك (طبقوها على 08:00 صباحاً 🔥👌🏽):</b>",
-                "⚠️ <b>ابدأ دائماً بالكوبونات الكبيرة ($55 ثم $42...)</b> ثم البقية واحداً تلو الآخر باه يبقاو في حسابك طيلة التخفيضات وما يهربلكش الستوك ✅",
+                f"⚠️ <b>ابدأ دائماً بالكوبونات الكبيرة{big_hint}</b> ثم البقية واحداً تلو الآخر باه يبقاو في حسابك طيلة التخفيضات وما يهربلكش الستوك ✅",
                 "",
                 "🔹 <b>طبقوا الآن كامل الكوبونات على هذا المنتج باه تبقالكم في الحساب ⤵️</b>",
                 f"{affiliate_url}",
@@ -426,15 +433,52 @@ class DealCaptionGenerator:
                 "البيع يوم", "البيع يبدأ", "العرض يعمل يوم", "نهار التخفيضات", "تسخينات"
             ]
             if any(k in clean_raw for k in warmup_keywords):
-                m_date = re.search(r'(\d+\s*نوفمبر|\d+\s*أكتوبر|\d+\s*ديسمبر)', clean_raw)
+                months_pat = (
+                    "جانفي|فيفري|مارس|أفريل|ماي|جوان|جويلية|أوت|سبتمبر|أكتوبر|نوفمبر|ديسمبر"
+                    "|يناير|فبراير|أبريل|مايو|يونيو|يوليو|أغسطس"
+                )
+                month_num_map = {
+                    "جانفي": 1, "يناير": 1, "فيفري": 2, "فبراير": 2, "مارس": 3,
+                    "أفريل": 4, "أبريل": 4, "ماي": 5, "مايو": 5, "جوان": 6, "يونيو": 6,
+                    "جويلية": 7, "يوليو": 7, "أوت": 8, "أغسطس": 8, "سبتمبر": 9,
+                    "أكتوبر": 10, "نوفمبر": 11, "ديسمبر": 12,
+                }
+                months_ar = {
+                    1: "جانفي", 2: "فيفري", 3: "مارس", 4: "أفريل", 5: "ماي", 6: "جوان",
+                    7: "جويلية", 8: "أوت", 9: "سبتمبر", 10: "أكتوبر", 11: "نوفمبر", 12: "ديسمبر",
+                }
+                date_str = None
+                show_header = True
+                m_date = re.search(rf'(\d{{1,2}})\s*({months_pat})', clean_raw)
                 if m_date:
-                    date_str = m_date.group(1).strip()
-                elif "الأحد" in clean_raw:
-                    date_str = "1 نوفمبر"
+                    d_num = int(m_date.group(1))
+                    m_word = m_date.group(2)
+                    m_num = month_num_map.get(m_word)
+                    date_str = f"{d_num} {m_word}"
+                    if m_num:
+                        from datetime import datetime, timezone, timedelta
+                        now_dz = datetime.now(timezone(timedelta(hours=1)))
+                        try:
+                            target_yr = now_dz.year + (1 if (m_num == 1 and now_dz.month == 12) else 0)
+                            target_d = datetime(target_yr, m_num, d_num).date()
+                            if target_d <= now_dz.date():
+                                show_header = False
+                        except ValueError:
+                            pass
+                elif "غداً" in clean_raw or "غدا" in clean_raw:
+                    date_str = "غداً"
                 else:
-                    date_str = "1 نوفمبر"
-                # If date is 1 November or past, the sale is actively selling today!
-                if date_str != "1 نوفمبر" and "1 نوفمبر" not in date_str:
+                    try:
+                        from app.aliexpress.promos import promo_tracker
+                        if promo_tracker.get_active_promo():
+                            show_header = False
+                        else:
+                            nxt = promo_tracker.get_next_promo()
+                            if nxt and nxt[0]:
+                                date_str = f"{nxt[0].start_date.day} {months_ar.get(nxt[0].start_date.month, '')}".strip()
+                    except Exception:
+                        pass
+                if show_header and date_str:
                     taskhinat_header = f"<blockquote>🛒 أضف للسلة البيع {date_str}</blockquote>"
 
         lines = []
@@ -448,6 +492,10 @@ class DealCaptionGenerator:
             lines.append(final_day_banner)
             lines.append("")
 
+        is_bundle = (deal_type == "bundle") or bool(
+            re.search(r'(?i)\bbundle\b|3\s*قطع|قطع\s*3|عروض\s*3|عرض\s*3|3\s*items|3\s*حبات|3بـ|3\s*بـ|باندل|بندل', raw_text or "")
+        )
+
         # 1. Clean Lody-style hook
         hook = ""
         if raw_text:
@@ -459,9 +507,6 @@ class DealCaptionGenerator:
                             hook = l
                             break
         if not hook and not taskhinat_header:
-            is_bundle = (deal_type == "bundle") or bool(
-                re.search(r'(?i)\bbundle\b|3\s*قطع|قطع\s*3|عروض\s*3|عرض\s*3|3\s*items|3\s*حبات|3بـ|3\s*بـ|باندل|بندل', raw_text or "")
-            )
             if is_bundle:
                 hook = "<blockquote> عروض 3 قطع Bundle ⤵️</blockquote>"
             elif is_restock:
@@ -1031,10 +1076,19 @@ def format_coupon_claim_caption(raw_text: str, link_mapping: Dict[str, str]) -> 
     if not monetized_urls:
         monetized_urls = ["https://s.click.aliexpress.com/e/_c3OOlDBD"]
 
+    promo_label = "تخفيضات AliExpress"
+    try:
+        from app.aliexpress.promos import promo_tracker
+        active_p = promo_tracker.get_active_promo()
+        if active_p:
+            promo_label = active_p.name_ar or active_p.name
+    except Exception:
+        pass
+
     lines = [
         "<blockquote>🔥 <b>تجدد الكوبونات وتوفرها رسمياً الآن! سارعوا بالحجز ⤵️</b></blockquote>",
         "",
-        "تتوفر الكوبونات الآن لحسابات الجزائر بكميات محدودة جداً مع انطلاق أقوى تحديثات وتخفيضات 11.11! ⏰",
+        f"تتوفر الكوبونات الآن لحسابات الجزائر بكميات محدودة جداً ضمن فعاليات {promo_label}! ⏰",
         "",
         "🇩🇿 <b>ضع البلد الجزائر</b> من إعدادات التطبيق قبل الدخول للرابط.",
         "",
