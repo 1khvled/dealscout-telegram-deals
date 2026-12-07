@@ -2073,7 +2073,7 @@
     "TAJMI3AT_aniscoupons_35628": 1795611185.428156,
     "TAJMI3AT_aniscoupons_35637": 1795620241.490416,
     "1005013418407141": 1795620610.006522,
-    "1005010653156898": 1796229140.4289563,
+    "1005010653156898": 1796640608.1266906,
     "TAJMI3AT_lodydeals_46904": 1795630463.6559675,
     "1005013311318316": 1795642207.2861652,
     "TAJMI3AT_lodydeals_46911": 1795642940.4631746,
@@ -5038,7 +5038,7 @@
     "SoundPEATS C30 ANC -52dB": 1795631730.9372938,
     "📢": 1795709855.0801399,
     "Soundpeats Q3 Pro ANC": 1795620610.006522,
-    "Q86 WIRELESS EARBUDS": 1796229140.4289563,
+    "Q86 WIRELESS EARBUDS": 1796640608.1266906,
     "من أفضل عروض هذه التخفيضات": 1795630463.6559675,
     "Anker 100W USB C Charger": 1795631548.7472386,
     "سماعات اذن فخمة  Moondrop Position IEM": 1795642207.2861652,
@@ -5303,7 +5303,6 @@
     "شاحن بقوة 140W من BASEUS⚡️⚡️⚡️": 1796640253.4276516
   },
   "published_post_keys": [
-    "aniscoupons:35691",
     "aniscoupons:35694",
     "aniscoupons:35695",
     "aniscoupons:35696",
@@ -6302,11 +6301,12 @@
     "aniscoupons:36487",
     "bnddeals:51536",
     "aniscoupons:36488",
-    "bnddeals:51538"
+    "bnddeals:51538",
+    "aniscoupons:36489"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796640253.4276516,
+  "last_run_time": 1796640608.1266906,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6237,
@@ -6337,8 +6337,8 @@
       "last_check_time": 1796640421.8303819
     },
     "aniscoupons": {
-      "last_message_id": 36488,
-      "last_check_time": 1796640074.7309508
+      "last_message_id": 36489,
+      "last_check_time": 1796640610.2872636
     },
     "bnddeals": {
       "last_message_id": 51539,
@@ -7170,7 +7170,7 @@
     "1005008660082872": 3.49,
     "1005006994616533": 3.89,
     "1005013418407141": 9.18,
-    "1005010653156898": 2.5,
+    "1005010653156898": 2.4,
     "1005013311318316": 20.79,
     "1005013511994544": 249.4,
     "1005013126607681": 24.5,
@@ -45973,6 +45973,16 @@
       "price": 44.6,
       "timestamp": 1796640253.4276516,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36489": {
+      "channel_msg_id": 4851,
+      "product_id": "1005010653156898",
+      "title": "Q86 WIRELESS EARBUDS",
+      "channel": "aniscoupons",
+      "source_msg_id": 36489,
+      "price": 2.4,
+      "timestamp": 1796640608.1266906,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45981,17 +45991,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796640255.677088,
+    "last_deal_post_time": 1796640611.6429985,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796640428.8666284,
+    "last_sweep_time": 1796640615.6214375,
     "last_sweep_times": {
-      "algeria": 1796640423.6244788,
-      "france": 1796640428.8666284
+      "algeria": 1796640611.5659091,
+      "france": 1796640615.6214375
     },
     "last_deal_post_times": {
-      "algeria": 1796640255.677088
+      "algeria": 1796640611.6429985
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -51471,6 +51481,13 @@
         "channel": "aniscoupons",
         "ts": 1796640069.514595,
         "price": 29.7
+      }
+    ],
+    "1005010653156898": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796640604.570489,
+        "price": 2.4
       }
     ]
   },
