@@ -1419,7 +1419,7 @@
     "1005013137396211": 1792191325.4876726,
     "1005012575455222": 1796160371.0953157,
     "1005013096683979": 1795639824.2945144,
-    "1005012398164621": 1792200023.6138296,
+    "1005012398164621": 1796646009.5445135,
     "9998883879": 1792283879.5049274,
     "9998884227": 1792284227.7376266,
     "9998884838": 1792284838.8772714,
@@ -4655,7 +4655,7 @@
     "Ulanzi A100 Wireless Lavalier Microphone": 1794130707.0577464,
     "Kootion X15 M.2 SSD NVMe 256GB": 1796631255.0551465,
     "Lenovo LE257 Headphones": 1796294837.6587865,
-    "Honor 600s CN (8/256)": 1795184432.291171,
+    "Honor 600s CN (8/256)": 1796646009.5445135,
     "ويبكام OBSBOT MEET 2 Webcam 4K": 1794140022.1412559,
     "Blackview Mega 5": 1796236696.2919617,
     "Warvank X8 Wireless Gaming Mouse": 1796315558.9920301,
@@ -5305,7 +5305,6 @@
     "المايك الأسطوري ما تراطيش🛫🛫": 1796642049.099968
   },
   "published_post_keys": [
-    "aniscoupons:35700",
     "zedstoreonline:40741",
     "lodydeals:46917",
     "aniscoupons:35701",
@@ -6304,11 +6303,12 @@
     "zedstoreonline:41475",
     "ecksdeal:6241",
     "zedstoreonline:41477",
-    "aniscoupons:36493"
+    "aniscoupons:36493",
+    "aniscoupons:36495"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796644408.99665,
+  "last_run_time": 1796646009.5445135,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6241,
@@ -6339,8 +6339,8 @@
       "last_check_time": 1796644400.089994
     },
     "aniscoupons": {
-      "last_message_id": 36494,
-      "last_check_time": 1796645824.4582787
+      "last_message_id": 36495,
+      "last_check_time": 1796646011.6985888
     },
     "bnddeals": {
       "last_message_id": 51542,
@@ -6583,7 +6583,7 @@
     "1005012826843176": 60.1,
     "1005012150344482": 16.8,
     "1005006678195057": 32.62,
-    "1005012398164621": 325.9,
+    "1005012398164621": 318.16,
     "1005013400815566": 12.4,
     "1005013379632301": 4.32,
     "1005004683413179": 1.9,
@@ -46065,6 +46065,16 @@
       "price": 47.2,
       "timestamp": 1796644408.99665,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36495": {
+      "channel_msg_id": 4860,
+      "product_id": "1005012398164621",
+      "title": "Honor 600s CN (8/256)",
+      "channel": "aniscoupons",
+      "source_msg_id": 36495,
+      "price": 318.16,
+      "timestamp": 1796646009.5445135,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46073,17 +46083,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796644412.3050644,
+    "last_deal_post_time": 1796646013.0283148,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796645830.394145,
+    "last_sweep_time": 1796646017.1688545,
     "last_sweep_times": {
-      "algeria": 1796645825.2766888,
-      "france": 1796645830.394145
+      "algeria": 1796646012.9563143,
+      "france": 1796646017.1688545
     },
     "last_deal_post_times": {
-      "algeria": 1796644412.3050644
+      "algeria": 1796646013.0283148
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -46400,7 +46410,7 @@
     "1005012150344482": "zedstoreonline",
     "1005012545304504": "lodydeals",
     "1005010385663278": "aniscoupons",
-    "1005012398164621": "megaphonna",
+    "1005012398164621": "aniscoupons",
     "9998883879": "test_channel",
     "9998884227": "test_channel",
     "9998884838": "test_channel",
@@ -51700,6 +51710,13 @@
         "channel": "aniscoupons",
         "ts": 1796644406.0111268,
         "price": 47.2
+      }
+    ],
+    "1005012398164621": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796646006.404222,
+        "price": 318.16
       }
     ]
   },
