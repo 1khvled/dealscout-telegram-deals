@@ -1733,7 +1733,7 @@
     "1005013154935332": 1796320755.6496696,
     "1005012774075728": 1793656103.0944026,
     "1005006783028347": 1794771190.3471751,
-    "1005007010104970": 1796040497.8671563,
+    "1005007010104970": 1796643489.1326907,
     "1005008637113849": 1793656145.7068295,
     "1005010419207841": 1796132475.555868,
     "1005011891052345": 1793706864.9165008,
@@ -5177,7 +5177,7 @@
     "Ulefone Armor 33 Pro 512GB": 1796037944.0143335,
     "Blackview  OSCAL TANK 1  12/256GB": 1796038854.4420907,
     "Cubot King Kong ES 3  6/256gb": 1796039947.875236,
-    "Baseus Charger 25W With Cable": 1796040497.8671563,
+    "Baseus Charger 25W With Cable": 1796643489.1326907,
     "Unihertz 8849 Hike  12/512GB": 1796041053.9037812,
     "Hagibis Retractable 70W GaN Charger": 1796308876.4077735,
     "Unihertz SHARK  12/256GB": 1796041966.5252275,
@@ -5305,7 +5305,6 @@
     "المايك الأسطوري ما تراطيش🛫🛫": 1796642049.099968
   },
   "published_post_keys": [
-    "aniscoupons:35698",
     "aniscoupons:35699",
     "ecksdeal:6141",
     "zedstoreonline:40740",
@@ -6304,11 +6303,12 @@
     "zedstoreonline:41471",
     "bnddeals:51540",
     "bnddeals:51541",
-    "ecksdeal:6239"
+    "ecksdeal:6239",
+    "zedstoreonline:41475"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796643141.115538,
+  "last_run_time": 1796643489.1326907,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6239,
@@ -6335,8 +6335,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41474,
-      "last_check_time": 1796643148.685081
+      "last_message_id": 41475,
+      "last_check_time": 1796643491.2772665
     },
     "aniscoupons": {
       "last_message_id": 36492,
@@ -6859,7 +6859,7 @@
     "1005013154935332": 30.4,
     "1005012774075728": 6.81,
     "1005006783028347": 2.7,
-    "1005007010104970": 7.4,
+    "1005007010104970": 8.4,
     "1005008637113849": 52.5,
     "1005010419207841": 28.53,
     "1005011891052345": 50.64,
@@ -46025,6 +46025,16 @@
       "price": 25.84,
       "timestamp": 1796643141.115538,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41475": {
+      "channel_msg_id": 4856,
+      "product_id": "1005007010104970",
+      "title": "Baseus Charger 25W With Cable",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41475,
+      "price": 8.4,
+      "timestamp": 1796643489.1326907,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46033,17 +46043,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796643153.1170444,
+    "last_deal_post_time": 1796643493.4773993,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796643310.7513762,
+    "last_sweep_time": 1796643497.420569,
     "last_sweep_times": {
-      "algeria": 1796643306.0058093,
-      "france": 1796643310.7513762
+      "algeria": 1796643493.4097416,
+      "france": 1796643497.420569
     },
     "last_deal_post_times": {
-      "algeria": 1796643153.1170444
+      "algeria": 1796643493.4773993
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -51617,6 +51627,13 @@
         "channel": "bnddeals",
         "ts": 1796642954.7485273,
         "price": 2.0
+      }
+    ],
+    "1005007010104970": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796643485.8405676,
+        "price": 8.4
       }
     ]
   },
