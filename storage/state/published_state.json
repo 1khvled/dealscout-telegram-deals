@@ -2162,7 +2162,7 @@
     "1005013687327842": 1795986676.67957,
     "1005010487249904": 1795990559.0113108,
     "1005012066096196": 1796024350.7084665,
-    "1005013604778071": 1796230752.4450934,
+    "1005013604778071": 1796636465.3125885,
     "ADHOC_lodydeals_47059": 1796026372.2066145,
     "1005006408136075": 1796200337.7911894,
     "1005007010638019": 1796294474.7294862,
@@ -5138,7 +5138,7 @@
     "حامل عملي للحاسوب المحمول بتصميم ثلاثي الأبعاد": 1795990559.0113108,
     "ميزان الكتروني Electronic Body Scale": 1796021969.3145278,
     "ACEFAST B1795W Car Charger With Cable 70cm": 1796024350.7084665,
-    "Baseus Bass E19s ENC": 1796230752.4450934,
+    "Baseus Bass E19s ENC": 1796636465.3125885,
     "Baseus Bass EP10 ANC": 1796025646.460036,
     "صباح الخير , ليكيب بالنسبة لهواتف الآيفون , لما تشري أي هاتف": 1796026372.2066145,
     "Baseus Enjoyment Pro Car Charger 60W": 1796026376.9178624,
@@ -5275,7 +5275,6 @@
     "INPHIC PG1 Wired Gaming Mouse Ergonomic E-sports Macro": 1796636115.9531257
   },
   "published_post_keys": [
-    "aniscoupons:35670",
     "aniscoupons:35672",
     "aniscoupons:35674",
     "aniscoupons:35675",
@@ -6274,11 +6273,12 @@
     "bnddeals:51518",
     "aniscoupons:36474",
     "bnddeals:51521",
-    "aniscoupons:36476"
+    "aniscoupons:36476",
+    "zedstoreonline:41456"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796636296.2900004,
+  "last_run_time": 1796636465.3125885,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6237,
@@ -6305,16 +6305,16 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41455,
-      "last_check_time": 1796636290.4269488
+      "last_message_id": 41456,
+      "last_check_time": 1796636467.412301
     },
     "aniscoupons": {
-      "last_message_id": 36476,
-      "last_check_time": 1796636298.4435537
+      "last_message_id": 36477,
+      "last_check_time": 1796636469.6944146
     },
     "bnddeals": {
-      "last_message_id": 51521,
-      "last_check_time": 1796636118.0864556
+      "last_message_id": 51522,
+      "last_check_time": 1796636471.5024512
     }
   },
   "published_product_prices": {
@@ -7205,7 +7205,7 @@
     "1005013687327842": 4.31,
     "1005010487249904": 3.2,
     "1005012066096196": 9.4,
-    "1005013604778071": 8.5,
+    "1005013604778071": 9.7,
     "1005006408136075": 9.92,
     "1005007010638019": 5.4,
     "1005012654322816": 25.9,
@@ -45723,6 +45723,16 @@
       "price": 25.9,
       "timestamp": 1796636296.2900004,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41456": {
+      "channel_msg_id": 4829,
+      "product_id": "1005013604778071",
+      "title": "Baseus Bass E19s ENC",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41456,
+      "price": 9.7,
+      "timestamp": 1796636465.3125885,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45731,17 +45741,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796636300.11683,
+    "last_deal_post_time": 1796636471.5996828,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796636305.591017,
+    "last_sweep_time": 1796636475.9769814,
     "last_sweep_times": {
-      "algeria": 1796636300.045552,
-      "france": 1796636305.591017
+      "algeria": 1796636471.5512493,
+      "france": 1796636475.9769814
     },
     "last_deal_post_times": {
-      "algeria": 1796636300.11683
+      "algeria": 1796636471.5996828
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -49187,8 +49197,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46922",
-    "lodydeals:46923",
     "lodydeals:46928",
     "lodydeals:46931",
     "lodydeals:46932",
@@ -50186,7 +50194,9 @@
     "zedstoreonline:41453",
     "bnddeals:51520",
     "zedstoreonline:41454",
-    "zedstoreonline:41455"
+    "zedstoreonline:41455",
+    "aniscoupons:36477",
+    "bnddeals:51522"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -51010,6 +51020,11 @@
         "channel": "aniscoupons",
         "ts": 1796635206.093334,
         "price": 74.8
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1796636471.3239625,
+        "price": 74.8
       }
     ],
     "1005008077441711": [
@@ -51024,6 +51039,18 @@
         "channel": "aniscoupons",
         "ts": 1796636292.793677,
         "price": 25.9
+      }
+    ],
+    "1005013604778071": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796636461.8152697,
+        "price": 9.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796636469.5188465,
+        "price": 9.71
       }
     ]
   },
