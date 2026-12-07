@@ -2062,7 +2062,7 @@
     "33061115247": 1795547454.3449724,
     "1005012374298987": 1796325065.863065,
     "1005013583987856": 1796631966.6421187,
-    "1005013621783525": 1795863448.9318726,
+    "1005013621783525": 1796633228.1803827,
     "1005010637751071": 1795970777.3197114,
     "COUPONBULLETIN_zedstoreonline_40658": 1795561391.491517,
     "1005006678271047": 1795603024.1222618,
@@ -5004,7 +5004,7 @@
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
     "Velec Tv Box 4/32GB": 1795725779.0574965,
     "HONOR Watch X5 Play": 1796631966.6421187,
-    "HONOR CHOICE Watch 6i": 1795863448.9318726,
+    "HONOR CHOICE Watch 6i": 1796633228.1803827,
     "Godox C01 Kit 2 Microphone Lavalier": 1795970777.3197114,
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": 1795718888.2253578,
     "سماعات SOUNDPEATS C30": 1795558896.5588944,
@@ -5267,7 +5267,6 @@
     "HONGTOP H20PRO Smart TV Box 2/16GB": 1796632709.0700693
   },
   "published_post_keys": [
-    "aniscoupons:35661",
     "aniscoupons:35662",
     "aniscoupons:35665",
     "aniscoupons:35667",
@@ -6266,11 +6265,12 @@
     "bnddeals:51508",
     "aniscoupons:36461",
     "bnddeals:51509",
-    "bnddeals:51510"
+    "bnddeals:51510",
+    "aniscoupons:36465"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796632709.0700693,
+  "last_run_time": 1796633228.1803827,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6237,
@@ -6297,16 +6297,16 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41442,
-      "last_check_time": 1796633044.772513
+      "last_message_id": 41443,
+      "last_check_time": 1796633221.2140973
     },
     "aniscoupons": {
-      "last_message_id": 36464,
-      "last_check_time": 1796632864.8233683
+      "last_message_id": 36465,
+      "last_check_time": 1796633230.2844076
     },
     "bnddeals": {
-      "last_message_id": 51512,
-      "last_check_time": 1796633049.6369998
+      "last_message_id": 51513,
+      "last_check_time": 1796633231.5280926
     }
   },
   "published_product_prices": {
@@ -7128,7 +7128,7 @@
     "33061115247": 10.09,
     "1005012374298987": 25.02,
     "1005013583987856": 21.53,
-    "1005013621783525": 29.9,
+    "1005013621783525": 26.04,
     "1005010637751071": 24.1,
     "1005006678271047": 6.09,
     "1005008660082872": 3.49,
@@ -45615,6 +45615,16 @@
       "price": 20.0,
       "timestamp": 1796632709.0700693,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36465": {
+      "channel_msg_id": 4819,
+      "product_id": "1005013621783525",
+      "title": "HONOR CHOICE Watch 6i",
+      "channel": "aniscoupons",
+      "source_msg_id": 36465,
+      "price": 26.04,
+      "timestamp": 1796633228.1803827,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45623,17 +45633,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796632711.3384666,
+    "last_deal_post_time": 1796633231.620399,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796633061.224662,
+    "last_sweep_time": 1796633242.3400464,
     "last_sweep_times": {
-      "algeria": 1796633049.7048712,
-      "france": 1796633061.224662
+      "algeria": 1796633231.5744271,
+      "france": 1796633242.3400464
     },
     "last_deal_post_times": {
-      "algeria": 1796632711.3384666
+      "algeria": 1796633231.620399
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -49075,8 +49085,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35677",
-    "lodydeals:46915",
     "zedstoreonline:40728",
     "aniscoupons:35678",
     "aniscoupons:35680",
@@ -50074,7 +50082,9 @@
     "aniscoupons:36464",
     "bnddeals:51511",
     "zedstoreonline:41442",
-    "bnddeals:51512"
+    "bnddeals:51512",
+    "zedstoreonline:41443",
+    "bnddeals:51513"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -50782,6 +50792,13 @@
         "channel": "bnddeals",
         "ts": 1796633049.385674,
         "price": 57.1
+      }
+    ],
+    "1005013621783525": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796633224.7097151,
+        "price": 26.04
       }
     ]
   },
