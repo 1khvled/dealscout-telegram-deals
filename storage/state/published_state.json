@@ -1169,7 +1169,7 @@
     "9998883531": 1790943531.551938,
     "1005010111014453": 1790943633.9774187,
     "1005009828161174": 1791031550.2120771,
-    "1005009281115306": 1796632337.3616183,
+    "1005009281115306": 1796649434.5479343,
     "1005011797801269": 1791203753.790013,
     "1005007168829266": 1795081619.0346873,
     "1005012406142215": 1796306176.2276685,
@@ -3837,7 +3837,7 @@
     "سماعات اذن فخمة  Moondrop Chu 3 IEM": 1796320931.428523,
     "4G LTE Wireless USB 150Mbps": 1794057675.8729835,
     "Curren 8455 Men's Quartz": 1790943640.1460688,
-    "ATTACK SHARK X11SE": 1796208067.6378696,
+    "ATTACK SHARK X11SE": 1796649434.5479343,
     "CMF Watch 3 Pro AMOLED": 1796324890.0494287,
     "Redmi Note 17 5G   6/256": 1790943667.90417,
     "Baseus USB Type C Charger 20W": 1791102355.4991398,
@@ -5307,7 +5307,6 @@
     "Realme 80W SUPERVOOC EU": 1796647268.4583836
   },
   "published_post_keys": [
-    "aniscoupons:35701",
     "aniscoupons:35702",
     "zedstoreonline:40744",
     "aniscoupons:35704",
@@ -6306,11 +6305,12 @@
     "aniscoupons:36493",
     "aniscoupons:36495",
     "aniscoupons:36496",
-    "aniscoupons:36497"
+    "aniscoupons:36497",
+    "aniscoupons:36498"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796647268.4583836,
+  "last_run_time": 1796649434.5479343,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6241,
@@ -6341,8 +6341,8 @@
       "last_check_time": 1796647082.1963592
     },
     "aniscoupons": {
-      "last_message_id": 36497,
-      "last_check_time": 1796647270.600862
+      "last_message_id": 36498,
+      "last_check_time": 1796649436.6728566
     },
     "bnddeals": {
       "last_message_id": 51542,
@@ -6400,7 +6400,7 @@
     "1005012968221708": 20.2,
     "1005010111014453": 6.09,
     "1005009828161174": 7.62,
-    "1005009281115306": 13.64,
+    "1005009281115306": 14.54,
     "1005011797801269": 55.78,
     "1005007168829266": 16.5,
     "1005012406142215": 358.0,
@@ -46097,6 +46097,16 @@
       "price": 15.5,
       "timestamp": 1796647268.4583836,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36498": {
+      "channel_msg_id": 4863,
+      "product_id": "1005009281115306",
+      "title": "ATTACK SHARK X11SE",
+      "channel": "aniscoupons",
+      "source_msg_id": 36498,
+      "price": 14.54,
+      "timestamp": 1796649434.5479343,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46105,17 +46115,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796647271.851267,
+    "last_deal_post_time": 1796649437.9029863,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796649250.5061264,
+    "last_sweep_time": 1796649442.096904,
     "last_sweep_times": {
-      "algeria": 1796649245.8720045,
-      "france": 1796649250.5061264
+      "algeria": 1796649437.8450742,
+      "france": 1796649442.096904
     },
     "last_deal_post_times": {
-      "algeria": 1796647271.851267
+      "algeria": 1796649437.9029863
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -46146,7 +46156,7 @@
     "9998883531": "test_channel",
     "1005010111014453": "lodydeals",
     "1005009828161174": "couponsglobal",
-    "1005009281115306": "bnddeals",
+    "1005009281115306": "aniscoupons",
     "1005011797801269": "couponsglobal",
     "1005012973772517": "lodydeals",
     "1005007168829266": "bnddeals",
@@ -51318,6 +51328,11 @@
         "channel": "bnddeals",
         "ts": 1796632334.6057622,
         "price": 13.64
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796649421.2907898,
+        "price": 14.54
       }
     ],
     "1005007916078341": [
