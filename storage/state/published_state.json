@@ -1754,7 +1754,7 @@
     "1005008429979494": 1793741666.9686077,
     "1005004795387201": 1793742770.1634803,
     "1005010702983351": 1794998780.0409262,
-    "1005008366962319": 1796333719.1030324,
+    "1005008366962319": 1796631255.0551465,
     "1005005058037424": 1793779907.9964287,
     "1005012946895000": 1793793714.105913,
     "1005012150344482": 1795943398.4710503,
@@ -4625,7 +4625,7 @@
     "OnePlus Ace 6 12/256GB": 1795776490.6380856,
     "Machenike G7 Gaming Mouse USB Wired 2.4GHz Wireless Mouse": 1795774313.5696547,
     "Ulanzi A100 Wireless Lavalier Microphone": 1794130707.0577464,
-    "Kootion X15 M.2 SSD NVMe 256GB": 1796313733.5414946,
+    "Kootion X15 M.2 SSD NVMe 256GB": 1796631255.0551465,
     "Lenovo LE257 Headphones": 1796294837.6587865,
     "Honor 600s CN (8/256)": 1795184432.291171,
     "ويبكام OBSBOT MEET 2 Webcam 4K": 1794140022.1412559,
@@ -5255,7 +5255,6 @@
     "⭕️ التذكير اليومي بجمع العملات 🔝": 1796563021.0697207
   },
   "published_post_keys": [
-    "zedstoreonline:40714",
     "zedstoreonline:40715",
     "zedstoreonline:40716",
     "zedstoreonline:40717",
@@ -6254,11 +6253,12 @@
     "lodydeals:47200",
     "aniscoupons:36451",
     "zedstoreonline:41433",
-    "aniscoupons:36452"
+    "aniscoupons:36452",
+    "zedstoreonline:41434"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796631101.8154407,
+  "last_run_time": 1796631255.0551465,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6237,
@@ -6285,8 +6285,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41433,
-      "last_check_time": 1796631095.0521913
+      "last_message_id": 41434,
+      "last_check_time": 1796631257.1778874
     },
     "aniscoupons": {
       "last_message_id": 36452,
@@ -45522,6 +45522,16 @@
       "price": 7.75,
       "timestamp": 1796631101.8154407,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41434": {
+      "channel_msg_id": 4810,
+      "product_id": "1005008366962319",
+      "title": "Kootion X15 M.2 SSD NVMe 256GB",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41434,
+      "price": 25.8,
+      "timestamp": 1796631255.0551465,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45530,17 +45540,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796631105.213304,
+    "last_deal_post_time": 1796631259.7040899,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796631124.6109207,
+    "last_sweep_time": 1796631264.9256396,
     "last_sweep_times": {
-      "algeria": 1796631105.1553376,
-      "france": 1796631124.6109207
+      "algeria": 1796631259.647878,
+      "france": 1796631264.9256396
     },
     "last_deal_post_times": {
-      "algeria": 1796631105.213304
+      "algeria": 1796631259.7040899
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -46184,7 +46194,7 @@
     "1005008429979494": "lodydeals",
     "1005004795387201": "lodydeals",
     "1005010702983351": "zedstoreonline",
-    "1005008366962319": "aniscoupons",
+    "1005008366962319": "zedstoreonline",
     "1005005058037424": "lodydeals",
     "1005012946895000": "lodydeals",
     "1005006972551834": "lodydeals",
@@ -50592,6 +50602,13 @@
         "channel": "aniscoupons",
         "ts": 1796631097.3758473,
         "price": 7.75
+      }
+    ],
+    "1005008366962319": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796631251.6156864,
+        "price": 25.8
       }
     ]
   },
