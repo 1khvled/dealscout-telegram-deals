@@ -1129,7 +1129,7 @@
     "9998883398": 1790883398.457595,
     "9998883417": 1790883417.3833034,
     "1005007805638431": 1794869801.3485081,
-    "1005009054706827": 1794307249.1472638,
+    "1005009054706827": 1796661309.2722921,
     "1005007961216287": 1791942616.1564767,
     "1005009627597591": 1793542398.3843465,
     "9998887952": 1790887952.6119926,
@@ -4319,7 +4319,7 @@
     "MSI PRO B850M-VC WIFI6E USED": 1793478695.1820586,
     "MSI PRO B650-P WIFI USED": 1793478701.5762863,
     "GIGABYTE B650M WIFI DDR5": 1793478707.133471,
-    "Machenike G3 V2 Controller": 1793571187.7518308,
+    "Machenike G3 V2 Controller": 1796661309.2722921,
     "GIGABYTE B550M AORUS ELITE": 1793733101.535615,
     "CUSU SSD 1TB  M2 NVMe": 1793542349.2109704,
     "Anker Liberty 4 Pro": 1793554752.7954907,
@@ -5321,7 +5321,6 @@
     "12V Electric Angle Grinder": 1796660420.2536469
   },
   "published_post_keys": [
-    "lodydeals:46929",
     "lodydeals:46930",
     "lodydeals:46931",
     "zedstoreonline:40748",
@@ -6320,19 +6319,20 @@
     "lodydeals:47227",
     "lodydeals:47228",
     "lodydeals:47229",
-    "lodydeals:47231"
+    "lodydeals:47231",
+    "lodydeals:47232"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796660604.3406715,
+  "last_run_time": 1796661309.2722921,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6243,
       "last_check_time": 1796658240.7708344
     },
     "lodydeals": {
-      "last_message_id": 47231,
-      "last_check_time": 1796660606.4418461
+      "last_message_id": 47232,
+      "last_check_time": 1796661311.4236696
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6368,7 +6368,7 @@
     "1005010219205081": 57.2,
     "1005007805638431": 22.23,
     "1005007027334636": 9.7,
-    "1005009054706827": 23.1,
+    "1005009054706827": 24.12,
     "1005007961216287": 20.26,
     "1005008233932899": 294.9,
     "1005009627597591": 285.92,
@@ -46344,6 +46344,16 @@
       "price": 20.21,
       "timestamp": 1796660604.3406715,
       "status": "ACTIVE"
+    },
+    "lodydeals:47232": {
+      "channel_msg_id": 4886,
+      "product_id": "1005009054706827",
+      "title": "Machenike G3 V2 Controller",
+      "channel": "lodydeals",
+      "source_msg_id": 47232,
+      "price": 24.12,
+      "timestamp": 1796661309.2722921,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46352,17 +46362,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796660609.8976386,
+    "last_deal_post_time": 1796661316.2526548,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796661133.9300451,
+    "last_sweep_time": 1796661320.7437565,
     "last_sweep_times": {
-      "algeria": 1796661129.5760303,
-      "france": 1796661133.9300451
+      "algeria": 1796661316.18315,
+      "france": 1796661320.7437565
     },
     "last_deal_post_times": {
-      "algeria": 1796660609.8976386
+      "algeria": 1796661316.2526548
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -46443,7 +46453,7 @@
     "1005009774318553": "lodydeals",
     "1005012574108028": "zedstoreonline",
     "1005008599340405": "bnddeals",
-    "1005009054706827": "aniscoupons",
+    "1005009054706827": "lodydeals",
     "1005007572968437": "lodydeals",
     "1005009120957437": "lodydeals",
     "1005005652871847": "aniscoupons",
@@ -52204,6 +52214,13 @@
         "channel": "lodydeals",
         "ts": 1796660407.7882266,
         "price": 30.22
+      }
+    ],
+    "1005009054706827": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796661304.8626068,
+        "price": 24.12
       }
     ]
   },
