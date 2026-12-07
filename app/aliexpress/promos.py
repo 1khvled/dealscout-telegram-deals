@@ -163,6 +163,15 @@ KNOWN_EVENT_PATTERNS = [
         "keywords": ["11.11", "double 11", "عالمي 11.11", "تخفيضات 11.11", "مهرجان 11.11", "singles day"]
     },
     {
+        "key": "gift_season",
+        "name": "Gift Season",
+        "name_ar": "تخفيضات Gift Season 🎁",
+        "name_fr": "AliExpress Gift Season 🎁",
+        "banner_tag": "🎁 تخفيضات Gift Season",
+        "is_major": True,
+        "keywords": ["gift season", "غيفت سيزون", "موسم الهدايا"]
+    },
+    {
         "key": "black_friday",
         "name": "Black Friday & Cyber Monday",
         "name_ar": "تخفيضات الجمعة السوداء Black Friday 🖤",
@@ -984,7 +993,15 @@ class PromoTracker:
         for ev in dynamic:
             matching_key = None
             for k, existing in merged.items():
-                if abs((ev.start_date - existing.start_date).total_seconds()) < 48 * 3600:
+                is_close_start = abs((ev.start_date - existing.start_date).total_seconds()) < 24 * 3600
+                if not is_close_start:
+                    continue
+                if existing.source == "recurring":
+                    # Never let a recurring placeholder override a real discovered event with a different duration/name
+                    if abs((ev.end_date - existing.end_date).total_seconds()) <= 36 * 3600:
+                        matching_key = k
+                        break
+                else:
                     matching_key = k
                     break
             if matching_key:
@@ -1002,14 +1019,29 @@ class PromoTracker:
                 existing.coupon_tiers_fr = list(combined_fr.values())
                 if ev.banner_image_url:
                     existing.banner_image_url = ev.banner_image_url
-                if ev.end_date and ev.end_date > existing.end_date:
+                if ev.end_date and (existing.source == "recurring" or ev.end_date > existing.end_date):
                     existing.end_date = ev.end_date
+                if existing.source == "recurring":
+                    existing.name = ev.name
+                    existing.name_ar = ev.name_ar
+                    existing.name_fr = ev.name_fr
+                    existing.banner_tag = ev.banner_tag
                 if ev.source == "discovered":
                     existing.source = "discovered"
             else:
                 merged[ev.get_event_key()] = ev
 
-        return sorted(merged.values(), key=lambda x: x.start_date)
+        # Remove any untouched recurring placeholders shadowed by real baseline/discovered events
+        real_events = [v for v in merged.values() if v.source in ("baseline", "discovered")]
+        filtered: List[PromoEvent] = []
+        for ev in merged.values():
+            if ev.source == "recurring" and any(
+                r.start_date < ev.end_date and r.end_date > ev.start_date for r in real_events
+            ):
+                continue
+            filtered.append(ev)
+
+        return sorted(filtered, key=lambda x: x.start_date)
 
     @staticmethod
     def has_final_day_text_signal(text: Optional[str]) -> bool:
@@ -1050,6 +1082,11 @@ class PromoTracker:
         ending: List[PromoEvent] = []
         for ev in active_real:
             rem = ev.end_date - now
+            duration = ev.end_date - ev.start_date
+            since_start = now - ev.start_date
+            # Never declare final day on Day 1 of a multi-day sale
+            if duration > timedelta(hours=36) and since_start < timedelta(hours=24):
+                continue
             if timedelta(hours=0) < rem <= timedelta(hours=hours):
                 has_longer = any(
                     other is not ev and other.end_date > ev.end_date + timedelta(hours=36) and (other.is_major or other.coupon_tiers)

@@ -301,3 +301,42 @@ def test_unmapped_index_label_dropped_and_ended_preserves_html_and_long_text():
     assert "اليـــوم الأخيـــر" not in ended_full
     assert '<a href="https://t.me/DzAliexpress0/4615">Honor X80 pro max</a>' in ended_full
     assert len(ended_full) > 1024  # text-only roundup not crushed to 980 chars!
+
+
+def test_dec_7_gift_season_not_swallowed_by_brand_day_or_choice_placeholder(tmp_path, monkeypatch):
+    """Regression (2026-12-07): Choice Day (Dec 1-8) and Brand Day (Dec 9-13) recurring
+    placeholders must NOT swallow Dec 7-14 Gift Season or trigger false final-day on Dec 7."""
+    from app.aliexpress import promos as promos_mod
+
+    dyn_file = tmp_path / "dynamic_events.json"
+    monkeypatch.setattr(promos_mod, "DYNAMIC_EVENTS_FILE", dyn_file)
+    dec1_old = PromoEvent(
+        name="Black Friday & Cyber Monday Décembre 2026",
+        name_ar="Black Friday",
+        start_date=datetime(2026, 12, 1, 8, 0, tzinfo=timezone.utc),
+        end_date=datetime(2026, 12, 4, 7, 59, 59, tzinfo=timezone.utc),
+        banner_tag="BF",
+        is_major=True,
+        coupon_tiers=[],
+        source="discovered",
+    )
+    gift_season = PromoEvent(
+        name="Gift Season Décembre 2026",
+        name_ar="تخفيضات Gift Season 🎁",
+        start_date=datetime(2026, 12, 7, 8, 0, tzinfo=timezone.utc),
+        end_date=datetime(2026, 12, 14, 7, 59, 59, tzinfo=timezone.utc),
+        banner_tag="Gift Season",
+        is_major=True,
+        coupon_tiers=[{"tier": "2/18$", "code": "OTUCS02"}],
+        source="discovered",
+    )
+    promos_mod.save_dynamic_events([dec1_old, gift_season])
+
+    tracker = PromoTracker()
+    now_dec7 = datetime(2026, 12, 7, 17, 0, tzinfo=timezone.utc)
+    active = tracker.get_active_promo(now=now_dec7)
+    assert active is not None
+    assert "Gift Season" in active.name
+    assert active.end_date.day == 14
+    assert tracker.get_ending_promo(now=now_dec7) is None
+    assert tracker.is_promo_final_day(now=now_dec7) is None
