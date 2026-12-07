@@ -1708,7 +1708,7 @@
     "1005006280695304": 1793613524.8970137,
     "1005010149868688": 1793613530.8342392,
     "1005007060644375": 1794598546.8080914,
-    "1005012741268303": 1795987223.6942928,
+    "1005012741268303": 1796660410.843511,
     "1005010285419688": 1793613895.6129942,
     "1005007805750092": 1793613900.590816,
     "1005006966360399": 1793613905.8870661,
@@ -1979,7 +1979,7 @@
     "1005003624789670": 1795812667.0298257,
     "1005008644346729": 1795256894.3631735,
     "1005008723396190": 1795072599.5014904,
-    "1005011729105677": 1796636649.5007613,
+    "1005011729105677": 1796660420.2536469,
     "1005010538481521": 1795088201.579061,
     "1005009354317262": 1795079588.3610423,
     "1005007721842895": 1795083426.9610174,
@@ -3785,7 +3785,8 @@
     "Realme 80W SUPERVOOC EU",
     "Baseus 30w GaN PD Charger",
     "KODAK K122 128GB",
-    "TCL Alcatel 5041"
+    "TCL Alcatel 5041",
+    "12V Electric Angle Grinder"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4438,7 +4439,7 @@
     "ATTACK SHARK V6 25000DPI": 1795521214.580526,
     "UGREEN FitBuds Bluetooth 6.0": 1793613871.2148516,
     "Ugreen Smart Display 45W": 1796660238.9920626,
-    "Ugreen Nexode Air 100W": 1795987223.6942928,
+    "Ugreen Nexode Air 100W": 1796660410.843511,
     "SMAILWOLF RS7 PAW3311": 1793567337.0235388,
     "Redmi Buds 6 Active": 1793613510.8543386,
     "Lexar D400 USB3.1 USB-C 128G": 1793567901.942504,
@@ -5316,11 +5317,10 @@
     "Realme 80W SUPERVOOC EU": 1796647268.4583836,
     "Baseus 30w GaN PD Charger": 1796654293.9210365,
     "KODAK K122 128GB": 1796655911.7046988,
-    "TCL Alcatel 5041": 1796656279.5293756
+    "TCL Alcatel 5041": 1796656279.5293756,
+    "12V Electric Angle Grinder": 1796660420.2536469
   },
   "published_post_keys": [
-    "lodydeals:46925",
-    "lodydeals:46926",
     "lodydeals:46927",
     "lodydeals:46929",
     "lodydeals:46930",
@@ -6318,19 +6318,21 @@
     "lodydeals:47224",
     "lodydeals:47225",
     "lodydeals:47226",
-    "lodydeals:47227"
+    "lodydeals:47227",
+    "lodydeals:47228",
+    "lodydeals:47229"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796660238.9920626,
+  "last_run_time": 1796660420.2536469,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6243,
       "last_check_time": 1796658240.7708344
     },
     "lodydeals": {
-      "last_message_id": 47227,
-      "last_check_time": 1796660241.119939
+      "last_message_id": 47230,
+      "last_check_time": 1796660424.627051
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6682,7 +6684,7 @@
     "1005013245248248": 18.5,
     "1005011790544318": 59.2,
     "1005010266614743": 57.8,
-    "1005012741268303": 33.75,
+    "1005012741268303": 30.22,
     "1005006990064696": 42.1,
     "1005013254642366": 23.51,
     "1005012725188908": 35.4,
@@ -46312,6 +46314,26 @@
       "price": 23.51,
       "timestamp": 1796660238.9920626,
       "status": "ACTIVE"
+    },
+    "lodydeals:47228": {
+      "channel_msg_id": 4883,
+      "product_id": "1005012741268303",
+      "title": "Ugreen Nexode Air 100W",
+      "channel": "lodydeals",
+      "source_msg_id": 47228,
+      "price": 30.22,
+      "timestamp": 1796660410.843511,
+      "status": "ACTIVE"
+    },
+    "lodydeals:47229": {
+      "channel_msg_id": 4884,
+      "product_id": "1005011729105677",
+      "title": "12V Electric Angle Grinder",
+      "channel": "lodydeals",
+      "source_msg_id": 47229,
+      "price": 12.8,
+      "timestamp": 1796660420.2536469,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46320,17 +46342,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796660245.0171528,
+    "last_deal_post_time": 1796660427.9848585,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796660250.3859084,
+    "last_sweep_time": 1796660431.6265593,
     "last_sweep_times": {
-      "algeria": 1796660244.966257,
-      "france": 1796660250.3859084
+      "algeria": 1796660427.933527,
+      "france": 1796660431.6265593
     },
     "last_deal_post_times": {
-      "algeria": 1796660245.0171528
+      "algeria": 1796660427.9848585
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47189,7 +47211,7 @@
     "1005003624789670": "aniscoupons",
     "1005008644346729": "aniscoupons",
     "1005008723396190": "zedstoreonline",
-    "1005011729105677": "bnddeals",
+    "1005011729105677": "lodydeals",
     "1005010538481521": "aniscoupons",
     "1005009354317262": "bnddeals",
     "1005007721842895": "lodydeals",
@@ -48995,7 +49017,8 @@
     "Realme 80W SUPERVOOC EU": "aniscoupons",
     "Baseus 30w GaN PD Charger": "lodydeals",
     "KODAK K122 128GB": "lodydeals",
-    "TCL Alcatel 5041": "aniscoupons"
+    "TCL Alcatel 5041": "aniscoupons",
+    "12V Electric Angle Grinder": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -49798,7 +49821,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35751",
     "aniscoupons:35752",
     "aniscoupons:35753",
     "aniscoupons:35754",
@@ -50797,7 +50819,8 @@
     "ecksdeal:6242",
     "ecksdeal:6243",
     "bnddeals:51543",
-    "zedstoreonline:41492"
+    "zedstoreonline:41492",
+    "lodydeals:47230"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -51759,6 +51782,11 @@
         "channel": "aniscoupons",
         "ts": 1796638272.5278718,
         "price": 12.8
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796660413.6935344,
+        "price": 12.8
       }
     ],
     "1005010653559191": [
@@ -52121,6 +52149,11 @@
         "channel": "ecksdeal",
         "ts": 1796658240.4983943,
         "price": 19.96
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796660424.434781,
+        "price": 19.92
       }
     ],
     "1005008251021399": [
@@ -52149,6 +52182,13 @@
         "channel": "lodydeals",
         "ts": 1796660235.88308,
         "price": 23.51
+      }
+    ],
+    "1005012741268303": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796660407.7882266,
+        "price": 30.22
       }
     ]
   },

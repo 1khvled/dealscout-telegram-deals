@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 349,
-      "published": 309,
+      "seen": 351,
+      "published": 311,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1066,
-      "published": 963,
+      "seen": 1068,
+      "published": 965,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1387,6 +1387,7 @@
       13.7,
       13.8,
       11.8,
+      12.8,
       12.8
     ],
     "1005010538481521": [
@@ -2196,7 +2197,8 @@
     ],
     "1005012741268303": [
       33.7,
-      33.75
+      33.75,
+      30.22
     ],
     "1005008534907844": [
       43.9,
@@ -2674,31 +2676,15 @@
     ]
   },
   "counters": {
-    "scored": 2777,
-    "verdict_publish": 2680,
+    "scored": 2779,
+    "verdict_publish": 2682,
     "verdict_hold": 96,
     "verdict_skip": 1,
-    "published": 2348,
+    "published": 2350,
     "skipped": 0
   },
-  "score_sum": 204870.01,
+  "score_sum": 205016.42,
   "recent_decisions": [
-    {
-      "ts": 1796230030,
-      "channel": "aniscoupons",
-      "category": "pc",
-      "product_id": "1005012726037568",
-      "score": 64.35,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796230749,
-      "channel": "zedstoreonline",
-      "category": "other",
-      "product_id": "1005013604778071",
-      "score": 74.56,
-      "verdict": "publish"
-    },
     {
       "ts": 1796230759,
       "channel": "aniscoupons",
@@ -4282,7 +4268,23 @@
       "product_id": "1005013254642366",
       "score": 71.07,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796660407,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005012741268303",
+      "score": 81.17,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796660413,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005011729105677",
+      "score": 65.24,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796660239.0898166
+  "updated_at": 1796660420.338638
 }
