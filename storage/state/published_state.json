@@ -2018,7 +2018,7 @@
     "1005013383203760": 1795338775.7608411,
     "1005010121796649": 1795339323.7288988,
     "1005008850261694": 1795806576.0435193,
-    "32847542727": 1796632330.4844458,
+    "32847542727": 1796658070.2427936,
     "COUPONS_67c5d85c35f4": 1795768421.2739522,
     "COUPONS_67c5d85c": 1795768421.328644,
     "COUPONS_Black Friday & Cyber Monday": 1795768421.328644,
@@ -5291,7 +5291,7 @@
     "⚠️ اذا شحنولك بالبريد الإمراتي راهي الحالة مطولة هذا وين راه": 1796485798.9439235,
     "✔️كـــوبونـــات خـــاصــة بتخفيضـــات GIFT Season .": 1796489401.110003,
     "⭕️ التذكير اليومي بجمع العملات 🔝": 1796563021.0697207,
-    "KingSpec DDR4 16GB 2666Mhz": 1796632330.4844458,
+    "KingSpec DDR4 16GB 2666Mhz": 1796658070.2427936,
     "أفضل صفقة في MOUSE حالياً🖱️": 1796632337.3616183,
     "Oreton 1 TB SATA": 1796632693.9786541,
     "NOTHING CMF WATCH 3 Pro": 1796632702.218811,
@@ -5319,7 +5319,6 @@
     "TCL Alcatel 5041": 1796656279.5293756
   },
   "published_post_keys": [
-    "lodydeals:46923",
     "ecksdeal:6144",
     "aniscoupons:35711",
     "lodydeals:46921",
@@ -6318,19 +6317,20 @@
     "zedstoreonline:41490",
     "aniscoupons:36503",
     "lodydeals:47222",
-    "aniscoupons:36504"
+    "aniscoupons:36504",
+    "lodydeals:47223"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796657728.6095734,
+  "last_run_time": 1796658070.2427936,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6242,
       "last_check_time": 1796657883.8327909
     },
     "lodydeals": {
-      "last_message_id": 47222,
-      "last_check_time": 1796657713.2402956
+      "last_message_id": 47223,
+      "last_check_time": 1796658072.4181616
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7137,7 +7137,7 @@
     "1005013383203760": 186.7,
     "1005010121796649": 217.8,
     "1005008850261694": 22.8,
-    "32847542727": 67.38,
+    "32847542727": 71.31,
     "1005013612885095": 73.07,
     "1005009120961416": 212.0,
     "1005006460821282": 7.7,
@@ -46262,6 +46262,16 @@
       "price": 19.7,
       "timestamp": 1796657728.6095734,
       "status": "ACTIVE"
+    },
+    "lodydeals:47223": {
+      "channel_msg_id": 4878,
+      "product_id": "32847542727",
+      "title": "KingSpec DDR4 16GB 2666Mhz",
+      "channel": "lodydeals",
+      "source_msg_id": 47223,
+      "price": 71.31,
+      "timestamp": 1796658070.2427936,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46270,17 +46280,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796657732.2839246,
+    "last_deal_post_time": 1796658076.2227268,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796657891.8773437,
+    "last_sweep_time": 1796658081.0417178,
     "last_sweep_times": {
-      "algeria": 1796657886.989133,
-      "france": 1796657891.8773437
+      "algeria": 1796658076.1580222,
+      "france": 1796658081.0417178
     },
     "last_deal_post_times": {
-      "algeria": 1796657732.2839246
+      "algeria": 1796658076.2227268
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47178,7 +47188,7 @@
     "1005013383203760": "aniscoupons",
     "1005010121796649": "aniscoupons",
     "1005008850261694": "bnddeals",
-    "32847542727": "aniscoupons",
+    "32847542727": "lodydeals",
     "COUPONS_67c5d85c35f4": "zedstoreonline",
     "1005013612885095": "ecksdeal",
     "1005009120961416": "aniscoupons",
@@ -48920,7 +48930,7 @@
     "⚠️ اذا شحنولك بالبريد الإمراتي راهي الحالة مطولة هذا وين راه": "ecksdeal",
     "✔️كـــوبونـــات خـــاصــة بتخفيضـــات GIFT Season .": "zedstoreonline",
     "⭕️ التذكير اليومي بجمع العملات 🔝": "lodydeals",
-    "KingSpec DDR4 16GB 2666Mhz": "aniscoupons",
+    "KingSpec DDR4 16GB 2666Mhz": "lodydeals",
     "أفضل صفقة في MOUSE حالياً🖱️": "bnddeals",
     "Oreton 1 TB SATA": "aniscoupons",
     "NOTHING CMF WATCH 3 Pro": "bnddeals",
@@ -51482,6 +51492,11 @@
         "channel": "aniscoupons",
         "ts": 1796632327.2279265,
         "price": 67.38
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796658066.7039883,
+        "price": 71.31
       }
     ],
     "1005009281115306": [
