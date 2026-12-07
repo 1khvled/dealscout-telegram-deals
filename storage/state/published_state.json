@@ -1944,7 +1944,7 @@
     "1005010444603559": 1794675044.3030443,
     "1005012781081420": 1794675219.0916212,
     "1005009806804463": 1794845311.5281317,
-    "1005007096763939": 1796632709.0700693,
+    "1005007096763939": 1796660604.3406715,
     "1005008341428946": 1795023205.68955,
     "1005007173814545": 1794676695.2288063,
     "1005008077424799": 1794748963.317494,
@@ -4888,7 +4888,7 @@
     "GIGABYTE B550M K Motherboard": 1795008458.7584739,
     "UGREEN GaN 100W": 1796133193.5466998,
     "realme P4 Power 8/256GB": 1796051166.5355685,
-    "HONGTOP H20PRO TV Box 2/16GB": 1794845239.5606787,
+    "HONGTOP H20PRO TV Box 2/16GB": 1796660604.3406715,
     "Xiaomi Redmi Note 17 5G Global Version 6/256GB": 1794914021.5924346,
     "Realme C100d": 1796326336.595812,
     "AMD Ryzen 5 5600X": 1794852895.9711866,
@@ -5321,7 +5321,6 @@
     "12V Electric Angle Grinder": 1796660420.2536469
   },
   "published_post_keys": [
-    "lodydeals:46927",
     "lodydeals:46929",
     "lodydeals:46930",
     "lodydeals:46931",
@@ -6320,19 +6319,20 @@
     "lodydeals:47226",
     "lodydeals:47227",
     "lodydeals:47228",
-    "lodydeals:47229"
+    "lodydeals:47229",
+    "lodydeals:47231"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796660420.2536469,
+  "last_run_time": 1796660604.3406715,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6243,
       "last_check_time": 1796658240.7708344
     },
     "lodydeals": {
-      "last_message_id": 47230,
-      "last_check_time": 1796660424.627051
+      "last_message_id": 47231,
+      "last_check_time": 1796660606.4418461
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7067,7 +7067,7 @@
     "1005010444603559": 7.53,
     "1005012781081420": 11.3,
     "1005009806804463": 42.7,
-    "1005007096763939": 20.0,
+    "1005007096763939": 20.21,
     "1005008341428946": 63.4,
     "1005007173814545": 34.9,
     "1005008077424799": 19.5,
@@ -46334,6 +46334,16 @@
       "price": 12.8,
       "timestamp": 1796660420.2536469,
       "status": "ACTIVE"
+    },
+    "lodydeals:47231": {
+      "channel_msg_id": 4885,
+      "product_id": "1005007096763939",
+      "title": "HONGTOP H20PRO TV Box 2/16GB",
+      "channel": "lodydeals",
+      "source_msg_id": 47231,
+      "price": 20.21,
+      "timestamp": 1796660604.3406715,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46342,17 +46352,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796660427.9848585,
+    "last_deal_post_time": 1796660609.8976386,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796660431.6265593,
+    "last_sweep_time": 1796660615.6391323,
     "last_sweep_times": {
-      "algeria": 1796660427.933527,
-      "france": 1796660431.6265593
+      "algeria": 1796660609.8518062,
+      "france": 1796660615.6391323
     },
     "last_deal_post_times": {
-      "algeria": 1796660427.9848585
+      "algeria": 1796660609.8976386
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47177,7 +47187,7 @@
     "1005010444603559": "aniscoupons",
     "1005012781081420": "zedstoreonline",
     "1005009806804463": "zedstoreonline",
-    "1005007096763939": "bnddeals",
+    "1005007096763939": "lodydeals",
     "1005008341428946": "lodydeals",
     "1005007173814545": "zedstoreonline",
     "1005008077424799": "zedstoreonline",
@@ -51616,6 +51626,11 @@
         "channel": "aniscoupons",
         "ts": 1796635204.7758727,
         "price": 20.2
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796660597.1299374,
+        "price": 20.21
       }
     ],
     "1005013648832571": [
