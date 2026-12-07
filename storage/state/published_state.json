@@ -1861,7 +1861,7 @@
     "1005009104334975": 1795806397.1514552,
     "1005012474727998": 1794320674.833981,
     "1005006807619368": 1796327595.0519242,
-    "1005010653559191": 1796235427.3804698,
+    "1005010653559191": 1796636823.8302295,
     "COUPON_CLAIM_zedstoreonline_39827": 1794363974.314961,
     "1005012197291105": 1796054646.693492,
     "1005010179192246": 1794486542.3386803,
@@ -2165,7 +2165,7 @@
     "1005013604778071": 1796636465.3125885,
     "ADHOC_lodydeals_47059": 1796026372.2066145,
     "1005006408136075": 1796200337.7911894,
-    "1005007010638019": 1796294474.7294862,
+    "1005007010638019": 1796636831.4172704,
     "1005012654322816": 1796636296.2900004,
     "1005006727606712": 1796030590.2229488,
     "1005013399580025": 1796033167.829848,
@@ -4709,7 +4709,7 @@
     "Kingston DataTraveler 128GB": 1796327595.0519242,
     "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
     "Kootion X15 M.2 NVMe 256GB": 1794346230.0535362,
-    "Baseus BS2 Lite": 1796235427.3804698,
+    "Baseus BS2 Lite": 1796636823.8302295,
     "حجز وتجدد كوبونات 11.11": 1794363974.314961,
     "Huawei Pura 90s Pro Max 12/256GB": 1794390200.6061625,
     "OnePlus 13": 1794486549.7011836,
@@ -5147,7 +5147,7 @@
     "Baseus 100W Fast Charge With Cable": 1796027107.1956697,
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796248584.367024,
     "KUULAA 35W Mini GaN": 1796071371.9603288,
-    "Baseus 30W GaN PD": 1796202663.0537963,
+    "Baseus 30W GaN PD": 1796636831.4172704,
     "KUULAA USB-C 60W 1.2m Cable": 1796030412.7782784,
     "Toocki 2PCS 3A cable 1M and 2M": 1796030590.2229488,
     "Baseus 100W Fast Charger": 1796636296.2900004,
@@ -5275,8 +5275,6 @@
     "INPHIC PG1 Wired Gaming Mouse Ergonomic E-sports Macro": 1796636115.9531257
   },
   "published_post_keys": [
-    "aniscoupons:35674",
-    "aniscoupons:35675",
     "aniscoupons:35676",
     "zedstoreonline:40726",
     "zedstoreonline:40729",
@@ -6274,11 +6272,13 @@
     "bnddeals:51521",
     "aniscoupons:36476",
     "zedstoreonline:41456",
-    "bnddeals:51523"
+    "bnddeals:51523",
+    "zedstoreonline:41457",
+    "aniscoupons:36478"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796636649.5007613,
+  "last_run_time": 1796636831.4172704,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6237,
@@ -6305,12 +6305,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41456,
-      "last_check_time": 1796636467.412301
+      "last_message_id": 41457,
+      "last_check_time": 1796636825.948346
     },
     "aniscoupons": {
-      "last_message_id": 36477,
-      "last_check_time": 1796636469.6944146
+      "last_message_id": 36478,
+      "last_check_time": 1796636833.5348334
     },
     "bnddeals": {
       "last_message_id": 51523,
@@ -6947,7 +6947,7 @@
     "1005009104334975": 8.7,
     "1005012474727998": 14.9,
     "1005006807619368": 6.0,
-    "1005010653559191": 9.0,
+    "1005010653559191": 9.9,
     "1005012197291105": 473.0,
     "1005010179192246": 609.9,
     "1005010457635845": 581.4,
@@ -7207,7 +7207,7 @@
     "1005012066096196": 9.4,
     "1005013604778071": 9.7,
     "1005006408136075": 9.92,
-    "1005007010638019": 5.4,
+    "1005007010638019": 6.42,
     "1005012654322816": 25.9,
     "1005006727606712": 2.9,
     "1005013399580025": 26.0,
@@ -45743,6 +45743,26 @@
       "price": 12.8,
       "timestamp": 1796636649.5007613,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41457": {
+      "channel_msg_id": 4831,
+      "product_id": "1005010653559191",
+      "title": "Baseus BS2 Lite",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41457,
+      "price": 9.9,
+      "timestamp": 1796636823.8302295,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36478": {
+      "channel_msg_id": 4832,
+      "product_id": "1005007010638019",
+      "title": "Baseus 30W GaN PD",
+      "channel": "aniscoupons",
+      "source_msg_id": 36478,
+      "price": 6.42,
+      "timestamp": 1796636831.4172704,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45751,17 +45771,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796636651.7312517,
+    "last_deal_post_time": 1796636834.7127166,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796636655.7784917,
+    "last_sweep_time": 1796636839.1612523,
     "last_sweep_times": {
-      "algeria": 1796636651.6758347,
-      "france": 1796636655.7784917
+      "algeria": 1796636834.6611853,
+      "france": 1796636839.1612523
     },
     "last_deal_post_times": {
-      "algeria": 1796636651.7312517
+      "algeria": 1796636834.7127166
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -46807,7 +46827,7 @@
     "1005013604778071": "zedstoreonline",
     "ADHOC_lodydeals_47059": "lodydeals",
     "1005006408136075": "aniscoupons",
-    "1005007010638019": "zedstoreonline",
+    "1005007010638019": "aniscoupons",
     "1005012654322816": "aniscoupons",
     "1005006727606712": "zedstoreonline",
     "1005013399580025": "bnddeals",
@@ -51068,6 +51088,20 @@
         "channel": "bnddeals",
         "ts": 1796636646.5147052,
         "price": 12.8
+      }
+    ],
+    "1005010653559191": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796636820.321647,
+        "price": 9.9
+      }
+    ],
+    "1005007010638019": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796636828.2991683,
+        "price": 6.42
       }
     ]
   },
