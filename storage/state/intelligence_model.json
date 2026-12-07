@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 347,
-      "published": 307,
+      "seen": 349,
+      "published": 309,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1064,
-      "published": 961,
+      "seen": 1066,
+      "published": 963,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -2240,7 +2240,8 @@
       25.51,
       25.5,
       25.5,
-      25.51
+      25.51,
+      23.51
     ],
     "1005012295558664": [
       54.0
@@ -2253,7 +2254,8 @@
     ],
     "1005013224329670": [
       22.0,
-      22.0
+      22.0,
+      19.6
     ],
     "1005011849981387": [
       407.3,
@@ -2672,31 +2674,15 @@
     ]
   },
   "counters": {
-    "scored": 2775,
-    "verdict_publish": 2678,
+    "scored": 2777,
+    "verdict_publish": 2680,
     "verdict_hold": 96,
     "verdict_skip": 1,
-    "published": 2346,
+    "published": 2348,
     "skipped": 0
   },
-  "score_sum": 204720.57,
+  "score_sum": 204870.01,
   "recent_decisions": [
-    {
-      "ts": 1796229126,
-      "channel": "aniscoupons",
-      "category": "audio",
-      "product_id": "1005010653156898",
-      "score": 70.99,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796229672,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005011557896041",
-      "score": 79.57,
-      "verdict": "publish"
-    },
     {
       "ts": 1796230030,
       "channel": "aniscoupons",
@@ -4280,7 +4266,23 @@
       "product_id": "1005007916078341",
       "score": 71.88,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796660228,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005013224329670",
+      "score": 78.37,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796660235,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005013254642366",
+      "score": 71.07,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796659513.644875
+  "updated_at": 1796660239.0898166
 }
