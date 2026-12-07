@@ -2048,7 +2048,7 @@
     "1005012987957842": 1795878281.7411761,
     "1005012172859239": 1796299685.7598946,
     "1005006648408257": 1795521718.768218,
-    "1005005543641427": 1796312654.8773692,
+    "1005005543641427": 1796640072.6056604,
     "COUPONBULLETIN_zedstoreonline_40618": 1795521740.997882,
     "1005013266074956": 1795521910.0091946,
     "1005013281520484": 1795521926.0889337,
@@ -5003,7 +5003,7 @@
     "POCO Pad X1 8/512": 1795521251.4780498,
     "Fifine H6 Dynamic RGB Gaming": 1795521330.5345721,
     "ميكسر صوت احترافي FIFINE AmpliGame SC3W مع 4 قنوات ومدخل XLR": 1795521718.768218,
-    "FIFINE H3 Gaming Headset": 1796312654.8773692,
+    "FIFINE H3 Gaming Headset": 1796640072.6056604,
     "🔥": 1795785843.9353843,
     "vivo x500 pro max 12/256": 1795948018.4065475,
     "HUAWEI Pura 90s Pro 12/256": 1795521917.9575388,
@@ -5299,7 +5299,6 @@
     "لوووووووووووووووووووز BASEUS ⚡️": 1796639907.2762153
   },
   "published_post_keys": [
-    "zedstoreonline:40738",
     "aniscoupons:35690",
     "aniscoupons:35691",
     "aniscoupons:35694",
@@ -6298,11 +6297,12 @@
     "bnddeals:51533",
     "zedstoreonline:41466",
     "aniscoupons:36487",
-    "bnddeals:51536"
+    "bnddeals:51536",
+    "aniscoupons:36488"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796639907.2762153,
+  "last_run_time": 1796640072.6056604,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6237,
@@ -6329,16 +6329,16 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41466,
-      "last_check_time": 1796639889.4576654
+      "last_message_id": 41467,
+      "last_check_time": 1796640067.5397406
     },
     "aniscoupons": {
-      "last_message_id": 36487,
-      "last_check_time": 1796639901.8951874
+      "last_message_id": 36488,
+      "last_check_time": 1796640074.7309508
     },
     "bnddeals": {
-      "last_message_id": 51536,
-      "last_check_time": 1796639909.4174337
+      "last_message_id": 51537,
+      "last_check_time": 1796640076.650145
     }
   },
   "published_product_prices": {
@@ -7147,7 +7147,7 @@
     "1005012987957842": 279.22,
     "1005012172859239": 20.32,
     "1005006648408257": 39.8,
-    "1005005543641427": 28.0,
+    "1005005543641427": 29.7,
     "1005013266074956": 888.0,
     "1005013281520484": 694.3,
     "1005007035077896": 8.4,
@@ -45948,6 +45948,16 @@
       "price": 14.0,
       "timestamp": 1796639907.2762153,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36488": {
+      "channel_msg_id": 4849,
+      "product_id": "1005005543641427",
+      "title": "FIFINE H3 Gaming Headset",
+      "channel": "aniscoupons",
+      "source_msg_id": 36488,
+      "price": 29.7,
+      "timestamp": 1796640072.6056604,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45956,17 +45966,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796639909.546303,
+    "last_deal_post_time": 1796640076.7663722,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796639913.5529635,
+    "last_sweep_time": 1796640080.7205133,
     "last_sweep_times": {
-      "algeria": 1796639909.482312,
-      "france": 1796639913.5529635
+      "algeria": 1796640076.7080793,
+      "france": 1796640080.7205133
     },
     "last_deal_post_times": {
-      "algeria": 1796639909.546303
+      "algeria": 1796640076.7663722
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -49424,8 +49434,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "ecksdeal:6147",
-    "zedstoreonline:40755",
     "ecksdeal:6148",
     "lodydeals:46939",
     "aniscoupons:35717",
@@ -50423,7 +50431,9 @@
     "zedstoreonline:41464",
     "zedstoreonline:41465",
     "bnddeals:51534",
-    "bnddeals:51535"
+    "bnddeals:51535",
+    "zedstoreonline:41467",
+    "bnddeals:51537"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -51432,6 +51442,13 @@
         "channel": "bnddeals",
         "ts": 1796639904.2278404,
         "price": 14.0
+      }
+    ],
+    "1005005543641427": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796640069.514595,
+        "price": 29.7
       }
     ]
   },
