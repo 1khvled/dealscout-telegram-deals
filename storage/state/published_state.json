@@ -1612,7 +1612,7 @@
     "1005011550075220": 1794847073.6855137,
     "1005009806856302": 1796639374.8690107,
     "1005009980316035": 1796638632.2144532,
-    "1005005905462505": 1796134991.959016,
+    "1005005905462505": 1796653756.2593644,
     "1005008248133489": 1794475825.54016,
     "1005008684239370": 1796315203.4281988,
     "1005011583202464": 1796315184.153901,
@@ -4215,7 +4215,7 @@
     "Anker 45W Smart Display USB-C Fast Charger – PD Quick Charge": 1793380335.1434295,
     "IQOO 15T": 1793380343.534803,
     "Soundcore by Anker Life Q30": 1796290869.8648849,
-    "FIFINE AM8 USB/XLR Dynamic Microphone": 1796134991.959016,
+    "FIFINE AM8 USB/XLR Dynamic Microphone": 1796653756.2593644,
     "MAONO DGM20 USB Gaming Microphone": 1796061084.2553728,
     "MAONO PD100W USB Wireless Dynamic Microphone Cardioid Mic 50m Range": 1793380404.996831,
     "CUSU RAM DDR4 RGB 8x2 3200Mhz": 1793380414.784201,
@@ -5307,7 +5307,6 @@
     "Realme 80W SUPERVOOC EU": 1796647268.4583836
   },
   "published_post_keys": [
-    "aniscoupons:35704",
     "aniscoupons:35705",
     "ecksdeal:6142",
     "aniscoupons:35706",
@@ -6306,11 +6305,12 @@
     "aniscoupons:36497",
     "aniscoupons:36498",
     "zedstoreonline:41482",
-    "aniscoupons:36499"
+    "aniscoupons:36499",
+    "zedstoreonline:41484"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796653392.7365654,
+  "last_run_time": 1796653756.2593644,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6241,
@@ -6337,8 +6337,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41483,
-      "last_check_time": 1796650690.7374136
+      "last_message_id": 41484,
+      "last_check_time": 1796653758.3726785
     },
     "aniscoupons": {
       "last_message_id": 36499,
@@ -6751,7 +6751,7 @@
     "1005011550075220": 124.53,
     "1005009806856302": 19.0,
     "1005009980316035": 28.22,
-    "1005005905462505": 51.6,
+    "1005005905462505": 54.1,
     "1005008248133489": 15.61,
     "1005008684239370": 7.47,
     "1005011583202464": 57.09,
@@ -46127,6 +46127,16 @@
       "price": 20.3,
       "timestamp": 1796653392.7365654,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41484": {
+      "channel_msg_id": 4866,
+      "product_id": "1005005905462505",
+      "title": "FIFINE AM8 USB/XLR Dynamic Microphone",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41484,
+      "price": 54.1,
+      "timestamp": 1796653756.2593644,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46135,17 +46145,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796653396.185649,
+    "last_deal_post_time": 1796653759.831017,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796653569.9819713,
+    "last_sweep_time": 1796653779.295847,
     "last_sweep_times": {
-      "algeria": 1796653565.8041315,
-      "france": 1796653569.9819713
+      "algeria": 1796653759.78137,
+      "france": 1796653779.295847
     },
     "last_deal_post_times": {
-      "algeria": 1796653396.185649
+      "algeria": 1796653759.831017
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -46656,7 +46666,7 @@
     "1005011550075220": "ecksdeal",
     "1005009806856302": "bnddeals",
     "1005009980316035": "bnddeals",
-    "1005005905462505": "aniscoupons",
+    "1005005905462505": "zedstoreonline",
     "1005008248133489": "lodydeals",
     "1005008684239370": "ecksdeal",
     "1005011583202464": "ecksdeal",
@@ -47718,7 +47728,7 @@
     "Anker 45W Smart Display USB-C Fast Charger – PD Quick Charge": "zedstoreonline",
     "IQOO 15T": "aniscoupons",
     "Soundcore by Anker Life Q30": "aniscoupons",
-    "FIFINE AM8 USB/XLR Dynamic Microphone": "aniscoupons",
+    "FIFINE AM8 USB/XLR Dynamic Microphone": "zedstoreonline",
     "MAONO DGM20 USB Gaming Microphone": "aniscoupons",
     "MAONO PD100W USB Wireless Dynamic Microphone Cardioid Mic 50m Range": "aniscoupons",
     "CUSU RAM DDR4 RGB 8x2 3200Mhz": "bnddeals",
@@ -51813,6 +51823,13 @@
         "channel": "aniscoupons",
         "ts": 1796653389.781843,
         "price": 20.3
+      }
+    ],
+    "1005005905462505": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796653743.2992702,
+        "price": 54.1
       }
     ]
   },
