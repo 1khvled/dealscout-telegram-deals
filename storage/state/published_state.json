@@ -2060,7 +2060,7 @@
     "1005013519635614": 1795546736.9831076,
     "33061115247": 1795547454.3449724,
     "1005012374298987": 1796325065.863065,
-    "1005013583987856": 1796290509.955266,
+    "1005013583987856": 1796631966.6421187,
     "1005013621783525": 1795863448.9318726,
     "1005010637751071": 1795970777.3197114,
     "COUPONBULLETIN_zedstoreonline_40658": 1795561391.491517,
@@ -4996,7 +4996,7 @@
     "Lefon F35 Wireless Mouse Vertical": 1795547454.3449724,
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
     "Velec Tv Box 4/32GB": 1795725779.0574965,
-    "HONOR Watch X5 Play": 1796290509.955266,
+    "HONOR Watch X5 Play": 1796631966.6421187,
     "HONOR CHOICE Watch 6i": 1795863448.9318726,
     "Godox C01 Kit 2 Microphone Lavalier": 1795970777.3197114,
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": 1795718888.2253578,
@@ -5255,7 +5255,6 @@
     "⭕️ التذكير اليومي بجمع العملات 🔝": 1796563021.0697207
   },
   "published_post_keys": [
-    "zedstoreonline:40715",
     "zedstoreonline:40716",
     "zedstoreonline:40717",
     "zedstoreonline:40719",
@@ -6254,11 +6253,12 @@
     "aniscoupons:36451",
     "zedstoreonline:41433",
     "aniscoupons:36452",
-    "zedstoreonline:41434"
+    "zedstoreonline:41434",
+    "aniscoupons:36456"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796631255.0551465,
+  "last_run_time": 1796631966.6421187,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6237,
@@ -6289,8 +6289,8 @@
       "last_check_time": 1796631797.6062868
     },
     "aniscoupons": {
-      "last_message_id": 36455,
-      "last_check_time": 1796631615.9956887
+      "last_message_id": 36456,
+      "last_check_time": 1796631968.765017
     },
     "bnddeals": {
       "last_message_id": 51505,
@@ -7115,7 +7115,7 @@
     "1005013519635614": 273.26,
     "33061115247": 10.09,
     "1005012374298987": 25.02,
-    "1005013583987856": 22.59,
+    "1005013583987856": 21.53,
     "1005013621783525": 29.9,
     "1005010637751071": 24.1,
     "1005006678271047": 6.09,
@@ -45532,6 +45532,16 @@
       "price": 25.8,
       "timestamp": 1796631255.0551465,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36456": {
+      "channel_msg_id": 4811,
+      "product_id": "1005013583987856",
+      "title": "HONOR Watch X5 Play",
+      "channel": "aniscoupons",
+      "source_msg_id": 36456,
+      "price": 21.53,
+      "timestamp": 1796631966.6421187,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45540,17 +45550,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796631259.7040899,
+    "last_deal_post_time": 1796631972.495891,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796631805.5638654,
+    "last_sweep_time": 1796631976.7590466,
     "last_sweep_times": {
-      "algeria": 1796631800.2603748,
-      "france": 1796631805.5638654
+      "algeria": 1796631972.4387724,
+      "france": 1796631976.7590466
     },
     "last_deal_post_times": {
-      "algeria": 1796631259.7040899
+      "algeria": 1796631972.495891
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -50634,6 +50644,13 @@
         "channel": "bnddeals",
         "ts": 1796631618.0479503,
         "price": 25.5
+      }
+    ],
+    "1005013583987856": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796631963.2194629,
+        "price": 21.53
       }
     ]
   },
