@@ -1793,7 +1793,7 @@
     "1005006411483066": 1796242636.7665715,
     "1005012925301774": 1795862523.7079196,
     "1005012959738411": 1795467282.6052318,
-    "1005008357913212": 1796336962.0025444,
+    "1005008357913212": 1796631101.8154407,
     "1005008703989845": 1796221204.9676855,
     "1005007162099601": 1794524556.2538168,
     "1005007038130594": 1795291550.8320675,
@@ -2088,7 +2088,7 @@
     "1005010099024201": 1796326698.1401765,
     "1005009566266039": 1795714790.201703,
     "TAJMI3AT_lodydeals_46917": 1795714990.9149463,
-    "1005013097951450": 1796132116.5966194,
+    "1005013097951450": 1796631092.923929,
     "1005008413359329": 1795717019.2725039,
     "1005013406777246": 1795976674.8546913,
     "TAJMI3AT_lodydeals_46922": 1795723341.8747523,
@@ -5028,7 +5028,7 @@
     "Ulanzi MA35 MagSafe Smartphone Camera": 1796120502.7654176,
     "NETUM L5 / NT-L8": 1795808964.2742283,
     "العرض الأكثر طلباً": 1795714990.9149463,
-    "16.8V Cordless Drill Driver": 1796132116.5966194,
+    "16.8V Cordless Drill Driver": 1796631092.923929,
     "يد تحكم   Flydigi Dune Wireless Hall Effect": 1795717019.2725039,
     "Realme Adapter SUPERVOOC Charger": 1795722522.4327238,
     "يد تحكم لاسلكية مع شاحن GameSir G7 PRO 8K Global Version": 1795976674.8546913,
@@ -5131,7 +5131,7 @@
     "Baseus Bass EP10 ANC": 1796025646.460036,
     "صباح الخير , ليكيب بالنسبة لهواتف الآيفون , لما تشري أي هاتف": 1796026372.2066145,
     "Baseus Enjoyment Pro Car Charger 60W": 1796026376.9178624,
-    "Kootion SSD SATA  128GB": 1796336962.0025444,
+    "Kootion SSD SATA  128GB": 1796631101.8154407,
     "Baseus 30W GaN Charger PD": 1796294474.7294862,
     "Baseus 100W Fast Charge With Cable": 1796027107.1956697,
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796248584.367024,
@@ -5255,8 +5255,6 @@
     "⭕️ التذكير اليومي بجمع العملات 🔝": 1796563021.0697207
   },
   "published_post_keys": [
-    "lodydeals:46912",
-    "zedstoreonline:40713",
     "zedstoreonline:40714",
     "zedstoreonline:40715",
     "zedstoreonline:40716",
@@ -6254,11 +6252,13 @@
     "ecksdeal:6236",
     "zedstoreonline:41430",
     "lodydeals:47200",
-    "aniscoupons:36451"
+    "aniscoupons:36451",
+    "zedstoreonline:41433",
+    "aniscoupons:36452"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796630892.474945,
+  "last_run_time": 1796631101.8154407,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6237,
@@ -6285,12 +6285,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41432,
-      "last_check_time": 1796630515.7508125
+      "last_message_id": 41433,
+      "last_check_time": 1796631095.0521913
     },
     "aniscoupons": {
-      "last_message_id": 36451,
-      "last_check_time": 1796630894.5997465
+      "last_message_id": 36452,
+      "last_check_time": 1796631103.936113
     },
     "bnddeals": {
       "last_message_id": 51502,
@@ -6851,7 +6851,7 @@
     "1005008703989845": 73.99,
     "1005008060391372": 29.9,
     "1005012593794312": 241.5,
-    "1005008357913212": 6.78,
+    "1005008357913212": 7.75,
     "1005012254132930": 12.6,
     "1005008708333999": 138.7,
     "1005013028124905": 445.0,
@@ -45502,6 +45502,26 @@
       "price": 37.7,
       "timestamp": 1796630892.474945,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41433": {
+      "channel_msg_id": 4808,
+      "product_id": "1005013097951450",
+      "title": "16.8V Cordless Drill Driver",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41433,
+      "price": 17.5,
+      "timestamp": 1796631092.923929,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36452": {
+      "channel_msg_id": 4809,
+      "product_id": "1005008357913212",
+      "title": "Kootion SSD SATA  128GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36452,
+      "price": 7.75,
+      "timestamp": 1796631101.8154407,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45510,17 +45530,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796630895.9765863,
+    "last_deal_post_time": 1796631105.213304,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796630901.1544664,
+    "last_sweep_time": 1796631124.6109207,
     "last_sweep_times": {
-      "algeria": 1796630895.918665,
-      "france": 1796630901.1544664
+      "algeria": 1796631105.1553376,
+      "france": 1796631124.6109207
     },
     "last_deal_post_times": {
-      "algeria": 1796630895.9765863
+      "algeria": 1796631105.213304
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -50558,6 +50578,20 @@
         "channel": "aniscoupons",
         "ts": 1796630888.4944208,
         "price": 37.7
+      }
+    ],
+    "1005013097951450": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796631061.11128,
+        "price": 17.5
+      }
+    ],
+    "1005008357913212": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796631097.3758473,
+        "price": 7.75
       }
     ]
   },
