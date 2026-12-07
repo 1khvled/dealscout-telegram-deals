@@ -34,14 +34,14 @@
       "ewma": 0.9994
     },
     "bnddeals": {
-      "seen": 151,
-      "published": 89,
+      "seen": 152,
+      "published": 90,
       "skipped": 0,
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1266,
-      "published": 1140,
+      "seen": 1267,
+      "published": 1141,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1046,
-      "published": 943,
+      "seen": 1048,
+      "published": 945,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,15 +91,6 @@
     }
   },
   "product_prices": {
-    "1005013399086495": [
-      758.3,
-      758.3,
-      791.0,
-      791.0,
-      791.0,
-      792.2,
-      792.2
-    ],
     "1005005975560350": [
       35.9,
       36.5,
@@ -267,7 +258,8 @@
       37.57,
       37.57,
       37.57,
-      37.57
+      37.57,
+      39.1
     ],
     "1005008774483451": [
       40.1,
@@ -2699,34 +2691,21 @@
     ],
     "1005009980316035": [
       28.22
+    ],
+    "1005009806856302": [
+      19.0
     ]
   },
   "counters": {
-    "scored": 2737,
-    "verdict_publish": 2640,
+    "scored": 2739,
+    "verdict_publish": 2642,
     "verdict_hold": 96,
     "verdict_skip": 1,
-    "published": 2308,
+    "published": 2310,
     "skipped": 0
   },
-  "score_sum": 201792.72,
+  "score_sum": 201951.52,
   "recent_decisions": [
-    {
-      "ts": 1796208800,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005010039614599",
-      "score": 71.66,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796209504,
-      "channel": "aniscoupons",
-      "category": "audio",
-      "product_id": "1005008060391372",
-      "score": 69.75,
-      "verdict": "publish"
-    },
     {
       "ts": 1796209865,
       "channel": "aniscoupons",
@@ -4310,7 +4289,23 @@
       "product_id": "1005009980316035",
       "score": 70.99,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796639354,
+      "channel": "aniscoupons",
+      "category": "other",
+      "product_id": "1005012292809645",
+      "score": 82.39,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796639370,
+      "channel": "bnddeals",
+      "category": "other",
+      "product_id": "1005009806856302",
+      "score": 76.41,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796638632.287716
+  "updated_at": 1796639374.9601011
 }
