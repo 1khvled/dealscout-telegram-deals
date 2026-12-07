@@ -1336,7 +1336,7 @@
     "1005011557896041": 1796294490.2892444,
     "1005011754993234": 1796654486.1952128,
     "1005011735727412": 1791943783.9162278,
-    "1005007916078341": 1796632702.218811,
+    "1005007916078341": 1796659513.5565825,
     "1005006506862816": 1791947519.5815504,
     "1005008072923842": 1791968144.109348,
     "1005013336240375": 1791968149.7952893,
@@ -3847,7 +3847,7 @@
     "4G LTE Wireless USB 150Mbps": 1794057675.8729835,
     "Curren 8455 Men's Quartz": 1790943640.1460688,
     "ATTACK SHARK X11SE": 1796649434.5479343,
-    "CMF Watch 3 Pro AMOLED": 1796324890.0494287,
+    "CMF Watch 3 Pro AMOLED": 1796659513.5565825,
     "Redmi Note 17 5G   6/256": 1790943667.90417,
     "Baseus USB Type C Charger 20W": 1791102355.4991398,
     "Honor Win Turbo 12/256BG": 1790943705.796801,
@@ -5319,7 +5319,6 @@
     "TCL Alcatel 5041": 1796656279.5293756
   },
   "published_post_keys": [
-    "aniscoupons:35711",
     "lodydeals:46921",
     "lodydeals:46924",
     "lodydeals:46925",
@@ -6318,19 +6317,20 @@
     "lodydeals:47222",
     "aniscoupons:36504",
     "lodydeals:47223",
-    "lodydeals:47224"
+    "lodydeals:47224",
+    "lodydeals:47225"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796659150.7121665,
+  "last_run_time": 1796659513.5565825,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6243,
       "last_check_time": 1796658240.7708344
     },
     "lodydeals": {
-      "last_message_id": 47224,
-      "last_check_time": 1796659152.8378
+      "last_message_id": 47225,
+      "last_check_time": 1796659515.66985
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6552,7 +6552,7 @@
     "1005011754993234": 85.4,
     "1005011735727412": 26.6,
     "1005013039644752": 265.7,
-    "1005007916078341": 52.3,
+    "1005007916078341": 52.61,
     "1005006506862816": 11.86,
     "1005008072923842": 2.21,
     "1005013336240375": 4.18,
@@ -46282,6 +46282,16 @@
       "price": 25.88,
       "timestamp": 1796659150.7121665,
       "status": "ACTIVE"
+    },
+    "lodydeals:47225": {
+      "channel_msg_id": 4880,
+      "product_id": "1005007916078341",
+      "title": "CMF Watch 3 Pro AMOLED",
+      "channel": "lodydeals",
+      "source_msg_id": 47225,
+      "price": 52.61,
+      "timestamp": 1796659513.5565825,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46290,17 +46300,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796659157.0337803,
+    "last_deal_post_time": 1796659519.7395852,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796659327.2466774,
+    "last_sweep_time": 1796659525.4423168,
     "last_sweep_times": {
-      "algeria": 1796659322.6553845,
-      "france": 1796659327.2466774
+      "algeria": 1796659519.6877127,
+      "france": 1796659525.4423168
     },
     "last_deal_post_times": {
-      "algeria": 1796659157.0337803
+      "algeria": 1796659519.7395852
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -46530,7 +46540,7 @@
     "1005011754993234": "lodydeals",
     "1005011735727412": "bnddeals",
     "1005013039644752": "aniscoupons",
-    "1005007916078341": "bnddeals",
+    "1005007916078341": "lodydeals",
     "1005006506862816": "couponsglobal",
     "1005008072923842": "pcgamingpart",
     "1005013336240375": "pcgamingpart",
@@ -51546,6 +51556,11 @@
         "channel": "aniscoupons",
         "ts": 1796634133.9678142,
         "price": 52.6
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796659509.3257349,
+        "price": 52.61
       }
     ],
     "1005007096763939": [
