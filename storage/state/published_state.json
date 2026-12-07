@@ -1955,7 +1955,7 @@
     "1005010376374580": 1796064382.4929078,
     "1005010239860751": 1794689616.7178488,
     "1005009278862695": 1796120584.1914723,
-    "1005013005786079": 1796634314.9167678,
+    "1005013005786079": 1796664007.3409488,
     "1005008627811107": 1795863778.4593413,
     "1005012892577195": 1794732862.0085351,
     "1005012594430190": 1795690585.1949098,
@@ -5000,7 +5000,7 @@
     "KOOTION SATA3 SSD 256GB": 1795424517.998026,
     "KOOTION SATA 3 SSD": 1795501558.4890077,
     "OPPO A7 Pro Max 8/128": 1795603047.258251,
-    "CMF Buds Neo Titanium": 1796207700.7705872,
+    "CMF Buds Neo Titanium": 1796664007.3409488,
     "WALRAM 2.5  sata 512GB": 1796630892.474945,
     "Zeblaze Btalk 4 Pro": 1796019046.6932592,
     "HONOR Earbuds X10 Play": 1796305297.0277143,
@@ -5325,7 +5325,6 @@
     "EPOMAKER RT82 Mechanical Keyboard with LCD Screen": 1796663107.9753938
   },
   "published_post_keys": [
-    "zedstoreonline:40748",
     "zedstoreonline:40750",
     "ecksdeal:6145",
     "zedstoreonline:40752",
@@ -6324,19 +6323,20 @@
     "lodydeals:47231",
     "lodydeals:47232",
     "aniscoupons:36505",
-    "aniscoupons:36506"
+    "aniscoupons:36506",
+    "lodydeals:47233"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796663107.9753938,
+  "last_run_time": 1796664007.3409488,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6243,
       "last_check_time": 1796658240.7708344
     },
     "lodydeals": {
-      "last_message_id": 47232,
-      "last_check_time": 1796661311.4236696
+      "last_message_id": 47233,
+      "last_check_time": 1796664009.4976597
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7081,7 +7081,7 @@
     "1005010376374580": 21.1,
     "1005010239860751": 4.8,
     "1005009278862695": 31.0,
-    "1005013005786079": 19.2,
+    "1005013005786079": 19.29,
     "1005008627811107": 8.52,
     "1005012892577195": 16.27,
     "1005012594430190": 3.0,
@@ -46379,6 +46379,16 @@
       "price": 43.4,
       "timestamp": 1796663107.9753938,
       "status": "ACTIVE"
+    },
+    "lodydeals:47233": {
+      "channel_msg_id": 4889,
+      "product_id": "1005013005786079",
+      "title": "CMF Buds Neo Titanium",
+      "channel": "lodydeals",
+      "source_msg_id": 47233,
+      "price": 19.29,
+      "timestamp": 1796664007.3409488,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46387,17 +46397,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796663110.9038095,
+    "last_deal_post_time": 1796664014.4160616,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796663832.9750988,
+    "last_sweep_time": 1796664018.8421955,
     "last_sweep_times": {
-      "algeria": 1796663829.3642368,
-      "france": 1796663832.9750988
+      "algeria": 1796664014.33661,
+      "france": 1796664018.8421955
     },
     "last_deal_post_times": {
-      "algeria": 1796663110.9038095
+      "algeria": 1796664014.4160616
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47232,7 +47242,7 @@
     "1005010376374580": "zedstoreonline",
     "1005010239860751": "zedstoreonline",
     "1005009278862695": "bnddeals",
-    "1005013005786079": "bnddeals",
+    "1005013005786079": "lodydeals",
     "1005008627811107": "ecksdeal",
     "1005012892577195": "lodydeals",
     "1005012594430190": "bnddeals",
@@ -51752,6 +51762,11 @@
         "channel": "zedstoreonline",
         "ts": 1796636290.1574392,
         "price": 19.2
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796664004.1705751,
+        "price": 19.29
       }
     ],
     "1005007805497968": [
