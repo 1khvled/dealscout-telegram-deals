@@ -34,8 +34,8 @@
       "ewma": 0.9994
     },
     "bnddeals": {
-      "seen": 156,
-      "published": 94,
+      "seen": 157,
+      "published": 95,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -78,8 +78,8 @@
       "ewma": 0.9994
     },
     "accessories": {
-      "seen": 111,
-      "published": 96,
+      "seen": 112,
+      "published": 97,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1672,7 +1672,8 @@
       25.6,
       12.9,
       12.9,
-      12.9
+      12.9,
+      2.0
     ],
     "1005005430153846": [
       7.08
@@ -2696,23 +2697,15 @@
     ]
   },
   "counters": {
-    "scored": 2748,
-    "verdict_publish": 2651,
+    "scored": 2749,
+    "verdict_publish": 2652,
     "verdict_hold": 96,
     "verdict_skip": 1,
-    "published": 2319,
+    "published": 2320,
     "skipped": 0
   },
-  "score_sum": 202646.63,
+  "score_sum": 202737.76,
   "recent_decisions": [
-    {
-      "ts": 1796215088,
-      "channel": "aniscoupons",
-      "category": "phones",
-      "product_id": "1005013203288194",
-      "score": 83.92,
-      "verdict": "publish"
-    },
     {
       "ts": 1796215265,
       "channel": "aniscoupons",
@@ -4304,7 +4297,15 @@
       "product_id": "1005012959738411",
       "score": 79.71,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796642954,
+      "channel": "bnddeals",
+      "category": "accessories",
+      "product_id": "1005010266487244",
+      "score": 91.13,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796642049.2182808
+  "updated_at": 1796642958.797593
 }
