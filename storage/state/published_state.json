@@ -1974,7 +1974,7 @@
     "1005003624789670": 1795812667.0298257,
     "1005008644346729": 1795256894.3631735,
     "1005008723396190": 1795072599.5014904,
-    "1005011729105677": 1796337143.2204034,
+    "1005011729105677": 1796636649.5007613,
     "1005010538481521": 1795088201.579061,
     "1005009354317262": 1795079588.3610423,
     "1005007721842895": 1795083426.9610174,
@@ -4885,7 +4885,7 @@
     "SOMNAMBULIST SSD 120GB": 1795546171.2788475,
     "Kodak SD Card 128GB": 1795072599.5014904,
     "realme P4 Lite 4/128GB": 1796233633.6116438,
-    "12V Cordless Electric Angle Grinder": 1795077186.2578824,
+    "12V Cordless Electric Angle Grinder": 1796636649.5007613,
     "Nothing Buds 2a": 1795088201.579061,
     "BASEUS GH02 gaming wireless headphone": 1796632158.4896655,
     "Business Travel Best Partner Print Anywhere Inkless 203DPI Portable": 1796120584.1914723,
@@ -5275,7 +5275,6 @@
     "INPHIC PG1 Wired Gaming Mouse Ergonomic E-sports Macro": 1796636115.9531257
   },
   "published_post_keys": [
-    "aniscoupons:35672",
     "aniscoupons:35674",
     "aniscoupons:35675",
     "aniscoupons:35676",
@@ -6274,11 +6273,12 @@
     "aniscoupons:36474",
     "bnddeals:51521",
     "aniscoupons:36476",
-    "zedstoreonline:41456"
+    "zedstoreonline:41456",
+    "bnddeals:51523"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796636465.3125885,
+  "last_run_time": 1796636649.5007613,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6237,
@@ -6313,8 +6313,8 @@
       "last_check_time": 1796636469.6944146
     },
     "bnddeals": {
-      "last_message_id": 51522,
-      "last_check_time": 1796636471.5024512
+      "last_message_id": 51523,
+      "last_check_time": 1796636651.620451
     }
   },
   "published_product_prices": {
@@ -7054,7 +7054,7 @@
     "1005003624789670": 16.19,
     "1005008644346729": 115.9,
     "1005008723396190": 9.2,
-    "1005011729105677": 11.8,
+    "1005011729105677": 12.8,
     "1005010538481521": 11.3,
     "1005009354317262": 6.4,
     "1005007721842895": 1.21,
@@ -45733,6 +45733,16 @@
       "price": 9.7,
       "timestamp": 1796636465.3125885,
       "status": "ACTIVE"
+    },
+    "bnddeals:51523": {
+      "channel_msg_id": 4830,
+      "product_id": "1005011729105677",
+      "title": "12V Cordless Electric Angle Grinder",
+      "channel": "bnddeals",
+      "source_msg_id": 51523,
+      "price": 12.8,
+      "timestamp": 1796636649.5007613,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45741,17 +45751,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796636471.5996828,
+    "last_deal_post_time": 1796636651.7312517,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796636475.9769814,
+    "last_sweep_time": 1796636655.7784917,
     "last_sweep_times": {
-      "algeria": 1796636471.5512493,
-      "france": 1796636475.9769814
+      "algeria": 1796636651.6758347,
+      "france": 1796636655.7784917
     },
     "last_deal_post_times": {
-      "algeria": 1796636471.5996828
+      "algeria": 1796636651.7312517
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -46610,7 +46620,7 @@
     "1005003624789670": "aniscoupons",
     "1005008644346729": "aniscoupons",
     "1005008723396190": "zedstoreonline",
-    "1005011729105677": "aniscoupons",
+    "1005011729105677": "bnddeals",
     "1005010538481521": "aniscoupons",
     "1005009354317262": "bnddeals",
     "1005007721842895": "lodydeals",
@@ -51051,6 +51061,13 @@
         "channel": "aniscoupons",
         "ts": 1796636469.5188465,
         "price": 9.71
+      }
+    ],
+    "1005011729105677": [
+      {
+        "channel": "bnddeals",
+        "ts": 1796636646.5147052,
+        "price": 12.8
       }
     ]
   },
