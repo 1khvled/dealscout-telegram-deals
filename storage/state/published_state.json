@@ -1367,7 +1367,7 @@
     "9998883963": 1792073963.7339156,
     "1005010620269829": 1796064755.1910355,
     "9998886219": 1792086219.2668676,
-    "1005005875379717": 1795116404.8944776,
+    "1005005875379717": 1796632158.4896655,
     "9998887185": 1792087185.8637784,
     "9998888020": 1792098020.7307658,
     "9998888253": 1792098253.077623,
@@ -4876,7 +4876,7 @@
     "realme P4 Lite 4/128GB": 1796233633.6116438,
     "12V Cordless Electric Angle Grinder": 1795077186.2578824,
     "Nothing Buds 2a": 1795088201.579061,
-    "BASEUS GH02 gaming wireless headphone": 1795078474.5893383,
+    "BASEUS GH02 gaming wireless headphone": 1796632158.4896655,
     "Business Travel Best Partner Print Anywhere Inkless 203DPI Portable": 1796120584.1914723,
     "HOCO EQ27 – ANC+ENC": 1795079588.3610423,
     "CUSU DDR4 8GBx2 3200MHz": 1795081588.9428203,
@@ -5255,7 +5255,6 @@
     "⭕️ التذكير اليومي بجمع العملات 🔝": 1796563021.0697207
   },
   "published_post_keys": [
-    "zedstoreonline:40716",
     "zedstoreonline:40717",
     "zedstoreonline:40719",
     "zedstoreonline:40720",
@@ -6254,11 +6253,12 @@
     "zedstoreonline:41433",
     "aniscoupons:36452",
     "zedstoreonline:41434",
-    "aniscoupons:36456"
+    "aniscoupons:36456",
+    "bnddeals:51507"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796631966.6421187,
+  "last_run_time": 1796632158.4896655,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6237,
@@ -6285,16 +6285,16 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41437,
-      "last_check_time": 1796631797.6062868
+      "last_message_id": 41438,
+      "last_check_time": 1796632149.2137134
     },
     "aniscoupons": {
       "last_message_id": 36456,
       "last_check_time": 1796631968.765017
     },
     "bnddeals": {
-      "last_message_id": 51505,
-      "last_check_time": 1796631619.3862693
+      "last_message_id": 51507,
+      "last_check_time": 1796632160.6447985
     }
   },
   "published_product_prices": {
@@ -6516,7 +6516,7 @@
     "1005011908654312": 122.6,
     "1005010620269829": 231.2,
     "1005010149868688": 191.1,
-    "1005005875379717": 21.2,
+    "1005005875379717": 25.9,
     "1005013137396211": 316.0,
     "1005012575455222": 129.0,
     "1005010210432531": 133.8,
@@ -45542,6 +45542,16 @@
       "price": 21.53,
       "timestamp": 1796631966.6421187,
       "status": "ACTIVE"
+    },
+    "bnddeals:51507": {
+      "channel_msg_id": 4812,
+      "product_id": "1005005875379717",
+      "title": "BASEUS GH02 gaming wireless headphone",
+      "channel": "bnddeals",
+      "source_msg_id": 51507,
+      "price": 25.9,
+      "timestamp": 1796632158.4896655,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -45550,17 +45560,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796631972.495891,
+    "last_deal_post_time": 1796632160.7875776,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796631976.7590466,
+    "last_sweep_time": 1796632164.980987,
     "last_sweep_times": {
-      "algeria": 1796631972.4387724,
-      "france": 1796631976.7590466
+      "algeria": 1796632160.717965,
+      "france": 1796632164.980987
     },
     "last_deal_post_times": {
-      "algeria": 1796631972.495891
+      "algeria": 1796632160.7875776
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -45825,7 +45835,7 @@
     "1005010620269829": "zedstoreonline",
     "1005010149868688": "aniscoupons",
     "9998886219": "test_channel",
-    "1005005875379717": "aniscoupons",
+    "1005005875379717": "bnddeals",
     "9998887185": "test_channel",
     "1005013137396211": "bnddeals",
     "1005012575455222": "bnddeals",
@@ -48996,8 +49006,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40705",
-    "lodydeals:46912",
     "lodydeals:46913",
     "zedstoreonline:40712",
     "aniscoupons:35664",
@@ -49995,7 +50003,9 @@
     "aniscoupons:36455",
     "bnddeals:51504",
     "bnddeals:51505",
-    "zedstoreonline:41437"
+    "zedstoreonline:41437",
+    "zedstoreonline:41438",
+    "bnddeals:51506"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -50627,6 +50637,11 @@
         "channel": "bnddeals",
         "ts": 1796631427.7958176,
         "price": 7.7
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1796632152.9908128,
+        "price": 18.5
       }
     ],
     "1005008366962319": [
@@ -50651,6 +50666,13 @@
         "channel": "aniscoupons",
         "ts": 1796631963.2194629,
         "price": 21.53
+      }
+    ],
+    "1005005875379717": [
+      {
+        "channel": "bnddeals",
+        "ts": 1796632154.2956514,
+        "price": 25.9
       }
     ]
   },
