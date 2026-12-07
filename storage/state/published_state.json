@@ -1892,7 +1892,7 @@
     "1005011936109841": 1794475842.5666552,
     "1005012333024137": 1794649534.468107,
     "1005007822635375": 1794852953.5188413,
-    "1005001849536579": 1796065120.9124997,
+    "1005001849536579": 1796653392.7365654,
     "1005006967391791": 1794476797.164376,
     "1005013288890301": 1794477157.5349603,
     "1005013089015192": 1795185813.1399975,
@@ -4688,7 +4688,7 @@
     "طابعة D2 Mini محمولة لطباعة الصور والملصقات والبطاقات على الورق": 1794223934.5228841,
     "قفازات سبايدرمان للأطفال مع 15 سهماً للعب والتسلية": 1794224474.0767472,
     "طابعة حرارية محمولة بحجم الجيب لطباعة النصوص والصور والملصقات": 1794224654.527678,
-    "MAONO PM360TR Condenser Microphone XLR Podcast Microphone": 1795871855.328107,
+    "MAONO PM360TR Condenser Microphone XLR Podcast Microphone": 1796653392.7365654,
     "لوووووووووووووووز": 1794226314.627466,
     "شاحنة ألعاب صغيرة بالتحكم عن بُعد": 1794227594.9699965,
     "Mortal T1+ 2/16GB Wifi 4K": 1795088190.1400514,
@@ -5307,7 +5307,6 @@
     "Realme 80W SUPERVOOC EU": 1796647268.4583836
   },
   "published_post_keys": [
-    "zedstoreonline:40744",
     "aniscoupons:35704",
     "aniscoupons:35705",
     "ecksdeal:6142",
@@ -6306,11 +6305,12 @@
     "aniscoupons:36496",
     "aniscoupons:36497",
     "aniscoupons:36498",
-    "zedstoreonline:41482"
+    "zedstoreonline:41482",
+    "aniscoupons:36499"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796649970.2820387,
+  "last_run_time": 1796653392.7365654,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6241,
@@ -6341,8 +6341,8 @@
       "last_check_time": 1796650690.7374136
     },
     "aniscoupons": {
-      "last_message_id": 36498,
-      "last_check_time": 1796649436.6728566
+      "last_message_id": 36499,
+      "last_check_time": 1796653394.8627145
     },
     "bnddeals": {
       "last_message_id": 51542,
@@ -46117,6 +46117,16 @@
       "price": 24.9,
       "timestamp": 1796649970.2820387,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36499": {
+      "channel_msg_id": 4865,
+      "product_id": "1005001849536579",
+      "title": "MAONO PM360TR Condenser Microphone XLR Podcast Microphone",
+      "channel": "aniscoupons",
+      "source_msg_id": 36499,
+      "price": 20.3,
+      "timestamp": 1796653392.7365654,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46125,17 +46135,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796649974.6459785,
+    "last_deal_post_time": 1796653396.185649,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796653205.5852318,
+    "last_sweep_time": 1796653401.4479723,
     "last_sweep_times": {
-      "algeria": 1796653200.7711353,
-      "france": 1796653205.5852318
+      "algeria": 1796653396.126733,
+      "france": 1796653401.4479723
     },
     "last_deal_post_times": {
-      "algeria": 1796649974.6459785
+      "algeria": 1796653396.185649
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -46912,7 +46922,7 @@
     "1005012650636759": "lodydeals",
     "1005011936109841": "lodydeals",
     "1005012333024137": "aniscoupons",
-    "1005001849536579": "zedstoreonline",
+    "1005001849536579": "aniscoupons",
     "1005006967391791": "zedstoreonline",
     "1005013288890301": "zedstoreonline",
     "1005013089015192": "aniscoupons",
@@ -51796,6 +51806,13 @@
         "channel": "zedstoreonline",
         "ts": 1796649965.0297458,
         "price": 24.9
+      }
+    ],
+    "1005001849536579": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796653389.781843,
+        "price": 20.3
       }
     ]
   },
