@@ -2161,7 +2161,7 @@
     "1005007987894212": 1795969125.1059716,
     "1005012801344678": 1796294123.5337887,
     "1005006022670718": 1796639907.2762153,
-    "1005010759680003": 1796637741.5523474,
+    "1005010759680003": 1796661680.198864,
     "TAJMI3AT_lodydeals_47054": 1795978136.5399933,
     "1005009354854606": 1795985945.5023303,
     "1005013687327842": 1795986676.67957,
@@ -5173,7 +5173,7 @@
     "Kootion SSD SATA  128GB": 1796637733.2433617,
     "Baseus 30W GaN Charger PD": 1796294474.7294862,
     "Baseus 100W Fast Charge With Cable": 1796027107.1956697,
-    "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796248584.367024,
+    "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796661680.198864,
     "KUULAA 35W Mini GaN": 1796071371.9603288,
     "Baseus 30W GaN PD": 1796636831.4172704,
     "KUULAA USB-C 60W 1.2m Cable": 1796030412.7782784,
@@ -5321,7 +5321,6 @@
     "12V Electric Angle Grinder": 1796660420.2536469
   },
   "published_post_keys": [
-    "lodydeals:46930",
     "lodydeals:46931",
     "zedstoreonline:40748",
     "zedstoreonline:40750",
@@ -6320,11 +6319,12 @@
     "lodydeals:47228",
     "lodydeals:47229",
     "lodydeals:47231",
-    "lodydeals:47232"
+    "lodydeals:47232",
+    "aniscoupons:36505"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796661309.2722921,
+  "last_run_time": 1796661680.198864,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6243,
@@ -6355,8 +6355,8 @@
       "last_check_time": 1796658611.0189881
     },
     "aniscoupons": {
-      "last_message_id": 36504,
-      "last_check_time": 1796657730.7658143
+      "last_message_id": 36505,
+      "last_check_time": 1796661682.324089
     },
     "bnddeals": {
       "last_message_id": 51543,
@@ -7246,7 +7246,7 @@
     "1005007987894212": 1.67,
     "1005012801344678": 206.16,
     "1005006022670718": 14.0,
-    "1005010759680003": 7.6,
+    "1005010759680003": 8.7,
     "1005009354854606": 9.7,
     "1005013687327842": 4.31,
     "1005010487249904": 3.2,
@@ -46354,6 +46354,16 @@
       "price": 24.12,
       "timestamp": 1796661309.2722921,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36505": {
+      "channel_msg_id": 4887,
+      "product_id": "1005010759680003",
+      "title": "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind",
+      "channel": "aniscoupons",
+      "source_msg_id": 36505,
+      "price": 8.7,
+      "timestamp": 1796661680.198864,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46362,17 +46372,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796661316.2526548,
+    "last_deal_post_time": 1796661683.7296612,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796661488.2610407,
+    "last_sweep_time": 1796661688.900827,
     "last_sweep_times": {
-      "algeria": 1796661484.3040464,
-      "france": 1796661488.2610407
+      "algeria": 1796661683.6729913,
+      "france": 1796661688.900827
     },
     "last_deal_post_times": {
-      "algeria": 1796661316.2526548
+      "algeria": 1796661683.7296612
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47409,7 +47419,7 @@
     "1005007987894212": "ecksdeal",
     "1005012801344678": "aniscoupons",
     "1005006022670718": "bnddeals",
-    "1005010759680003": "bnddeals",
+    "1005010759680003": "aniscoupons",
     "TAJMI3AT_lodydeals_47054": "lodydeals",
     "1005009354854606": "zedstoreonline",
     "1005013687327842": "lodydeals",
@@ -51879,6 +51889,11 @@
         "channel": "bnddeals",
         "ts": 1796637738.536082,
         "price": 7.6
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796661676.3214495,
+        "price": 8.7
       }
     ],
     "1005011824838108": [
