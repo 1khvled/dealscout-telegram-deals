@@ -1764,7 +1764,7 @@
     "1005013372330447": 1793707119.4932482,
     "1005012305564176": 1793707135.2600253,
     "1005012483329501": 1793898360.7512894,
-    "1005010044163415": 1796717826.99104,
+    "1005010044163415": 1796755278.018102,
     "1005012099740266": 1795290151.521564,
     "1005010462111234": 1793707161.4322476,
     "1005006026842392": 1793707779.0330126,
@@ -3846,7 +3846,8 @@
     "CUSU RAM DDR4 8GBX2 3200MZH",
     "Kingston NV3 PCIe 4.0 M.2 1TB",
     "realme SUPERVOOC 80W Charger",
-    "MJ-Tech M8 Thermal  Grease 4g"
+    "MJ-Tech M8 Thermal  Grease 4g",
+    "Essager 30W PD Charger"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5400,10 +5401,10 @@
     "CUSU RAM DDR4 8GBX2 3200MZH": 1796749340.885892,
     "Kingston NV3 PCIe 4.0 M.2 1TB": 1796750600.6510205,
     "realme SUPERVOOC 80W Charger": 1796752933.620483,
-    "MJ-Tech M8 Thermal  Grease 4g": 1796754378.160792
+    "MJ-Tech M8 Thermal  Grease 4g": 1796754378.160792,
+    "Essager 30W PD Charger": 1796755278.018102
   },
   "published_post_keys": [
-    "aniscoupons:35763",
     "aniscoupons:35764",
     "zedstoreonline:40795",
     "aniscoupons:35765",
@@ -6402,19 +6403,20 @@
     "aniscoupons:36576",
     "aniscoupons:36577",
     "zedstoreonline:41533",
-    "lodydeals:47247"
+    "lodydeals:47247",
+    "lodydeals:47248"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796754378.160792,
+  "last_run_time": 1796755278.018102,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
       "last_check_time": 1796690479.5837183
     },
     "lodydeals": {
-      "last_message_id": 47247,
-      "last_check_time": 1796754380.315445
+      "last_message_id": 47248,
+      "last_check_time": 1796755280.182619
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6967,7 +6969,7 @@
     "1005013372330447": 583.0,
     "1005012305564176": 60.76,
     "1005012483329501": 245.75,
-    "1005010044163415": 2.7,
+    "1005010044163415": 2.79,
     "1005012099740266": 2.89,
     "1005010462111234": 2.51,
     "1005006026842392": 14.91,
@@ -47172,6 +47174,16 @@
       "price": 0.17,
       "timestamp": 1796754378.160792,
       "status": "ACTIVE"
+    },
+    "lodydeals:47248": {
+      "channel_msg_id": 4961,
+      "product_id": "1005010044163415",
+      "title": "Essager 30W PD Charger",
+      "channel": "lodydeals",
+      "source_msg_id": 47248,
+      "price": 2.79,
+      "timestamp": 1796755278.018102,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47180,17 +47192,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796754385.509065,
+    "last_deal_post_time": 1796755284.8956811,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796755107.525059,
+    "last_sweep_time": 1796755288.8420143,
     "last_sweep_times": {
-      "algeria": 1796755101.8607104,
-      "france": 1796755107.525059
+      "algeria": 1796755284.8220818,
+      "france": 1796755288.8420143
     },
     "last_deal_post_times": {
-      "algeria": 1796754385.509065
+      "algeria": 1796755284.8956811
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -47822,7 +47834,7 @@
     "1005013372330447": "lodydeals",
     "1005012305564176": "lodydeals",
     "1005012483329501": "lodydeals",
-    "1005010044163415": "aniscoupons",
+    "1005010044163415": "lodydeals",
     "1005012099740266": "lodydeals",
     "1005010462111234": "lodydeals",
     "1005006026842392": "lodydeals",
@@ -49896,7 +49908,8 @@
     "CUSU RAM DDR4 8GBX2 3200MZH": "aniscoupons",
     "Kingston NV3 PCIe 4.0 M.2 1TB": "aniscoupons",
     "realme SUPERVOOC 80W Charger": "zedstoreonline",
-    "MJ-Tech M8 Thermal  Grease 4g": "lodydeals"
+    "MJ-Tech M8 Thermal  Grease 4g": "lodydeals",
+    "Essager 30W PD Charger": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -52290,13 +52303,6 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005008357913212": [
-      {
-        "channel": "bnddeals",
-        "ts": 1796711526.2128835,
-        "price": 7.7
-      }
-    ],
     "1005013604778071": [
       {
         "channel": "aniscoupons",
@@ -52328,6 +52334,11 @@
         "channel": "aniscoupons",
         "ts": 1796717823.7156408,
         "price": 2.7
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796755265.0842502,
+        "price": 2.79
       }
     ],
     "1005012726037568": [
