@@ -1804,7 +1804,7 @@
     "1005007469003552": 1795257430.9310815,
     "1005010041181003": 1794994376.6272743,
     "1005010265542567": 1794131426.95932,
-    "1005003156756854": 1796295193.3072748,
+    "1005003156756854": 1796740687.6513035,
     "1005010142208108": 1794753124.2973137,
     "1005008534907844": 1795950803.8092916,
     "1005009577554629": 1793987289.8200357,
@@ -2281,7 +2281,7 @@
     "1005006994956064": 1796690535.828802,
     "1005007864145958": 1796719100.097963,
     "1005013419059063": 1796721985.9667711,
-    "1005013622115773": 1796722697.7942967,
+    "1005013622115773": 1796740705.460134,
     "1005009861338990": 1796730427.3355246,
     "1005013423940262": 1796732232.5373576,
     "1005009944644912": 1796732589.254137,
@@ -4667,7 +4667,7 @@
     "ميكروفون Ulanzi A100 لاسلكي صغير": 1795257430.9310815,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 1TB": 1794994376.6272743,
     "Ulanzi A200 Mini Wireless Lavalier Microphone": 1794131426.95932,
-    "حامل هاتف Ulanzi ST-06S": 1796295193.3072748,
+    "حامل هاتف Ulanzi ST-06S": 1796740687.6513035,
     "AULA MINI60 HE PRO": 1794753124.2973137,
     "Maono Wave T5 Wireless Mic": 1793987285.4130383,
     "SAMSUNG DDR3 8GB 1600v": 1793987289.8200357,
@@ -5376,7 +5376,7 @@
     "Essager Mini 30W Typ C": 1796717826.99104,
     "Edifier X1 Lite True Wireless Earbuds Bluetooth 5.4 Earphone": 1796719100.097963,
     "HONOR CHOICE X7 Lite": 1796721985.9667711,
-    "HONOR CHOICE X8 NC": 1796722697.7942967,
+    "HONOR CHOICE X8 NC": 1796740705.460134,
     "DJI MIC MINI WIRELESS MIC": 1796732232.5373576,
     "Nothing CMF Buds Pro 2": 1796732589.254137,
     "Amazfit Up Open-Ear Earbuds Built": 1796733330.4372573,
@@ -5385,8 +5385,6 @@
     "Gaomon S620 Graphics Tablet 6.5*4 Inch": 1796740516.2580607
   },
   "published_post_keys": [
-    "zedstoreonline:40784",
-    "aniscoupons:35756",
     "zedstoreonline:40785",
     "aniscoupons:35757",
     "zedstoreonline:40786",
@@ -6384,11 +6382,13 @@
     "zedstoreonline:41521",
     "aniscoupons:36562",
     "zedstoreonline:41522",
-    "aniscoupons:36564"
+    "aniscoupons:36564",
+    "zedstoreonline:41523",
+    "aniscoupons:36565"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796740516.2580607,
+  "last_run_time": 1796740705.460134,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6415,12 +6415,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41522,
-      "last_check_time": 1796740149.4008048
+      "last_message_id": 41523,
+      "last_check_time": 1796740689.8019824
     },
     "aniscoupons": {
-      "last_message_id": 36564,
-      "last_check_time": 1796740518.3819108
+      "last_message_id": 36565,
+      "last_check_time": 1796740707.6052315
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -6990,7 +6990,7 @@
     "1005007469003552": 17.1,
     "1005010041181003": 162.3,
     "1005010265542567": 24.89,
-    "1005003156756854": 11.2,
+    "1005003156756854": 12.7,
     "1005010142208108": 37.25,
     "1005008534907844": 48.98,
     "1005009577554629": 10.55,
@@ -47000,6 +47000,26 @@
       "price": 38.16,
       "timestamp": 1796740516.2580607,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41523": {
+      "channel_msg_id": 4946,
+      "product_id": "1005003156756854",
+      "title": "حامل هاتف Ulanzi ST-06S",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41523,
+      "price": 12.7,
+      "timestamp": 1796740687.6513035,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36565": {
+      "channel_msg_id": 4947,
+      "product_id": "1005013622115773",
+      "title": "HONOR CHOICE X8 NC",
+      "channel": "aniscoupons",
+      "source_msg_id": 36565,
+      "price": 15.83,
+      "timestamp": 1796740705.460134,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47008,17 +47028,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796740519.635367,
+    "last_deal_post_time": 1796740708.8870134,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796740523.6157968,
+    "last_sweep_time": 1796740713.281075,
     "last_sweep_times": {
-      "algeria": 1796740519.5769095,
-      "france": 1796740523.6157968
+      "algeria": 1796740708.8223948,
+      "france": 1796740713.281075
     },
     "last_deal_post_times": {
-      "algeria": 1796740519.635367
+      "algeria": 1796740708.8870134
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -52424,6 +52444,20 @@
         "channel": "zedstoreonline",
         "ts": 1796740144.5546343,
         "price": 83.6
+      }
+    ],
+    "1005003156756854": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796740684.3943856,
+        "price": 12.7
+      }
+    ],
+    "1005013622115773": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796740691.90981,
+        "price": 15.83
       }
     ]
   },
