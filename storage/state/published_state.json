@@ -1430,7 +1430,7 @@
     "1005013137396211": 1792191325.4876726,
     "1005012575455222": 1796160371.0953157,
     "1005013096683979": 1795639824.2945144,
-    "1005012398164621": 1796646009.5445135,
+    "1005012398164621": 1796728465.2392552,
     "9998883879": 1792283879.5049274,
     "9998884227": 1792284227.7376266,
     "9998884838": 1792284838.8772714,
@@ -4693,7 +4693,7 @@
     "Ulanzi A100 Wireless Lavalier Microphone": 1794130707.0577464,
     "Kootion X15 M.2 SSD NVMe 256GB": 1796631255.0551465,
     "Lenovo LE257 Headphones": 1796294837.6587865,
-    "Honor 600s CN (8/256)": 1796646009.5445135,
+    "Honor 600s CN (8/256)": 1796728465.2392552,
     "ويبكام OBSBOT MEET 2 Webcam 4K": 1794140022.1412559,
     "Blackview Mega 5": 1796236696.2919617,
     "Warvank X8 Wireless Gaming Mouse": 1796315558.9920301,
@@ -5359,7 +5359,6 @@
     "HONOR CHOICE X8 NC": 1796722697.7942967
   },
   "published_post_keys": [
-    "zedstoreonline:40762",
     "zedstoreonline:40775",
     "aniscoupons:35732",
     "aniscoupons:35740",
@@ -6358,11 +6357,12 @@
     "aniscoupons:36548",
     "aniscoupons:36549",
     "aniscoupons:36550",
-    "aniscoupons:36552"
+    "aniscoupons:36552",
+    "aniscoupons:36551"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796728272.9694476,
+  "last_run_time": 1796728465.2392552,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6394,7 +6394,7 @@
     },
     "aniscoupons": {
       "last_message_id": 36552,
-      "last_check_time": 1796728275.0696576
+      "last_check_time": 1796728465.2392552
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -46839,6 +46839,16 @@
       "price": 15.5,
       "timestamp": 1796728272.9694476,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36551": {
+      "channel_msg_id": 4933,
+      "product_id": "1005012398164621",
+      "title": "Honor 600s CN (8/256)",
+      "channel": "aniscoupons",
+      "source_msg_id": 36551,
+      "price": 318.16,
+      "timestamp": 1796728465.2392552,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46847,17 +46857,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796728276.323733,
+    "last_deal_post_time": 1796728468.8803408,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796728281.060321,
+    "last_sweep_time": 1796728474.4408646,
     "last_sweep_times": {
-      "algeria": 1796728276.27725,
-      "france": 1796728281.060321
+      "algeria": 1796728468.8149643,
+      "france": 1796728474.4408646
     },
     "last_deal_post_times": {
-      "algeria": 1796728276.323733
+      "algeria": 1796728468.8803408
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -52245,6 +52255,13 @@
         "channel": "aniscoupons",
         "ts": 1796728269.4732196,
         "price": 15.5
+      }
+    ],
+    "1005012398164621": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796728460.348289,
+        "price": 318.16
       }
     ]
   },
