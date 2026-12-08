@@ -1154,7 +1154,7 @@
     "1005009234854371": 1793543664.66204,
     "1005006533038973": 1791104468.758226,
     "1005007394028808": 1796206990.1091704,
-    "1005012899224314": 1796721435.5309885,
+    "1005012899224314": 1796741603.445881,
     "1005012923660718": 1790888191.2162998,
     "1005012881256093": 1791941229.2882626,
     "1005009118633225": 1795272176.5827496,
@@ -4045,7 +4045,7 @@
     "Rocoren 100W Type-C to USB Fast Charging": 1791156089.0187185,
     "XUNYOU-LINK 4G SIM WiFi Router": 1791192351.7104166,
     "UGREEN  1080P Webcam": 1791192944.201814,
-    "HONOR CHOICE Watch 2i": 1796721435.5309885,
+    "HONOR CHOICE Watch 2i": 1796741603.445881,
     "HONOR Watch X5i Version globale SmartWatch 1.9": 1791194149.475346,
     "Attack Shark L60 Tri-mode Gaming Headset": 1791194741.6244273,
     "ATTACK SHARK X2 Pro station de chargement RGB": 1791195344.3305714,
@@ -5385,7 +5385,6 @@
     "Gaomon S620 Graphics Tablet 6.5*4 Inch": 1796740516.2580607
   },
   "published_post_keys": [
-    "zedstoreonline:40786",
     "aniscoupons:35758",
     "zedstoreonline:40787",
     "zedstoreonline:40788",
@@ -6384,19 +6383,20 @@
     "zedstoreonline:41523",
     "aniscoupons:36565",
     "zedstoreonline:41524",
-    "aniscoupons:36566"
+    "aniscoupons:36566",
+    "aniscoupons:36567"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796741252.8828404,
+  "last_run_time": 1796741603.445881,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
       "last_check_time": 1796690479.5837183
     },
     "lodydeals": {
-      "last_message_id": 47243,
-      "last_check_time": 1796727915.4164784
+      "last_message_id": 47244,
+      "last_check_time": 1796741594.6445947
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6419,8 +6419,8 @@
       "last_check_time": 1796741240.1054046
     },
     "aniscoupons": {
-      "last_message_id": 36566,
-      "last_check_time": 1796741255.0416026
+      "last_message_id": 36567,
+      "last_check_time": 1796741605.5569272
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -47040,6 +47040,16 @@
       "price": 12.42,
       "timestamp": 1796741252.8828404,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36567": {
+      "channel_msg_id": 4950,
+      "product_id": "1005012899224314",
+      "title": "HONOR CHOICE Watch 2i",
+      "channel": "aniscoupons",
+      "source_msg_id": 36567,
+      "price": 21.66,
+      "timestamp": 1796741603.445881,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47048,17 +47058,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796741256.4348645,
+    "last_deal_post_time": 1796741606.8434014,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796741417.432281,
+    "last_sweep_time": 1796741612.4268887,
     "last_sweep_times": {
-      "algeria": 1796741411.8305817,
-      "france": 1796741417.432281
+      "algeria": 1796741606.795043,
+      "france": 1796741612.4268887
     },
     "last_deal_post_times": {
-      "algeria": 1796741256.4348645
+      "algeria": 1796741606.8434014
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -50553,7 +50563,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "bnddeals:51440",
     "bnddeals:51441",
     "lodydeals:46981",
     "lodydeals:46982",
@@ -51552,7 +51561,8 @@
     "zedstoreonline:41520",
     "aniscoupons:36559",
     "aniscoupons:36561",
-    "aniscoupons:36563"
+    "aniscoupons:36563",
+    "lodydeals:47244"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -52323,6 +52333,11 @@
         "channel": "lodydeals",
         "ts": 1796722509.623611,
         "price": 21.66
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796741599.941922,
+        "price": 21.66
       }
     ],
     "1005012654322816": [
@@ -52482,6 +52497,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1796740691.90981,
+        "price": 15.83
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1796741594.4604845,
         "price": 15.83
       }
     ],
