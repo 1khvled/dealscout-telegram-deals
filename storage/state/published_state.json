@@ -2162,7 +2162,7 @@
     "1005012370985425": 1795952240.3391898,
     "1005011796602981": 1795892587.348878,
     "TAJMI3AT_aniscoupons_35952": 1795899555.7929502,
-    "1005011824838108": 1796637914.9543345,
+    "1005011824838108": 1796723767.1802573,
     "1005013649231202": 1795948749.2091415,
     "1005013511170381": 1795950243.5708447,
     "1005013566265068": 1796071371.9603288,
@@ -5291,7 +5291,7 @@
     "تخزين Kootion X15 Lite 256GB Gen 3": 1796643141.115538,
     "كيبورد ميكانيكي Ajazz NK68 Red Switch": 1796299502.0622551,
     "ماوس لاسلكي مع شاحن Attack Shark V6": 1796299685.7598946,
-    "Ajazz NJ08 Wireless Gaming Mouse": 1796306720.397392,
+    "Ajazz NJ08 Wireless Gaming Mouse": 1796723767.1802573,
     "✨ تجميعة الصوتيات الأقوى 🛡": 1796318246.2095194,
     "سماعات الاذن Simgot EW300 IEM": 1796319136.7725945,
     "سماعات الاذن 7Hz x Crinacle Zero:3 IEM": 1796320207.9623303,
@@ -5359,7 +5359,6 @@
     "HONOR CHOICE X8 NC": 1796722697.7942967
   },
   "published_post_keys": [
-    "aniscoupons:35739",
     "zedstoreonline:40774",
     "aniscoupons:35743",
     "aniscoupons:35744",
@@ -6358,11 +6357,12 @@
     "aniscoupons:36539",
     "zedstoreonline:41507",
     "aniscoupons:36540",
-    "aniscoupons:36541"
+    "aniscoupons:36541",
+    "aniscoupons:36544"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796722875.659196,
+  "last_run_time": 1796723767.1802573,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6393,8 +6393,8 @@
       "last_check_time": 1796723403.291852
     },
     "aniscoupons": {
-      "last_message_id": 36543,
-      "last_check_time": 1796723593.000468
+      "last_message_id": 36544,
+      "last_check_time": 1796723769.284506
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -7277,7 +7277,7 @@
     "1005011648649269": 668.0,
     "1005012370985425": 473.0,
     "1005011796602981": 38.3,
-    "1005011824838108": 11.4,
+    "1005011824838108": 10.4,
     "1005013649231202": 1.5,
     "1005013511170381": 549.0,
     "1005013566265068": 2.4,
@@ -46739,6 +46739,16 @@
       "price": 6.42,
       "timestamp": 1796722875.659196,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36544": {
+      "channel_msg_id": 4922,
+      "product_id": "1005011824838108",
+      "title": "Ajazz NJ08 Wireless Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 36544,
+      "price": 10.4,
+      "timestamp": 1796723767.1802573,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46747,17 +46757,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796722879.5028088,
+    "last_deal_post_time": 1796723770.5695114,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796723599.7402794,
+    "last_sweep_time": 1796723775.6757896,
     "last_sweep_times": {
-      "algeria": 1796723594.1897426,
-      "france": 1796723599.7402794
+      "algeria": 1796723770.5163834,
+      "france": 1796723775.6757896
     },
     "last_deal_post_times": {
-      "algeria": 1796722879.5028088
+      "algeria": 1796723770.5695114
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47787,7 +47797,7 @@
     "1005012370985425": "zedstoreonline",
     "1005011796602981": "zedstoreonline",
     "TAJMI3AT_aniscoupons_35952": "aniscoupons",
-    "1005011824838108": "bnddeals",
+    "1005011824838108": "aniscoupons",
     "1005013649231202": "zedstoreonline",
     "1005013511170381": "zedstoreonline",
     "1005013566265068": "zedstoreonline",
@@ -52055,6 +52065,13 @@
         "channel": "aniscoupons",
         "ts": 1796722872.291919,
         "price": 6.42
+      }
+    ],
+    "1005011824838108": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796723763.6051667,
+        "price": 10.4
       }
     ]
   },
