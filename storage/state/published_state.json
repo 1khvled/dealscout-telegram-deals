@@ -1835,7 +1835,7 @@
     "1005012048332402": 1794136369.073103,
     "1005011665465731": 1796294837.6587865,
     "1005012377459743": 1795184432.291171,
-    "1005009460475870": 1796638463.3870766,
+    "1005009460475870": 1796731872.8738832,
     "1005009649079564": 1794145536.5317988,
     "1005007038022940": 1794146648.256951,
     "1005007981362777": 1794146655.1062205,
@@ -4698,7 +4698,7 @@
     "Honor 600s CN (8/256)": 1796728465.2392552,
     "ويبكام OBSBOT MEET 2 Webcam 4K": 1794140022.1412559,
     "Blackview Mega 5": 1796236696.2919617,
-    "Warvank X8 Wireless Gaming Mouse": 1796315558.9920301,
+    "Warvank X8 Wireless Gaming Mouse": 1796731872.8738832,
     "Xiaoxin Pad Pro 2025 (8/128GB)": 1796155879.5349634,
     "سماعات ONIKUMA T27 لاسلكية بوضعَي اتصال 2.4GHz وBluetooth": 1794145536.5317988,
     "Lenovo Thinkplus XT88": 1794146648.256951,
@@ -5361,7 +5361,6 @@
     "HONOR CHOICE X8 NC": 1796722697.7942967
   },
   "published_post_keys": [
-    "aniscoupons:35732",
     "aniscoupons:35740",
     "aniscoupons:35745",
     "zedstoreonline:40776",
@@ -6360,11 +6359,12 @@
     "aniscoupons:36550",
     "aniscoupons:36552",
     "aniscoupons:36551",
-    "zedstoreonline:41516"
+    "zedstoreonline:41516",
+    "aniscoupons:36554"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796730427.3355246,
+  "last_run_time": 1796731872.8738832,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6395,8 +6395,8 @@
       "last_check_time": 1796730429.493133
     },
     "aniscoupons": {
-      "last_message_id": 36553,
-      "last_check_time": 1796730067.322758
+      "last_message_id": 36554,
+      "last_check_time": 1796731874.97218
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -6995,7 +6995,7 @@
     "1005012048332402": 193.1,
     "1005011665465731": 3.2,
     "1005012377459743": 313.59,
-    "1005009460475870": 6.5,
+    "1005009460475870": 6.6,
     "1005009649079564": 19.4,
     "1005007038022940": 5.49,
     "1005007981362777": 5.69,
@@ -46862,6 +46862,16 @@
       "price": 5.2,
       "timestamp": 1796730427.3355246,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36554": {
+      "channel_msg_id": 4935,
+      "product_id": "1005009460475870",
+      "title": "Warvank X8 Wireless Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 36554,
+      "price": 6.6,
+      "timestamp": 1796731872.8738832,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46870,17 +46880,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796730431.870772,
+    "last_deal_post_time": 1796731876.1463175,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796731693.2686691,
+    "last_sweep_time": 1796731881.1095693,
     "last_sweep_times": {
-      "algeria": 1796731687.902489,
-      "france": 1796731693.2686691
+      "algeria": 1796731876.101987,
+      "france": 1796731881.1095693
     },
     "last_deal_post_times": {
-      "algeria": 1796730431.870772
+      "algeria": 1796731876.1463175
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -47589,7 +47599,7 @@
     "1005012048332402": "aniscoupons",
     "1005011665465731": "lodydeals",
     "1005012377459743": "aniscoupons",
-    "1005009460475870": "bnddeals",
+    "1005009460475870": "aniscoupons",
     "1005009649079564": "zedstoreonline",
     "1005007038022940": "lodydeals",
     "1005007981362777": "lodydeals",
@@ -52281,6 +52291,13 @@
         "channel": "aniscoupons",
         "ts": 1796728460.348289,
         "price": 318.16
+      }
+    ],
+    "1005009460475870": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796731863.7350974,
+        "price": 6.6
       }
     ]
   },
