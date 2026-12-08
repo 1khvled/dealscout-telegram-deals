@@ -1634,7 +1634,7 @@
     "1005010413332383": 1795976683.538166,
     "1005011550075220": 1794847073.6855137,
     "1005009806856302": 1796639374.8690107,
-    "1005009980316035": 1796638632.2144532,
+    "1005009980316035": 1796760852.2875385,
     "1005005905462505": 1796653756.2593644,
     "1005008248133489": 1794475825.54016,
     "1005008684239370": 1796315203.4281988,
@@ -4423,7 +4423,7 @@
     "معالج Ryzen 7 9800X3D": 1795976683.538166,
     "معالج Ryzen 5 7600X": 1794847073.6855137,
     "يد تحكم للهاتف GameSir X5 Lite": 1793542545.9047854,
-    "يد تحكم لاسلكية  GameSir Nova 2 Lite Hall Effect Ultimate": 1793542552.2730343,
+    "يد تحكم لاسلكية  GameSir Nova 2 Lite Hall Effect Ultimate": 1796760852.2875385,
     "مايكروفون  Fifine AM8 Dynamic Mic USB/XLR": 1795182116.060049,
     "ماوس لاسلكي ATK VXE Dragonfly R1 SE Wireless": 1793542566.1256328,
     "مايكروفون Maono DGM20 Condenser USB Mic": 1796315196.9192488,
@@ -5413,7 +5413,6 @@
     "HECATE by Edifier G30 II Gaming Headset": 1796758709.257917
   },
   "published_post_keys": [
-    "aniscoupons:35768",
     "aniscoupons:35770",
     "aniscoupons:35771",
     "zedstoreonline:40798",
@@ -6412,15 +6411,16 @@
     "aniscoupons:36580",
     "aniscoupons:36581",
     "aniscoupons:36583",
-    "aniscoupons:36585"
+    "aniscoupons:36585",
+    "ecksdeal:6246"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796760501.5514138,
+  "last_run_time": 1796760852.2875385,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6245,
-      "last_check_time": 1796690479.5837183
+      "last_message_id": 6246,
+      "last_check_time": 1796760854.4160118
     },
     "lodydeals": {
       "last_message_id": 47248,
@@ -6856,7 +6856,7 @@
     "1005010413332383": 338.24,
     "1005011550075220": 124.53,
     "1005009806856302": 19.0,
-    "1005009980316035": 28.22,
+    "1005009980316035": 28.85,
     "1005005905462505": 54.1,
     "1005008248133489": 15.61,
     "1005008684239370": 7.47,
@@ -47254,6 +47254,16 @@
       "price": 25.9,
       "timestamp": 1796760501.5514138,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6246": {
+      "channel_msg_id": 4968,
+      "product_id": "1005009980316035",
+      "title": "يد تحكم لاسلكية  GameSir Nova 2 Lite Hall Effect Ultimate",
+      "channel": "ecksdeal",
+      "source_msg_id": 6246,
+      "price": 28.85,
+      "timestamp": 1796760852.2875385,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47262,17 +47272,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796760504.9086325,
+    "last_deal_post_time": 1796760857.4199247,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796760675.3611522,
+    "last_sweep_time": 1796760861.4322293,
     "last_sweep_times": {
-      "algeria": 1796760670.3191798,
-      "france": 1796760675.3611522
+      "algeria": 1796760857.3593202,
+      "france": 1796760861.4322293
     },
     "last_deal_post_times": {
-      "algeria": 1796760504.9086325
+      "algeria": 1796760857.4199247
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -47782,7 +47792,7 @@
     "1005010413332383": "ecksdeal",
     "1005011550075220": "ecksdeal",
     "1005009806856302": "bnddeals",
-    "1005009980316035": "bnddeals",
+    "1005009980316035": "ecksdeal",
     "1005005905462505": "zedstoreonline",
     "1005008248133489": "lodydeals",
     "1005008684239370": "ecksdeal",
@@ -52797,6 +52807,13 @@
         "channel": "aniscoupons",
         "ts": 1796760491.2564325,
         "price": 25.9
+      }
+    ],
+    "1005009980316035": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1796760846.137739,
+        "price": 28.85
       }
     ]
   },
