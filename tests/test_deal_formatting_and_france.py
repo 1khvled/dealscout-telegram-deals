@@ -1454,4 +1454,36 @@ async def test_source_faithful_deal_routing_coin_vs_direct():
     assert "coin-index" in u_coin_hub
 
 
+def test_extract_prices_ignores_seller_coupon_typos_and_multipack_counts():
+    from app.aliexpress.parser import extract_prices, extract_seller_coupon
+
+    # ZedStore #41535: "احجز قسبمة البائع 5 دولار" typo must NEVER hijack product price 7.3 💵
+    zed_41535 = (
+        "🔥 الححححححق إحجز قسيمة البائع 5 دولار 🔥\n"
+        "غير البلد من الاعدادات أستراليا 🇦🇺\n"
+        "⭐️ KOOTION SATA SSD 128GB   7.3\n"
+        "💵\n"
+        "https://s.click.aliexpress.com/e/_c4cCjEcV\n"
+        "احجز قسبمة البائع 5 دولار 🙏\n"
+        "كوبون 2/15$ : OTCS02\n"
+        "⭐️ KOOTION SATA SSD 256GB   15.5\n"
+        "💵\n"
+        "كوبون 4/30$ : OTCS04"
+    )
+    usd, eur = extract_prices(zed_41535)
+    assert usd == 7.3
+    assert eur == 6.72
+    assert extract_seller_coupon(zed_41535) == "5$"
+
+    # BND #51515 / #51541: "السعر 2 حبات : 24$" must NEVER extract "2" as price
+    bnd_2pack = "✅ السعر 2 حبات : 24$ 🔥\nhttps://s.click.aliexpress.com/e/_c3TUMgiZ"
+    assert extract_prices(bnd_2pack)[0] == 24.0
+    bnd_2pack_tatweel = "الـــسعر 2 حبات : 27.3$\nhttps://s.click.aliexpress.com/e/_c2I6oCtf"
+    assert extract_prices(bnd_2pack_tatweel)[0] == 27.3
+
+    # Pure seller voucher line without any product price must return (None, None)
+    assert extract_prices("احجز قسبمة البائع 5 دولار فقط") == (None, None)
+
+
+
 

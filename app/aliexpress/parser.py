@@ -43,9 +43,9 @@ COUPON_PATTERNS = [
 ]
 
 SELLER_COUPON_PATTERNS = [
-    re.compile(r'(?:حصل\s*|احجز\s*)?(?:(?:ال)?قسيمة|(?:ال)?كوبون|(?:ال)?كود)\s*(?:البائع|المتجر|خاصة\s*بالمتجر|store\s*coupon|seller\s*coupon|vendeur|boutique)[\s:：\-=ـ_•*~|()✅🔥👉✔️🌷🙏\+💵💰🎁\r\n]*[$€]?\s*([0-9]+(?:[\.,][0-9]+)?(?:\s*(?:دولار|dollar|€|eur|\$))?|[A-Za-z0-9_\-]{3,25})', re.IGNORECASE),
+    re.compile(r'(?:حصل\s*|إ?حجز\s*)?(?:(?:ال)?قس[ييب]م[ةه]|(?:ال)?كوبون|(?:ال)?كود)\s*(?:البائع|المتجر|خاصة\s*بالمتجر|store\s*coupon|seller\s*coupon|vendeur|boutique)[\s:：\-=ـ_•*~|()✅🔥👉✔️🌷🙏\+💵💰🎁\r\n]*[$€]?\s*([0-9]+(?:[\.,][0-9]+)?(?:\s*(?:دولار|dollar|€|eur|\$))?|[A-Za-z0-9_\-]{3,25})', re.IGNORECASE),
     re.compile(r'(?:coupon|cup[oó]n|codice)\s*(?:de\s*)?(?:vendeur|boutique|tienda|negozio|store|seller)[\s:：\-=ـ_•*~|()✅🔥👉✔️🌷🙏\+💵💰🎁\r\n]*[$€]?\s*([0-9]+(?:[\.,][0-9]+)?(?:\s*(?:€|eur|\$))?|[A-Za-z0-9_\-]{3,25})', re.IGNORECASE),
-    re.compile(r'🌷\s*(?:(?:ال)?قسيمـ?ة\s*(?:البـ?ائع|المتجر)?|(?:كوبون|كود)\s*(?:المتجر|البائع)|coupon\s*(?:vendeur|boutique)|store\s*coupon)\s*[:：]?\s*(?:<code>|\*\*|`)*([0-9]+(?:[\.,][0-9]+)?\s*[\$€]?|[A-Za-z0-9_\-]{3,25})', re.IGNORECASE),
+    re.compile(r'🌷\s*(?:(?:ال)?قس[ييب]مـ?[ةه]\s*(?:البـ?ائع|المتجر)?|(?:كوبون|كود)\s*(?:المتجر|البائع)|coupon\s*(?:vendeur|boutique)|store\s*coupon)\s*[:：]?\s*(?:<code>|\*\*|`)*([0-9]+(?:[\.,][0-9]+)?\s*[\$€]?|[A-Za-z0-9_\-]{3,25})', re.IGNORECASE),
 ]
 
 
@@ -448,6 +448,25 @@ def extract_prices(text: str) -> Tuple[Optional[float], Optional[float]]:
         # Default USD
         return val, round(val * eur_rate, 2)
 
+    # Pre-filter obvious coupon / seller-voucher / discount-tier lines so voucher amounts
+    # (e.g. "احجز قسيمة البائع 5 دولار" or typo "قسبمة البائع") are never mistaken for prices.
+    def _is_non_price_coupon_line(raw_line: str) -> bool:
+        lc = raw_line.strip().lower()
+        if not lc:
+            return True
+        if any(p in lc for p in ["السعر", "سعر", "القطعة", "الحبة", "prix", "price", "precio", "prezzo"]):
+            return False
+        if re.search(r'(?:كوبون|كود|coupon|code|voucher|قس[ييب]م[ةه]|^\s*(?:ال)?خصم\b|البائع|المتجر|vendeur|boutique|collect|تحصيل)', lc):
+            return True
+        if re.search(r'\d+\s*/\s*\d+', lc):
+            return True
+        if re.search(r'^\s*(?:تخفيض|خصم|وفر|توفير)\s*[\$💲€]?[0-9]+(?:\.[0-9]+)?[\$💲€]?\s*(?:على|لكل|pour|sur)', lc):
+            return True
+        return False
+
+    non_coupon_lines = [ln for ln in text.splitlines() if not _is_non_price_coupon_line(ln)]
+    price_search_text = "\n".join(non_coupon_lines)
+
     # Priority 1: High-confidence discounted / coin / post-coupon / final prices
     discounted_price_patterns = [
         # Coins / Points discounts: 'السعر بعد العملات : 0.60$' or 'السعر في خانة العملات : 0.60$' or 'بالنقاط 0.60$'
@@ -477,7 +496,7 @@ def extract_prices(text: str) -> Tuple[Optional[float], Optional[float]]:
     ]
 
     for p in discounted_price_patterns:
-        m = p.search(text)
+        m = p.search(price_search_text)
         if m:
             u, e = _parse_candidate_price(m.group(1), m.group(0))
             if u is not None:
@@ -491,9 +510,9 @@ def extract_prices(text: str) -> Tuple[Optional[float], Optional[float]]:
             r'[\s:：\-–=ـ•*~|]*[\$💲€]?\s*([0-9]+(?:[\.,][0-9]{1,2})?)\s*([\$💲€]|usd|eur|euro|euros|دولار|دج|د\.ج|da|dzd)?',
             re.IGNORECASE
         ),
-        # Multi-pack price: 'سعر 3 قطع: 28.85$' or 'سعر ثلاث قطع 13.2$' or 'سعر 3 حبات: 24$'
+        # Multi-pack price: 'السعر 2 حبات: 24$' or 'سعر 3 قطع: 28.85$' or 'سعر ثلاث قطع 13.2$'
         re.compile(
-            r'(?<!\S)(?:سعر|prix\s*(?:de)?)\s*(?:[0-9]+|ثلاث|أربع|اربع|خمس|ست|سبع|ثمان|تسع|عشر|قطعتين|حبتين)\s+(?:قطع|حبات|منتجات|حبة|قطعة)'
+            r'(?<!\S)(?:(?:ال)?سعر|prix\s*(?:de)?)\s*(?:[0-9]+|اثنين|ثلاث|أربع|اربع|خمس|ست|سبع|ثمان|تسع|عشر|قطعتين|حبتين)\s+(?:قطع|حبات|منتجات|حبة|قطعة)'
             r'[\s:：\-–=ـ•*~|]*[\$💲€]?\s*([0-9]+(?:[\.,][0-9]{1,2})?)\s*([\$💲€]|usd|eur|euro|euros|دولار|دج|د\.ج|da|dzd)?',
             re.IGNORECASE
         ),
@@ -502,7 +521,9 @@ def extract_prices(text: str) -> Tuple[Optional[float], Optional[float]]:
             r'(?<!كان\s)(?<!كان\sب)(?<!كان\sبـ)(?<!كانت\s)(?<!كانت\sب)(?<!كانت\sبـ)(?<!بدل\s)(?<!بدل\sب)(?<!بدل\sبـ)(?<!عوض\s)(?<!من\s)'
             r'(?:ا+لسعر|ا+لسعــــر|\bسعر|\bprix(?:\s*paypal)?|\bprecio(?:\s*paypal)?|\bprezzo(?:\s*paypal)?|\bprice|\bبسعر)'
             r'(?!\s*(?:القديم|السابق|قبل|الأصلي|الاصلي|العادي|بدون))'
-            r'[\s:：\-–=ـ•*~|]*[\$💲€]?\s*([0-9]+(?:[\.,][0-9]{1,2})?)\s*([\$💲€]|usd|eur|euro|euros|دولار|دج|د\.ج|da|dzd)?',
+            r'[\s:：\-–=ـ•*~|]*[\$💲€]?\s*([0-9]+(?:[\.,][0-9]{1,2})?)'
+            r'(?!\s*(?:قطع|قطعة|حبات|حبة|gb|tb|mah|hz|mm|cm|w\b))'
+            r'\s*([\$💲€]|usd|eur|euro|euros|دولار|دج|د\.ج|da|dzd)?',
             re.IGNORECASE
         ),
         # 'بـ 0.60$' or 'ب 0.60$' when at start of line or following whitespace/emoji (not after كان/كانت/بدل/عوض)
@@ -515,35 +536,26 @@ def extract_prices(text: str) -> Tuple[Optional[float], Optional[float]]:
     ]
 
     for p in explicit_price_patterns:
-        m = p.search(text)
+        m = p.search(price_search_text)
         if m:
             u, e = _parse_candidate_price(m.group(1), m.group(0))
             if u is not None:
                 return u, e
 
-    # Priority 3: Line-by-line filtering of obvious tiers/codes, followed by currency pattern match
+    # Priority 3: Line-by-line filtering of old-price lines, followed by currency pattern match
     filtered_lines = []
-    for line in text.splitlines():
+    for line in price_search_text.splitlines():
         lc = line.strip().lower()
         if not lc:
             continue
         # Skip pure old price lines
         if any(w in lc for w in ["السعر القديم", "السعر السابق", "سعر سابق", "سعر قديم", "كان بسعر", "بدل من", "بدل ", "السعر الأصلي", "السعر الاصلي", "prix d'origine", "ancien prix"]):
             continue
-        # Skip coupon tier lines like 'كوبون 2/15$ : OTPRD02' or 'code 5/30$' unless the line also has an explicit price indicator
-        if re.search(r'\d+\s*/\s*\d+', lc) and not any(p in lc for p in ["السعر", "سعر", "القطعة", "الحبة", "prix", "price"]):
-            continue
-        # Skip single-value coupon / code / discount-rule lines like 'كوبون جديد 30$ شغال : OTSBF30' or 'الخصم: 66$ على طلبات 405$'
-        if re.search(r'(?:كوبون|كود|coupon|code|قسيمة|^\s*الخصم\b)', lc) and not any(p in lc for p in ["السعر", "سعر", "القطعة", "الحبة", "prix", "price"]):
-            continue
-        # Skip store discount promo tier lines like 'تخفيض 1$ على 6 منتجات'
-        if re.search(r'^\s*(?:تخفيض|خصم|وفر|توفير)\s*[\$💲€]?[0-9]+(?:\.[0-9]+)?[\$💲€]?\s*(?:على|لكل|pour|sur)', lc):
-            continue
         filtered_lines.append(line)
 
     clean_text = "\n".join(filtered_lines)
 
-    # Search for explicit currency tagged prices in cleaned text
+    # Search for explicit currency tagged prices in cleaned text (including 💵 / 💰 on same or next line)
     currency_patterns = [
         re.compile(r'([0-9]+(?:[\.,][0-9]{1,2})?)\s*(?:دج|د\.ج|da|dzd)\b', re.IGNORECASE),
         re.compile(r'([0-9]+(?:[\.,][0-9]{1,2})?)\s*€', re.IGNORECASE),
@@ -551,6 +563,7 @@ def extract_prices(text: str) -> Tuple[Optional[float], Optional[float]]:
         re.compile(r'([0-9]+(?:[\.,][0-9]{1,2})?)\s*(?:EUR|euro|euros)\b', re.IGNORECASE),
         re.compile(r'[\$💲]\s*([0-9]+(?:[\.,][0-9]{1,2})?)', re.IGNORECASE),
         re.compile(r'([0-9]+(?:[\.,][0-9]{1,2})?)\s*[\$💲]', re.IGNORECASE),
+        re.compile(r'([0-9]+(?:[\.,][0-9]{1,2})?)\s*(?:[\r\n]\s*)?[💵💰]', re.IGNORECASE),
         re.compile(r'([0-9]+(?:[\.,][0-9]{1,2})?)\s*(?:USD|دولار)\b', re.IGNORECASE),
         re.compile(r'(?:USD|دولار)\s*([0-9]+(?:[\.,][0-9]{1,2})?)', re.IGNORECASE),
     ]
@@ -953,7 +966,7 @@ def extract_seller_coupon(text: str) -> Optional[str]:
 
     # 1. Combined amount and code: e.g. "احجز كوبون المتجر 8$ KR0864" or "حصل قسيمة البائع $80: T0F4TZ"
     p_combined = re.search(
-        r'(?:حصل\s*|احجز\s*)?(?:قسيمة|كوبون|كود)\s*(?:البائع|المتجر|خاصة\s*بالمتجر|store\s*coupon|seller\s*coupon)'
+        r'(?:حصل\s*|إ?حجز\s*)?(?:قس[ييب]م[ةه]|كوبون|كود)\s*(?:البائع|المتجر|خاصة\s*بالمتجر|store\s*coupon|seller\s*coupon)'
         r'[\s:：\-=ـ_•*~|()✅🔥👉✔️🌷🙏\+💵💰🎁\r\n]*'
         r'[$]?\s*([0-9]+(?:\.[0-9]+)?)\s*[$]?'
         r'[\s:：\-=ـ_•*~|()✅🔥👉✔️🌷🙏\+💵💰🎁\r\n]+'
@@ -977,7 +990,7 @@ def extract_seller_coupon(text: str) -> Optional[str]:
 
     # 2. Code only: e.g. "🎁💰احجز كوبون المتجر 💵:\nKR0864"
     p_code = re.search(
-        r'(?:حصل\s*|احجز\s*)?(?:قسيمة|كوبون|كود)\s*(?:البائع|المتجر|خاصة\s*بالمتجر|store\s*coupon|seller\s*coupon)'
+        r'(?:حصل\s*|إ?حجز\s*)?(?:قس[ييب]م[ةه]|كوبون|كود)\s*(?:البائع|المتجر|خاصة\s*بالمتجر|store\s*coupon|seller\s*coupon)'
         r'[\s:：\-=ـ_•*~|()✅🔥👉✔️🌷🙏\+💵💰🎁\r\n]+'
         r'([A-Za-z][A-Za-z0-9_-]{3,24})',
         norm,
