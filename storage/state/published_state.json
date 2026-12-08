@@ -1437,7 +1437,7 @@
     "1005013137396211": 1792191325.4876726,
     "1005012575455222": 1796160371.0953157,
     "1005013096683979": 1795639824.2945144,
-    "1005012398164621": 1796728465.2392552,
+    "1005012398164621": 1796743036.7794738,
     "9998883879": 1792283879.5049274,
     "9998884227": 1792284227.7376266,
     "9998884838": 1792284838.8772714,
@@ -4319,7 +4319,7 @@
     "KingSpec DDR5 RGB RAM 16GBX2 6000 MHz": 1793441302.3527575,
     "ViVO iQOO Neo 11 Ultra 12/256": 1796054817.5490806,
     "VIVO X200 Pro 12/256": 1793441338.6619778,
-    "HONOR 600S 8/256": 1793441343.47375,
+    "HONOR 600S 8/256": 1796743036.7794738,
     "OnePlus Turbo 6X Pro 8/128": 1795650497.61249,
     "Soundcore by Anker Life Q30 Hybrid Active Noise Cancelling Headphones": 1793448587.6507976,
     "بروجكتور Magcubic HY300 max – أوتو فوكس، Android 14، إضاءة 400 ANSI": 1793448612.7938895,
@@ -5389,7 +5389,6 @@
     "HUION Note 2-in-1 Digital Notebook Drawing Tablet With": 1796742138.6255136
   },
   "published_post_keys": [
-    "zedstoreonline:40788",
     "zedstoreonline:40789",
     "bnddeals:51426",
     "zedstoreonline:40790",
@@ -6388,11 +6387,12 @@
     "aniscoupons:36566",
     "aniscoupons:36567",
     "aniscoupons:36568",
-    "aniscoupons:36569"
+    "aniscoupons:36569",
+    "zedstoreonline:41526"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796742683.3263438,
+  "last_run_time": 1796743036.7794738,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6419,8 +6419,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41525,
-      "last_check_time": 1796741776.541561
+      "last_message_id": 41526,
+      "last_check_time": 1796743038.9098096
     },
     "aniscoupons": {
       "last_message_id": 36569,
@@ -6667,7 +6667,7 @@
     "1005012826843176": 60.1,
     "1005012150344482": 16.8,
     "1005006678195057": 32.62,
-    "1005012398164621": 318.16,
+    "1005012398164621": 318.0,
     "1005013400815566": 12.4,
     "1005013379632301": 4.32,
     "1005004683413179": 1.9,
@@ -47075,6 +47075,16 @@
       "price": 19.2,
       "timestamp": 1796742683.3263438,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41526": {
+      "channel_msg_id": 4953,
+      "product_id": "1005012398164621",
+      "title": "HONOR 600S 8/256",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41526,
+      "price": 318.0,
+      "timestamp": 1796743036.7794738,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47083,17 +47093,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796742686.5210888,
+    "last_deal_post_time": 1796743041.2344768,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796742848.9753973,
+    "last_sweep_time": 1796743072.5907016,
     "last_sweep_times": {
-      "algeria": 1796742844.4504163,
-      "france": 1796742848.9753973
+      "algeria": 1796743041.1771762,
+      "france": 1796743072.5907016
     },
     "last_deal_post_times": {
-      "algeria": 1796742686.5210888
+      "algeria": 1796743041.2344768
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -47410,7 +47420,7 @@
     "1005012150344482": "zedstoreonline",
     "1005012545304504": "lodydeals",
     "1005010385663278": "aniscoupons",
-    "1005012398164621": "aniscoupons",
+    "1005012398164621": "zedstoreonline",
     "9998883879": "test_channel",
     "9998884227": "test_channel",
     "9998884838": "test_channel",
@@ -52488,6 +52498,11 @@
         "channel": "aniscoupons",
         "ts": 1796728460.348289,
         "price": 318.16
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796743024.3610458,
+        "price": 318.0
       }
     ],
     "1005009460475870": [
