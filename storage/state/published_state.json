@@ -2023,7 +2023,7 @@
     "1005013383203760": 1795338775.7608411,
     "1005010121796649": 1795339323.7288988,
     "1005008850261694": 1795806576.0435193,
-    "32847542727": 1796658070.2427936,
+    "32847542727": 1796718730.0684853,
     "COUPONS_67c5d85c35f4": 1795768421.2739522,
     "COUPONS_67c5d85c": 1795768421.328644,
     "COUPONS_Black Friday & Cyber Monday": 1795768421.328644,
@@ -5310,7 +5310,7 @@
     "⚠️ اذا شحنولك بالبريد الإمراتي راهي الحالة مطولة هذا وين راه": 1796485798.9439235,
     "✔️كـــوبونـــات خـــاصــة بتخفيضـــات GIFT Season .": 1796489401.110003,
     "⭕️ التذكير اليومي بجمع العملات 🔝": 1796563021.0697207,
-    "KingSpec DDR4 16GB 2666Mhz": 1796658070.2427936,
+    "KingSpec DDR4 16GB 2666Mhz": 1796718730.0684853,
     "أفضل صفقة في MOUSE حالياً🖱️": 1796632337.3616183,
     "Oreton 1 TB SATA": 1796632693.9786541,
     "NOTHING CMF WATCH 3 Pro": 1796632702.218811,
@@ -5347,7 +5347,6 @@
     "Essager Mini 30W Typ C": 1796717826.99104
   },
   "published_post_keys": [
-    "aniscoupons:35728",
     "lodydeals:46948",
     "aniscoupons:35729",
     "aniscoupons:35730",
@@ -6346,11 +6345,12 @@
     "aniscoupons:36519",
     "aniscoupons:36520",
     "aniscoupons:36521",
-    "zedstoreonline:41500"
+    "zedstoreonline:41500",
+    "aniscoupons:36523"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796718371.3764877,
+  "last_run_time": 1796718730.0684853,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6381,8 +6381,8 @@
       "last_check_time": 1796718373.468204
     },
     "aniscoupons": {
-      "last_message_id": 36521,
-      "last_check_time": 1796718192.3279047
+      "last_message_id": 36523,
+      "last_check_time": 1796718732.2185335
     },
     "bnddeals": {
       "last_message_id": 51544,
@@ -7165,7 +7165,7 @@
     "1005013383203760": 186.7,
     "1005010121796649": 217.8,
     "1005008850261694": 22.8,
-    "32847542727": 71.31,
+    "32847542727": 66.47,
     "1005013612885095": 73.07,
     "1005009120961416": 212.0,
     "1005006460821282": 7.7,
@@ -46584,6 +46584,16 @@
       "price": 5.0,
       "timestamp": 1796718371.3764877,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36523": {
+      "channel_msg_id": 4907,
+      "product_id": "32847542727",
+      "title": "KingSpec DDR4 16GB 2666Mhz",
+      "channel": "aniscoupons",
+      "source_msg_id": 36523,
+      "price": 66.47,
+      "timestamp": 1796718730.0684853,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46592,17 +46602,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796718375.5815423,
+    "last_deal_post_time": 1796718733.3217483,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796718550.6732447,
+    "last_sweep_time": 1796718737.3339627,
     "last_sweep_times": {
-      "algeria": 1796718546.0959756,
-      "france": 1796718550.6732447
+      "algeria": 1796718733.2570655,
+      "france": 1796718737.3339627
     },
     "last_deal_post_times": {
-      "algeria": 1796718375.5815423
+      "algeria": 1796718733.3217483
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47500,7 +47510,7 @@
     "1005013383203760": "aniscoupons",
     "1005010121796649": "aniscoupons",
     "1005008850261694": "bnddeals",
-    "32847542727": "lodydeals",
+    "32847542727": "aniscoupons",
     "COUPONS_67c5d85c35f4": "zedstoreonline",
     "1005013612885095": "ecksdeal",
     "1005009120961416": "aniscoupons",
@@ -49247,7 +49257,7 @@
     "⚠️ اذا شحنولك بالبريد الإمراتي راهي الحالة مطولة هذا وين راه": "ecksdeal",
     "✔️كـــوبونـــات خـــاصــة بتخفيضـــات GIFT Season .": "zedstoreonline",
     "⭕️ التذكير اليومي بجمع العملات 🔝": "lodydeals",
-    "KingSpec DDR4 16GB 2666Mhz": "lodydeals",
+    "KingSpec DDR4 16GB 2666Mhz": "aniscoupons",
     "أفضل صفقة في MOUSE حالياً🖱️": "bnddeals",
     "Oreton 1 TB SATA": "aniscoupons",
     "NOTHING CMF WATCH 3 Pro": "bnddeals",
@@ -51764,6 +51774,13 @@
         "channel": "zedstoreonline",
         "ts": 1796718367.3320181,
         "price": 5.0
+      }
+    ],
+    "32847542727": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796718727.0711606,
+        "price": 66.47
       }
     ]
   },
