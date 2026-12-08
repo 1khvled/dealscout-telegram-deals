@@ -1942,7 +1942,7 @@
     "1005010218815499": 1796329031.196366,
     "1005011897409757": 1794593403.339319,
     "1005013203288194": 1796215092.2247682,
-    "1005010305059795": 1796235436.174134,
+    "1005010305059795": 1796766246.4688897,
     "1005013078612320": 1795256152.5715585,
     "1005007010612283": 1794599454.461018,
     "1005010788231460": 1794604060.7762444,
@@ -4887,7 +4887,7 @@
     "ماوس فخم Logitech G502 Hero": 1794591008.1982286,
     "ماوس لاسلكي Delux M800 Mini Series": 1796249118.1559148,
     "Lexar V400 USB3.0 64GB": 1794593403.339319,
-    "HAYLOU S40 ANC Wireless": 1796043263.4379387,
+    "HAYLOU S40 ANC Wireless": 1796766246.4688897,
     "CUSU Memory DDR5 (16GB) 6000MHz": 1796299701.7518456,
     "Realme 15 Pro (12/512GB)": 1794998227.2322433,
     "MAONO T1 Plus Dual-Capsule Wireless Lavalier Microphone Lapel Microphone": 1794599278.9506347,
@@ -5413,7 +5413,6 @@
     "HECATE by Edifier G30 II Gaming Headset": 1796758709.257917
   },
   "published_post_keys": [
-    "zedstoreonline:40798",
     "aniscoupons:35772",
     "zedstoreonline:40799",
     "aniscoupons:35773",
@@ -6412,11 +6411,12 @@
     "aniscoupons:36585",
     "ecksdeal:6246",
     "aniscoupons:36586",
-    "zedstoreonline:41537"
+    "zedstoreonline:41537",
+    "zedstoreonline:41538"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796766069.4271839,
+  "last_run_time": 1796766246.4688897,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6246,
@@ -6443,12 +6443,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41537,
-      "last_check_time": 1796766071.5738938
+      "last_message_id": 41538,
+      "last_check_time": 1796766248.5999181
     },
     "aniscoupons": {
-      "last_message_id": 36586,
-      "last_check_time": 1796761213.898921
+      "last_message_id": 36587,
+      "last_check_time": 1796766251.1473436
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -7137,7 +7137,7 @@
     "1005010218815499": 13.0,
     "1005011897409757": 7.07,
     "1005013203288194": 346.3,
-    "1005010305059795": 27.59,
+    "1005010305059795": 27.3,
     "1005013078612320": 23.6,
     "1005007010612283": 23.2,
     "1005010788231460": 178.4,
@@ -47284,6 +47284,16 @@
       "price": 10.2,
       "timestamp": 1796766069.4271839,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41538": {
+      "channel_msg_id": 4971,
+      "product_id": "1005010305059795",
+      "title": "HAYLOU S40 ANC Wireless",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41538,
+      "price": 27.3,
+      "timestamp": 1796766246.4688897,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47292,17 +47302,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796766073.9362988,
+    "last_deal_post_time": 1796766252.3070781,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796766078.6992342,
+    "last_sweep_time": 1796766256.5600567,
     "last_sweep_times": {
-      "algeria": 1796766073.870361,
-      "france": 1796766078.6992342
+      "algeria": 1796766252.2450442,
+      "france": 1796766256.5600567
     },
     "last_deal_post_times": {
-      "algeria": 1796766073.9362988
+      "algeria": 1796766252.3070781
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48105,7 +48115,7 @@
     "1005010218815499": "aniscoupons",
     "1005011897409757": "lodydeals",
     "1005013203288194": "aniscoupons",
-    "1005010305059795": "aniscoupons",
+    "1005010305059795": "zedstoreonline",
     "1005013078612320": "zedstoreonline",
     "1005007010612283": "zedstoreonline",
     "1005010788231460": "zedstoreonline",
@@ -50811,7 +50821,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35804",
     "aniscoupons:35805",
     "aniscoupons:35806",
     "bnddeals:51443",
@@ -51810,7 +51819,8 @@
     "zedstoreonline:41534",
     "aniscoupons:36578",
     "aniscoupons:36582",
-    "zedstoreonline:41536"
+    "zedstoreonline:41536",
+    "aniscoupons:36587"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -52501,11 +52511,6 @@
     ],
     "1005007916078341": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1796722869.842412,
-        "price": 52.0
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1796758145.4747074,
         "price": 52.6
@@ -52523,13 +52528,6 @@
         "channel": "aniscoupons",
         "ts": 1796723592.7306283,
         "price": 16.44
-      }
-    ],
-    "1005007010638019": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796722872.291919,
-        "price": 6.42
       }
     ],
     "1005011824838108": [
@@ -52740,6 +52738,18 @@
         "channel": "zedstoreonline",
         "ts": 1796766066.0227041,
         "price": 10.2
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796766250.9243777,
+        "price": 10.26
+      }
+    ],
+    "1005010305059795": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796766242.8891084,
+        "price": 27.3
       }
     ]
   },
