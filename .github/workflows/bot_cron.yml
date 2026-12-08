@@ -2,9 +2,9 @@ name: AliExpress Deals Telegram Bot
 
 on:
   schedule:
-    # 11.11 Shopping Festival: Active every 5 minutes around the clock
-    - cron: '*/5 * * * *'
-  workflow_dispatch: # Allows manual trigger from GitHub UI anytime
+    # Backup safety-net watchdog: runs only if primary AWS trigger had no completed run in 12 mins
+    - cron: '*/15 * * * *'
+  workflow_dispatch: # Primary trigger from AWS EventBridge or manual dispatch anytime
     inputs:
       force:
         description: 'Force post deals immediately bypassing cooldown'
@@ -22,11 +22,50 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  run-deals-collector:
-    # Phase-2 interlock: once AWS owns the schedule, set the repository
-    # variable DEALSCOUT_RUNTIME=aws. Manual dispatch still works.
-    if: vars.DEALSCOUT_RUNTIME != 'aws' || github.event_name == 'workflow_dispatch'
+  backup-guard:
+    if: github.event_name == 'schedule' && vars.DEALSCOUT_RUNTIME == 'aws'
     runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      run_collector: ${{ steps.check.outputs.run_collector }}
+    steps:
+      - name: Check whether AWS trigger ran recently
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN_NEEDED=$(python3 - <<'PY'
+          from datetime import datetime, timezone
+          import json, os, urllib.request
+
+          repo = os.environ["GITHUB_REPOSITORY"]
+          req = urllib.request.Request(
+              f"https://api.github.com/repos/{repo}/actions/workflows/bot_cron.yml/runs?status=completed&per_page=3",
+              headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}", "Accept": "application/vnd.github+json"},
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=15) as r:
+                  runs = json.loads(r.read()).get("workflow_runs", [])
+              success_runs = [x for x in runs if x.get("conclusion") == "success"]
+              if not success_runs:
+                  print("true")
+              else:
+                  dt = datetime.fromisoformat(success_runs[0]["updated_at"].replace("Z", "+00:00"))
+                  age = (datetime.now(timezone.utc) - dt).total_seconds()
+                  print("true" if age > 720 else "false")
+          except Exception:
+              print("true")
+          PY
+          )
+          echo "run_collector=$RUN_NEEDED" >> "$GITHUB_OUTPUT"
+          echo "Backup schedule run_collector=$RUN_NEEDED"
+
+  run-deals-collector:
+    needs: backup-guard
+    # Run immediately on workflow_dispatch or non-AWS runtime; otherwise only when backup-guard detects >12m gap.
+    if: ${{ !cancelled() && (github.event_name == 'workflow_dispatch' || vars.DEALSCOUT_RUNTIME != 'aws' || needs.backup-guard.outputs.run_collector == 'true') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
     permissions:
       contents: write
 
@@ -69,9 +108,9 @@ jobs:
         run: |
           set -o pipefail
           if [ "${{ github.event.inputs.force }}" = "true" ]; then
-            python scripts/post_recent_deals.py --force 2>&1 | tee "$RUNNER_TEMP/algeria.log"
+            timeout 300s python scripts/post_recent_deals.py --force 2>&1 | tee "$RUNNER_TEMP/algeria.log"
           else
-            python scripts/post_recent_deals.py 2>&1 | tee "$RUNNER_TEMP/algeria.log"
+            timeout 300s python scripts/post_recent_deals.py 2>&1 | tee "$RUNNER_TEMP/algeria.log"
           fi
 
       - name: Run France Deals Publisher (@francedealsdz)
@@ -92,9 +131,9 @@ jobs:
         run: |
           set -o pipefail
           if [ "${{ github.event.inputs.force }}" = "true" ]; then
-            python scripts/post_france_deals.py --force 2>&1 | tee "$RUNNER_TEMP/france.log"
+            timeout 300s python scripts/post_france_deals.py --force 2>&1 | tee "$RUNNER_TEMP/france.log"
           else
-            python scripts/post_france_deals.py 2>&1 | tee "$RUNNER_TEMP/france.log"
+            timeout 300s python scripts/post_france_deals.py 2>&1 | tee "$RUNNER_TEMP/france.log"
           fi
 
       - name: Send test admin alert (manual verification)
