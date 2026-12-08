@@ -1784,7 +1784,7 @@
     "1005008366962319": 1796659150.7121665,
     "1005005058037424": 1793779907.9964287,
     "1005012946895000": 1793793714.105913,
-    "1005012150344482": 1795943398.4710503,
+    "1005012150344482": 1796768949.1545691,
     "1005006972551834": 1793793774.6743867,
     "1005010169268165": 1795880491.1723037,
     "1005010702038861": 1794935200.9462438,
@@ -4656,7 +4656,7 @@
     "HONOR PAD X8A 4/64GB": 1793908989.4952903,
     "Magcubic HY300 Pro Projector": 1795290161.6076646,
     "CUSU SSD SATA3": 1793913777.3174822,
-    "Haylou Solar NEO 2 Amoled": 1795943398.4710503,
+    "Haylou Solar NEO 2 Amoled": 1796768949.1545691,
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones": 1794313321.761044,
     "HAYLOU Solar Ultra GPS": 1796639887.2993274,
     "NOTHING Watch 3 Pro": 1795943415.1311107,
@@ -5417,7 +5417,6 @@
     "HAYLOU Velo Smartwatch with 1.96\" AMOLED Display Bluetooth Call 100+": 1796766615.0943077
   },
   "published_post_keys": [
-    "lodydeals:46963",
     "lodydeals:46965",
     "lodydeals:46966",
     "lodydeals:46967",
@@ -6416,11 +6415,12 @@
     "lodydeals:47250",
     "lodydeals:47251",
     "lodydeals:47252",
-    "zedstoreonline:41544"
+    "zedstoreonline:41544",
+    "zedstoreonline:41545"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796768772.1106284,
+  "last_run_time": 1796768949.1545691,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6246,
@@ -6447,8 +6447,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41544,
-      "last_check_time": 1796768774.2170985
+      "last_message_id": 41545,
+      "last_check_time": 1796768951.3168366
     },
     "aniscoupons": {
       "last_message_id": 36601,
@@ -6693,7 +6693,7 @@
     "1005012751475098": 2.28,
     "1005012545304504": 123.1,
     "1005012826843176": 60.1,
-    "1005012150344482": 16.8,
+    "1005012150344482": 18.1,
     "1005006678195057": 32.62,
     "1005012398164621": 318.0,
     "1005013400815566": 12.4,
@@ -47389,6 +47389,16 @@
       "price": 17.0,
       "timestamp": 1796768772.1106284,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41545": {
+      "channel_msg_id": 4981,
+      "product_id": "1005012150344482",
+      "title": "Haylou Solar NEO 2 Amoled",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41545,
+      "price": 18.1,
+      "timestamp": 1796768949.1545691,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47397,17 +47407,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796768776.4241207,
+    "last_deal_post_time": 1796768954.0329564,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796768780.9957523,
+    "last_sweep_time": 1796768958.1652796,
     "last_sweep_times": {
-      "algeria": 1796768776.374425,
-      "france": 1796768780.9957523
+      "algeria": 1796768953.9581597,
+      "france": 1796768958.1652796
     },
     "last_deal_post_times": {
-      "algeria": 1796768776.4241207
+      "algeria": 1796768954.0329564
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -52837,6 +52847,13 @@
         "channel": "zedstoreonline",
         "ts": 1796768768.7548523,
         "price": 17.0
+      }
+    ],
+    "1005012150344482": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796768945.8414648,
+        "price": 18.1
       }
     ]
   },

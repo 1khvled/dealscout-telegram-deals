@@ -28,8 +28,8 @@
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 898,
-      "published": 700,
+      "seen": 899,
+      "published": 701,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -72,8 +72,8 @@
       "ewma": 0.9994
     },
     "home": {
-      "seen": 151,
-      "published": 143,
+      "seen": 152,
+      "published": 144,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,18 +91,6 @@
     }
   },
   "product_prices": {
-    "1005007869955343": [
-      37.5,
-      37.5,
-      37.5,
-      37.5,
-      37.5,
-      34.92,
-      35.9,
-      35.9,
-      35.9,
-      35.9
-    ],
     "1005007805638431": [
       21.2,
       21.7,
@@ -2592,26 +2580,21 @@
     ],
     "1005009104334975": [
       10.64
+    ],
+    "1005012150344482": [
+      18.1
     ]
   },
   "counters": {
-    "scored": 2871,
-    "verdict_publish": 2772,
+    "scored": 2872,
+    "verdict_publish": 2773,
     "verdict_hold": 98,
     "verdict_skip": 1,
-    "published": 2442,
+    "published": 2443,
     "skipped": 0
   },
-  "score_sum": 211854.06,
+  "score_sum": 211924.17,
   "recent_decisions": [
-    {
-      "ts": 1796320925,
-      "channel": "ecksdeal",
-      "category": "audio",
-      "product_id": "1005012965284882",
-      "score": 83.33,
-      "verdict": "publish"
-    },
     {
       "ts": 1796320938,
       "channel": "ecksdeal",
@@ -4203,7 +4186,15 @@
       "product_id": "1005011748000554",
       "score": 60.15,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796768945,
+      "channel": "zedstoreonline",
+      "category": "home",
+      "product_id": "1005012150344482",
+      "score": 70.11,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796768772.1915643
+  "updated_at": 1796768949.2787628
 }
