@@ -22,14 +22,14 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 360,
-      "published": 320,
+      "seen": 361,
+      "published": 321,
       "skipped": 0,
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 897,
-      "published": 699,
+      "seen": 898,
+      "published": 700,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1098,
-      "published": 995,
+      "seen": 1099,
+      "published": 996,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -72,8 +72,8 @@
       "ewma": 0.9994
     },
     "home": {
-      "seen": 150,
-      "published": 142,
+      "seen": 151,
+      "published": 143,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,16 +91,6 @@
     }
   },
   "product_prices": {
-    "1005009460475870": [
-      6.7,
-      6.7,
-      5.6,
-      5.6,
-      5.6,
-      5.6,
-      6.5,
-      6.6
-    ],
     "1005007869955343": [
       37.5,
       37.5,
@@ -1203,7 +1193,8 @@
     ],
     "1005011748000554": [
       17.8,
-      14.0
+      14.0,
+      17.0
     ],
     "1005007721842895": [
       1.21
@@ -2598,34 +2589,21 @@
     ],
     "1005006581583862": [
       19.0
+    ],
+    "1005009104334975": [
+      10.64
     ]
   },
   "counters": {
-    "scored": 2869,
-    "verdict_publish": 2771,
-    "verdict_hold": 97,
+    "scored": 2871,
+    "verdict_publish": 2772,
+    "verdict_hold": 98,
     "verdict_skip": 1,
-    "published": 2440,
+    "published": 2442,
     "skipped": 0
   },
-  "score_sum": 211740.82,
+  "score_sum": 211854.06,
   "recent_decisions": [
-    {
-      "ts": 1796320752,
-      "channel": "ecksdeal",
-      "category": "other",
-      "product_id": "1005013154935332",
-      "score": 85.19,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796320758,
-      "channel": "ecksdeal",
-      "category": "audio",
-      "product_id": "1005012790844974",
-      "score": 72.27,
-      "verdict": "publish"
-    },
     {
       "ts": 1796320925,
       "channel": "ecksdeal",
@@ -4209,7 +4187,23 @@
       "product_id": "1005009390995992",
       "score": 72.01,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796768760,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005009104334975",
+      "score": 53.09,
+      "verdict": "hold"
+    },
+    {
+      "ts": 1796768768,
+      "channel": "zedstoreonline",
+      "category": "home",
+      "product_id": "1005011748000554",
+      "score": 60.15,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796768231.460487
+  "updated_at": 1796768772.1915643
 }

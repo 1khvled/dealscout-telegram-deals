@@ -1771,7 +1771,7 @@
     "1005012099740266": 1795290151.521564,
     "1005010462111234": 1793707161.4322476,
     "1005006026842392": 1793707779.0330126,
-    "1005011748000554": 1795806207.848745,
+    "1005011748000554": 1796768772.1106284,
     "COUPONS_gen": 1793728683.0472453,
     "COUPONS_11.11 Global Shopping Festival Main Sale": 1794935379.010957,
     "1005009111757092": 1793728859.1630292,
@@ -1884,7 +1884,7 @@
     "1005012083833079": 1794432872.6767933,
     "1005012292809645": 1796761211.7389567,
     "1005007495712340": 1794475814.3090613,
-    "1005009104334975": 1795806397.1514552,
+    "1005009104334975": 1796768763.410982,
     "1005012474727998": 1794320674.833981,
     "1005006807619368": 1796327595.0519242,
     "1005010653559191": 1796636823.8302295,
@@ -4171,7 +4171,7 @@
     "RYZEN 7 5700X": 1796304912.7773497,
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": 1792160262.8028278,
     "Ⓜ  TCL 60 NXT PAPER 8/256📱": 1792160269.0502243,
-    "HAYLOU Mori Pro ANC": 1796766069.4271839,
+    "HAYLOU Mori Pro ANC": 1796768763.410982,
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones 43dB Adaptive Noise": 1792166326.0335298,
     "HAYLOU Watch Faro Voice Calling Smart Watch": 1792360422.5608404,
     "Redmi Note 12 5G 4/128": 1793543770.1912897,
@@ -4627,7 +4627,7 @@
     "Realme 14T 5G 12/256GB": 1793707168.1519766,
     "Mibro A1 Smartwatch": 1793707779.0330126,
     "Somnambulist SSD 128GB": 1794385424.98073,
-    "HAYLOU Watch 3 AMOLED": 1793793759.2206655,
+    "HAYLOU Watch 3 AMOLED": 1796768772.1106284,
     "CUSU SSD SATA 256GB": 1793728844.5794795,
     "Blackview OSCAL MARINE 2 8/128": 1793728859.1630292,
     "HAYLOU S30 Headphones 43dB": 1794500368.8434355,
@@ -5417,8 +5417,6 @@
     "HAYLOU Velo Smartwatch with 1.96\" AMOLED Display Bluetooth Call 100+": 1796766615.0943077
   },
   "published_post_keys": [
-    "lodydeals:46958",
-    "lodydeals:46962",
     "lodydeals:46963",
     "lodydeals:46965",
     "lodydeals:46966",
@@ -6416,19 +6414,21 @@
     "aniscoupons:36594",
     "lodydeals:47249",
     "lodydeals:47250",
-    "lodydeals:47251"
+    "lodydeals:47251",
+    "lodydeals:47252",
+    "zedstoreonline:41544"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796768231.373017,
+  "last_run_time": 1796768772.1106284,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6246,
       "last_check_time": 1796760854.4160118
     },
     "lodydeals": {
-      "last_message_id": 47251,
-      "last_check_time": 1796768233.4871597
+      "last_message_id": 47252,
+      "last_check_time": 1796768765.514707
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6447,8 +6447,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41543,
-      "last_check_time": 1796767140.5341122
+      "last_message_id": 41544,
+      "last_check_time": 1796768774.2170985
     },
     "aniscoupons": {
       "last_message_id": 36601,
@@ -6985,7 +6985,7 @@
     "1005012099740266": 2.89,
     "1005010462111234": 2.51,
     "1005006026842392": 14.91,
-    "1005011748000554": 14.0,
+    "1005011748000554": 17.0,
     "1005009111757092": 114.9,
     "1005013030365524": 677.0,
     "1005013199719142": 52.75,
@@ -7086,7 +7086,7 @@
     "1005012083833079": 57.9,
     "1005012292809645": 39.1,
     "1005007495712340": 53.24,
-    "1005009104334975": 8.7,
+    "1005009104334975": 10.64,
     "1005012474727998": 14.9,
     "1005006807619368": 6.0,
     "1005010653559191": 9.9,
@@ -47369,6 +47369,26 @@
       "price": 27.36,
       "timestamp": 1796768231.373017,
       "status": "ACTIVE"
+    },
+    "lodydeals:47252": {
+      "channel_msg_id": 4979,
+      "product_id": "1005009104334975",
+      "title": "HAYLOU Mori Pro ANC",
+      "channel": "lodydeals",
+      "source_msg_id": 47252,
+      "price": 10.64,
+      "timestamp": 1796768763.410982,
+      "status": "ACTIVE"
+    },
+    "zedstoreonline:41544": {
+      "channel_msg_id": 4980,
+      "product_id": "1005011748000554",
+      "title": "HAYLOU Watch 3 AMOLED",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41544,
+      "price": 17.0,
+      "timestamp": 1796768772.1106284,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47377,17 +47397,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796768237.0522203,
+    "last_deal_post_time": 1796768776.4241207,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796768590.2743344,
+    "last_sweep_time": 1796768780.9957523,
     "last_sweep_times": {
-      "algeria": 1796768586.3416312,
-      "france": 1796768590.2743344
+      "algeria": 1796768776.374425,
+      "france": 1796768780.9957523
     },
     "last_deal_post_times": {
-      "algeria": 1796768237.0522203
+      "algeria": 1796768776.4241207
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48023,7 +48043,7 @@
     "1005012099740266": "lodydeals",
     "1005010462111234": "lodydeals",
     "1005006026842392": "lodydeals",
-    "1005011748000554": "bnddeals",
+    "1005011748000554": "zedstoreonline",
     "1005009111757092": "lodydeals",
     "1005013030365524": "zedstoreonline",
     "1005013199719142": "ecksdeal",
@@ -48858,7 +48878,7 @@
     "MACHENIKE G5Pro Max SE Gaming Controller With Charging Dock": "aniscoupons",
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": "megaphonna",
     "RYZEN 7 5700X": "aniscoupons",
-    "HAYLOU Mori Pro ANC": "zedstoreonline",
+    "HAYLOU Mori Pro ANC": "lodydeals",
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones 43dB Adaptive Noise": "zedstoreonline",
     "HAYLOU Watch Faro Voice Calling Smart Watch": "couponsglobal",
     "Redmi Note 12 5G 4/128": "lodydeals",
@@ -49310,7 +49330,7 @@
     "Realme 14T 5G 12/256GB": "lodydeals",
     "Mibro A1 Smartwatch": "lodydeals",
     "Somnambulist SSD 128GB": "lodydeals",
-    "HAYLOU Watch 3 AMOLED": "lodydeals",
+    "HAYLOU Watch 3 AMOLED": "zedstoreonline",
     "CUSU SSD SATA 256GB": "lodydeals",
     "Blackview OSCAL MARINE 2 8/128": "lodydeals",
     "HAYLOU S30 Headphones 43dB": "lodydeals",
@@ -52494,13 +52514,6 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005008703989845": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796725384.3836932,
-        "price": 74.8
-      }
-    ],
     "1005010044163415": [
       {
         "channel": "lodydeals",
@@ -52590,20 +52603,6 @@
         "channel": "aniscoupons",
         "ts": 1796741242.4853058,
         "price": 12.42
-      }
-    ],
-    "1005013254642366": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796725030.8426015,
-        "price": 23.51
-      }
-    ],
-    "1005008077441711": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796725386.5692463,
-        "price": 8.0
       }
     ],
     "1005013572353302": [
@@ -52824,6 +52823,20 @@
         "channel": "lodydeals",
         "ts": 1796768227.9456916,
         "price": 27.36
+      }
+    ],
+    "1005009104334975": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796768760.0511887,
+        "price": 10.64
+      }
+    ],
+    "1005011748000554": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796768768.7548523,
+        "price": 17.0
       }
     ]
   },
