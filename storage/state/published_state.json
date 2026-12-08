@@ -2013,7 +2013,7 @@
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1796217065.1704047,
     "1005013497504096": 1796128786.74889,
-    "1005013482874428": 1796646911.5458353,
+    "1005013482874428": 1796740147.2655551,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
     "1005013048908707": 1795183557.3230655,
@@ -4520,7 +4520,7 @@
     "Honor 600 Pro 12/256GB": 1793613121.9226618,
     "HONOR X9D  12/256": 1793613330.7911599,
     "OnePlus 13 12/256": 1795882323.095919,
-    "Blackview Wave 7C 4/64": 1795943428.5853095,
+    "Blackview Wave 7C 4/64": 1796740147.2655551,
     "POCO X8 5G 6/128": 1793613363.4510837,
     "HONOR 600 Lite  8/256": 1793613373.547554,
     "Redmi 17 5G   4/128": 1793613380.753295,
@@ -5381,7 +5381,6 @@
     "57MM THERMAL STICKER PRINTER": 1796734223.5489967
   },
   "published_post_keys": [
-    "zedstoreonline:40781",
     "zedstoreonline:40782",
     "zedstoreonline:40784",
     "aniscoupons:35756",
@@ -6380,11 +6379,12 @@
     "aniscoupons:36559",
     "aniscoupons:36560",
     "zedstoreonline:41521",
-    "aniscoupons:36562"
+    "aniscoupons:36562",
+    "zedstoreonline:41522"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796739442.3538227,
+  "last_run_time": 1796740147.2655551,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6411,8 +6411,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41521,
-      "last_check_time": 1796734405.2930245
+      "last_message_id": 41522,
+      "last_check_time": 1796740149.4008048
     },
     "aniscoupons": {
       "last_message_id": 36563,
@@ -7181,7 +7181,7 @@
     "1005013603023857": 42.14,
     "1005009693337727": 116.4,
     "1005013497504096": 2.5,
-    "1005013482874428": 83.64,
+    "1005013482874428": 83.6,
     "1005013354356242": 11.8,
     "1005013117620640": 61.51,
     "1005013048908707": 276.5,
@@ -46975,6 +46975,16 @@
       "price": 23.7,
       "timestamp": 1796739442.3538227,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41522": {
+      "channel_msg_id": 4944,
+      "product_id": "1005013482874428",
+      "title": "Blackview Wave 7C 4/64",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41522,
+      "price": 83.6,
+      "timestamp": 1796740147.2655551,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46983,17 +46993,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796739445.8271434,
+    "last_deal_post_time": 1796740151.4864013,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796739978.256495,
+    "last_sweep_time": 1796740155.445816,
     "last_sweep_times": {
-      "algeria": 1796739972.7278214,
-      "france": 1796739978.256495
+      "algeria": 1796740151.425284,
+      "france": 1796740155.445816
     },
     "last_deal_post_times": {
-      "algeria": 1796739445.8271434
+      "algeria": 1796740151.4864013
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -47873,7 +47883,7 @@
     "1005013603023857": "lodydeals",
     "1005009693337727": "aniscoupons",
     "1005013497504096": "zedstoreonline",
-    "1005013482874428": "aniscoupons",
+    "1005013482874428": "zedstoreonline",
     "1005013354356242": "zedstoreonline",
     "1005013117620640": "ecksdeal",
     "1005013048908707": "aniscoupons",
@@ -52390,6 +52400,13 @@
         "channel": "aniscoupons",
         "ts": 1796734207.2409828,
         "price": 5.2
+      }
+    ],
+    "1005013482874428": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796740144.5546343,
+        "price": 83.6
       }
     ]
   },
