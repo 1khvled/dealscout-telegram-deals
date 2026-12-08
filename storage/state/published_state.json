@@ -2178,7 +2178,7 @@
     "1005013604778071": 1796718190.1689878,
     "ADHOC_lodydeals_47059": 1796026372.2066145,
     "1005006408136075": 1796200337.7911894,
-    "1005007010638019": 1796654293.9210365,
+    "1005007010638019": 1796722875.659196,
     "1005012654322816": 1796722522.2564828,
     "1005006727606712": 1796030590.2229488,
     "1005013399580025": 1796033167.829848,
@@ -5202,7 +5202,7 @@
     "Baseus 100W Fast Charge With Cable": 1796027107.1956697,
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796661680.198864,
     "KUULAA 35W Mini GaN": 1796071371.9603288,
-    "Baseus 30W GaN PD": 1796636831.4172704,
+    "Baseus 30W GaN PD": 1796722875.659196,
     "KUULAA USB-C 60W 1.2m Cable": 1796030412.7782784,
     "Toocki 2PCS 3A cable 1M and 2M": 1796030590.2229488,
     "Baseus 100W Fast Charger": 1796722522.2564828,
@@ -5359,7 +5359,6 @@
     "HONOR CHOICE X8 NC": 1796722697.7942967
   },
   "published_post_keys": [
-    "aniscoupons:35738",
     "aniscoupons:35739",
     "zedstoreonline:40774",
     "aniscoupons:35743",
@@ -6358,11 +6357,12 @@
     "aniscoupons:36538",
     "aniscoupons:36539",
     "zedstoreonline:41507",
-    "aniscoupons:36540"
+    "aniscoupons:36540",
+    "aniscoupons:36541"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796722697.7942967,
+  "last_run_time": 1796722875.659196,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6389,12 +6389,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41507,
-      "last_check_time": 1796722691.6273835
+      "last_message_id": 41508,
+      "last_check_time": 1796722870.118229
     },
     "aniscoupons": {
-      "last_message_id": 36540,
-      "last_check_time": 1796722699.8950133
+      "last_message_id": 36541,
+      "last_check_time": 1796722877.8253489
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -7291,7 +7291,7 @@
     "1005012066096196": 9.4,
     "1005013604778071": 9.71,
     "1005006408136075": 9.92,
-    "1005007010638019": 6.4,
+    "1005007010638019": 6.42,
     "1005012654322816": 25.9,
     "1005006727606712": 2.9,
     "1005013399580025": 26.0,
@@ -46729,6 +46729,16 @@
       "price": 15.83,
       "timestamp": 1796722697.7942967,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36541": {
+      "channel_msg_id": 4921,
+      "product_id": "1005007010638019",
+      "title": "Baseus 30W GaN PD",
+      "channel": "aniscoupons",
+      "source_msg_id": 36541,
+      "price": 6.42,
+      "timestamp": 1796722875.659196,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46737,17 +46747,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796722701.0556126,
+    "last_deal_post_time": 1796722879.5028088,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796722705.4671717,
+    "last_sweep_time": 1796722885.0740764,
     "last_sweep_times": {
-      "algeria": 1796722701.0082178,
-      "france": 1796722705.4671717
+      "algeria": 1796722879.4254386,
+      "france": 1796722885.0740764
     },
     "last_deal_post_times": {
-      "algeria": 1796722701.0556126
+      "algeria": 1796722879.5028088
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47793,7 +47803,7 @@
     "1005013604778071": "aniscoupons",
     "ADHOC_lodydeals_47059": "lodydeals",
     "1005006408136075": "aniscoupons",
-    "1005007010638019": "lodydeals",
+    "1005007010638019": "aniscoupons",
     "1005012654322816": "aniscoupons",
     "1005006727606712": "zedstoreonline",
     "1005013399580025": "bnddeals",
@@ -50230,7 +50240,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35788",
     "aniscoupons:35790",
     "zedstoreonline:40800",
     "lodydeals:46972",
@@ -51229,7 +51238,8 @@
     "zedstoreonline:41505",
     "zedstoreonline:41506",
     "bnddeals:51548",
-    "lodydeals:47238"
+    "lodydeals:47238",
+    "zedstoreonline:41508"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -51980,6 +51990,11 @@
         "channel": "aniscoupons",
         "ts": 1796720888.0185833,
         "price": 52.6
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796722869.842412,
+        "price": 52.0
       }
     ],
     "1005013005786079": [
@@ -52018,6 +52033,13 @@
         "channel": "zedstoreonline",
         "ts": 1796722686.5031483,
         "price": 16.4
+      }
+    ],
+    "1005007010638019": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796722872.291919,
+        "price": 6.42
       }
     ]
   },
