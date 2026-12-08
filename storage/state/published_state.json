@@ -1806,7 +1806,7 @@
     "1005012925301774": 1795862523.7079196,
     "1005012959738411": 1796642049.099968,
     "1005008357913212": 1796711536.417154,
-    "1005008703989845": 1796635209.1976378,
+    "1005008703989845": 1796721800.7001305,
     "1005007162099601": 1794524556.2538168,
     "1005007038130594": 1795291550.8320675,
     "1005008248187128": 1794057675.8729835,
@@ -4590,7 +4590,7 @@
     "GameSir T4 Nova Lite": 1796202124.9251568,
     "Xiaoxin Pad Pro GT 8/256GB": 1796326698.1401765,
     "EasyThreed 3D Printer Entry": 1793741666.9686077,
-    "CUSU SSD SATA 1TB": 1796635209.1976378,
+    "CUSU SSD SATA 1TB": 1796721800.7001305,
     "MAONO PD400X USB/XLR": 1793742770.1634803,
     "HyperX Cloud 3 DTS": 1794677799.9420233,
     "KOOTION X15 M.2 Nvme 512GB": 1793969920.9023197,
@@ -5351,7 +5351,6 @@
     "Edifier X1 Lite True Wireless Earbuds Bluetooth 5.4 Earphone": 1796719100.097963
   },
   "published_post_keys": [
-    "aniscoupons:35734",
     "aniscoupons:35736",
     "aniscoupons:35737",
     "zedstoreonline:40770",
@@ -6350,11 +6349,12 @@
     "aniscoupons:36529",
     "aniscoupons:36534",
     "aniscoupons:36535",
-    "aniscoupons:36536"
+    "aniscoupons:36536",
+    "aniscoupons:36537"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796721435.5309885,
+  "last_run_time": 1796721800.7001305,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6381,12 +6381,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41504,
-      "last_check_time": 1796721430.381181
+      "last_message_id": 41505,
+      "last_check_time": 1796721791.4531672
     },
     "aniscoupons": {
-      "last_message_id": 36536,
-      "last_check_time": 1796721437.6893165
+      "last_message_id": 36537,
+      "last_check_time": 1796721802.8366537
     },
     "bnddeals": {
       "last_message_id": 51547,
@@ -46669,6 +46669,16 @@
       "price": 21.66,
       "timestamp": 1796721435.5309885,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36537": {
+      "channel_msg_id": 4916,
+      "product_id": "1005008703989845",
+      "title": "CUSU SSD SATA 1TB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36537,
+      "price": 74.8,
+      "timestamp": 1796721800.7001305,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46677,17 +46687,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796721439.1783378,
+    "last_deal_post_time": 1796721804.2097518,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796721605.0167801,
+    "last_sweep_time": 1796721809.6553411,
     "last_sweep_times": {
-      "algeria": 1796721600.7035124,
-      "france": 1796721605.0167801
+      "algeria": 1796721804.152705,
+      "france": 1796721809.6553411
     },
     "last_deal_post_times": {
-      "algeria": 1796721439.1783378
+      "algeria": 1796721804.2097518
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -50166,7 +50176,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35785",
     "aniscoupons:35786",
     "ecksdeal:6150",
     "aniscoupons:35787",
@@ -51165,7 +51174,8 @@
     "zedstoreonline:41503",
     "bnddeals:51546",
     "bnddeals:51547",
-    "zedstoreonline:41504"
+    "zedstoreonline:41504",
+    "zedstoreonline:41505"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -51837,6 +51847,11 @@
         "channel": "aniscoupons",
         "ts": 1796690539.162669,
         "price": 42.6
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796721794.4006436,
+        "price": 74.8
       }
     ],
     "1005010044163415": [
