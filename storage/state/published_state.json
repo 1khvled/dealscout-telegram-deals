@@ -1234,7 +1234,7 @@
     "1005008901941749": 1796030412.7782784,
     "1005010178295650": 1793743848.9735239,
     "1005006861002512": 1791151259.5667012,
-    "1005012285327063": 1796633412.8669229,
+    "1005012285327063": 1796766453.3618364,
     "1005006581583862": 1794852936.201381,
     "1005012816171978": 1792157876.0860639,
     "1005006248571160": 1791012946.4110153,
@@ -3952,7 +3952,7 @@
     "Attack Shark X1": 1790972445.6591878,
     "KUULAA USB C Cable": 1790973051.970508,
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": 1790974856.4783835,
-    "HAYLOU Watch Faro": 1796633412.8669229,
+    "HAYLOU Watch Faro": 1796766453.3618364,
     "HAYLOU S30": 1794852936.201381,
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": 1790976654.120254,
     "VIVO Y600 Pro 8/128GB": 1793656161.7382708,
@@ -5413,7 +5413,6 @@
     "HECATE by Edifier G30 II Gaming Headset": 1796758709.257917
   },
   "published_post_keys": [
-    "aniscoupons:35772",
     "zedstoreonline:40799",
     "aniscoupons:35773",
     "aniscoupons:35774",
@@ -6412,11 +6411,12 @@
     "ecksdeal:6246",
     "aniscoupons:36586",
     "zedstoreonline:41537",
-    "zedstoreonline:41538"
+    "zedstoreonline:41538",
+    "aniscoupons:36588"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796766246.4688897,
+  "last_run_time": 1796766453.3618364,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6246,
@@ -6443,12 +6443,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41538,
-      "last_check_time": 1796766248.5999181
+      "last_message_id": 41540,
+      "last_check_time": 1796766448.1047413
     },
     "aniscoupons": {
-      "last_message_id": 36587,
-      "last_check_time": 1796766251.1473436
+      "last_message_id": 36588,
+      "last_check_time": 1796766455.5223243
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -6538,7 +6538,7 @@
     "1005012554205120": 7.22,
     "1005008901941749": 1.24,
     "1005006861002512": 13.56,
-    "1005012285327063": 13.77,
+    "1005012285327063": 11.22,
     "1005006581583862": 18.4,
     "1005012816171978": 274.46,
     "1005009834132291": 20.04,
@@ -47294,6 +47294,16 @@
       "price": 27.3,
       "timestamp": 1796766246.4688897,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36588": {
+      "channel_msg_id": 4972,
+      "product_id": "1005012285327063",
+      "title": "HAYLOU Watch Faro",
+      "channel": "aniscoupons",
+      "source_msg_id": 36588,
+      "price": 11.22,
+      "timestamp": 1796766453.3618364,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47302,17 +47312,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796766252.3070781,
+    "last_deal_post_time": 1796766457.00782,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796766256.5600567,
+    "last_sweep_time": 1796766461.7216084,
     "last_sweep_times": {
-      "algeria": 1796766252.2450442,
-      "france": 1796766256.5600567
+      "algeria": 1796766456.9337854,
+      "france": 1796766461.7216084
     },
     "last_deal_post_times": {
-      "algeria": 1796766252.3070781
+      "algeria": 1796766457.00782
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -50821,8 +50831,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35805",
-    "aniscoupons:35806",
     "bnddeals:51443",
     "bnddeals:51444",
     "bnddeals:51445",
@@ -51820,7 +51828,9 @@
     "aniscoupons:36578",
     "aniscoupons:36582",
     "zedstoreonline:41536",
-    "aniscoupons:36587"
+    "aniscoupons:36587",
+    "zedstoreonline:41539",
+    "zedstoreonline:41540"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -52750,6 +52760,13 @@
         "channel": "zedstoreonline",
         "ts": 1796766242.8891084,
         "price": 27.3
+      }
+    ],
+    "1005012285327063": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796766450.2505584,
+        "price": 11.22
       }
     ]
   },
