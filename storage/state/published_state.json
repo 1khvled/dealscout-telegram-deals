@@ -1342,7 +1342,7 @@
     "1005011557896041": 1796294490.2892444,
     "1005011754993234": 1796654486.1952128,
     "1005011735727412": 1791943783.9162278,
-    "1005007916078341": 1796659513.5565825,
+    "1005007916078341": 1796720891.2418876,
     "1005006506862816": 1791947519.5815504,
     "1005008072923842": 1791968144.109348,
     "1005013336240375": 1791968149.7952893,
@@ -3988,7 +3988,7 @@
     "ATTACK SHARK L80PRO Ultralight": 1791107750.295487,
     "AMD Ryzen 7 5700X": 1796654474.110545,
     "هاتف ينسيك في شارجور🤣🤣": 1791109857.5190113,
-    "CMF Smart Watch 3 pro AMOLED": 1796286906.5648198,
+    "CMF Smart Watch 3 pro AMOLED": 1796720891.2418876,
     "ATTACK SHARK V6 Tri-Mode": 1796657022.8780081,
     "POCO M7 (6/128)": 1791114651.412541,
     "OPPO A6 Pro 8/256GB": 1794340346.0747576,
@@ -5351,7 +5351,6 @@
     "Edifier X1 Lite True Wireless Earbuds Bluetooth 5.4 Earphone": 1796719100.097963
   },
   "published_post_keys": [
-    "aniscoupons:35731",
     "aniscoupons:35733",
     "lodydeals:46950",
     "aniscoupons:35734",
@@ -6350,11 +6349,12 @@
     "bnddeals:51545",
     "aniscoupons:36526",
     "aniscoupons:36527",
-    "aniscoupons:36529"
+    "aniscoupons:36529",
+    "aniscoupons:36534"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796720360.4929209,
+  "last_run_time": 1796720891.2418876,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6385,12 +6385,12 @@
       "last_check_time": 1796720710.3618286
     },
     "aniscoupons": {
-      "last_message_id": 36533,
-      "last_check_time": 1796720525.9028819
+      "last_message_id": 36534,
+      "last_check_time": 1796720893.4025323
     },
     "bnddeals": {
-      "last_message_id": 51546,
-      "last_check_time": 1796720713.8612676
+      "last_message_id": 51547,
+      "last_check_time": 1796720895.8329303
     }
   },
   "published_product_prices": {
@@ -6584,7 +6584,7 @@
     "1005011754993234": 85.4,
     "1005011735727412": 26.6,
     "1005013039644752": 265.7,
-    "1005007916078341": 52.61,
+    "1005007916078341": 52.6,
     "1005006506862816": 11.86,
     "1005008072923842": 2.21,
     "1005013336240375": 4.18,
@@ -46639,6 +46639,16 @@
       "price": 19.2,
       "timestamp": 1796720360.4929209,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36534": {
+      "channel_msg_id": 4913,
+      "product_id": "1005007916078341",
+      "title": "CMF Smart Watch 3 pro AMOLED",
+      "channel": "aniscoupons",
+      "source_msg_id": 36534,
+      "price": 52.6,
+      "timestamp": 1796720891.2418876,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46647,17 +46657,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796720364.0428052,
+    "last_deal_post_time": 1796720895.9877334,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796720718.2876296,
+    "last_sweep_time": 1796720900.1331787,
     "last_sweep_times": {
-      "algeria": 1796720713.9297817,
-      "france": 1796720718.2876296
+      "algeria": 1796720895.9105437,
+      "france": 1796720900.1331787
     },
     "last_deal_post_times": {
-      "algeria": 1796720364.0428052
+      "algeria": 1796720895.9877334
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -46887,7 +46897,7 @@
     "1005011754993234": "lodydeals",
     "1005011735727412": "bnddeals",
     "1005013039644752": "aniscoupons",
-    "1005007916078341": "lodydeals",
+    "1005007916078341": "aniscoupons",
     "1005006506862816": "couponsglobal",
     "1005008072923842": "pcgamingpart",
     "1005013336240375": "pcgamingpart",
@@ -50136,7 +50146,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35783",
     "aniscoupons:35784",
     "aniscoupons:35785",
     "aniscoupons:35786",
@@ -51135,7 +51144,8 @@
     "aniscoupons:36530",
     "aniscoupons:36533",
     "zedstoreonline:41503",
-    "bnddeals:51546"
+    "bnddeals:51546",
+    "bnddeals:51547"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -51852,6 +51862,11 @@
         "channel": "zedstoreonline",
         "ts": 1796720710.107767,
         "price": 23.7
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1796720895.5424488,
+        "price": 23.6
       }
     ],
     "1005013583987856": [
@@ -51864,6 +51879,13 @@
         "channel": "bnddeals",
         "ts": 1796720713.6038942,
         "price": 19.2
+      }
+    ],
+    "1005007916078341": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796720888.0185833,
+        "price": 52.6
       }
     ]
   },
