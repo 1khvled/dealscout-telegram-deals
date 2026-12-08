@@ -2058,7 +2058,7 @@
     "1005012987957842": 1795878281.7411761,
     "1005012172859239": 1796657022.8780081,
     "1005006648408257": 1795521718.768218,
-    "1005005543641427": 1796640072.6056604,
+    "1005005543641427": 1796719622.9507418,
     "COUPONBULLETIN_zedstoreonline_40618": 1795521740.997882,
     "1005013266074956": 1795521910.0091946,
     "1005013281520484": 1795521926.0889337,
@@ -5039,7 +5039,7 @@
     "POCO Pad X1 8/512": 1795521251.4780498,
     "Fifine H6 Dynamic RGB Gaming": 1795521330.5345721,
     "ميكسر صوت احترافي FIFINE AmpliGame SC3W مع 4 قنوات ومدخل XLR": 1795521718.768218,
-    "FIFINE H3 Gaming Headset": 1796640072.6056604,
+    "FIFINE H3 Gaming Headset": 1796719622.9507418,
     "🔥": 1795785843.9353843,
     "vivo x500 pro max 12/256": 1795948018.4065475,
     "HUAWEI Pura 90s Pro 12/256": 1795521917.9575388,
@@ -5351,7 +5351,6 @@
     "Edifier X1 Lite True Wireless Earbuds Bluetooth 5.4 Earphone": 1796719100.097963
   },
   "published_post_keys": [
-    "aniscoupons:35729",
     "aniscoupons:35730",
     "zedstoreonline:40766",
     "aniscoupons:35731",
@@ -6350,11 +6349,12 @@
     "aniscoupons:36521",
     "zedstoreonline:41500",
     "aniscoupons:36523",
-    "bnddeals:51545"
+    "bnddeals:51545",
+    "aniscoupons:36526"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796719100.097963,
+  "last_run_time": 1796719622.9507418,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6381,12 +6381,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41500,
-      "last_check_time": 1796718373.468204
+      "last_message_id": 41501,
+      "last_check_time": 1796719617.3190742
     },
     "aniscoupons": {
-      "last_message_id": 36525,
-      "last_check_time": 1796719264.5620856
+      "last_message_id": 36526,
+      "last_check_time": 1796719625.0443668
     },
     "bnddeals": {
       "last_message_id": 51545,
@@ -7199,7 +7199,7 @@
     "1005012987957842": 279.22,
     "1005012172859239": 19.9,
     "1005006648408257": 39.8,
-    "1005005543641427": 29.7,
+    "1005005543641427": 29.34,
     "1005013266074956": 888.0,
     "1005013281520484": 694.3,
     "1005007035077896": 8.4,
@@ -46609,6 +46609,16 @@
       "price": 9.8,
       "timestamp": 1796719100.097963,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36526": {
+      "channel_msg_id": 4910,
+      "product_id": "1005005543641427",
+      "title": "FIFINE H3 Gaming Headset",
+      "channel": "aniscoupons",
+      "source_msg_id": 36526,
+      "price": 29.34,
+      "timestamp": 1796719622.9507418,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46617,17 +46627,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796719102.4340477,
+    "last_deal_post_time": 1796719625.9725542,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796719455.5544453,
+    "last_sweep_time": 1796719629.7067506,
     "last_sweep_times": {
-      "algeria": 1796719450.167572,
-      "france": 1796719455.5544453
+      "algeria": 1796719625.9301958,
+      "france": 1796719629.7067506
     },
     "last_deal_post_times": {
-      "algeria": 1796719102.4340477
+      "algeria": 1796719625.9725542
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -50106,7 +50116,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46961",
     "lodydeals:46962",
     "aniscoupons:35778",
     "aniscoupons:35779",
@@ -51105,7 +51114,8 @@
     "aniscoupons:36512",
     "aniscoupons:36517",
     "aniscoupons:36524",
-    "aniscoupons:36525"
+    "aniscoupons:36525",
+    "zedstoreonline:41501"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -51803,6 +51813,13 @@
         "channel": "aniscoupons",
         "ts": 1796718727.0711606,
         "price": 66.47
+      }
+    ],
+    "1005005543641427": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796719619.9907277,
+        "price": 29.34
       }
     ]
   },
