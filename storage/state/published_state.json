@@ -2073,7 +2073,7 @@
     "33061115247": 1795547454.3449724,
     "1005012374298987": 1796649970.2820387,
     "1005013583987856": 1796631966.6421187,
-    "1005013621783525": 1796633228.1803827,
+    "1005013621783525": 1796719985.4716446,
     "1005010637751071": 1796644395.061923,
     "COUPONBULLETIN_zedstoreonline_40658": 1795561391.491517,
     "1005006678271047": 1795603024.1222618,
@@ -5057,7 +5057,7 @@
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
     "Velec Tv Box 4/32GB": 1796649970.2820387,
     "HONOR Watch X5 Play": 1796631966.6421187,
-    "HONOR CHOICE Watch 6i": 1796633228.1803827,
+    "HONOR CHOICE Watch 6i": 1796719985.4716446,
     "Godox C01 Kit 2 Microphone Lavalier": 1796644395.061923,
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": 1795718888.2253578,
     "سماعات SOUNDPEATS C30": 1795558896.5588944,
@@ -5351,7 +5351,6 @@
     "Edifier X1 Lite True Wireless Earbuds Bluetooth 5.4 Earphone": 1796719100.097963
   },
   "published_post_keys": [
-    "aniscoupons:35730",
     "zedstoreonline:40766",
     "aniscoupons:35731",
     "aniscoupons:35733",
@@ -6350,11 +6349,12 @@
     "zedstoreonline:41500",
     "aniscoupons:36523",
     "bnddeals:51545",
-    "aniscoupons:36526"
+    "aniscoupons:36526",
+    "aniscoupons:36527"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796719622.9507418,
+  "last_run_time": 1796719985.4716446,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6385,8 +6385,8 @@
       "last_check_time": 1796719617.3190742
     },
     "aniscoupons": {
-      "last_message_id": 36526,
-      "last_check_time": 1796719625.0443668
+      "last_message_id": 36527,
+      "last_check_time": 1796719987.5760891
     },
     "bnddeals": {
       "last_message_id": 51545,
@@ -7212,7 +7212,7 @@
     "33061115247": 10.09,
     "1005012374298987": 24.9,
     "1005013583987856": 21.53,
-    "1005013621783525": 26.04,
+    "1005013621783525": 23.7,
     "1005010637751071": 25.9,
     "1005006678271047": 6.09,
     "1005008660082872": 3.49,
@@ -46619,6 +46619,16 @@
       "price": 29.34,
       "timestamp": 1796719622.9507418,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36527": {
+      "channel_msg_id": 4911,
+      "product_id": "1005013621783525",
+      "title": "HONOR CHOICE Watch 6i",
+      "channel": "aniscoupons",
+      "source_msg_id": 36527,
+      "price": 23.7,
+      "timestamp": 1796719985.4716446,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46627,17 +46637,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796719625.9725542,
+    "last_deal_post_time": 1796719988.6631618,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796719807.6278448,
+    "last_sweep_time": 1796719993.0159526,
     "last_sweep_times": {
-      "algeria": 1796719803.5811133,
-      "france": 1796719807.6278448
+      "algeria": 1796719988.6182487,
+      "france": 1796719993.0159526
     },
     "last_deal_post_times": {
-      "algeria": 1796719625.9725542
+      "algeria": 1796719988.6631618
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -51820,6 +51830,13 @@
         "channel": "aniscoupons",
         "ts": 1796719619.9907277,
         "price": 29.34
+      }
+    ],
+    "1005013621783525": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796719982.2778583,
+        "price": 23.7
       }
     ]
   },
