@@ -1695,7 +1695,7 @@
     "1005012823102793": 1793569904.419889,
     "1005012773302941": 1796234212.1748636,
     "1005008430147176": 1796726470.416973,
-    "1005011742851856": 1795948930.8511684,
+    "1005011742851856": 1796743765.8050785,
     "1005006304425302": 1793656107.995781,
     "1005010487426245": 1793573558.2913802,
     "1005012865939059": 1793573742.8007863,
@@ -5197,7 +5197,7 @@
     "Anker Soundcore C50i": 1795892587.348878,
     "Ajazz NJ08 RGB PAW3311 DPI12800 Wireless Gaming Mouse": 1796120514.5729303,
     "حامل قارورة ماء للدراجة الهوائية TOSUOD": 1795948749.2091415,
-    "ESSAGER 45W Car Charger PD Fast Charging": 1795948930.8511684,
+    "ESSAGER 45W Car Charger PD Fast Charging": 1796743765.8050785,
     "ViVO iQOO neo 12  12/256": 1795950243.5708447,
     "KUULAA 35W Mini GaN Charger": 1795950765.0202482,
     "Realme GT8 5G 12/256GB": 1795950774.140443,
@@ -5389,7 +5389,6 @@
     "HUION Note 2-in-1 Digital Notebook Drawing Tablet With": 1796742138.6255136
   },
   "published_post_keys": [
-    "bnddeals:51426",
     "zedstoreonline:40790",
     "zedstoreonline:40791",
     "zedstoreonline:40792",
@@ -6388,11 +6387,12 @@
     "aniscoupons:36568",
     "aniscoupons:36569",
     "zedstoreonline:41526",
-    "aniscoupons:36570"
+    "aniscoupons:36570",
+    "zedstoreonline:41527"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796743401.6092203,
+  "last_run_time": 1796743765.8050785,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6419,12 +6419,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41526,
-      "last_check_time": 1796743038.9098096
+      "last_message_id": 41527,
+      "last_check_time": 1796743767.9682832
     },
     "aniscoupons": {
-      "last_message_id": 36571,
-      "last_check_time": 1796743569.3389819
+      "last_message_id": 36572,
+      "last_check_time": 1796743770.770247
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -47095,6 +47095,16 @@
       "price": 108.8,
       "timestamp": 1796743401.6092203,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41527": {
+      "channel_msg_id": 4955,
+      "product_id": "1005011742851856",
+      "title": "ESSAGER 45W Car Charger PD Fast Charging",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41527,
+      "price": 5.2,
+      "timestamp": 1796743765.8050785,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47103,17 +47113,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796743405.2772558,
+    "last_deal_post_time": 1796743772.088402,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796743573.6506417,
+    "last_sweep_time": 1796743777.4902518,
     "last_sweep_times": {
-      "algeria": 1796743570.0930214,
-      "france": 1796743573.6506417
+      "algeria": 1796743772.0144343,
+      "france": 1796743777.4902518
     },
     "last_deal_post_times": {
-      "algeria": 1796743405.2772558
+      "algeria": 1796743772.088402
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -50610,7 +50620,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46983",
     "zedstoreonline:40805",
     "zedstoreonline:40806",
     "zedstoreonline:40807",
@@ -51609,7 +51618,8 @@
     "lodydeals:47244",
     "zedstoreonline:41525",
     "lodydeals:47245",
-    "aniscoupons:36571"
+    "aniscoupons:36571",
+    "aniscoupons:36572"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -52553,6 +52563,11 @@
         "channel": "zedstoreonline",
         "ts": 1796740684.3943856,
         "price": 12.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796743770.4965484,
+        "price": 12.7
       }
     ],
     "1005013622115773": [
@@ -52579,6 +52594,13 @@
         "channel": "aniscoupons",
         "ts": 1796743390.9967,
         "price": 108.8
+      }
+    ],
+    "1005011742851856": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796743753.4946687,
+        "price": 5.2
       }
     ]
   },
