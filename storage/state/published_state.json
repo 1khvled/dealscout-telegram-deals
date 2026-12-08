@@ -1239,7 +1239,7 @@
     "1005006581583862": 1796767147.8782265,
     "1005012816171978": 1792157876.0860639,
     "1005006248571160": 1791012946.4110153,
-    "1005009390995992": 1796162709.3958473,
+    "1005009390995992": 1796768231.373017,
     "1005006196428484": 1791026745.7640984,
     "1005012390398338": 1791027348.2517543,
     "1005012297674623": 1791103551.065819,
@@ -5302,7 +5302,7 @@
     "✔️": 1796147945.198622,
     "1️⃣ POEDAGAR 785    5.4 💵⤵️": 1796342527.6634612,
     "TCL 60 NEXTPAPER 8/256GB Global Version": 1796160371.0953157,
-    "HAYLOU S40 ANC 50dB": 1796162709.3958473,
+    "HAYLOU S40 ANC 50dB": 1796768231.373017,
     "Vention ECHO LITE E11 Bluetooth Earphones HiFi True Wireless": 1796191868.6950145,
     "WALRAM Nvme 512GB": 1796213833.9834151,
     "SounPeats Air6 HS": 1796202502.2132323,
@@ -5417,7 +5417,6 @@
     "HAYLOU Velo Smartwatch with 1.96\" AMOLED Display Bluetooth Call 100+": 1796766615.0943077
   },
   "published_post_keys": [
-    "lodydeals:46957",
     "lodydeals:46958",
     "lodydeals:46962",
     "lodydeals:46963",
@@ -6416,19 +6415,20 @@
     "aniscoupons:36589",
     "aniscoupons:36594",
     "lodydeals:47249",
-    "lodydeals:47250"
+    "lodydeals:47250",
+    "lodydeals:47251"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796768047.1371896,
+  "last_run_time": 1796768231.373017,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6246,
       "last_check_time": 1796760854.4160118
     },
     "lodydeals": {
-      "last_message_id": 47250,
-      "last_check_time": 1796768049.2625825
+      "last_message_id": 47251,
+      "last_check_time": 1796768233.4871597
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6451,8 +6451,8 @@
       "last_check_time": 1796767140.5341122
     },
     "aniscoupons": {
-      "last_message_id": 36600,
-      "last_check_time": 1796768052.5198572
+      "last_message_id": 36601,
+      "last_check_time": 1796768236.1641846
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -6548,7 +6548,7 @@
     "1005009834132291": 20.04,
     "1005010585654037": 22.78,
     "1005006248571160": 16.8,
-    "1005009390995992": 27.1,
+    "1005009390995992": 27.36,
     "1005006196428484": 7.09,
     "1005012390398338": 5.09,
     "1005012297674623": 6.89,
@@ -47359,6 +47359,16 @@
       "price": 19.81,
       "timestamp": 1796768047.1371896,
       "status": "ACTIVE"
+    },
+    "lodydeals:47251": {
+      "channel_msg_id": 4978,
+      "product_id": "1005009390995992",
+      "title": "HAYLOU S40 ANC 50dB",
+      "channel": "lodydeals",
+      "source_msg_id": 47251,
+      "price": 27.36,
+      "timestamp": 1796768231.373017,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47367,17 +47377,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796768053.5828986,
+    "last_deal_post_time": 1796768237.0522203,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796768062.9908135,
+    "last_sweep_time": 1796768240.5420136,
     "last_sweep_times": {
-      "algeria": 1796768053.5234282,
-      "france": 1796768062.9908135
+      "algeria": 1796768237.0012574,
+      "france": 1796768240.5420136
     },
     "last_deal_post_times": {
-      "algeria": 1796768053.5828986
+      "algeria": 1796768237.0522203
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -50888,7 +50898,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "bnddeals:51448",
     "zedstoreonline:40815",
     "bnddeals:51449",
     "aniscoupons:35814",
@@ -51887,7 +51896,8 @@
     "aniscoupons:36597",
     "aniscoupons:36598",
     "aniscoupons:36599",
-    "aniscoupons:36600"
+    "aniscoupons:36600",
+    "aniscoupons:36601"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -52577,11 +52587,6 @@
     ],
     "1005013419059063": [
       {
-        "channel": "lodydeals",
-        "ts": 1796724845.960835,
-        "price": 12.42
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1796741242.4853058,
         "price": 12.42
@@ -52812,6 +52817,13 @@
         "channel": "lodydeals",
         "ts": 1796768043.6842482,
         "price": 19.81
+      }
+    ],
+    "1005009390995992": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796768227.9456916,
+        "price": 27.36
       }
     ]
   },
