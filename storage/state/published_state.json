@@ -1960,7 +1960,7 @@
     "1005010376374580": 1796064382.4929078,
     "1005010239860751": 1794689616.7178488,
     "1005009278862695": 1796120584.1914723,
-    "1005013005786079": 1796664007.3409488,
+    "1005013005786079": 1796721067.1752546,
     "1005008627811107": 1795863778.4593413,
     "1005012892577195": 1794732862.0085351,
     "1005012594430190": 1795690585.1949098,
@@ -4885,7 +4885,7 @@
     "FIFINE Wireless Lavalier Recording Microphone": 1795883416.4245892,
     "MCHOSE A7 V2 Ultra Gaming Mouse": 1794684619.3058665,
     "NETUM XL-P801 Thermal A4 Printer": 1795950954.8752778,
-    "Nothing Buds 2 Neo": 1795771379.9658713,
+    "Nothing Buds 2 Neo": 1796721067.1752546,
     "مقبس SONOFF ذكي بقوة 16A يتيح تشغيل وإيقاف الأجهزة الكهربائية عن": 1794689616.7178488,
     "Anker Soundcore P30i ANC": 1795249198.9372864,
     "Anker 735 GaN 3 Port 65W": 1795022632.7994065,
@@ -5351,7 +5351,6 @@
     "Edifier X1 Lite True Wireless Earbuds Bluetooth 5.4 Earphone": 1796719100.097963
   },
   "published_post_keys": [
-    "aniscoupons:35733",
     "lodydeals:46950",
     "aniscoupons:35734",
     "aniscoupons:35736",
@@ -6350,11 +6349,12 @@
     "aniscoupons:36526",
     "aniscoupons:36527",
     "aniscoupons:36529",
-    "aniscoupons:36534"
+    "aniscoupons:36534",
+    "aniscoupons:36535"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796720891.2418876,
+  "last_run_time": 1796721067.1752546,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6385,8 +6385,8 @@
       "last_check_time": 1796720710.3618286
     },
     "aniscoupons": {
-      "last_message_id": 36534,
-      "last_check_time": 1796720893.4025323
+      "last_message_id": 36535,
+      "last_check_time": 1796721069.2728713
     },
     "bnddeals": {
       "last_message_id": 51547,
@@ -46649,6 +46649,16 @@
       "price": 52.6,
       "timestamp": 1796720891.2418876,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36535": {
+      "channel_msg_id": 4914,
+      "product_id": "1005013005786079",
+      "title": "Nothing Buds 2 Neo",
+      "channel": "aniscoupons",
+      "source_msg_id": 36535,
+      "price": 19.29,
+      "timestamp": 1796721067.1752546,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46657,17 +46667,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796720895.9877334,
+    "last_deal_post_time": 1796721070.3890934,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796720900.1331787,
+    "last_sweep_time": 1796721074.7418153,
     "last_sweep_times": {
-      "algeria": 1796720895.9105437,
-      "france": 1796720900.1331787
+      "algeria": 1796721070.344938,
+      "france": 1796721074.7418153
     },
     "last_deal_post_times": {
-      "algeria": 1796720895.9877334
+      "algeria": 1796721070.3890934
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47502,7 +47512,7 @@
     "1005010376374580": "zedstoreonline",
     "1005010239860751": "zedstoreonline",
     "1005009278862695": "bnddeals",
-    "1005013005786079": "lodydeals",
+    "1005013005786079": "aniscoupons",
     "1005008627811107": "ecksdeal",
     "1005012892577195": "lodydeals",
     "1005012594430190": "bnddeals",
@@ -51886,6 +51896,13 @@
         "channel": "aniscoupons",
         "ts": 1796720888.0185833,
         "price": 52.6
+      }
+    ],
+    "1005013005786079": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796721064.0613573,
+        "price": 19.29
       }
     ]
   },
