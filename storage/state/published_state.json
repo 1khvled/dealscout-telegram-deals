@@ -1804,7 +1804,7 @@
     "1005006411483066": 1796242636.7665715,
     "1005012925301774": 1795862523.7079196,
     "1005012959738411": 1796642049.099968,
-    "1005008357913212": 1796690542.8021114,
+    "1005008357913212": 1796711536.417154,
     "1005008703989845": 1796635209.1976378,
     "1005007162099601": 1794524556.2538168,
     "1005007038130594": 1795291550.8320675,
@@ -4746,7 +4746,7 @@
     "CMF Buds 2a ANC -42dB  السعر: 11.7": 1794312964.1163073,
     "MACHENIKE G1 Wireless Gaming Controller": 1796031332.4512954,
     "HAYLOU Mori Pro": 1796633766.115597,
-    "KOOTION SATA3 SSD 128GB": 1794585682.0605152,
+    "KOOTION SATA3 SSD 128GB": 1796711536.417154,
     "Inphic YuanChuang Cyber Gaming Mouse": 1794320674.833981,
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": 1794331533.1223195,
     "Kootion SSD SATA": 1796199975.500434,
@@ -5345,7 +5345,6 @@
     "THUNDEROBOT K96 Wireless Mechanical Keyboard": 1796690535.828802
   },
   "published_post_keys": [
-    "aniscoupons:35719",
     "aniscoupons:35721",
     "aniscoupons:35724",
     "aniscoupons:35725",
@@ -6344,11 +6343,12 @@
     "aniscoupons:36514",
     "aniscoupons:36515",
     "aniscoupons:36516",
-    "aniscoupons:36518"
+    "aniscoupons:36518",
+    "bnddeals:51544"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796690542.8021114,
+  "last_run_time": 1796711536.417154,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6383,8 +6383,8 @@
       "last_check_time": 1796690544.9597704
     },
     "bnddeals": {
-      "last_message_id": 51543,
-      "last_check_time": 1796658427.5168858
+      "last_message_id": 51544,
+      "last_check_time": 1796711538.5179195
     }
   },
   "published_product_prices": {
@@ -6941,7 +6941,7 @@
     "1005008703989845": 74.8,
     "1005008060391372": 29.9,
     "1005012593794312": 241.5,
-    "1005008357913212": 7.75,
+    "1005008357913212": 7.7,
     "1005012254132930": 12.6,
     "1005008708333999": 138.7,
     "1005013028124905": 445.0,
@@ -46532,6 +46532,16 @@
       "price": 7.75,
       "timestamp": 1796690542.8021114,
       "status": "ACTIVE"
+    },
+    "bnddeals:51544": {
+      "channel_msg_id": 4902,
+      "product_id": "1005008357913212",
+      "title": "KOOTION SATA3 SSD 128GB",
+      "channel": "bnddeals",
+      "source_msg_id": 51544,
+      "price": 7.7,
+      "timestamp": 1796711536.417154,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46540,17 +46550,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796690546.346758,
+    "last_deal_post_time": 1796711538.6105626,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796711350.0967846,
+    "last_sweep_time": 1796711543.2243314,
     "last_sweep_times": {
-      "algeria": 1796711345.8000903,
-      "france": 1796711350.0967846
+      "algeria": 1796711538.564594,
+      "france": 1796711543.2243314
     },
     "last_deal_post_times": {
-      "algeria": 1796690546.346758
+      "algeria": 1796711538.6105626
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47232,7 +47242,7 @@
     "1005006411483066": "aniscoupons",
     "1005012925301774": "zedstoreonline",
     "1005012959738411": "bnddeals",
-    "1005008357913212": "aniscoupons",
+    "1005008357913212": "bnddeals",
     "1005008703989845": "aniscoupons",
     "1005007162099601": "lodydeals",
     "1005007038130594": "lodydeals",
@@ -48631,7 +48641,7 @@
     "CMF Buds 2a ANC -42dB  السعر: 11.7": "bnddeals",
     "MACHENIKE G1 Wireless Gaming Controller": "zedstoreonline",
     "HAYLOU Mori Pro": "aniscoupons",
-    "KOOTION SATA3 SSD 128GB": "lodydeals",
+    "KOOTION SATA3 SSD 128GB": "bnddeals",
     "Inphic YuanChuang Cyber Gaming Mouse": "zedstoreonline",
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": "bnddeals",
     "Kootion SSD SATA": "aniscoupons",
@@ -51626,20 +51636,13 @@
     "1005008357913212": [
       {
         "channel": "aniscoupons",
-        "ts": 1796666891.74995,
+        "ts": 1796690540.2305639,
         "price": 7.75
       },
       {
-        "channel": "aniscoupons",
-        "ts": 1796690540.2305639,
-        "price": 7.75
-      }
-    ],
-    "1005008366962319": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796659147.1075504,
-        "price": 25.88
+        "channel": "bnddeals",
+        "ts": 1796711526.2128835,
+        "price": 7.7
       }
     ],
     "1005005875379717": [
@@ -51654,238 +51657,11 @@
         "price": 25.9
       }
     ],
-    "32847542727": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796658066.7039883,
-        "price": 71.31
-      }
-    ],
-    "1005009281115306": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796649421.2907898,
-        "price": 14.54
-      },
-      {
-        "channel": "lodydeals",
-        "ts": 1796655183.5117393,
-        "price": 13.6
-      }
-    ],
-    "1005007916078341": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796659509.3257349,
-        "price": 52.61
-      }
-    ],
-    "1005007096763939": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796660597.1299374,
-        "price": 20.21
-      }
-    ],
-    "1005013005786079": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796664004.1705751,
-        "price": 19.29
-      }
-    ],
     "1005007805497968": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796657719.490567,
-        "price": 19.7
-      },
       {
         "channel": "lodydeals",
         "ts": 1796668869.6824222,
         "price": 19.7
-      }
-    ],
-    "1005011729105677": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796660413.6935344,
-        "price": 12.8
-      }
-    ],
-    "1005007010638019": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796654276.2327657,
-        "price": 6.4
-      }
-    ],
-    "1005010759680003": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796661676.3214495,
-        "price": 8.7
-      }
-    ],
-    "1005007010104970": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796655733.5741343,
-        "price": 8.41
-      }
-    ],
-    "1005012398164621": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796649604.4298532,
-        "price": 318.0
-      }
-    ],
-    "1005013482874428": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796656084.56141,
-        "price": 83.64
-      }
-    ],
-    "1005013485724377": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796654642.859361,
-        "price": 11.38
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796655731.6672375,
-        "price": 15.5
-      },
-      {
-        "channel": "lodydeals",
-        "ts": 1796657707.2499776,
-        "price": 11.38
-      },
-      {
-        "channel": "bnddeals",
-        "ts": 1796658427.273303,
-        "price": 15.5
-      }
-    ],
-    "1005012374298987": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796649965.0297458,
-        "price": 24.9
-      }
-    ],
-    "1005001849536579": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796653389.781843,
-        "price": 20.3
-      },
-      {
-        "channel": "lodydeals",
-        "ts": 1796654829.7495956,
-        "price": 20.62
-      }
-    ],
-    "1005005905462505": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796653743.2992702,
-        "price": 54.1
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1796655365.8659384,
-        "price": 54.1
-      }
-    ],
-    "1005008144826688": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796654299.1335266,
-        "price": 10.5
-      }
-    ],
-    "1005011778621042": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796654467.6926875,
-        "price": 123.59
-      }
-    ],
-    "1005011754993234": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796654480.1621368,
-        "price": 85.4
-      }
-    ],
-    "1005003413514494": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796656985.704237,
-        "price": 21.3
-      }
-    ],
-    "1005012172859239": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796657014.5061913,
-        "price": 19.9
-      },
-      {
-        "channel": "ecksdeal",
-        "ts": 1796658240.4983943,
-        "price": 19.96
-      },
-      {
-        "channel": "lodydeals",
-        "ts": 1796660424.434781,
-        "price": 19.92
-      }
-    ],
-    "1005008251021399": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796657531.5784898,
-        "price": 6.8
-      }
-    ],
-    "1005008908985423": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1796657883.5834417,
-        "price": 22.36
-      }
-    ],
-    "1005013224329670": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796660228.616874,
-        "price": 19.6
-      }
-    ],
-    "1005013254642366": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796660235.88308,
-        "price": 23.51
-      }
-    ],
-    "1005012741268303": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796660407.7882266,
-        "price": 30.22
-      }
-    ],
-    "1005009054706827": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796661304.8626068,
-        "price": 24.12
       }
     ],
     "1005013055705561": [
