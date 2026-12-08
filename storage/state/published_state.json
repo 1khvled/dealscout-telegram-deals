@@ -1803,7 +1803,7 @@
     "1005008534907844": 1795950803.8092916,
     "1005009577554629": 1793987289.8200357,
     "1005010656922924": 1795885986.266765,
-    "1005008077441711": 1796636115.9531257,
+    "1005008077441711": 1796725396.2842283,
     "1005006411483066": 1796242636.7665715,
     "1005012925301774": 1795862523.7079196,
     "1005012959738411": 1796642049.099968,
@@ -4742,7 +4742,7 @@
     "Fashion Square Watches": 1794741938.4262142,
     "Bicycle Pump 80 PSI": 1794263702.59817,
     "Portable Hair Clipper": 1795364091.7842977,
-    "Inphic PG1 RGB Wired Gaming Mouse": 1796319678.2839117,
+    "Inphic PG1 RGB Wired Gaming Mouse": 1796725396.2842283,
     "Anker Q20i Hybrid Active": 1796724672.8271737,
     "CUSU CV3500Q 2TB M.2": 1794305012.9961731,
     "MACHENIKE G5Pro Max SE With Charging Dock": 1794999150.7012253,
@@ -5359,7 +5359,6 @@
     "HONOR CHOICE X8 NC": 1796722697.7942967
   },
   "published_post_keys": [
-    "lodydeals:46938",
     "lodydeals:46943",
     "lodydeals:46944",
     "lodydeals:46945",
@@ -6358,11 +6357,12 @@
     "zedstoreonline:41510",
     "aniscoupons:36546",
     "aniscoupons:36547",
-    "lodydeals:47241"
+    "lodydeals:47241",
+    "aniscoupons:36548"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796725035.025836,
+  "last_run_time": 1796725396.2842283,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6389,12 +6389,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41511,
-      "last_check_time": 1796725041.5631988
+      "last_message_id": 41512,
+      "last_check_time": 1796725384.6166267
     },
     "aniscoupons": {
-      "last_message_id": 36547,
-      "last_check_time": 1796724674.9638498
+      "last_message_id": 36548,
+      "last_check_time": 1796725398.4181492
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -46799,6 +46799,16 @@
       "price": 23.51,
       "timestamp": 1796725035.025836,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36548": {
+      "channel_msg_id": 4928,
+      "product_id": "1005008077441711",
+      "title": "Inphic PG1 RGB Wired Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 36548,
+      "price": 8.0,
+      "timestamp": 1796725396.2842283,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46807,17 +46817,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796725043.4711545,
+    "last_deal_post_time": 1796725399.7217364,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796725203.8175344,
+    "last_sweep_time": 1796725403.543719,
     "last_sweep_times": {
-      "algeria": 1796725199.9352021,
-      "france": 1796725203.8175344
+      "algeria": 1796725399.6556509,
+      "france": 1796725403.543719
     },
     "last_deal_post_times": {
-      "algeria": 1796725043.4711545
+      "algeria": 1796725399.7217364
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47495,7 +47505,7 @@
     "1005008534907844": "lodydeals",
     "1005009577554629": "lodydeals",
     "1005010656922924": "zedstoreonline",
-    "1005008077441711": "bnddeals",
+    "1005008077441711": "aniscoupons",
     "1005006411483066": "aniscoupons",
     "1005012925301774": "zedstoreonline",
     "1005012959738411": "bnddeals",
@@ -50300,7 +50310,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:46977",
     "lodydeals:46978",
     "zedstoreonline:40801",
     "zedstoreonline:40802",
@@ -51299,7 +51308,8 @@
     "zedstoreonline:41509",
     "aniscoupons:36543",
     "lodydeals:47240",
-    "zedstoreonline:41511"
+    "zedstoreonline:41511",
+    "zedstoreonline:41512"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -51976,6 +51986,11 @@
         "channel": "aniscoupons",
         "ts": 1796721794.4006436,
         "price": 74.8
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796725384.3836932,
+        "price": 74.8
       }
     ],
     "1005010044163415": [
@@ -52162,6 +52177,13 @@
         "channel": "lodydeals",
         "ts": 1796725030.8426015,
         "price": 23.51
+      }
+    ],
+    "1005008077441711": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796725386.5692463,
+        "price": 8.0
       }
     ]
   },
