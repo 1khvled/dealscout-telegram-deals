@@ -1751,7 +1751,7 @@
     "1005013372330447": 1793707119.4932482,
     "1005012305564176": 1793707135.2600253,
     "1005012483329501": 1793898360.7512894,
-    "1005010044163415": 1795818721.3205683,
+    "1005010044163415": 1796717826.99104,
     "1005012099740266": 1795290151.521564,
     "1005010462111234": 1793707161.4322476,
     "1005006026842392": 1793707779.0330126,
@@ -3803,7 +3803,8 @@
     "تخزين Kingston NV3 1TB M.2 Gen4",
     "HAYLOU Watch Hyper",
     "AmpliGame A2 by FIFINE RGB USB Gaming Microphone",
-    "THUNDEROBOT K96 Wireless Mechanical Keyboard"
+    "THUNDEROBOT K96 Wireless Mechanical Keyboard",
+    "Essager Mini 30W Typ C"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5342,10 +5343,10 @@
     "تخزين Kingston NV3 1TB M.2 Gen4": 1796690477.34402,
     "HAYLOU Watch Hyper": 1796690512.918114,
     "AmpliGame A2 by FIFINE RGB USB Gaming Microphone": 1796690519.4599068,
-    "THUNDEROBOT K96 Wireless Mechanical Keyboard": 1796690535.828802
+    "THUNDEROBOT K96 Wireless Mechanical Keyboard": 1796690535.828802,
+    "Essager Mini 30W Typ C": 1796717826.99104
   },
   "published_post_keys": [
-    "aniscoupons:35724",
     "aniscoupons:35725",
     "aniscoupons:35726",
     "aniscoupons:35728",
@@ -6344,11 +6345,12 @@
     "aniscoupons:36516",
     "aniscoupons:36518",
     "bnddeals:51544",
-    "aniscoupons:36519"
+    "aniscoupons:36519",
+    "aniscoupons:36520"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796715669.4546273,
+  "last_run_time": 1796717826.99104,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6379,8 +6381,8 @@
       "last_check_time": 1796690503.0628636
     },
     "aniscoupons": {
-      "last_message_id": 36519,
-      "last_check_time": 1796715671.6120121
+      "last_message_id": 36520,
+      "last_check_time": 1796717829.1204312
     },
     "bnddeals": {
       "last_message_id": 51544,
@@ -46552,6 +46554,16 @@
       "price": 37.7,
       "timestamp": 1796715669.4546273,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36520": {
+      "channel_msg_id": 4904,
+      "product_id": "1005010044163415",
+      "title": "Essager Mini 30W Typ C",
+      "channel": "aniscoupons",
+      "source_msg_id": 36520,
+      "price": 2.7,
+      "timestamp": 1796717826.99104,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46560,17 +46572,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796715673.0499651,
+    "last_deal_post_time": 1796717830.4009109,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796717646.831908,
+    "last_sweep_time": 1796717834.472148,
     "last_sweep_times": {
-      "algeria": 1796717642.6767375,
-      "france": 1796717646.831908
+      "algeria": 1796717830.3388114,
+      "france": 1796717834.472148
     },
     "last_deal_post_times": {
-      "algeria": 1796715673.0499651
+      "algeria": 1796717830.4009109
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47202,7 +47214,7 @@
     "1005013372330447": "lodydeals",
     "1005012305564176": "lodydeals",
     "1005012483329501": "lodydeals",
-    "1005010044163415": "zedstoreonline",
+    "1005010044163415": "aniscoupons",
     "1005012099740266": "lodydeals",
     "1005010462111234": "lodydeals",
     "1005006026842392": "lodydeals",
@@ -49248,7 +49260,8 @@
     "تخزين Kingston NV3 1TB M.2 Gen4": "ecksdeal",
     "HAYLOU Watch Hyper": "aniscoupons",
     "AmpliGame A2 by FIFINE RGB USB Gaming Microphone": "aniscoupons",
-    "THUNDEROBOT K96 Wireless Mechanical Keyboard": "aniscoupons"
+    "THUNDEROBOT K96 Wireless Mechanical Keyboard": "aniscoupons",
+    "Essager Mini 30W Typ C": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -51712,6 +51725,13 @@
         "channel": "aniscoupons",
         "ts": 1796690539.162669,
         "price": 42.6
+      }
+    ],
+    "1005010044163415": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796717823.7156408,
+        "price": 2.7
       }
     ]
   },
