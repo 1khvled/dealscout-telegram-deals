@@ -2230,7 +2230,7 @@
     "1005013621343840": 1796204648.1876926,
     "1005013582266859": 1796322556.519219,
     "TAJMI3AT_lodydeals_47094": 1796208964.990034,
-    "1005013319158763": 1796332279.7327652,
+    "1005013319158763": 1796743401.6092203,
     "1005012614920867": 1796690512.918114,
     "1005010706839405": 1796224818.767131,
     "1005012141800074": 1796225551.0021634,
@@ -5289,7 +5289,7 @@
     "ORETON DDR4 8GB 3200Mhz": 1796204648.1876926,
     "Oreton M.2 2280 NVMe 1TB": 1796283309.375652,
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034,
-    "Blackview WAVE 10": 1796332279.7327652,
+    "Blackview WAVE 10": 1796743401.6092203,
     "Realme P4 4G 8/256GB": 1796222827.9513009,
     "2⃣CUSU CV3500  M.2 NVMe SSD (1tb)": 1796322386.3049405,
     "HAYLOU Watch Hyper AMOLED": 1796224264.5467677,
@@ -5389,7 +5389,6 @@
     "HUION Note 2-in-1 Digital Notebook Drawing Tablet With": 1796742138.6255136
   },
   "published_post_keys": [
-    "zedstoreonline:40789",
     "bnddeals:51426",
     "zedstoreonline:40790",
     "zedstoreonline:40791",
@@ -6388,11 +6387,12 @@
     "aniscoupons:36567",
     "aniscoupons:36568",
     "aniscoupons:36569",
-    "zedstoreonline:41526"
+    "zedstoreonline:41526",
+    "aniscoupons:36570"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796743036.7794738,
+  "last_run_time": 1796743401.6092203,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6423,8 +6423,8 @@
       "last_check_time": 1796743038.9098096
     },
     "aniscoupons": {
-      "last_message_id": 36569,
-      "last_check_time": 1796742685.44172
+      "last_message_id": 36570,
+      "last_check_time": 1796743403.7534714
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -7358,7 +7358,7 @@
     "1005008830936954": 4.4,
     "1005013621343840": 39.61,
     "1005013582266859": 22.3,
-    "1005013319158763": 97.8,
+    "1005013319158763": 108.8,
     "1005012614920867": 48.64,
     "1005010706839405": 6.5,
     "1005012141800074": 8.85,
@@ -47085,6 +47085,16 @@
       "price": 318.0,
       "timestamp": 1796743036.7794738,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36570": {
+      "channel_msg_id": 4954,
+      "product_id": "1005013319158763",
+      "title": "Blackview WAVE 10",
+      "channel": "aniscoupons",
+      "source_msg_id": 36570,
+      "price": 108.8,
+      "timestamp": 1796743401.6092203,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47093,17 +47103,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796743041.2344768,
+    "last_deal_post_time": 1796743405.2772558,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796743226.2697098,
+    "last_sweep_time": 1796743409.58466,
     "last_sweep_times": {
-      "algeria": 1796743206.9430087,
-      "france": 1796743226.2697098
+      "algeria": 1796743405.2090569,
+      "france": 1796743409.58466
     },
     "last_deal_post_times": {
-      "algeria": 1796743041.2344768
+      "algeria": 1796743405.2772558
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -52562,6 +52572,13 @@
         "channel": "zedstoreonline",
         "ts": 1796741231.0324867,
         "price": 9.6
+      }
+    ],
+    "1005013319158763": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796743390.9967,
+        "price": 108.8
       }
     ]
   },
