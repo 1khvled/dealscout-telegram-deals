@@ -1687,7 +1687,7 @@
     "1005013438789813": 1793569553.2022223,
     "1005012823102793": 1793569904.419889,
     "1005012773302941": 1796234212.1748636,
-    "1005008430147176": 1796639529.9321132,
+    "1005008430147176": 1796726470.416973,
     "1005011742851856": 1795948930.8511684,
     "1005006304425302": 1793656107.995781,
     "1005010487426245": 1793573558.2913802,
@@ -5236,7 +5236,7 @@
     "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي": 1796056484.285143,
     "Lenovo Legion Y70 2026 Gaming 12/512": 1796057589.526915,
     "مقياس حرارة ذكي مزوّد بمسبار معدني يُستخدم لقياس درجة الحرارة": 1796058686.1380436,
-    "MACHENIKE G1 Wireless": 1796204483.694123,
+    "MACHENIKE G1 Wireless": 1796726470.416973,
     "ساعة من علامة VA VA VOOM⌚": 1796062564.4370735,
     "سماعات احترافية مخصصة للاستماع الدقيق ومراقبة الصوت أثناء": 1796064199.4946666,
     "POEDAGAR 785    5.4": 1796066787.1772182,
@@ -5359,7 +5359,6 @@
     "HONOR CHOICE X8 NC": 1796722697.7942967
   },
   "published_post_keys": [
-    "lodydeals:46944",
     "lodydeals:46945",
     "zedstoreonline:40762",
     "zedstoreonline:40775",
@@ -6358,11 +6357,12 @@
     "aniscoupons:36547",
     "lodydeals:47241",
     "aniscoupons:36548",
-    "aniscoupons:36549"
+    "aniscoupons:36549",
+    "aniscoupons:36550"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796725930.4655015,
+  "last_run_time": 1796726470.416973,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6245,
@@ -6393,8 +6393,8 @@
       "last_check_time": 1796726288.408611
     },
     "aniscoupons": {
-      "last_message_id": 36549,
-      "last_check_time": 1796725932.5910788
+      "last_message_id": 36550,
+      "last_check_time": 1796726472.5673008
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -6869,7 +6869,7 @@
     "1005013438789813": 408.02,
     "1005012823102793": 226.25,
     "1005012773302941": 15.5,
-    "1005008430147176": 20.0,
+    "1005008430147176": 21.1,
     "1005011742851856": 5.2,
     "1005006304425302": 2.24,
     "1005010487426245": 7.74,
@@ -46819,6 +46819,16 @@
       "price": 12.0,
       "timestamp": 1796725930.4655015,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36550": {
+      "channel_msg_id": 4930,
+      "product_id": "1005008430147176",
+      "title": "MACHENIKE G1 Wireless",
+      "channel": "aniscoupons",
+      "source_msg_id": 36550,
+      "price": 21.1,
+      "timestamp": 1796726470.416973,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -46827,17 +46837,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796725933.8949559,
+    "last_deal_post_time": 1796726473.9953737,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796726295.0085158,
+    "last_sweep_time": 1796726478.378937,
     "last_sweep_times": {
-      "algeria": 1796726290.830717,
-      "france": 1796726295.0085158
+      "algeria": 1796726473.9280806,
+      "france": 1796726478.378937
     },
     "last_deal_post_times": {
-      "algeria": 1796725933.8949559
+      "algeria": 1796726473.9953737
     }
   },
   "last_coin_reminder_time": 1796540695.582164,
@@ -47414,7 +47424,7 @@
     "1005013438789813": "lodydeals",
     "1005012823102793": "lodydeals",
     "1005012773302941": "aniscoupons",
-    "1005008430147176": "bnddeals",
+    "1005008430147176": "aniscoupons",
     "1005011742851856": "zedstoreonline",
     "1005006304425302": "lodydeals",
     "1005010487426245": "lodydeals",
@@ -52201,6 +52211,13 @@
         "channel": "aniscoupons",
         "ts": 1796725927.3075619,
         "price": 12.0
+      }
+    ],
+    "1005008430147176": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796726466.8307114,
+        "price": 21.1
       }
     ]
   },
