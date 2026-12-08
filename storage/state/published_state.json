@@ -6447,12 +6447,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41541,
-      "last_check_time": 1796766617.2569888
+      "last_message_id": 41542,
+      "last_check_time": 1796766787.0796378
     },
     "aniscoupons": {
-      "last_message_id": 36589,
-      "last_check_time": 1796766627.0040016
+      "last_message_id": 36592,
+      "last_check_time": 1796766789.9650493
     },
     "bnddeals": {
       "last_message_id": 51548,
@@ -47341,10 +47341,10 @@
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796766633.0261016,
+    "last_sweep_time": 1796766795.5171413,
     "last_sweep_times": {
-      "algeria": 1796766628.5043995,
-      "france": 1796766633.0261016
+      "algeria": 1796766791.139962,
+      "france": 1796766795.5171413
     },
     "last_deal_post_times": {
       "algeria": 1796766628.58346
@@ -50858,10 +50858,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "bnddeals:51443",
-    "bnddeals:51444",
-    "bnddeals:51445",
-    "zedstoreonline:40810",
     "aniscoupons:35807",
     "bnddeals:51446",
     "zedstoreonline:40811",
@@ -51857,7 +51853,11 @@
     "zedstoreonline:41536",
     "aniscoupons:36587",
     "zedstoreonline:41539",
-    "zedstoreonline:41540"
+    "zedstoreonline:41540",
+    "zedstoreonline:41542",
+    "aniscoupons:36590",
+    "aniscoupons:36591",
+    "aniscoupons:36592"
   ],
   "last_france_cross_promo_time": 1796418296.836994,
   "next_france_cross_promo_interval_seconds": 231746,
@@ -52777,6 +52777,11 @@
         "channel": "zedstoreonline",
         "ts": 1796766242.8891084,
         "price": 27.3
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796766789.673746,
+        "price": 27.3
       }
     ],
     "1005012285327063": [
@@ -52784,6 +52789,11 @@
         "channel": "aniscoupons",
         "ts": 1796766450.2505584,
         "price": 11.22
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796766786.7934084,
+        "price": 11.2
       }
     ],
     "1005012614920867": [
