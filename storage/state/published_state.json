@@ -2306,7 +2306,7 @@
     "1005010784024239": 1796744478.5026486,
     "1005007785406149": 1796805498.5127487,
     "1005012723101736": 1796754378.160792,
-    "1005013760604939": 1796757258.2860196,
+    "1005013760604939": 1796812868.151025,
     "1005005631304140": 1796810530.5374207,
     "1005013308447154": 1796766615.0943077,
     "TAJMI3AT_aniscoupons_36602": 1796769875.7352674,
@@ -5429,7 +5429,7 @@
     "realme SUPERVOOC 80W Charger": 1796752933.620483,
     "MJ-Tech M8 Thermal  Grease 4g": 1796754378.160792,
     "Essager 30W PD Charger": 1796755278.018102,
-    "APAYADO G5PRO Tri-Mode Gaming Mouse": 1796757258.2860196,
+    "APAYADO G5PRO Tri-Mode Gaming Mouse": 1796812868.151025,
     "HECATE by Edifier G30 II Gaming Headset": 1796810530.5374207,
     "HAYLOU Velo Smartwatch with 1.96\" AMOLED Display Bluetooth Call 100+": 1796766615.0943077,
     "HAYLOU Flowbuds N55 ANC": 1796769854.5366693,
@@ -5441,7 +5441,6 @@
     "HAYLOU S30 ANC": 1796807480.4724915
   },
   "published_post_keys": [
-    "aniscoupons:35818",
     "aniscoupons:35819",
     "aniscoupons:35820",
     "aniscoupons:35822",
@@ -6440,11 +6439,12 @@
     "aniscoupons:36630",
     "aniscoupons:36631",
     "zedstoreonline:41576",
-    "aniscoupons:36634"
+    "aniscoupons:36634",
+    "aniscoupons:36635"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796812337.8479807,
+  "last_run_time": 1796812868.151025,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6248,
@@ -6475,8 +6475,8 @@
       "last_check_time": 1796811249.207745
     },
     "aniscoupons": {
-      "last_message_id": 36634,
-      "last_check_time": 1796812340.009671
+      "last_message_id": 36635,
+      "last_check_time": 1796812870.277041
     },
     "bnddeals": {
       "last_message_id": 51552,
@@ -47736,6 +47736,16 @@
       "price": 251.56,
       "timestamp": 1796812337.8479807,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36635": {
+      "channel_msg_id": 5015,
+      "product_id": "1005013760604939",
+      "title": "APAYADO G5PRO Tri-Mode Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 36635,
+      "price": 12.27,
+      "timestamp": 1796812868.151025,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47744,17 +47754,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796812341.6884866,
+    "last_deal_post_time": 1796812871.5102623,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796812696.6221147,
+    "last_sweep_time": 1796812875.4152837,
     "last_sweep_times": {
-      "algeria": 1796812684.692897,
-      "france": 1796812696.6221147
+      "algeria": 1796812871.4524455,
+      "france": 1796812875.4152837
     },
     "last_deal_post_times": {
-      "algeria": 1796812341.6884866
+      "algeria": 1796812871.5102623
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -52933,13 +52943,6 @@
         "price": 17.0
       }
     ],
-    "1005012254132930": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796769501.4966438,
-        "price": 14.8
-      }
-    ],
     "1005011755232439": [
       {
         "channel": "zedstoreonline",
@@ -53135,6 +53138,13 @@
         "channel": "zedstoreonline",
         "ts": 1796810711.847345,
         "price": 11.9
+      }
+    ],
+    "1005013760604939": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796812865.1791668,
+        "price": 12.27
       }
     ]
   },
