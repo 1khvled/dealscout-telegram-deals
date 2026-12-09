@@ -1809,7 +1809,7 @@
     "9998887678": 1793967678.8184059,
     "9998887703": 1793967703.2348685,
     "1005008708333999": 1796326336.595812,
-    "1005012254132930": 1796769511.1673388,
+    "1005012254132930": 1796820245.3399715,
     "1005013028124905": 1796054817.5490806,
     "1005012691642623": 1794074230.5173922,
     "1005010266233059": 1793977272.9654846,
@@ -3874,7 +3874,8 @@
     "KODAK USB 3.1 Type-C USB Flash Drive 64GB",
     "KODAK USB 2.0 Type-C USB Flash Drive 64GB",
     "HAYLOU S30 ANC",
-    "WALRAM SSD M2 256GB"
+    "WALRAM SSD M2 256GB",
+    "HAYLOU Flowbuds N50"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5440,10 +5441,10 @@
     "KODAK USB 3.1 Type-C USB Flash Drive 64GB": 1796806935.9010878,
     "KODAK USB 2.0 Type-C USB Flash Drive 64GB": 1796807117.5462205,
     "HAYLOU S30 ANC": 1796807480.4724915,
-    "WALRAM SSD M2 256GB": 1796818093.7026434
+    "WALRAM SSD M2 256GB": 1796818093.7026434,
+    "HAYLOU Flowbuds N50": 1796820245.3399715
   },
   "published_post_keys": [
-    "aniscoupons:35824",
     "lodydeals:46986",
     "lodydeals:46988",
     "lodydeals:46989",
@@ -6442,11 +6443,12 @@
     "aniscoupons:36638",
     "zedstoreonline:41579",
     "lodydeals:47256",
-    "lodydeals:47257"
+    "lodydeals:47257",
+    "bnddeals:51553"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796818093.7026434,
+  "last_run_time": 1796820245.3399715,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6248,
@@ -6481,8 +6483,8 @@
       "last_check_time": 1796816825.069414
     },
     "bnddeals": {
-      "last_message_id": 51552,
-      "last_check_time": 1796807482.5910134
+      "last_message_id": 51553,
+      "last_check_time": 1796820247.4742408
     }
   },
   "published_product_prices": {
@@ -7040,7 +7042,7 @@
     "1005008060391372": 29.9,
     "1005012593794312": 241.5,
     "1005008357913212": 7.7,
-    "1005012254132930": 14.8,
+    "1005012254132930": 14.4,
     "1005008708333999": 138.7,
     "1005013028124905": 445.0,
     "1005012691642623": 37.1,
@@ -47808,6 +47810,16 @@
       "price": 23.3,
       "timestamp": 1796818093.7026434,
       "status": "ACTIVE"
+    },
+    "bnddeals:51553": {
+      "channel_msg_id": 5022,
+      "product_id": "1005012254132930",
+      "title": "HAYLOU Flowbuds N50",
+      "channel": "bnddeals",
+      "source_msg_id": 51553,
+      "price": 14.4,
+      "timestamp": 1796820245.3399715,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47816,17 +47828,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796818105.938669,
+    "last_deal_post_time": 1796820247.6019864,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796820073.2286768,
+    "last_sweep_time": 1796820255.483806,
     "last_sweep_times": {
-      "algeria": 1796820068.218733,
-      "france": 1796820073.2286768
+      "algeria": 1796820247.5386,
+      "france": 1796820255.483806
     },
     "last_deal_post_times": {
-      "algeria": 1796818105.938669
+      "algeria": 1796820247.6019864
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48492,7 +48504,7 @@
     "9998887678": "test_channel",
     "9998887703": "test_channel",
     "1005008708333999": "aniscoupons",
-    "1005012254132930": "zedstoreonline",
+    "1005012254132930": "bnddeals",
     "1005013028124905": "zedstoreonline",
     "1005012691642623": "zedstoreonline",
     "1005010266233059": "zedstoreonline",
@@ -50552,7 +50564,8 @@
     "KODAK USB 3.1 Type-C USB Flash Drive 64GB": "zedstoreonline",
     "KODAK USB 2.0 Type-C USB Flash Drive 64GB": "zedstoreonline",
     "HAYLOU S30 ANC": "bnddeals",
-    "WALRAM SSD M2 256GB": "lodydeals"
+    "WALRAM SSD M2 256GB": "lodydeals",
+    "HAYLOU Flowbuds N50": "bnddeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -53240,6 +53253,13 @@
         "channel": "lodydeals",
         "ts": 1796817900.7031064,
         "price": 23.02
+      }
+    ],
+    "1005012254132930": [
+      {
+        "channel": "bnddeals",
+        "ts": 1796820242.4445965,
+        "price": 14.4
       }
     ]
   },
