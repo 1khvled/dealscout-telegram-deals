@@ -1359,7 +1359,7 @@
     "1005011557896041": 1796294490.2892444,
     "1005011754993234": 1796654486.1952128,
     "1005011735727412": 1791943783.9162278,
-    "1005007916078341": 1796758149.0513453,
+    "1005007916078341": 1796804227.7517157,
     "1005006506862816": 1791947519.5815504,
     "1005008072923842": 1791968144.109348,
     "1005013336240375": 1791968149.7952893,
@@ -4044,7 +4044,7 @@
     "ATTACK SHARK L80PRO Ultralight": 1791107750.295487,
     "AMD Ryzen 7 5700X": 1796654474.110545,
     "هاتف ينسيك في شارجور🤣🤣": 1791109857.5190113,
-    "CMF Smart Watch 3 pro AMOLED": 1796758149.0513453,
+    "CMF Smart Watch 3 pro AMOLED": 1796804227.7517157,
     "ATTACK SHARK V6 Tri-Mode": 1796657022.8780081,
     "POCO M7 (6/128)": 1791114651.412541,
     "OPPO A6 Pro 8/256GB": 1794340346.0747576,
@@ -5427,7 +5427,6 @@
     "WALRAM M.2 SSD NVMe 256GB": 1796802251.8779712
   },
   "published_post_keys": [
-    "bnddeals:51434",
     "bnddeals:51435",
     "bnddeals:51436",
     "lodydeals:46969",
@@ -6426,11 +6425,12 @@
     "aniscoupons:36612",
     "zedstoreonline:41558",
     "aniscoupons:36613",
-    "aniscoupons:36614"
+    "aniscoupons:36614",
+    "aniscoupons:36615"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796804059.01707,
+  "last_run_time": 1796804227.7517157,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6247,
@@ -6461,8 +6461,8 @@
       "last_check_time": 1796803867.8420475
     },
     "aniscoupons": {
-      "last_message_id": 36614,
-      "last_check_time": 1796804061.1760159
+      "last_message_id": 36615,
+      "last_check_time": 1796804229.9233246
     },
     "bnddeals": {
       "last_message_id": 51549,
@@ -47529,6 +47529,16 @@
       "price": 19.29,
       "timestamp": 1796804059.01707,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36615": {
+      "channel_msg_id": 4995,
+      "product_id": "1005007916078341",
+      "title": "CMF Smart Watch 3 pro AMOLED",
+      "channel": "aniscoupons",
+      "source_msg_id": 36615,
+      "price": 52.6,
+      "timestamp": 1796804227.7517157,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47537,17 +47547,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796804062.7555907,
+    "last_deal_post_time": 1796804231.386065,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796804068.832013,
+    "last_sweep_time": 1796804235.2959409,
     "last_sweep_times": {
-      "algeria": 1796804062.683456,
-      "france": 1796804068.832013
+      "algeria": 1796804231.3111644,
+      "france": 1796804235.2959409
     },
     "last_deal_post_times": {
-      "algeria": 1796804062.7555907
+      "algeria": 1796804231.386065
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -52850,6 +52860,13 @@
         "channel": "aniscoupons",
         "ts": 1796804050.3181,
         "price": 19.29
+      }
+    ],
+    "1005007916078341": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796804223.98474,
+        "price": 52.6
       }
     ]
   },
