@@ -2107,7 +2107,7 @@
     "TAJMI3AT_aniscoupons_35659": 1795651154.4471684,
     "1005013126607681": 1795651532.6317441,
     "TAJMI3AT_lodydeals_46912": 1795687609.2309065,
-    "1005007398627941": 1796766069.4271839,
+    "1005007398627941": 1796803507.8527598,
     "1005006860970176": 1795687649.9178689,
     "1005011859459973": 1795688271.3921025,
     "TAJMI3AT_aniscoupons_35676": 1795689543.3716838,
@@ -4178,7 +4178,7 @@
     "RYZEN 7 5700X": 1796304912.7773497,
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": 1792160262.8028278,
     "Ⓜ  TCL 60 NXT PAPER 8/256📱": 1792160269.0502243,
-    "HAYLOU Mori Pro ANC": 1796768763.410982,
+    "HAYLOU Mori Pro ANC": 1796803507.8527598,
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones 43dB Adaptive Noise": 1792166326.0335298,
     "HAYLOU Watch Faro Voice Calling Smart Watch": 1792360422.5608404,
     "Redmi Note 12 5G 4/128": 1793543770.1912897,
@@ -5427,7 +5427,6 @@
     "WALRAM M.2 SSD NVMe 256GB": 1796802251.8779712
   },
   "published_post_keys": [
-    "aniscoupons:35789",
     "bnddeals:51430",
     "bnddeals:51431",
     "bnddeals:51432",
@@ -6426,11 +6425,12 @@
     "zedstoreonline:41551",
     "aniscoupons:36605",
     "zedstoreonline:41555",
-    "aniscoupons:36607"
+    "aniscoupons:36607",
+    "zedstoreonline:41557"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796802426.3211236,
+  "last_run_time": 1796803507.8527598,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6247,
@@ -6457,12 +6457,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41556,
-      "last_check_time": 1796802783.9872532
+      "last_message_id": 41557,
+      "last_check_time": 1796803509.9917421
     },
     "aniscoupons": {
-      "last_message_id": 36610,
-      "last_check_time": 1796803140.8668175
+      "last_message_id": 36611,
+      "last_check_time": 1796803512.174627
     },
     "bnddeals": {
       "last_message_id": 51549,
@@ -47479,6 +47479,16 @@
       "price": 11.22,
       "timestamp": 1796802426.3211236,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41557": {
+      "channel_msg_id": 4990,
+      "product_id": "1005007398627941",
+      "title": "HAYLOU Mori Pro ANC",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41557,
+      "price": 10.2,
+      "timestamp": 1796803507.8527598,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47487,17 +47497,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796802429.510656,
+    "last_deal_post_time": 1796803513.3518562,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796803328.1713698,
+    "last_sweep_time": 1796803518.4260864,
     "last_sweep_times": {
-      "algeria": 1796803323.8004286,
-      "france": 1796803328.1713698
+      "algeria": 1796803513.222202,
+      "france": 1796803518.4260864
     },
     "last_deal_post_times": {
-      "algeria": 1796802429.510656
+      "algeria": 1796803513.3518562
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48970,7 +48980,7 @@
     "MACHENIKE G5Pro Max SE Gaming Controller With Charging Dock": "aniscoupons",
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": "megaphonna",
     "RYZEN 7 5700X": "aniscoupons",
-    "HAYLOU Mori Pro ANC": "lodydeals",
+    "HAYLOU Mori Pro ANC": "zedstoreonline",
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones 43dB Adaptive Noise": "zedstoreonline",
     "HAYLOU Watch Faro Voice Calling Smart Watch": "couponsglobal",
     "Redmi Note 12 5G 4/128": "lodydeals",
@@ -51013,7 +51023,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40827",
     "zedstoreonline:40830",
     "zedstoreonline:40831",
     "aniscoupons:35831",
@@ -52012,7 +52021,8 @@
     "zedstoreonline:41556",
     "aniscoupons:36609",
     "bnddeals:51549",
-    "aniscoupons:36610"
+    "aniscoupons:36610",
+    "aniscoupons:36611"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -52609,13 +52619,6 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "32847542727": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796759773.609012,
-        "price": 66.47
-      }
-    ],
     "1005005875379717": [
       {
         "channel": "aniscoupons",
@@ -52646,6 +52649,16 @@
       {
         "channel": "aniscoupons",
         "ts": 1796766250.9243777,
+        "price": 10.26
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796803503.4877167,
+        "price": 10.2
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796803511.9592564,
         "price": 10.26
       }
     ],
