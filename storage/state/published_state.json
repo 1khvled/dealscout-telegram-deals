@@ -1240,7 +1240,7 @@
     "1005010178295650": 1793743848.9735239,
     "1005006861002512": 1791151259.5667012,
     "1005012285327063": 1796803865.7199376,
-    "1005006581583862": 1796767147.8782265,
+    "1005006581583862": 1796807480.4724915,
     "1005012816171978": 1792157876.0860639,
     "1005006248571160": 1791012946.4110153,
     "1005009390995992": 1796768231.373017,
@@ -3870,7 +3870,8 @@
     "WALRAM M.2 SSD NVMe 256GB",
     "🔝سماعات ذات جودة عالية مزودة ب 6 ميكرفون لمكالمات أكثر نقاوة",
     "KODAK USB 3.1 Type-C USB Flash Drive 64GB",
-    "KODAK USB 2.0 Type-C USB Flash Drive 64GB"
+    "KODAK USB 2.0 Type-C USB Flash Drive 64GB",
+    "HAYLOU S30 ANC"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5434,10 +5435,10 @@
     "WALRAM M.2 SSD NVMe 256GB": 1796802251.8779712,
     "🔝سماعات ذات جودة عالية مزودة ب 6 ميكرفون لمكالمات أكثر نقاوة": 1796804422.1525888,
     "KODAK USB 3.1 Type-C USB Flash Drive 64GB": 1796806935.9010878,
-    "KODAK USB 2.0 Type-C USB Flash Drive 64GB": 1796807117.5462205
+    "KODAK USB 2.0 Type-C USB Flash Drive 64GB": 1796807117.5462205,
+    "HAYLOU S30 ANC": 1796807480.4724915
   },
   "published_post_keys": [
-    "zedstoreonline:40814",
     "ecksdeal:6151",
     "aniscoupons:35814",
     "ecksdeal:6152",
@@ -6436,11 +6437,12 @@
     "zedstoreonline:41569",
     "aniscoupons:36622",
     "zedstoreonline:41571",
-    "aniscoupons:36624"
+    "aniscoupons:36624",
+    "bnddeals:51552"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796807127.2306488,
+  "last_run_time": 1796807480.4724915,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6247,
@@ -6475,8 +6477,8 @@
       "last_check_time": 1796807294.3816013
     },
     "bnddeals": {
-      "last_message_id": 51551,
-      "last_check_time": 1796807132.3482342
+      "last_message_id": 51552,
+      "last_check_time": 1796807482.5910134
     }
   },
   "published_product_prices": {
@@ -47651,6 +47653,16 @@
       "price": 39.1,
       "timestamp": 1796807127.2306488,
       "status": "ACTIVE"
+    },
+    "bnddeals:51552": {
+      "channel_msg_id": 5007,
+      "product_id": "1005006581583862",
+      "title": "HAYLOU S30 ANC",
+      "channel": "bnddeals",
+      "source_msg_id": 51552,
+      "price": 19.0,
+      "timestamp": 1796807480.4724915,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47659,17 +47671,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796807132.4961216,
+    "last_deal_post_time": 1796807482.6998012,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796807301.0443044,
+    "last_sweep_time": 1796807488.7999024,
     "last_sweep_times": {
-      "algeria": 1796807295.3526876,
-      "france": 1796807301.0443044
+      "algeria": 1796807482.6456954,
+      "france": 1796807488.7999024
     },
     "last_deal_post_times": {
-      "algeria": 1796807132.4961216
+      "algeria": 1796807482.6998012
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -47761,7 +47773,7 @@
     "1005012881256093": "lodydeals",
     "1005006861002512": "lodydeals",
     "1005012285327063": "zedstoreonline",
-    "1005006581583862": "aniscoupons",
+    "1005006581583862": "bnddeals",
     "1005012816171978": "lodydeals",
     "1005009834132291": "lodydeals",
     "1005010585654037": "lodydeals",
@@ -50392,7 +50404,8 @@
     "WALRAM M.2 SSD NVMe 256GB": "zedstoreonline",
     "🔝سماعات ذات جودة عالية مزودة ب 6 ميكرفون لمكالمات أكثر نقاوة": "bnddeals",
     "KODAK USB 3.1 Type-C USB Flash Drive 64GB": "zedstoreonline",
-    "KODAK USB 2.0 Type-C USB Flash Drive 64GB": "zedstoreonline"
+    "KODAK USB 2.0 Type-C USB Flash Drive 64GB": "zedstoreonline",
+    "HAYLOU S30 ANC": "bnddeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -52868,6 +52881,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1796767144.933485,
+        "price": 19.0
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1796807476.7830398,
         "price": 19.0
       }
     ],
