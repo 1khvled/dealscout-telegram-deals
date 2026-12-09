@@ -1291,7 +1291,7 @@
     "1005010536089199": 1796724672.8271737,
     "1005012385221205": 1791102050.1835058,
     "1005012743092233": 1791104461.903693,
-    "1005007805497968": 1796657728.6095734,
+    "1005007805497968": 1796810000.1785824,
     "1005007345108759": 1796690519.4599068,
     "1005007394197021": 1792103174.5720932,
     "1005013290515237": 1791110751.0808105,
@@ -4340,7 +4340,7 @@
     "GIGABYTE B550M AORUS ELITE Motherboard": 1793399464.4760919,
     "Redmi Pad 2  4/64": 1793399472.4016223,
     "MSI MAG X670E TOMAHAWK Motherboard": 1793399494.1323898,
-    "GameSir Nova Lite": 1796657728.6095734,
+    "GameSir Nova Lite": 1796810000.1785824,
     "QCY Crossky C50i Open": 1793399525.3383162,
     "Magcubic HY350MAX": 1793399534.209787,
     "BLACKVIEW OSCAL TANK1": 1793399542.6698716,
@@ -5439,7 +5439,6 @@
     "HAYLOU S30 ANC": 1796807480.4724915
   },
   "published_post_keys": [
-    "ecksdeal:6153",
     "ecksdeal:6154",
     "aniscoupons:35815",
     "ecksdeal:6155",
@@ -6438,15 +6437,16 @@
     "bnddeals:51552",
     "aniscoupons:36627",
     "aniscoupons:36628",
-    "aniscoupons:36629"
+    "aniscoupons:36629",
+    "aniscoupons:36630"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796809272.3173354,
+  "last_run_time": 1796810000.1785824,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6247,
-      "last_check_time": 1796770917.667978
+      "last_message_id": 6248,
+      "last_check_time": 1796809990.1356895
     },
     "lodydeals": {
       "last_message_id": 47254,
@@ -6469,12 +6469,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41574,
-      "last_check_time": 1796808555.159328
+      "last_message_id": 41575,
+      "last_check_time": 1796809994.81096
     },
     "aniscoupons": {
-      "last_message_id": 36629,
-      "last_check_time": 1796809274.5092425
+      "last_message_id": 36630,
+      "last_check_time": 1796810002.3080235
     },
     "bnddeals": {
       "last_message_id": 51552,
@@ -6617,7 +6617,7 @@
     "1005012385221205": 13.27,
     "1005013223462188": 13.5,
     "1005012743092233": 24.37,
-    "1005007805497968": 19.7,
+    "1005007805497968": 19.6,
     "1005007345108759": 23.4,
     "1005007394197021": 14.88,
     "1005012571601398": 273.5,
@@ -47693,6 +47693,16 @@
       "price": 32.1,
       "timestamp": 1796809272.3173354,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36630": {
+      "channel_msg_id": 5011,
+      "product_id": "1005007805497968",
+      "title": "GameSir Nova Lite",
+      "channel": "aniscoupons",
+      "source_msg_id": 36630,
+      "price": 19.6,
+      "timestamp": 1796810000.1785824,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47701,17 +47711,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796809275.9186583,
+    "last_deal_post_time": 1796810003.908738,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796809816.9239132,
+    "last_sweep_time": 1796810009.957325,
     "last_sweep_times": {
-      "algeria": 1796809809.4929433,
-      "france": 1796809816.9239132
+      "algeria": 1796810003.8399434,
+      "france": 1796810009.957325
     },
     "last_deal_post_times": {
-      "algeria": 1796809275.9186583
+      "algeria": 1796810003.908738
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -51233,8 +51243,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35856",
-    "aniscoupons:35858",
     "aniscoupons:35861",
     "aniscoupons:35867",
     "aniscoupons:35868",
@@ -52232,7 +52240,9 @@
     "aniscoupons:36625",
     "zedstoreonline:41573",
     "aniscoupons:36626",
-    "zedstoreonline:41574"
+    "zedstoreonline:41574",
+    "ecksdeal:6248",
+    "zedstoreonline:41575"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -52831,11 +52841,6 @@
   "competitor_product_sightings": {
     "1005007398627941": [
       {
-        "channel": "aniscoupons",
-        "ts": 1796766250.9243777,
-        "price": 10.26
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1796803503.4877167,
         "price": 10.2
@@ -52851,29 +52856,7 @@
         "price": 10.26
       }
     ],
-    "1005010305059795": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796766242.8891084,
-        "price": 27.3
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1796766789.673746,
-        "price": 27.3
-      }
-    ],
     "1005012285327063": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796766450.2505584,
-        "price": 11.22
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796766786.7934084,
-        "price": 11.2
-      },
       {
         "channel": "lodydeals",
         "ts": 1796769121.9314167,
@@ -52898,13 +52881,6 @@
         "channel": "aniscoupons",
         "ts": 1796807826.6942623,
         "price": 11.22
-      }
-    ],
-    "1005012614920867": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796766619.6042147,
-        "price": 44.2
       }
     ],
     "1005006581583862": [
@@ -53137,6 +53113,18 @@
         "channel": "aniscoupons",
         "ts": 1796809268.9880745,
         "price": 32.1
+      },
+      {
+        "channel": "ecksdeal",
+        "ts": 1796809989.9157593,
+        "price": 32.15
+      }
+    ],
+    "1005007805497968": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796809996.475755,
+        "price": 19.6
       }
     ]
   },
