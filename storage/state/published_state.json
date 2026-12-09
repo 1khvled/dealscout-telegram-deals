@@ -1142,7 +1142,8 @@
     "TAJMI3AT_aniscoupons_36602",
     "TAJMI3AT_zedstoreonline_41551",
     "1005013019709835",
-    "1005012388650768"
+    "1005012388650768",
+    "1005011778329608"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2311,7 +2312,8 @@
     "TAJMI3AT_aniscoupons_36602": 1796769875.7352674,
     "TAJMI3AT_zedstoreonline_41551": 1796771837.40501,
     "1005013019709835": 1796806935.9010878,
-    "1005012388650768": 1796807117.5462205
+    "1005012388650768": 1796807117.5462205,
+    "1005011778329608": 1796812337.8479807
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -4026,7 +4028,7 @@
     "HONOR POWER 2 (12/256)": 1793467316.5435166,
     "New Sports Large Dial Men's Concept Watch Air Hole Men's Watch Night Light": 1791043842.6639822,
     "Nothing CMF Buds 2a TWS Earbuds 42dB Active Noise Cancellation ANC": 1791045040.5964694,
-    "RYZEN 7 7800X3D": 1796294490.2892444,
+    "RYZEN 7 7800X3D": 1796812337.8479807,
     "Redmi Note 14S  8/128GB": 1793712560.6780183,
     "Attack Shark X AJAZZ AK820": 1791217251.8495085,
     "Baseus Stylus Pen": 1791056153.3979695,
@@ -5439,7 +5441,6 @@
     "HAYLOU S30 ANC": 1796807480.4724915
   },
   "published_post_keys": [
-    "ecksdeal:6155",
     "aniscoupons:35818",
     "aniscoupons:35819",
     "aniscoupons:35820",
@@ -6438,11 +6439,12 @@
     "aniscoupons:36629",
     "aniscoupons:36630",
     "aniscoupons:36631",
-    "zedstoreonline:41576"
+    "zedstoreonline:41576",
+    "aniscoupons:36634"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796810717.7541595,
+  "last_run_time": 1796812337.8479807,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6248,
@@ -6473,8 +6475,8 @@
       "last_check_time": 1796811249.207745
     },
     "aniscoupons": {
-      "last_message_id": 36633,
-      "last_check_time": 1796811794.9023147
+      "last_message_id": 36634,
+      "last_check_time": 1796812340.009671
     },
     "bnddeals": {
       "last_message_id": 51552,
@@ -7449,7 +7451,8 @@
     "1005005631304140": 21.22,
     "1005013308447154": 28.5,
     "1005013019709835": 6.5,
-    "1005012388650768": 6.8
+    "1005012388650768": 6.8,
+    "1005011778329608": 251.56
   },
   "channel_published_deals": {
     "aniscoupons:32590": {
@@ -47723,6 +47726,16 @@
       "price": 11.9,
       "timestamp": 1796810717.7541595,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36634": {
+      "channel_msg_id": 5014,
+      "product_id": "1005011778329608",
+      "title": "RYZEN 7 7800X3D",
+      "channel": "aniscoupons",
+      "source_msg_id": 36634,
+      "price": 251.56,
+      "timestamp": 1796812337.8479807,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47731,17 +47744,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796810722.4536982,
+    "last_deal_post_time": 1796812341.6884866,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796812159.652477,
+    "last_sweep_time": 1796812347.3620312,
     "last_sweep_times": {
-      "algeria": 1796812154.2915776,
-      "france": 1796812159.652477
+      "algeria": 1796812341.6132052,
+      "france": 1796812347.3620312
     },
     "last_deal_post_times": {
-      "algeria": 1796810722.4536982
+      "algeria": 1796812341.6884866
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48897,7 +48910,8 @@
     "TAJMI3AT_aniscoupons_36602": "aniscoupons",
     "TAJMI3AT_zedstoreonline_41551": "zedstoreonline",
     "1005013019709835": "zedstoreonline",
-    "1005012388650768": "zedstoreonline"
+    "1005012388650768": "zedstoreonline",
+    "1005011778329608": "aniscoupons"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -51263,7 +51277,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35868",
     "aniscoupons:35872",
     "ecksdeal:6161",
     "aniscoupons:35875",
@@ -52262,7 +52275,8 @@
     "ecksdeal:6248",
     "zedstoreonline:41575",
     "zedstoreonline:41577",
-    "aniscoupons:36633"
+    "aniscoupons:36633",
+    "aniscoupons:36632"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -52878,11 +52892,6 @@
     ],
     "1005012285327063": [
       {
-        "channel": "lodydeals",
-        "ts": 1796769121.9314167,
-        "price": 11.22
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1796802422.2763138,
         "price": 11.22
@@ -52917,30 +52926,11 @@
         "price": 17.0
       }
     ],
-    "1005009104334975": [
-      {
-        "channel": "lodydeals",
-        "ts": 1796768760.0511887,
-        "price": 10.64
-      }
-    ],
     "1005011748000554": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796768768.7548523,
-        "price": 17.0
-      },
       {
         "channel": "lodydeals",
         "ts": 1796769845.6653914,
         "price": 17.0
-      }
-    ],
-    "1005012150344482": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796768945.8414648,
-        "price": 18.1
       }
     ],
     "1005012254132930": [
@@ -52991,6 +52981,11 @@
         "channel": "zedstoreonline",
         "ts": 1796804767.6866045,
         "price": 7.3
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796812330.9440427,
+        "price": 7.31
       }
     ],
     "1005009944644912": [
