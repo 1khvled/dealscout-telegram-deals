@@ -2059,7 +2059,7 @@
     "1005009649241196": 1795290145.0386395,
     "1005007097015654": 1795290732.7583535,
     "1005007805749110": 1795290738.086464,
-    "1005009319376059": 1796818093.7026434,
+    "1005009319376059": 1796838086.3100069,
     "1005011974295002": 1796063837.2071686,
     "1005010063967666": 1796131928.1519258,
     "1005009873824892": 1795346646.0617936,
@@ -3882,7 +3882,8 @@
     "HAYLOU Flowbuds N50",
     "EPOMAKER RT82 LCD Screen",
     "[World Premiere]Blackshark GS3 Smart Watch 1.43\"AMOLED Display 5ATM 21 Day",
-    "TOOCKI 30W CAR CHARGER"
+    "TOOCKI 30W CAR CHARGER",
+    "WALRAM M.2 SSD NVME 256GB"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5452,10 +5453,10 @@
     "HAYLOU Flowbuds N50": 1796820245.3399715,
     "EPOMAKER RT82 LCD Screen": 1796820616.2231624,
     "[World Premiere]Blackshark GS3 Smart Watch 1.43\"AMOLED Display 5ATM 21 Day": 1796827094.505507,
-    "TOOCKI 30W CAR CHARGER": 1796834661.3725579
+    "TOOCKI 30W CAR CHARGER": 1796834661.3725579,
+    "WALRAM M.2 SSD NVME 256GB": 1796838086.3100069
   },
   "published_post_keys": [
-    "zedstoreonline:40825",
     "zedstoreonline:40826",
     "zedstoreonline:40828",
     "zedstoreonline:40829",
@@ -6454,11 +6455,12 @@
     "zedstoreonline:41586",
     "aniscoupons:36645",
     "aniscoupons:36647",
-    "aniscoupons:36650"
+    "aniscoupons:36650",
+    "aniscoupons:36651"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796834661.3725579,
+  "last_run_time": 1796838086.3100069,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6249,
@@ -6489,8 +6491,8 @@
       "last_check_time": 1796834823.582052
     },
     "aniscoupons": {
-      "last_message_id": 36650,
-      "last_check_time": 1796834663.5265346
+      "last_message_id": 36651,
+      "last_check_time": 1796838088.4414897
     },
     "bnddeals": {
       "last_message_id": 51557,
@@ -7283,7 +7285,7 @@
     "1005009649241196": 3.29,
     "1005007097015654": 5.69,
     "1005007805749110": 4.09,
-    "1005009319376059": 23.3,
+    "1005009319376059": 23.34,
     "1005011974295002": 876.6,
     "1005010063967666": 112.0,
     "1005009873824892": 211.5,
@@ -47932,6 +47934,16 @@
       "price": 1.1,
       "timestamp": 1796834661.3725579,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36651": {
+      "channel_msg_id": 5033,
+      "product_id": "1005009319376059",
+      "title": "WALRAM M.2 SSD NVME 256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36651,
+      "price": 23.34,
+      "timestamp": 1796838086.3100069,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47940,17 +47952,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796834665.041577,
+    "last_deal_post_time": 1796838089.9633515,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796837894.8867073,
+    "last_sweep_time": 1796838095.4433362,
     "last_sweep_times": {
-      "algeria": 1796837890.1193748,
-      "france": 1796837894.8867073
+      "algeria": 1796838089.8955374,
+      "france": 1796838095.4433362
     },
     "last_deal_post_times": {
-      "algeria": 1796834665.041577
+      "algeria": 1796838089.9633515
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48859,7 +48871,7 @@
     "1005009649241196": "lodydeals",
     "1005007097015654": "lodydeals",
     "1005007805749110": "lodydeals",
-    "1005009319376059": "lodydeals",
+    "1005009319376059": "aniscoupons",
     "1005011974295002": "zedstoreonline",
     "1005010063967666": "aniscoupons",
     "1005009873824892": "bnddeals",
@@ -50682,7 +50694,8 @@
     "HAYLOU Flowbuds N50": "bnddeals",
     "EPOMAKER RT82 LCD Screen": "lodydeals",
     "[World Premiere]Blackshark GS3 Smart Watch 1.43\"AMOLED Display 5ATM 21 Day": "aniscoupons",
-    "TOOCKI 30W CAR CHARGER": "aniscoupons"
+    "TOOCKI 30W CAR CHARGER": "aniscoupons",
+    "WALRAM M.2 SSD NVME 256GB": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -53154,6 +53167,11 @@
         "channel": "zedstoreonline",
         "ts": 1796823846.348683,
         "price": 23.3
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796838076.7126071,
+        "price": 23.34
       }
     ],
     "1005012726037568": [
