@@ -1948,7 +1948,7 @@
     "1005010218815499": 1796329031.196366,
     "1005011897409757": 1794593403.339319,
     "1005013203288194": 1796215092.2247682,
-    "1005010305059795": 1796766246.4688897,
+    "1005010305059795": 1796826370.0650976,
     "1005013078612320": 1795256152.5715585,
     "1005007010612283": 1794599454.461018,
     "1005010788231460": 1794604060.7762444,
@@ -2009,7 +2009,7 @@
     "1005010538481521": 1795088201.579061,
     "1005009354317262": 1795079588.3610423,
     "1005007721842895": 1795083426.9610174,
-    "1005012325373696": 1796222827.9513009,
+    "1005012325373696": 1796826377.0307138,
     "1005012929627900": 1795283256.2680137,
     "1005009465190932": 1795095306.94495,
     "1005013270397194": 1795948018.4065475,
@@ -4910,7 +4910,7 @@
     "ماوس فخم Logitech G502 Hero": 1794591008.1982286,
     "ماوس لاسلكي Delux M800 Mini Series": 1796249118.1559148,
     "Lexar V400 USB3.0 64GB": 1794593403.339319,
-    "HAYLOU S40 ANC Wireless": 1796766246.4688897,
+    "HAYLOU S40 ANC Wireless": 1796826370.0650976,
     "CUSU Memory DDR5 (16GB) 6000MHz": 1796299701.7518456,
     "Realme 15 Pro (12/512GB)": 1794998227.2322433,
     "MAONO T1 Plus Dual-Capsule Wireless Lavalier Microphone Lapel Microphone": 1794599278.9506347,
@@ -5011,7 +5011,7 @@
     "CUSU DDR4 8GBx2 3200MHz": 1795081588.9428203,
     "لأكثر طلباً شاحن": 1795081619.0346873,
     "HOCO CS25A 20W PD": 1795083426.9610174,
-    "Realme P4 (8/256GB)": 1796121673.4396899,
+    "Realme P4 (8/256GB)": 1796826377.0307138,
     "Ulanzi ST-06S ✅": 1795085808.5784442,
     "ESSAGER 45W Car Charger PD Fast Charging with Retractable": 1795086173.3845732,
     "Wireless Car Air Pump": 1795283256.2680137,
@@ -5447,8 +5447,6 @@
     "EPOMAKER RT82 LCD Screen": 1796820616.2231624
   },
   "published_post_keys": [
-    "aniscoupons:35825",
-    "lodydeals:46987",
     "aniscoupons:35826",
     "aniscoupons:35827",
     "aniscoupons:35828",
@@ -6446,11 +6444,13 @@
     "bnddeals:51553",
     "lodydeals:47259",
     "aniscoupons:36640",
-    "aniscoupons:36642"
+    "aniscoupons:36642",
+    "zedstoreonline:41585",
+    "aniscoupons:36643"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796825479.460338,
+  "last_run_time": 1796826377.0307138,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6248,
@@ -6477,12 +6477,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41584,
-      "last_check_time": 1796826007.0952342
+      "last_message_id": 41585,
+      "last_check_time": 1796826372.1957073
     },
     "aniscoupons": {
-      "last_message_id": 36642,
-      "last_check_time": 1796825481.6216874
+      "last_message_id": 36643,
+      "last_check_time": 1796826379.1744614
     },
     "bnddeals": {
       "last_message_id": 51553,
@@ -7230,7 +7230,7 @@
     "1005010538481521": 11.3,
     "1005009354317262": 6.4,
     "1005007721842895": 1.21,
-    "1005012325373696": 203.3,
+    "1005012325373696": 209.3,
     "1005012929627900": 13.6,
     "1005009465190932": 4.13,
     "1005013270397194": 920.0,
@@ -47852,6 +47852,26 @@
       "price": 16.36,
       "timestamp": 1796825479.460338,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41585": {
+      "channel_msg_id": 5026,
+      "product_id": "1005010305059795",
+      "title": "HAYLOU S40 ANC Wireless",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41585,
+      "price": 27.3,
+      "timestamp": 1796826370.0650976,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36643": {
+      "channel_msg_id": 5027,
+      "product_id": "1005012325373696",
+      "title": "Realme P4 (8/256GB)",
+      "channel": "aniscoupons",
+      "source_msg_id": 36643,
+      "price": 209.3,
+      "timestamp": 1796826377.0307138,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47860,17 +47880,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796825483.384168,
+    "last_deal_post_time": 1796826380.4211931,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796826195.0017433,
+    "last_sweep_time": 1796826386.6989315,
     "last_sweep_times": {
-      "algeria": 1796826188.8765345,
-      "france": 1796826195.0017433
+      "algeria": 1796826380.361082,
+      "france": 1796826386.6989315
     },
     "last_deal_post_times": {
-      "algeria": 1796825483.384168
+      "algeria": 1796826380.4211931
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48733,7 +48753,7 @@
     "1005010538481521": "aniscoupons",
     "1005009354317262": "bnddeals",
     "1005007721842895": "lodydeals",
-    "1005012325373696": "lodydeals",
+    "1005012325373696": "aniscoupons",
     "1005012929627900": "lodydeals",
     "1005009465190932": "lodydeals",
     "1005013270397194": "zedstoreonline",
@@ -53322,6 +53342,20 @@
         "channel": "aniscoupons",
         "ts": 1796825474.924666,
         "price": 16.36
+      }
+    ],
+    "1005010305059795": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796826366.8014338,
+        "price": 27.3
+      }
+    ],
+    "1005012325373696": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796826373.9486794,
+        "price": 209.3
       }
     ]
   },

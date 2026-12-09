@@ -28,8 +28,8 @@
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 909,
-      "published": 711,
+      "seen": 910,
+      "published": 712,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -40,8 +40,8 @@
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1362,
-      "published": 1236,
+      "seen": 1363,
+      "published": 1237,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1117,
-      "published": 1014,
+      "seen": 1118,
+      "published": 1015,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 890,
-      "published": 661,
+      "seen": 891,
+      "published": 662,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -573,13 +573,13 @@
     "1005010305059795": [
       29.6,
       29.6,
-      29.6,
       27.59,
       27.5,
       27.5,
       27.5,
       27.59,
       27.59,
+      27.3,
       27.3
     ],
     "1005013078612320": [
@@ -1170,7 +1170,7 @@
       203.3,
       203.3,
       203.3,
-      203.3
+      209.3
     ],
     "1005012925301774": [
       10.5,
@@ -2592,31 +2592,15 @@
     ]
   },
   "counters": {
-    "scored": 2912,
-    "verdict_publish": 2812,
+    "scored": 2914,
+    "verdict_publish": 2814,
     "verdict_hold": 99,
     "verdict_skip": 1,
-    "published": 2483,
+    "published": 2485,
     "skipped": 0
   },
-  "score_sum": 214813.74,
+  "score_sum": 214960.45,
   "recent_decisions": [
-    {
-      "ts": 1796632705,
-      "channel": "bnddeals",
-      "category": "other",
-      "product_id": "1005007096763939",
-      "score": 79.58,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796633224,
-      "channel": "aniscoupons",
-      "category": "phones",
-      "product_id": "1005013621783525",
-      "score": 81.68,
-      "verdict": "publish"
-    },
     {
       "ts": 1796633409,
       "channel": "aniscoupons",
@@ -4200,7 +4184,23 @@
       "product_id": "1005007855538450",
       "score": 69.23,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796826366,
+      "channel": "zedstoreonline",
+      "category": "other",
+      "product_id": "1005010305059795",
+      "score": 64.88,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1796826374,
+      "channel": "aniscoupons",
+      "category": "phones",
+      "product_id": "1005012325373696",
+      "score": 81.83,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796825479.5845253
+  "updated_at": 1796826377.13131
 }
