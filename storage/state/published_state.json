@@ -2041,7 +2041,7 @@
     "1005013383203760": 1795338775.7608411,
     "1005010121796649": 1795339323.7288988,
     "1005008850261694": 1795806576.0435193,
-    "32847542727": 1796759780.8045666,
+    "32847542727": 1796804611.0467207,
     "COUPONS_67c5d85c35f4": 1795768421.2739522,
     "COUPONS_67c5d85c": 1795768421.328644,
     "COUPONS_Black Friday & Cyber Monday": 1795768421.328644,
@@ -5370,7 +5370,7 @@
     "⚠️ اذا شحنولك بالبريد الإمراتي راهي الحالة مطولة هذا وين راه": 1796485798.9439235,
     "✔️كـــوبونـــات خـــاصــة بتخفيضـــات GIFT Season .": 1796489401.110003,
     "⭕️ التذكير اليومي بجمع العملات 🔝": 1796563021.0697207,
-    "KingSpec DDR4 16GB 2666Mhz": 1796759780.8045666,
+    "KingSpec DDR4 16GB 2666Mhz": 1796804611.0467207,
     "أفضل صفقة في MOUSE حالياً🖱️": 1796632337.3616183,
     "Oreton 1 TB SATA": 1796632693.9786541,
     "NOTHING CMF WATCH 3 Pro": 1796632702.218811,
@@ -5429,7 +5429,6 @@
     "🔝سماعات ذات جودة عالية مزودة ب 6 ميكرفون لمكالمات أكثر نقاوة": 1796804422.1525888
   },
   "published_post_keys": [
-    "bnddeals:51436",
     "lodydeals:46969",
     "lodydeals:46971",
     "lodydeals:46973",
@@ -6428,11 +6427,12 @@
     "aniscoupons:36613",
     "aniscoupons:36614",
     "aniscoupons:36615",
-    "bnddeals:51550"
+    "bnddeals:51550",
+    "aniscoupons:36616"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796804422.1525888,
+  "last_run_time": 1796804611.0467207,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6247,
@@ -6459,12 +6459,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41558,
-      "last_check_time": 1796803867.8420475
+      "last_message_id": 41561,
+      "last_check_time": 1796804601.787085
     },
     "aniscoupons": {
-      "last_message_id": 36615,
-      "last_check_time": 1796804229.9233246
+      "last_message_id": 36616,
+      "last_check_time": 1796804613.1612985
     },
     "bnddeals": {
       "last_message_id": 51550,
@@ -47551,6 +47551,16 @@
       "price": 10.6,
       "timestamp": 1796804422.1525888,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36616": {
+      "channel_msg_id": 4997,
+      "product_id": "32847542727",
+      "title": "KingSpec DDR4 16GB 2666Mhz",
+      "channel": "aniscoupons",
+      "source_msg_id": 36616,
+      "price": 66.47,
+      "timestamp": 1796804611.0467207,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47559,17 +47569,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796804424.374322,
+    "last_deal_post_time": 1796804614.3375564,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796804430.1265063,
+    "last_sweep_time": 1796804620.0376883,
     "last_sweep_times": {
-      "algeria": 1796804424.32187,
-      "france": 1796804430.1265063
+      "algeria": 1796804614.2920609,
+      "france": 1796804620.0376883
     },
     "last_deal_post_times": {
-      "algeria": 1796804424.374322
+      "algeria": 1796804614.3375564
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -51086,8 +51096,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40830",
-    "zedstoreonline:40831",
     "aniscoupons:35831",
     "aniscoupons:35832",
     "aniscoupons:35833",
@@ -52085,7 +52093,9 @@
     "aniscoupons:36609",
     "bnddeals:51549",
     "aniscoupons:36610",
-    "aniscoupons:36611"
+    "aniscoupons:36611",
+    "zedstoreonline:41560",
+    "zedstoreonline:41561"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -52880,6 +52890,13 @@
         "channel": "bnddeals",
         "ts": 1796804418.217495,
         "price": 10.6
+      }
+    ],
+    "32847542727": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796804603.784742,
+        "price": 66.47
       }
     ]
   },
