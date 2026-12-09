@@ -2186,7 +2186,7 @@
     "1005007987894212": 1795969125.1059716,
     "1005012801344678": 1796294123.5337887,
     "1005006022670718": 1796639907.2762153,
-    "1005010759680003": 1796661680.198864,
+    "1005010759680003": 1796808370.9599733,
     "TAJMI3AT_lodydeals_47054": 1795978136.5399933,
     "1005009354854606": 1795985945.5023303,
     "1005013687327842": 1795986676.67957,
@@ -5258,7 +5258,7 @@
     "Kootion SSD SATA  128GB": 1796803684.9045763,
     "Baseus 30W GaN Charger PD": 1796294474.7294862,
     "Baseus 100W Fast Charge With Cable": 1796027107.1956697,
-    "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796661680.198864,
+    "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796808370.9599733,
     "KUULAA 35W Mini GaN": 1796071371.9603288,
     "Baseus 30W GaN PD": 1796722875.659196,
     "KUULAA USB-C 60W 1.2m Cable": 1796030412.7782784,
@@ -5439,7 +5439,6 @@
     "HAYLOU S30 ANC": 1796807480.4724915
   },
   "published_post_keys": [
-    "aniscoupons:35814",
     "ecksdeal:6152",
     "ecksdeal:6153",
     "ecksdeal:6154",
@@ -6438,11 +6437,12 @@
     "zedstoreonline:41571",
     "aniscoupons:36624",
     "bnddeals:51552",
-    "aniscoupons:36627"
+    "aniscoupons:36627",
+    "aniscoupons:36628"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796808192.8323371,
+  "last_run_time": 1796808370.9599733,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6247,
@@ -6473,8 +6473,8 @@
       "last_check_time": 1796807824.8401275
     },
     "aniscoupons": {
-      "last_message_id": 36627,
-      "last_check_time": 1796808194.9908514
+      "last_message_id": 36628,
+      "last_check_time": 1796808373.1198862
     },
     "bnddeals": {
       "last_message_id": 51552,
@@ -7364,7 +7364,7 @@
     "1005007987894212": 1.67,
     "1005012801344678": 206.16,
     "1005006022670718": 14.0,
-    "1005010759680003": 8.7,
+    "1005010759680003": 7.5,
     "1005009354854606": 9.7,
     "1005013687327842": 4.31,
     "1005010487249904": 3.2,
@@ -47673,6 +47673,16 @@
       "price": 123.5,
       "timestamp": 1796808192.8323371,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36628": {
+      "channel_msg_id": 5009,
+      "product_id": "1005010759680003",
+      "title": "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind",
+      "channel": "aniscoupons",
+      "source_msg_id": 36628,
+      "price": 7.5,
+      "timestamp": 1796808370.9599733,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47681,17 +47691,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796808196.4981585,
+    "last_deal_post_time": 1796808374.6902695,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796808200.8281193,
+    "last_sweep_time": 1796808379.748239,
     "last_sweep_times": {
-      "algeria": 1796808196.4223316,
-      "france": 1796808200.8281193
+      "algeria": 1796808374.5455468,
+      "france": 1796808379.748239
     },
     "last_deal_post_times": {
-      "algeria": 1796808196.4981585
+      "algeria": 1796808374.6902695
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -53108,6 +53118,13 @@
         "channel": "aniscoupons",
         "ts": 1796808189.587413,
         "price": 123.5
+      }
+    ],
+    "1005010759680003": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796808367.594339,
+        "price": 7.5
       }
     ]
   },
