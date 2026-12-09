@@ -2102,7 +2102,7 @@
     "TAJMI3AT_aniscoupons_35628": 1795611185.428156,
     "TAJMI3AT_aniscoupons_35637": 1795620241.490416,
     "1005013418407141": 1795620610.006522,
-    "1005010653156898": 1796640608.1266906,
+    "1005010653156898": 1796814488.594213,
     "TAJMI3AT_lodydeals_46904": 1795630463.6559675,
     "1005013311318316": 1795642207.2861652,
     "TAJMI3AT_lodydeals_46911": 1795642940.4631746,
@@ -5137,7 +5137,7 @@
     "SoundPEATS C30 ANC -52dB": 1795631730.9372938,
     "📢": 1795709855.0801399,
     "Soundpeats Q3 Pro ANC": 1795620610.006522,
-    "Q86 WIRELESS EARBUDS": 1796640608.1266906,
+    "Q86 WIRELESS EARBUDS": 1796814488.594213,
     "من أفضل عروض هذه التخفيضات": 1795630463.6559675,
     "Anker 100W USB C Charger": 1795631548.7472386,
     "سماعات اذن فخمة  Moondrop Position IEM": 1795642207.2861652,
@@ -5441,7 +5441,6 @@
     "HAYLOU S30 ANC": 1796807480.4724915
   },
   "published_post_keys": [
-    "aniscoupons:35822",
     "ecksdeal:6156",
     "aniscoupons:35823",
     "lodydeals:46985",
@@ -6440,11 +6439,12 @@
     "aniscoupons:36634",
     "aniscoupons:36635",
     "aniscoupons:36636",
-    "zedstoreonline:41578"
+    "zedstoreonline:41578",
+    "aniscoupons:36638"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796813766.8492873,
+  "last_run_time": 1796814488.594213,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6248,
@@ -6475,8 +6475,8 @@
       "last_check_time": 1796813769.0827677
     },
     "aniscoupons": {
-      "last_message_id": 36637,
-      "last_check_time": 1796813771.4515078
+      "last_message_id": 36638,
+      "last_check_time": 1796814490.7083743
     },
     "bnddeals": {
       "last_message_id": 51552,
@@ -47766,6 +47766,16 @@
       "price": 7.3,
       "timestamp": 1796813766.8492873,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36638": {
+      "channel_msg_id": 5018,
+      "product_id": "1005010653156898",
+      "title": "Q86 WIRELESS EARBUDS",
+      "channel": "aniscoupons",
+      "source_msg_id": 36638,
+      "price": 2.4,
+      "timestamp": 1796814488.594213,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47774,17 +47784,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796813772.7345922,
+    "last_deal_post_time": 1796814491.7692578,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796814310.4185476,
+    "last_sweep_time": 1796814496.384746,
     "last_sweep_times": {
-      "algeria": 1796814305.9598997,
-      "france": 1796814310.4185476
+      "algeria": 1796814491.7168562,
+      "france": 1796814496.384746
     },
     "last_deal_post_times": {
-      "algeria": 1796813772.7345922
+      "algeria": 1796814491.7692578
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -53161,6 +53171,13 @@
         "channel": "aniscoupons",
         "ts": 1796813594.810516,
         "price": 15.5
+      }
+    ],
+    "1005010653156898": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796814485.1556273,
+        "price": 2.4
       }
     ]
   },
