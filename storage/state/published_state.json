@@ -2025,7 +2025,7 @@
     "1005012274502051": 1796131392.1160257,
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1796217065.1704047,
-    "1005013497504096": 1796128786.74889,
+    "1005013497504096": 1796830336.8892329,
     "1005013482874428": 1796804772.8539321,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
@@ -5122,7 +5122,7 @@
     "TCL Alcatel 1023": 1796744478.5026486,
     "ULTRALIGHT TRAVEL HAMMOCK": 1795540462.4924362,
     "OPPO Enco Buds3 True Wireless Earbuds": 1795954249.963055,
-    "Digital weight scale": 1796128786.74889,
+    "Digital weight scale": 1796830336.8892329,
     "Lefon F35 Wireless Mouse Vertical": 1795547454.3449724,
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
     "Velec Tv Box 4/32GB": 1796732774.452465,
@@ -5449,7 +5449,6 @@
     "[World Premiere]Blackshark GS3 Smart Watch 1.43\"AMOLED Display 5ATM 21 Day": 1796827094.505507
   },
   "published_post_keys": [
-    "aniscoupons:35827",
     "aniscoupons:35828",
     "zedstoreonline:40822",
     "zedstoreonline:40823",
@@ -6448,11 +6447,12 @@
     "aniscoupons:36642",
     "zedstoreonline:41585",
     "aniscoupons:36643",
-    "aniscoupons:36644"
+    "aniscoupons:36644",
+    "zedstoreonline:41586"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796827094.505507,
+  "last_run_time": 1796830336.8892329,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6248,
@@ -6479,8 +6479,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41585,
-      "last_check_time": 1796826372.1957073
+      "last_message_id": 41586,
+      "last_check_time": 1796830339.0357583
     },
     "aniscoupons": {
       "last_message_id": 36644,
@@ -47884,6 +47884,16 @@
       "price": 30.2,
       "timestamp": 1796827094.505507,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41586": {
+      "channel_msg_id": 5029,
+      "product_id": "1005013497504096",
+      "title": "Digital weight scale",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41586,
+      "price": 2.5,
+      "timestamp": 1796830336.8892329,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47892,17 +47902,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796827098.198521,
+    "last_deal_post_time": 1796830344.3094375,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796830155.7254696,
+    "last_sweep_time": 1796830348.8883708,
     "last_sweep_times": {
-      "algeria": 1796830151.219535,
-      "france": 1796830155.7254696
+      "algeria": 1796830344.2486498,
+      "france": 1796830348.8883708
     },
     "last_deal_post_times": {
-      "algeria": 1796827098.198521
+      "algeria": 1796830344.3094375
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -53376,6 +53386,13 @@
         "channel": "aniscoupons",
         "ts": 1796827091.080387,
         "price": 30.2
+      }
+    ],
+    "1005013497504096": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796830326.6161826,
+        "price": 2.5
       }
     ]
   },
