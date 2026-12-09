@@ -2306,7 +2306,7 @@
     "1005007785406149": 1796805498.5127487,
     "1005012723101736": 1796754378.160792,
     "1005013760604939": 1796757258.2860196,
-    "1005005631304140": 1796758709.257917,
+    "1005005631304140": 1796810530.5374207,
     "1005013308447154": 1796766615.0943077,
     "TAJMI3AT_aniscoupons_36602": 1796769875.7352674,
     "TAJMI3AT_zedstoreonline_41551": 1796771837.40501,
@@ -5428,7 +5428,7 @@
     "MJ-Tech M8 Thermal  Grease 4g": 1796754378.160792,
     "Essager 30W PD Charger": 1796755278.018102,
     "APAYADO G5PRO Tri-Mode Gaming Mouse": 1796757258.2860196,
-    "HECATE by Edifier G30 II Gaming Headset": 1796758709.257917,
+    "HECATE by Edifier G30 II Gaming Headset": 1796810530.5374207,
     "HAYLOU Velo Smartwatch with 1.96\" AMOLED Display Bluetooth Call 100+": 1796766615.0943077,
     "HAYLOU Flowbuds N55 ANC": 1796769854.5366693,
     "📣 تجميعة عروض منتجات HAYLOU .": 1796771837.40501,
@@ -5439,7 +5439,6 @@
     "HAYLOU S30 ANC": 1796807480.4724915
   },
   "published_post_keys": [
-    "ecksdeal:6154",
     "aniscoupons:35815",
     "ecksdeal:6155",
     "aniscoupons:35818",
@@ -6438,11 +6437,12 @@
     "aniscoupons:36627",
     "aniscoupons:36628",
     "aniscoupons:36629",
-    "aniscoupons:36630"
+    "aniscoupons:36630",
+    "aniscoupons:36631"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796810000.1785824,
+  "last_run_time": 1796810530.5374207,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6248,
@@ -6473,8 +6473,8 @@
       "last_check_time": 1796809994.81096
     },
     "aniscoupons": {
-      "last_message_id": 36630,
-      "last_check_time": 1796810002.3080235
+      "last_message_id": 36631,
+      "last_check_time": 1796810532.6961627
     },
     "bnddeals": {
       "last_message_id": 51552,
@@ -47703,6 +47703,16 @@
       "price": 19.6,
       "timestamp": 1796810000.1785824,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36631": {
+      "channel_msg_id": 5012,
+      "product_id": "1005005631304140",
+      "title": "HECATE by Edifier G30 II Gaming Headset",
+      "channel": "aniscoupons",
+      "source_msg_id": 36631,
+      "price": 21.22,
+      "timestamp": 1796810530.5374207,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47711,17 +47721,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796810003.908738,
+    "last_deal_post_time": 1796810534.4478698,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796810350.956181,
+    "last_sweep_time": 1796810540.1879287,
     "last_sweep_times": {
-      "algeria": 1796810346.7379386,
-      "france": 1796810350.956181
+      "algeria": 1796810534.365981,
+      "france": 1796810540.1879287
     },
     "last_deal_post_times": {
-      "algeria": 1796810003.908738
+      "algeria": 1796810534.4478698
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -52885,11 +52895,6 @@
     ],
     "1005006581583862": [
       {
-        "channel": "aniscoupons",
-        "ts": 1796767144.933485,
-        "price": 19.0
-      },
-      {
         "channel": "bnddeals",
         "ts": 1796807476.7830398,
         "price": 19.0
@@ -53125,6 +53130,13 @@
         "channel": "aniscoupons",
         "ts": 1796809996.475755,
         "price": 19.6
+      }
+    ],
+    "1005005631304140": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796810526.785231,
+        "price": 21.22
       }
     ]
   },
