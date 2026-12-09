@@ -1375,7 +1375,7 @@
     "1005011899097443": 1796309243.3531282,
     "1005012865117890": 1793613385.3577175,
     "1005010733227481": 1792156757.9443583,
-    "1005006281667276": 1792157892.9621794,
+    "1005006281667276": 1796827094.505507,
     "1005010177152485": 1792017733.3056524,
     "1005012014142030": 1792017738.3981204,
     "1005009117917540": 1792017762.9428782,
@@ -3876,7 +3876,8 @@
     "HAYLOU S30 ANC",
     "WALRAM SSD M2 256GB",
     "HAYLOU Flowbuds N50",
-    "EPOMAKER RT82 LCD Screen"
+    "EPOMAKER RT82 LCD Screen",
+    "[World Premiere]Blackshark GS3 Smart Watch 1.43\"AMOLED Display 5ATM 21 Day"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5444,10 +5445,10 @@
     "HAYLOU S30 ANC": 1796807480.4724915,
     "WALRAM SSD M2 256GB": 1796818093.7026434,
     "HAYLOU Flowbuds N50": 1796820245.3399715,
-    "EPOMAKER RT82 LCD Screen": 1796820616.2231624
+    "EPOMAKER RT82 LCD Screen": 1796820616.2231624,
+    "[World Premiere]Blackshark GS3 Smart Watch 1.43\"AMOLED Display 5ATM 21 Day": 1796827094.505507
   },
   "published_post_keys": [
-    "aniscoupons:35826",
     "aniscoupons:35827",
     "aniscoupons:35828",
     "zedstoreonline:40822",
@@ -6446,11 +6447,12 @@
     "aniscoupons:36640",
     "aniscoupons:36642",
     "zedstoreonline:41585",
-    "aniscoupons:36643"
+    "aniscoupons:36643",
+    "aniscoupons:36644"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796826377.0307138,
+  "last_run_time": 1796827094.505507,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6248,
@@ -6481,8 +6483,8 @@
       "last_check_time": 1796826372.1957073
     },
     "aniscoupons": {
-      "last_message_id": 36643,
-      "last_check_time": 1796826379.1744614
+      "last_message_id": 36644,
+      "last_check_time": 1796827096.6690202
     },
     "bnddeals": {
       "last_message_id": 51553,
@@ -6692,7 +6694,7 @@
     "1005011899097443": 8.7,
     "1005010428947440": 21.27,
     "1005010733227481": 285.4,
-    "1005006281667276": 33.2,
+    "1005006281667276": 30.2,
     "1005010177152485": 46.0,
     "1005012014142030": 21.0,
     "1005009117917540": 13.96,
@@ -47872,6 +47874,16 @@
       "price": 209.3,
       "timestamp": 1796826377.0307138,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36644": {
+      "channel_msg_id": 5028,
+      "product_id": "1005006281667276",
+      "title": "[World Premiere]Blackshark GS3 Smart Watch 1.43\"AMOLED Display 5ATM 21 Day",
+      "channel": "aniscoupons",
+      "source_msg_id": 36644,
+      "price": 30.2,
+      "timestamp": 1796827094.505507,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47880,17 +47892,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796826380.4211931,
+    "last_deal_post_time": 1796827098.198521,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796826919.5830061,
+    "last_sweep_time": 1796827102.3602018,
     "last_sweep_times": {
-      "algeria": 1796826913.2054658,
-      "france": 1796826919.5830061
+      "algeria": 1796827098.1207633,
+      "france": 1796827102.3602018
     },
     "last_deal_post_times": {
-      "algeria": 1796826380.4211931
+      "algeria": 1796827098.198521
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48132,7 +48144,7 @@
     "1005011899097443": "aniscoupons",
     "1005010428947440": "lodydeals",
     "1005010733227481": "megaphonna",
-    "1005006281667276": "zedstoreonline",
+    "1005006281667276": "aniscoupons",
     "1005010177152485": "bnddeals",
     "1005012014142030": "bnddeals",
     "1005009117917540": "couponsglobal",
@@ -50618,7 +50630,8 @@
     "HAYLOU S30 ANC": "bnddeals",
     "WALRAM SSD M2 256GB": "lodydeals",
     "HAYLOU Flowbuds N50": "bnddeals",
-    "EPOMAKER RT82 LCD Screen": "lodydeals"
+    "EPOMAKER RT82 LCD Screen": "lodydeals",
+    "[World Premiere]Blackshark GS3 Smart Watch 1.43\"AMOLED Display 5ATM 21 Day": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -53356,6 +53369,13 @@
         "channel": "aniscoupons",
         "ts": 1796826373.9486794,
         "price": 209.3
+      }
+    ],
+    "1005006281667276": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796827091.080387,
+        "price": 30.2
       }
     ]
   },
