@@ -1935,7 +1935,7 @@
     "1005013485724377": 1796813598.2920203,
     "1005012783197164": 1794606646.2896297,
     "1005012993724126": 1794515920.3397443,
-    "1005012726037568": 1796813766.8492873,
+    "1005012726037568": 1796848510.1993666,
     "1005011940143389": 1795291139.3742876,
     "1005010374799328": 1794524370.7043138,
     "1005010487219975": 1794524381.8060858,
@@ -5267,7 +5267,7 @@
     "Baseus Bass EP10 ANC": 1796741237.9453056,
     "صباح الخير , ليكيب بالنسبة لهواتف الآيفون , لما تشري أي هاتف": 1796026372.2066145,
     "Baseus Enjoyment Pro Car Charger 60W": 1796026376.9178624,
-    "Kootion SSD SATA  128GB": 1796803684.9045763,
+    "Kootion SSD SATA  128GB": 1796848510.1993666,
     "Baseus 30W GaN Charger PD": 1796294474.7294862,
     "Baseus 100W Fast Charge With Cable": 1796027107.1956697,
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796808370.9599733,
@@ -5457,7 +5457,6 @@
     "WALRAM M.2 SSD NVME 256GB": 1796838086.3100069
   },
   "published_post_keys": [
-    "zedstoreonline:40828",
     "zedstoreonline:40829",
     "zedstoreonline:40833",
     "ecksdeal:6157",
@@ -6456,11 +6455,12 @@
     "aniscoupons:36647",
     "aniscoupons:36650",
     "aniscoupons:36651",
-    "aniscoupons:36652"
+    "aniscoupons:36652",
+    "aniscoupons:36654"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796841666.8336027,
+  "last_run_time": 1796848510.1993666,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6251,
@@ -6491,8 +6491,8 @@
       "last_check_time": 1796834823.582052
     },
     "aniscoupons": {
-      "last_message_id": 36653,
-      "last_check_time": 1796842393.4414408
+      "last_message_id": 36654,
+      "last_check_time": 1796848512.368553
     },
     "bnddeals": {
       "last_message_id": 51557,
@@ -7166,7 +7166,7 @@
     "1005013485724377": 15.5,
     "1005012783197164": 36.46,
     "1005012993724126": 15.6,
-    "1005012726037568": 7.3,
+    "1005012726037568": 7.31,
     "1005011940143389": 3.89,
     "1005010374799328": 10.49,
     "1005010487219975": 5.49,
@@ -47954,6 +47954,16 @@
       "price": 27.3,
       "timestamp": 1796841666.8336027,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36654": {
+      "channel_msg_id": 5035,
+      "product_id": "1005012726037568",
+      "title": "Kootion SSD SATA  128GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36654,
+      "price": 7.31,
+      "timestamp": 1796848510.1993666,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47962,17 +47972,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796841670.0281377,
+    "last_deal_post_time": 1796848513.8976002,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796848352.4636137,
+    "last_sweep_time": 1796848517.9508533,
     "last_sweep_times": {
-      "algeria": 1796848337.1289558,
-      "france": 1796848352.4636137
+      "algeria": 1796848513.8209746,
+      "france": 1796848517.9508533
     },
     "last_deal_post_times": {
-      "algeria": 1796841670.0281377
+      "algeria": 1796848513.8976002
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48760,7 +48770,7 @@
     "1005013485724377": "aniscoupons",
     "1005012783197164": "lodydeals",
     "1005012993724126": "aniscoupons",
-    "1005012726037568": "zedstoreonline",
+    "1005012726037568": "aniscoupons",
     "1005011940143389": "lodydeals",
     "1005010374799328": "lodydeals",
     "1005010487219975": "lodydeals",
@@ -53101,37 +53111,12 @@
   "competitor_product_sightings": {
     "1005007398627941": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1796803503.4877167,
-        "price": 10.2
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1796803511.9592564,
-        "price": 10.26
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1796807294.1848032,
         "price": 10.26
       }
     ],
     "1005012285327063": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796802422.2763138,
-        "price": 11.22
-      },
-      {
-        "channel": "bnddeals",
-        "ts": 1796802960.411111,
-        "price": 11.22
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796803862.5926783,
-        "price": 11.2
-      },
       {
         "channel": "aniscoupons",
         "ts": 1796807826.6942623,
@@ -53145,24 +53130,7 @@
         "price": 19.0
       }
     ],
-    "1005004433755802": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796802071.2995896,
-        "price": 32.8
-      }
-    ],
     "1005009319376059": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796802248.2780347,
-        "price": 23.3
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1796802615.4790726,
-        "price": 23.34
-      },
       {
         "channel": "aniscoupons",
         "ts": 1796811794.6327887,
@@ -53187,16 +53155,6 @@
     "1005012726037568": [
       {
         "channel": "aniscoupons",
-        "ts": 1796803681.6721976,
-        "price": 7.31
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796804767.6866045,
-        "price": 7.3
-      },
-      {
-        "channel": "aniscoupons",
         "ts": 1796812330.9440427,
         "price": 7.31
       },
@@ -53209,59 +53167,21 @@
         "channel": "aniscoupons",
         "ts": 1796816824.8829494,
         "price": 7.31
-      }
-    ],
-    "1005009944644912": [
+      },
       {
         "channel": "aniscoupons",
-        "ts": 1796803870.2320642,
-        "price": 26.5
+        "ts": 1796848507.26303,
+        "price": 7.31
       }
     ],
     "1005013005786079": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796804050.3181,
-        "price": 19.29
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1796807120.6065023,
         "price": 19.2
       }
     ],
-    "1005007916078341": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796804223.98474,
-        "price": 52.6
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1796805306.4852507,
-        "price": 52.0
-      }
-    ],
-    "1005010369693975": [
-      {
-        "channel": "bnddeals",
-        "ts": 1796804418.217495,
-        "price": 10.6
-      }
-    ],
-    "32847542727": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796804603.784742,
-        "price": 66.47
-      }
-    ],
     "1005013482874428": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796804770.0301409,
-        "price": 83.64
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1796806756.1330214,
