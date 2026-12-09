@@ -1930,7 +1930,7 @@
     "1005013485724377": 1796752933.620483,
     "1005012783197164": 1794606646.2896297,
     "1005012993724126": 1794515920.3397443,
-    "1005012726037568": 1796755650.8499177,
+    "1005012726037568": 1796803684.9045763,
     "1005011940143389": 1795291139.3742876,
     "1005010374799328": 1794524370.7043138,
     "1005010487219975": 1794524381.8060858,
@@ -5247,7 +5247,7 @@
     "Baseus Bass EP10 ANC": 1796741237.9453056,
     "صباح الخير , ليكيب بالنسبة لهواتف الآيفون , لما تشري أي هاتف": 1796026372.2066145,
     "Baseus Enjoyment Pro Car Charger 60W": 1796026376.9178624,
-    "Kootion SSD SATA  128GB": 1796690542.8021114,
+    "Kootion SSD SATA  128GB": 1796803684.9045763,
     "Baseus 30W GaN Charger PD": 1796294474.7294862,
     "Baseus 100W Fast Charge With Cable": 1796027107.1956697,
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796661680.198864,
@@ -5427,7 +5427,6 @@
     "WALRAM M.2 SSD NVMe 256GB": 1796802251.8779712
   },
   "published_post_keys": [
-    "bnddeals:51430",
     "bnddeals:51431",
     "bnddeals:51432",
     "bnddeals:51433",
@@ -6426,11 +6425,12 @@
     "aniscoupons:36605",
     "zedstoreonline:41555",
     "aniscoupons:36607",
-    "zedstoreonline:41557"
+    "zedstoreonline:41557",
+    "aniscoupons:36612"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796803507.8527598,
+  "last_run_time": 1796803684.9045763,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6247,
@@ -6461,8 +6461,8 @@
       "last_check_time": 1796803509.9917421
     },
     "aniscoupons": {
-      "last_message_id": 36611,
-      "last_check_time": 1796803512.174627
+      "last_message_id": 36612,
+      "last_check_time": 1796803687.063052
     },
     "bnddeals": {
       "last_message_id": 51549,
@@ -7136,7 +7136,7 @@
     "1005013485724377": 15.5,
     "1005012783197164": 36.46,
     "1005012993724126": 15.6,
-    "1005012726037568": 7.3,
+    "1005012726037568": 7.31,
     "1005011940143389": 3.89,
     "1005010374799328": 10.49,
     "1005010487219975": 5.49,
@@ -47489,6 +47489,16 @@
       "price": 10.2,
       "timestamp": 1796803507.8527598,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36612": {
+      "channel_msg_id": 4991,
+      "product_id": "1005012726037568",
+      "title": "Kootion SSD SATA  128GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36612,
+      "price": 7.31,
+      "timestamp": 1796803684.9045763,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47497,17 +47507,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796803513.3518562,
+    "last_deal_post_time": 1796803688.4573262,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796803518.4260864,
+    "last_sweep_time": 1796803692.3708887,
     "last_sweep_times": {
-      "algeria": 1796803513.222202,
-      "france": 1796803518.4260864
+      "algeria": 1796803688.3852227,
+      "france": 1796803692.3708887
     },
     "last_deal_post_times": {
-      "algeria": 1796803513.3518562
+      "algeria": 1796803688.4573262
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48295,7 +48305,7 @@
     "1005013485724377": "zedstoreonline",
     "1005012783197164": "lodydeals",
     "1005012993724126": "aniscoupons",
-    "1005012726037568": "zedstoreonline",
+    "1005012726037568": "aniscoupons",
     "1005011940143389": "lodydeals",
     "1005010374799328": "lodydeals",
     "1005010487219975": "lodydeals",
@@ -52798,6 +52808,13 @@
         "channel": "aniscoupons",
         "ts": 1796802615.4790726,
         "price": 23.34
+      }
+    ],
+    "1005012726037568": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796803681.6721976,
+        "price": 7.31
       }
     ]
   },
