@@ -1823,7 +1823,7 @@
     "1005012925301774": 1795862523.7079196,
     "1005012959738411": 1796642049.099968,
     "1005008357913212": 1796711536.417154,
-    "1005008703989845": 1796721800.7001305,
+    "1005008703989845": 1796806393.2740123,
     "1005007162099601": 1794524556.2538168,
     "1005007038130594": 1795291550.8320675,
     "1005008248187128": 1794057675.8729835,
@@ -4647,7 +4647,7 @@
     "GameSir T4 Nova Lite": 1796202124.9251568,
     "Xiaoxin Pad Pro GT 8/256GB": 1796326698.1401765,
     "EasyThreed 3D Printer Entry": 1793741666.9686077,
-    "CUSU SSD SATA 1TB": 1796721800.7001305,
+    "CUSU SSD SATA 1TB": 1796806393.2740123,
     "MAONO PD400X USB/XLR": 1793742770.1634803,
     "HyperX Cloud 3 DTS": 1794677799.9420233,
     "KOOTION X15 M.2 Nvme 512GB": 1793969920.9023197,
@@ -5429,7 +5429,6 @@
     "🔝سماعات ذات جودة عالية مزودة ب 6 ميكرفون لمكالمات أكثر نقاوة": 1796804422.1525888
   },
   "published_post_keys": [
-    "bnddeals:51437",
     "bnddeals:51438",
     "bnddeals:51439",
     "zedstoreonline:40812",
@@ -6428,11 +6427,12 @@
     "aniscoupons:36616",
     "aniscoupons:36617",
     "aniscoupons:36618",
-    "aniscoupons:36619"
+    "aniscoupons:36619",
+    "aniscoupons:36621"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796805498.5127487,
+  "last_run_time": 1796806393.2740123,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6247,
@@ -6463,8 +6463,8 @@
       "last_check_time": 1796806025.61091
     },
     "aniscoupons": {
-      "last_message_id": 36620,
-      "last_check_time": 1796805684.512382
+      "last_message_id": 36621,
+      "last_check_time": 1796806395.4343069
     },
     "bnddeals": {
       "last_message_id": 51550,
@@ -47591,6 +47591,16 @@
       "price": 82.1,
       "timestamp": 1796805498.5127487,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36621": {
+      "channel_msg_id": 5002,
+      "product_id": "1005008703989845",
+      "title": "CUSU SSD SATA 1TB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36621,
+      "price": 74.8,
+      "timestamp": 1796806393.2740123,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47599,17 +47609,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796805502.1045988,
+    "last_deal_post_time": 1796806396.9938672,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796806218.3945022,
+    "last_sweep_time": 1796806401.9438632,
     "last_sweep_times": {
-      "algeria": 1796806212.791597,
-      "france": 1796806218.3945022
+      "algeria": 1796806396.920959,
+      "france": 1796806401.9438632
     },
     "last_deal_post_times": {
-      "algeria": 1796805502.1045988
+      "algeria": 1796806396.9938672
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -52963,6 +52973,13 @@
         "channel": "zedstoreonline",
         "ts": 1796806025.4383538,
         "price": 82.4
+      }
+    ],
+    "1005008703989845": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796806390.170088,
+        "price": 74.8
       }
     ]
   },
