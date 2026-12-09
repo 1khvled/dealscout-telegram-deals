@@ -1237,7 +1237,7 @@
     "1005008901941749": 1796030412.7782784,
     "1005010178295650": 1793743848.9735239,
     "1005006861002512": 1791151259.5667012,
-    "1005012285327063": 1796802426.3211236,
+    "1005012285327063": 1796803865.7199376,
     "1005006581583862": 1796767147.8782265,
     "1005012816171978": 1792157876.0860639,
     "1005006248571160": 1791012946.4110153,
@@ -2293,7 +2293,7 @@
     "1005013622115773": 1796740705.460134,
     "1005009861338990": 1796730427.3355246,
     "1005013423940262": 1796732232.5373576,
-    "1005009944644912": 1796732589.254137,
+    "1005009944644912": 1796803873.306966,
     "1005007855538450": 1796733330.4372573,
     "COUPONBULLETIN_aniscoupons_36559": 1796733860.0542722,
     "COUPONS_e88d72e6": 1796733860.116705,
@@ -3962,7 +3962,7 @@
     "Attack Shark X1": 1790972445.6591878,
     "KUULAA USB C Cable": 1790973051.970508,
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": 1790974856.4783835,
-    "HAYLOU Watch Faro": 1796802426.3211236,
+    "HAYLOU Watch Faro": 1796803865.7199376,
     "HAYLOU S30": 1796767147.8782265,
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": 1790976654.120254,
     "VIVO Y600 Pro 8/128GB": 1793656161.7382708,
@@ -5408,7 +5408,7 @@
     "HONOR CHOICE X7 Lite": 1796741252.8828404,
     "HONOR CHOICE X8 NC": 1796740705.460134,
     "DJI MIC MINI WIRELESS MIC": 1796732232.5373576,
-    "Nothing CMF Buds Pro 2": 1796732589.254137,
+    "Nothing CMF Buds Pro 2": 1796803873.306966,
     "Amazfit Up Open-Ear Earbuds Built": 1796733330.4372573,
     "🎫 الححححححححق كوبون 55 متوفر للجمع": 1796733860.0542722,
     "57MM THERMAL STICKER PRINTER": 1796734223.5489967,
@@ -5427,8 +5427,6 @@
     "WALRAM M.2 SSD NVMe 256GB": 1796802251.8779712
   },
   "published_post_keys": [
-    "bnddeals:51431",
-    "bnddeals:51432",
     "bnddeals:51433",
     "bnddeals:51434",
     "bnddeals:51435",
@@ -6426,11 +6424,13 @@
     "zedstoreonline:41555",
     "aniscoupons:36607",
     "zedstoreonline:41557",
-    "aniscoupons:36612"
+    "aniscoupons:36612",
+    "zedstoreonline:41558",
+    "aniscoupons:36613"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796803684.9045763,
+  "last_run_time": 1796803873.306966,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6247,
@@ -6457,12 +6457,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41557,
-      "last_check_time": 1796803509.9917421
+      "last_message_id": 41558,
+      "last_check_time": 1796803867.8420475
     },
     "aniscoupons": {
-      "last_message_id": 36612,
-      "last_check_time": 1796803687.063052
+      "last_message_id": 36613,
+      "last_check_time": 1796803875.419295
     },
     "bnddeals": {
       "last_message_id": 51549,
@@ -6552,7 +6552,7 @@
     "1005012554205120": 7.22,
     "1005008901941749": 1.24,
     "1005006861002512": 13.56,
-    "1005012285327063": 11.22,
+    "1005012285327063": 11.2,
     "1005006581583862": 19.0,
     "1005012816171978": 274.46,
     "1005009834132291": 20.04,
@@ -47499,6 +47499,26 @@
       "price": 7.31,
       "timestamp": 1796803684.9045763,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41558": {
+      "channel_msg_id": 4992,
+      "product_id": "1005012285327063",
+      "title": "HAYLOU Watch Faro",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41558,
+      "price": 11.2,
+      "timestamp": 1796803865.7199376,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36613": {
+      "channel_msg_id": 4993,
+      "product_id": "1005009944644912",
+      "title": "Nothing CMF Buds Pro 2",
+      "channel": "aniscoupons",
+      "source_msg_id": 36613,
+      "price": 26.5,
+      "timestamp": 1796803873.306966,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47507,17 +47527,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796803688.4573262,
+    "last_deal_post_time": 1796803876.5990307,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796803692.3708887,
+    "last_sweep_time": 1796803880.8748417,
     "last_sweep_times": {
-      "algeria": 1796803688.3852227,
-      "france": 1796803692.3708887
+      "algeria": 1796803876.5469384,
+      "france": 1796803880.8748417
     },
     "last_deal_post_times": {
-      "algeria": 1796803688.4573262
+      "algeria": 1796803876.5990307
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -47608,7 +47628,7 @@
     "1005008901941749": "lodydeals",
     "1005012881256093": "lodydeals",
     "1005006861002512": "lodydeals",
-    "1005012285327063": "aniscoupons",
+    "1005012285327063": "zedstoreonline",
     "1005006581583862": "aniscoupons",
     "1005012816171978": "lodydeals",
     "1005009834132291": "lodydeals",
@@ -48746,7 +48766,7 @@
     "KUULAA USB C Cable": "lodydeals",
     "Honor Watch X5i": "aniscoupons",
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": "bnddeals",
-    "HAYLOU Watch Faro": "aniscoupons",
+    "HAYLOU Watch Faro": "zedstoreonline",
     "HAYLOU S30": "aniscoupons",
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": "aniscoupons",
     "VIVO Y600 Pro 8/128GB": "lodydeals",
@@ -52629,13 +52649,6 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005005875379717": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796760491.2564325,
-        "price": 25.9
-      }
-    ],
     "1005009980316035": [
       {
         "channel": "ecksdeal",
@@ -52709,6 +52722,11 @@
         "channel": "bnddeals",
         "ts": 1796802960.411111,
         "price": 11.22
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796803862.5926783,
+        "price": 11.2
       }
     ],
     "1005012614920867": [
@@ -52815,6 +52833,13 @@
         "channel": "aniscoupons",
         "ts": 1796803681.6721976,
         "price": 7.31
+      }
+    ],
+    "1005009944644912": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796803870.2320642,
+        "price": 26.5
       }
     ]
   },
