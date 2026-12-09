@@ -1822,7 +1822,7 @@
     "1005010656922924": 1795885986.266765,
     "1005008077441711": 1796725396.2842283,
     "1005006411483066": 1796242636.7665715,
-    "1005012925301774": 1795862523.7079196,
+    "1005012925301774": 1796810717.7541595,
     "1005012959738411": 1796642049.099968,
     "1005008357913212": 1796711536.417154,
     "1005008703989845": 1796806393.2740123,
@@ -4715,7 +4715,7 @@
     "Inphic PG1 PG9 RGB Wired Gaming Mouse": 1795521964.5931118,
     "realme C100d 4/128GB": 1795961596.6855378,
     "Zeblaze GTS 3 Pro AMOLED": 1796242636.7665715,
-    "شاحن سيارة ORICO بقوة 45W": 1795862523.7079196,
+    "شاحن سيارة ORICO بقوة 45W": 1796810717.7541595,
     "Hollyland LARK M2 DUO 2-Person": 1794658966.3702009,
     "[New Launch] realme C100d 4G Smartphone 8000mAh Battery 45W Charge 50MP AI": 1794647085.3020031,
     "Zeblaze Btalk 4 Pro السعر : 17.06": 1794043557.929627,
@@ -5439,7 +5439,6 @@
     "HAYLOU S30 ANC": 1796807480.4724915
   },
   "published_post_keys": [
-    "aniscoupons:35815",
     "ecksdeal:6155",
     "aniscoupons:35818",
     "aniscoupons:35819",
@@ -6438,11 +6437,12 @@
     "aniscoupons:36628",
     "aniscoupons:36629",
     "aniscoupons:36630",
-    "aniscoupons:36631"
+    "aniscoupons:36631",
+    "zedstoreonline:41576"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796810530.5374207,
+  "last_run_time": 1796810717.7541595,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6248,
@@ -6469,8 +6469,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41575,
-      "last_check_time": 1796809994.81096
+      "last_message_id": 41576,
+      "last_check_time": 1796810719.9125705
     },
     "aniscoupons": {
       "last_message_id": 36631,
@@ -7050,7 +7050,7 @@
     "1005009577554629": 10.55,
     "1005010656922924": 23.0,
     "1005008077441711": 8.0,
-    "1005012925301774": 11.0,
+    "1005012925301774": 11.9,
     "1005012959738411": 66.0,
     "1005007162099601": 29.21,
     "1005007038130594": 13.43,
@@ -47713,6 +47713,16 @@
       "price": 21.22,
       "timestamp": 1796810530.5374207,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41576": {
+      "channel_msg_id": 5013,
+      "product_id": "1005012925301774",
+      "title": "شاحن سيارة ORICO بقوة 45W",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41576,
+      "price": 11.9,
+      "timestamp": 1796810717.7541595,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47721,17 +47731,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796810534.4478698,
+    "last_deal_post_time": 1796810722.4536982,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796810540.1879287,
+    "last_sweep_time": 1796810728.472547,
     "last_sweep_times": {
-      "algeria": 1796810534.365981,
-      "france": 1796810540.1879287
+      "algeria": 1796810722.3485608,
+      "france": 1796810728.472547
     },
     "last_deal_post_times": {
-      "algeria": 1796810534.4478698
+      "algeria": 1796810722.4536982
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -53137,6 +53147,13 @@
         "channel": "aniscoupons",
         "ts": 1796810526.785231,
         "price": 21.22
+      }
+    ],
+    "1005012925301774": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796810711.847345,
+        "price": 11.9
       }
     ]
   },
