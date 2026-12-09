@@ -2291,7 +2291,7 @@
     "1005009935678268": 1796820616.2231624,
     "1005013708348963": 1796669054.3463438,
     "TAJMI3AT_lodydeals_47237": 1796690468.7694504,
-    "1005007791079105": 1796806946.6212578,
+    "1005007791079105": 1796848870.2332196,
     "1005006994956064": 1796690535.828802,
     "1005007864145958": 1796719100.097963,
     "1005013419059063": 1796741252.8828404,
@@ -5419,7 +5419,7 @@
     "EPOMAKER RT82 Mechanical Keyboard with LCD Screen": 1796663107.9753938,
     "PS5 DualSense Wireless Gamepad Grand Theft Auto VI Limited": 1796669054.3463438,
     "الأكـــــــــــثر طـــــــــــــلبًا   📣": 1796690468.7694504,
-    "تخزين Kingston NV3 1TB M.2 Gen4": 1796690477.34402,
+    "تخزين Kingston NV3 1TB M.2 Gen4": 1796848870.2332196,
     "HAYLOU Watch Hyper": 1796766624.838936,
     "AmpliGame A2 by FIFINE RGB USB Gaming Microphone": 1796690519.4599068,
     "THUNDEROBOT K96 Wireless Mechanical Keyboard": 1796690535.828802,
@@ -5457,7 +5457,6 @@
     "WALRAM M.2 SSD NVME 256GB": 1796838086.3100069
   },
   "published_post_keys": [
-    "zedstoreonline:40829",
     "zedstoreonline:40833",
     "ecksdeal:6157",
     "ecksdeal:6158",
@@ -6456,15 +6455,16 @@
     "aniscoupons:36650",
     "aniscoupons:36651",
     "aniscoupons:36652",
-    "aniscoupons:36654"
+    "aniscoupons:36654",
+    "ecksdeal:6252"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796848510.1993666,
+  "last_run_time": 1796848870.2332196,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6251,
-      "last_check_time": 1796839690.678614
+      "last_message_id": 6252,
+      "last_check_time": 1796848872.4012127
     },
     "lodydeals": {
       "last_message_id": 47259,
@@ -7449,7 +7449,7 @@
     "1005008908985423": 22.3,
     "1005009935678268": 42.41,
     "1005013708348963": 131.9,
-    "1005007791079105": 108.9,
+    "1005007791079105": 148.0,
     "1005006994956064": 59.5,
     "1005007864145958": 9.8,
     "1005013419059063": 12.42,
@@ -47964,6 +47964,16 @@
       "price": 7.31,
       "timestamp": 1796848510.1993666,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6252": {
+      "channel_msg_id": 5036,
+      "product_id": "1005007791079105",
+      "title": "تخزين Kingston NV3 1TB M.2 Gen4",
+      "channel": "ecksdeal",
+      "source_msg_id": 6252,
+      "price": 148.0,
+      "timestamp": 1796848870.2332196,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47972,17 +47982,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796848513.8976002,
+    "last_deal_post_time": 1796848876.2589912,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796848692.3533568,
+    "last_sweep_time": 1796848880.4149072,
     "last_sweep_times": {
-      "algeria": 1796848686.7590141,
-      "france": 1796848692.3533568
+      "algeria": 1796848876.1838543,
+      "france": 1796848880.4149072
     },
     "last_deal_post_times": {
-      "algeria": 1796848513.8976002
+      "algeria": 1796848876.2589912
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -49117,7 +49127,7 @@
     "1005009935678268": "lodydeals",
     "1005013708348963": "aniscoupons",
     "TAJMI3AT_lodydeals_47237": "lodydeals",
-    "1005007791079105": "aniscoupons",
+    "1005007791079105": "ecksdeal",
     "1005006994956064": "aniscoupons",
     "1005007864145958": "bnddeals",
     "1005013419059063": "aniscoupons",
@@ -53188,19 +53198,7 @@
         "price": 83.6
       }
     ],
-    "1005013319158763": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796805489.9151697,
-        "price": 108.8
-      }
-    ],
     "1005007785406149": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796805495.734166,
-        "price": 82.1
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1796806025.4383538,
@@ -53224,6 +53222,11 @@
         "channel": "aniscoupons",
         "ts": 1796806942.887517,
         "price": 108.9
+      },
+      {
+        "channel": "ecksdeal",
+        "ts": 1796848867.0622733,
+        "price": 148.0
       }
     ],
     "1005012292809645": [
