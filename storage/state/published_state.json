@@ -1399,7 +1399,7 @@
     "9998883963": 1792073963.7339156,
     "1005010620269829": 1796064755.1910355,
     "9998886219": 1792086219.2668676,
-    "1005005875379717": 1796760501.5514138,
+    "1005005875379717": 1796816470.8947425,
     "9998887185": 1792087185.8637784,
     "9998888020": 1792098020.7307658,
     "9998888253": 1792098253.077623,
@@ -4169,7 +4169,7 @@
     "متوسط سعره حالياً 82000دج": 1793276237.692456,
     "iQOO Z11s 5G (8/128GB)": 1795185813.1399975,
     "realme Watch 5 Smart Watch 1.97\" AMOLED Display Sports & Health Monitoring": 1793966861.2399917,
-    "Baseus GH02 Gaming Wireless Headphone": 1796690496.309095,
+    "Baseus GH02 Gaming Wireless Headphone": 1796816470.8947425,
     "GameSir GM500 PMW33600 Gaming Mouse": 1792087147.0923955,
     "Honor 600S 5G 12/256GB": 1792091791.0211077,
     "Realme P3 Lite 4G 4/128GB": 1792097839.1553843,
@@ -5441,7 +5441,6 @@
     "HAYLOU S30 ANC": 1796807480.4724915
   },
   "published_post_keys": [
-    "ecksdeal:6156",
     "aniscoupons:35823",
     "lodydeals:46985",
     "aniscoupons:35824",
@@ -6440,11 +6439,12 @@
     "aniscoupons:36635",
     "aniscoupons:36636",
     "zedstoreonline:41578",
-    "aniscoupons:36638"
+    "aniscoupons:36638",
+    "zedstoreonline:41579"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796814488.594213,
+  "last_run_time": 1796816470.8947425,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6248,
@@ -6471,8 +6471,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41578,
-      "last_check_time": 1796813769.0827677
+      "last_message_id": 41579,
+      "last_check_time": 1796816473.023692
     },
     "aniscoupons": {
       "last_message_id": 36638,
@@ -47776,6 +47776,16 @@
       "price": 2.4,
       "timestamp": 1796814488.594213,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41579": {
+      "channel_msg_id": 5019,
+      "product_id": "1005005875379717",
+      "title": "Baseus GH02 Gaming Wireless Headphone",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41579,
+      "price": 25.9,
+      "timestamp": 1796816470.8947425,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47784,17 +47794,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796814491.7692578,
+    "last_deal_post_time": 1796816475.5762105,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796816289.0999215,
+    "last_sweep_time": 1796816480.654006,
     "last_sweep_times": {
-      "algeria": 1796816284.587651,
-      "france": 1796816289.0999215
+      "algeria": 1796816475.5142403,
+      "france": 1796816480.654006
     },
     "last_deal_post_times": {
-      "algeria": 1796814491.7692578
+      "algeria": 1796816475.5762105
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48059,7 +48069,7 @@
     "1005010620269829": "zedstoreonline",
     "1005010149868688": "aniscoupons",
     "9998886219": "test_channel",
-    "1005005875379717": "aniscoupons",
+    "1005005875379717": "zedstoreonline",
     "9998887185": "test_channel",
     "1005013137396211": "bnddeals",
     "1005012575455222": "bnddeals",
@@ -53178,6 +53188,13 @@
         "channel": "aniscoupons",
         "ts": 1796814485.1556273,
         "price": 2.4
+      }
+    ],
+    "1005005875379717": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796816467.4239519,
+        "price": 25.9
       }
     ]
   },
