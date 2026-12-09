@@ -1977,7 +1977,7 @@
     "1005010376374580": 1796064382.4929078,
     "1005010239860751": 1794689616.7178488,
     "1005009278862695": 1796120584.1914723,
-    "1005013005786079": 1796721067.1752546,
+    "1005013005786079": 1796804059.01707,
     "1005008627811107": 1795863778.4593413,
     "1005012892577195": 1794732862.0085351,
     "1005012594430190": 1795690585.1949098,
@@ -4941,7 +4941,7 @@
     "FIFINE Wireless Lavalier Recording Microphone": 1795883416.4245892,
     "MCHOSE A7 V2 Ultra Gaming Mouse": 1794684619.3058665,
     "NETUM XL-P801 Thermal A4 Printer": 1795950954.8752778,
-    "Nothing Buds 2 Neo": 1796721067.1752546,
+    "Nothing Buds 2 Neo": 1796804059.01707,
     "مقبس SONOFF ذكي بقوة 16A يتيح تشغيل وإيقاف الأجهزة الكهربائية عن": 1794689616.7178488,
     "Anker Soundcore P30i ANC": 1795249198.9372864,
     "Anker 735 GaN 3 Port 65W": 1795022632.7994065,
@@ -5427,7 +5427,6 @@
     "WALRAM M.2 SSD NVMe 256GB": 1796802251.8779712
   },
   "published_post_keys": [
-    "bnddeals:51433",
     "bnddeals:51434",
     "bnddeals:51435",
     "bnddeals:51436",
@@ -6426,11 +6425,12 @@
     "zedstoreonline:41557",
     "aniscoupons:36612",
     "zedstoreonline:41558",
-    "aniscoupons:36613"
+    "aniscoupons:36613",
+    "aniscoupons:36614"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796803873.306966,
+  "last_run_time": 1796804059.01707,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6247,
@@ -6461,8 +6461,8 @@
       "last_check_time": 1796803867.8420475
     },
     "aniscoupons": {
-      "last_message_id": 36613,
-      "last_check_time": 1796803875.419295
+      "last_message_id": 36614,
+      "last_check_time": 1796804061.1760159
     },
     "bnddeals": {
       "last_message_id": 51549,
@@ -47519,6 +47519,16 @@
       "price": 26.5,
       "timestamp": 1796803873.306966,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36614": {
+      "channel_msg_id": 4994,
+      "product_id": "1005013005786079",
+      "title": "Nothing Buds 2 Neo",
+      "channel": "aniscoupons",
+      "source_msg_id": 36614,
+      "price": 19.29,
+      "timestamp": 1796804059.01707,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -47527,17 +47537,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796803876.5990307,
+    "last_deal_post_time": 1796804062.7555907,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796803880.8748417,
+    "last_sweep_time": 1796804068.832013,
     "last_sweep_times": {
-      "algeria": 1796803876.5469384,
-      "france": 1796803880.8748417
+      "algeria": 1796804062.683456,
+      "france": 1796804068.832013
     },
     "last_deal_post_times": {
-      "algeria": 1796803876.5990307
+      "algeria": 1796804062.7555907
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -52649,13 +52659,6 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005009980316035": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1796760846.137739,
-        "price": 28.85
-      }
-    ],
     "1005012292809645": [
       {
         "channel": "aniscoupons",
@@ -52840,6 +52843,13 @@
         "channel": "aniscoupons",
         "ts": 1796803870.2320642,
         "price": 26.5
+      }
+    ],
+    "1005013005786079": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796804050.3181,
+        "price": 19.29
       }
     ]
   },
