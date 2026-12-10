@@ -2112,7 +2112,7 @@
     "TAJMI3AT_aniscoupons_35659": 1795651154.4471684,
     "1005013126607681": 1795651532.6317441,
     "TAJMI3AT_lodydeals_46912": 1795687609.2309065,
-    "1005007398627941": 1796803507.8527598,
+    "1005007398627941": 1796890100.30087,
     "1005006860970176": 1795687649.9178689,
     "1005011859459973": 1795688271.3921025,
     "TAJMI3AT_aniscoupons_35676": 1795689543.3716838,
@@ -4825,7 +4825,7 @@
     "AULA WIN68 HE Gaming Mechanical Keyboard": 1794312953.1830955,
     "CMF Buds 2a ANC -42dB  السعر: 11.7": 1794312964.1163073,
     "MACHENIKE G1 Wireless Gaming Controller": 1796031332.4512954,
-    "HAYLOU Mori Pro": 1796633766.115597,
+    "HAYLOU Mori Pro": 1796890100.30087,
     "KOOTION SATA3 SSD 128GB": 1796711536.417154,
     "Inphic YuanChuang Cyber Gaming Mouse": 1794320674.833981,
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": 1794331533.1223195,
@@ -5457,7 +5457,6 @@
     "WALRAM M.2 SSD NVME 256GB": 1796838086.3100069
   },
   "published_post_keys": [
-    "ecksdeal:6158",
     "zedstoreonline:40834",
     "zedstoreonline:40835",
     "zedstoreonline:40836",
@@ -6456,11 +6455,12 @@
     "aniscoupons:36654",
     "ecksdeal:6252",
     "aniscoupons:36655",
-    "aniscoupons:36657"
+    "aniscoupons:36657",
+    "aniscoupons:36658"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796889373.0486155,
+  "last_run_time": 1796890100.30087,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6487,12 +6487,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41589,
-      "last_check_time": 1796834823.582052
+      "last_message_id": 41590,
+      "last_check_time": 1796890094.6867979
     },
     "aniscoupons": {
-      "last_message_id": 36657,
-      "last_check_time": 1796889375.1996946
+      "last_message_id": 36658,
+      "last_check_time": 1796890102.434193
     },
     "bnddeals": {
       "last_message_id": 51557,
@@ -7328,7 +7328,7 @@
     "1005013311318316": 20.79,
     "1005013511994544": 249.4,
     "1005013126607681": 24.5,
-    "1005007398627941": 10.2,
+    "1005007398627941": 10.26,
     "1005006860970176": 18.7,
     "1005011859459973": 30.0,
     "1005004504846008": 49.0,
@@ -47994,6 +47994,16 @@
       "price": 32.1,
       "timestamp": 1796889373.0486155,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36658": {
+      "channel_msg_id": 5039,
+      "product_id": "1005007398627941",
+      "title": "HAYLOU Mori Pro",
+      "channel": "aniscoupons",
+      "source_msg_id": 36658,
+      "price": 10.26,
+      "timestamp": 1796890100.30087,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48002,17 +48012,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796889376.6298416,
+    "last_deal_post_time": 1796890103.9900956,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796889921.693039,
+    "last_sweep_time": 1796890108.5835042,
     "last_sweep_times": {
-      "algeria": 1796889906.4320834,
-      "france": 1796889921.693039
+      "algeria": 1796890103.929297,
+      "france": 1796890108.5835042
     },
     "last_deal_post_times": {
-      "algeria": 1796889376.6298416
+      "algeria": 1796890103.9900956
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48974,7 +48984,7 @@
     "TAJMI3AT_aniscoupons_35659": "aniscoupons",
     "1005013126607681": "zedstoreonline",
     "TAJMI3AT_lodydeals_46912": "lodydeals",
-    "1005007398627941": "zedstoreonline",
+    "1005007398627941": "aniscoupons",
     "1005006860970176": "zedstoreonline",
     "1005011859459973": "aniscoupons",
     "TAJMI3AT_aniscoupons_35676": "aniscoupons",
@@ -51543,7 +51553,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:47001",
     "lodydeals:47004",
     "lodydeals:47006",
     "lodydeals:47008",
@@ -52542,7 +52551,8 @@
     "ecksdeal:6250",
     "ecksdeal:6251",
     "aniscoupons:36653",
-    "aniscoupons:36656"
+    "aniscoupons:36656",
+    "zedstoreonline:41590"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -53163,6 +53173,13 @@
         "channel": "aniscoupons",
         "ts": 1796889369.9897664,
         "price": 32.1
+      }
+    ],
+    "1005007398627941": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796890096.8294556,
+        "price": 10.26
       }
     ]
   },
