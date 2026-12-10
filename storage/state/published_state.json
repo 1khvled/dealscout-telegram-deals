@@ -1381,7 +1381,7 @@
     "1005006281667276": 1796827094.505507,
     "1005010177152485": 1792017733.3056524,
     "1005012014142030": 1792017738.3981204,
-    "1005009117917540": 1792017762.9428782,
+    "1005009117917540": 1796891709.9445715,
     "1005008337650254": 1792017769.7299333,
     "1005013165123874": 1792017774.247927,
     "32983391170": 1792087147.0923955,
@@ -5458,10 +5458,9 @@
     "[World Premiere]Blackshark GS3 Smart Watch 1.43\"AMOLED Display 5ATM 21 Day": 1796827094.505507,
     "TOOCKI 30W CAR CHARGER": 1796834661.3725579,
     "WALRAM M.2 SSD NVME 256GB": 1796838086.3100069,
-    "جنننننننننننننننننننح ©️©️©️©️🔋": 1796891176.8573
+    "جنننننننننننننننننننح ©️©️©️©️🔋": 1796891709.9445715
   },
   "published_post_keys": [
-    "zedstoreonline:40838",
     "zedstoreonline:40839",
     "zedstoreonline:40840",
     "zedstoreonline:40841",
@@ -6460,11 +6459,12 @@
     "aniscoupons:36659",
     "bnddeals:51558",
     "aniscoupons:36661",
-    "lodydeals:47260"
+    "lodydeals:47260",
+    "bnddeals:51559"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796891530.0616179,
+  "last_run_time": 1796891709.9445715,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6499,8 +6499,8 @@
       "last_check_time": 1796891358.462333
     },
     "bnddeals": {
-      "last_message_id": 51558,
-      "last_check_time": 1796891179.0059545
+      "last_message_id": 51559,
+      "last_check_time": 1796891712.0968924
     }
   },
   "published_product_prices": {
@@ -6709,7 +6709,7 @@
     "1005006281667276": 30.2,
     "1005010177152485": 46.0,
     "1005012014142030": 21.0,
-    "1005009117917540": 13.96,
+    "1005009117917540": 10.8,
     "1005008337650254": 7.89,
     "1005013165123874": 7.79,
     "32983391170": 19.9,
@@ -48049,6 +48049,16 @@
       "price": 41.8,
       "timestamp": 1796891530.0616179,
       "status": "ACTIVE"
+    },
+    "bnddeals:51559": {
+      "channel_msg_id": 5044,
+      "product_id": "1005009117917540",
+      "title": "جنننننننننننننننننننح ©️©️©️©️🔋",
+      "channel": "bnddeals",
+      "source_msg_id": 51559,
+      "price": 10.8,
+      "timestamp": 1796891709.9445715,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48057,17 +48067,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796891538.6331065,
+    "last_deal_post_time": 1796891712.23538,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796891547.9123137,
+    "last_sweep_time": 1796891716.3691456,
     "last_sweep_times": {
-      "algeria": 1796891538.5527334,
-      "france": 1796891547.9123137
+      "algeria": 1796891712.1661577,
+      "france": 1796891716.3691456
     },
     "last_deal_post_times": {
-      "algeria": 1796891538.6331065
+      "algeria": 1796891712.23538
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48312,7 +48322,7 @@
     "1005006281667276": "aniscoupons",
     "1005010177152485": "bnddeals",
     "1005012014142030": "bnddeals",
-    "1005009117917540": "couponsglobal",
+    "1005009117917540": "bnddeals",
     "1005008337650254": "couponsglobal",
     "1005013165123874": "couponsglobal",
     "32983391170": "lodydeals",
@@ -53248,6 +53258,13 @@
         "channel": "lodydeals",
         "ts": 1796891527.2082677,
         "price": 41.8
+      }
+    ],
+    "1005009117917540": [
+      {
+        "channel": "bnddeals",
+        "ts": 1796891706.526111,
+        "price": 10.8
       }
     ]
   },
