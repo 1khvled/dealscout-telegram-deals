@@ -2290,7 +2290,7 @@
     "1005009820293282": 1796640253.4276516,
     "1005008251021399": 1796655911.7046988,
     "1005013055705561": 1796656279.5293756,
-    "1005008908985423": 1796657008.8190129,
+    "1005008908985423": 1796900366.555102,
     "1005009935678268": 1796820616.2231624,
     "1005013708348963": 1796669054.3463438,
     "TAJMI3AT_lodydeals_47237": 1796690468.7694504,
@@ -4827,7 +4827,7 @@
     "CUSU CV3500Q 2TB M.2": 1794305012.9961731,
     "MACHENIKE G5Pro Max SE With Charging Dock": 1794999150.7012253,
     "Xiaoxin Pad Pro GT (8/256)": 1795947509.4551575,
-    "Attack Shark X11": 1796657008.8190129,
+    "Attack Shark X11": 1796900366.555102,
     "Mic USB Microphone with RGB Modes Professional Condenser Mic for": 1794436007.5288515,
     "MAONO PD100W USB Wireless Dynamic": 1794432872.6767933,
     "MAONO Wave T1 Mini Pro": 1796807127.2306488,
@@ -5471,7 +5471,6 @@
     "Kingston M.2 NVMe 1TB": 1796895496.1823635
   },
   "published_post_keys": [
-    "zedstoreonline:40849",
     "zedstoreonline:40850",
     "zedstoreonline:40852",
     "zedstoreonline:40853",
@@ -6470,11 +6469,12 @@
     "aniscoupons:36674",
     "zedstoreonline:41606",
     "zedstoreonline:41607",
-    "aniscoupons:36676"
+    "aniscoupons:36676",
+    "zedstoreonline:41610"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796897661.5767207,
+  "last_run_time": 1796900366.555102,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6501,8 +6501,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41609,
-      "last_check_time": 1796898369.2311518
+      "last_message_id": 41610,
+      "last_check_time": 1796900368.6828964
     },
     "aniscoupons": {
       "last_message_id": 36677,
@@ -48241,6 +48241,16 @@
       "price": 209.3,
       "timestamp": 1796897661.5767207,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41610": {
+      "channel_msg_id": 5063,
+      "product_id": "1005008908985423",
+      "title": "Attack Shark X11",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41610,
+      "price": 22.3,
+      "timestamp": 1796900366.555102,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48249,17 +48259,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796897664.9868727,
+    "last_deal_post_time": 1796900372.0573976,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796900178.1787803,
+    "last_sweep_time": 1796900377.0896657,
     "last_sweep_times": {
-      "algeria": 1796900173.18927,
-      "france": 1796900178.1787803
+      "algeria": 1796900371.9987316,
+      "france": 1796900377.0896657
     },
     "last_deal_post_times": {
-      "algeria": 1796897664.9868727
+      "algeria": 1796900372.0573976
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -53618,6 +53628,13 @@
         "channel": "aniscoupons",
         "ts": 1796897658.221684,
         "price": 209.3
+      }
+    ],
+    "1005008908985423": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796900358.9904144,
+        "price": 22.3
       }
     ]
   },
