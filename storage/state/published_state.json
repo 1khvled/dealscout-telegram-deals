@@ -2048,7 +2048,7 @@
     "1005013383203760": 1795338775.7608411,
     "1005010121796649": 1795339323.7288988,
     "1005008850261694": 1795806576.0435193,
-    "32847542727": 1796804611.0467207,
+    "32847542727": 1796894057.389015,
     "COUPONS_67c5d85c35f4": 1795768421.2739522,
     "COUPONS_67c5d85c": 1795768421.328644,
     "COUPONS_Black Friday & Cyber Monday": 1795768421.328644,
@@ -5395,7 +5395,7 @@
     "⚠️ اذا شحنولك بالبريد الإمراتي راهي الحالة مطولة هذا وين راه": 1796485798.9439235,
     "✔️كـــوبونـــات خـــاصــة بتخفيضـــات GIFT Season .": 1796489401.110003,
     "⭕️ التذكير اليومي بجمع العملات 🔝": 1796563021.0697207,
-    "KingSpec DDR4 16GB 2666Mhz": 1796804611.0467207,
+    "KingSpec DDR4 16GB 2666Mhz": 1796894057.389015,
     "أفضل صفقة في MOUSE حالياً🖱️": 1796632337.3616183,
     "Oreton 1 TB SATA": 1796632693.9786541,
     "NOTHING CMF WATCH 3 Pro": 1796632702.218811,
@@ -5465,7 +5465,6 @@
     "UGREEN 30W GaN Charger": 1796892428.8201144
   },
   "published_post_keys": [
-    "zedstoreonline:40843",
     "aniscoupons:35834",
     "aniscoupons:35835",
     "aniscoupons:35837",
@@ -6464,11 +6463,12 @@
     "aniscoupons:36663",
     "lodydeals:47261",
     "aniscoupons:36665",
-    "zedstoreonline:41598"
+    "zedstoreonline:41598",
+    "aniscoupons:36669"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796893158.6653843,
+  "last_run_time": 1796894057.389015,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6499,8 +6499,8 @@
       "last_check_time": 1796893686.2932622
     },
     "aniscoupons": {
-      "last_message_id": 36668,
-      "last_check_time": 1796893691.147418
+      "last_message_id": 36669,
+      "last_check_time": 1796894059.540982
     },
     "bnddeals": {
       "last_message_id": 51561,
@@ -48104,6 +48104,16 @@
       "price": 52.0,
       "timestamp": 1796893158.6653843,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36669": {
+      "channel_msg_id": 5050,
+      "product_id": "32847542727",
+      "title": "KingSpec DDR4 16GB 2666Mhz",
+      "channel": "aniscoupons",
+      "source_msg_id": 36669,
+      "price": 66.47,
+      "timestamp": 1796894057.389015,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48112,17 +48122,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796893163.7845542,
+    "last_deal_post_time": 1796894060.8110332,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796893873.0002048,
+    "last_sweep_time": 1796894064.959349,
     "last_sweep_times": {
-      "algeria": 1796893867.9808044,
-      "france": 1796893873.0002048
+      "algeria": 1796894060.7505949,
+      "france": 1796894064.959349
     },
     "last_deal_post_times": {
-      "algeria": 1796893163.7845542
+      "algeria": 1796894060.8110332
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -53376,6 +53386,13 @@
         "channel": "aniscoupons",
         "ts": 1796893514.0437768,
         "price": 52.6
+      }
+    ],
+    "32847542727": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796894053.6295729,
+        "price": 66.47
       }
     ]
   },
