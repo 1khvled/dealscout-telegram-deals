@@ -2308,7 +2308,7 @@
     "1005009260763251": 1796740516.2580607,
     "1005009251524768": 1796742138.6255136,
     "1005010784024239": 1796744478.5026486,
-    "1005007785406149": 1796805498.5127487,
+    "1005007785406149": 1796895673.194398,
     "1005012723101736": 1796754378.160792,
     "1005013760604939": 1796812868.151025,
     "1005005631304140": 1796810530.5374207,
@@ -5442,7 +5442,7 @@
     "57MM THERMAL STICKER PRINTER": 1796734223.5489967,
     "Gaomon S620 Graphics Tablet 6.5*4 Inch": 1796740516.2580607,
     "HUION Note 2-in-1 Digital Notebook Drawing Tablet With": 1796742138.6255136,
-    "CUSU RAM DDR4 8GBX2 3200MZH": 1796805498.5127487,
+    "CUSU RAM DDR4 8GBX2 3200MZH": 1796895673.194398,
     "Kingston NV3 PCIe 4.0 M.2 1TB": 1796806946.6212578,
     "realme SUPERVOOC 80W Charger": 1796752933.620483,
     "MJ-Tech M8 Thermal  Grease 4g": 1796754378.160792,
@@ -5469,7 +5469,6 @@
     "Kingston M.2 NVMe 1TB": 1796895496.1823635
   },
   "published_post_keys": [
-    "aniscoupons:35841",
     "aniscoupons:35843",
     "bnddeals:51450",
     "ecksdeal:6159",
@@ -6468,11 +6467,12 @@
     "aniscoupons:36670",
     "aniscoupons:36671",
     "zedstoreonline:41603",
-    "aniscoupons:36672"
+    "aniscoupons:36672",
+    "aniscoupons:36673"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796895505.0924518,
+  "last_run_time": 1796895673.194398,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6503,8 +6503,8 @@
       "last_check_time": 1796895498.3420987
     },
     "aniscoupons": {
-      "last_message_id": 36672,
-      "last_check_time": 1796895507.2516978
+      "last_message_id": 36673,
+      "last_check_time": 1796895675.3569639
     },
     "bnddeals": {
       "last_message_id": 51561,
@@ -48168,6 +48168,16 @@
       "price": 108.8,
       "timestamp": 1796895505.0924518,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36673": {
+      "channel_msg_id": 5056,
+      "product_id": "1005007785406149",
+      "title": "CUSU RAM DDR4 8GBX2 3200MZH",
+      "channel": "aniscoupons",
+      "source_msg_id": 36673,
+      "price": 82.1,
+      "timestamp": 1796895673.194398,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48176,17 +48186,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796895508.7482274,
+    "last_deal_post_time": 1796895676.872271,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796895512.72872,
+    "last_sweep_time": 1796895683.2252674,
     "last_sweep_times": {
-      "algeria": 1796895508.6756365,
-      "france": 1796895512.72872
+      "algeria": 1796895676.798013,
+      "france": 1796895683.2252674
     },
     "last_deal_post_times": {
-      "algeria": 1796895508.7482274
+      "algeria": 1796895676.872271
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -53487,6 +53497,13 @@
         "channel": "aniscoupons",
         "ts": 1796895501.8051069,
         "price": 108.8
+      }
+    ],
+    "1005007785406149": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796895670.0427625,
+        "price": 82.1
       }
     ]
   },
