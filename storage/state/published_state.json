@@ -1936,7 +1936,7 @@
     "1005013485724377": 1796813598.2920203,
     "1005012783197164": 1794606646.2896297,
     "1005012993724126": 1794515920.3397443,
-    "1005012726037568": 1796848510.1993666,
+    "1005012726037568": 1796892085.3301039,
     "1005011940143389": 1795291139.3742876,
     "1005010374799328": 1794524370.7043138,
     "1005010487219975": 1794524381.8060858,
@@ -5270,7 +5270,7 @@
     "Baseus Bass EP10 ANC": 1796741237.9453056,
     "صباح الخير , ليكيب بالنسبة لهواتف الآيفون , لما تشري أي هاتف": 1796026372.2066145,
     "Baseus Enjoyment Pro Car Charger 60W": 1796026376.9178624,
-    "Kootion SSD SATA  128GB": 1796848510.1993666,
+    "Kootion SSD SATA  128GB": 1796892085.3301039,
     "Baseus 30W GaN Charger PD": 1796294474.7294862,
     "Baseus 100W Fast Charge With Cable": 1796027107.1956697,
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1796808370.9599733,
@@ -5461,7 +5461,6 @@
     "جنننننننننننننننننننح ©️©️©️©️🔋": 1796891709.9445715
   },
   "published_post_keys": [
-    "zedstoreonline:40839",
     "zedstoreonline:40840",
     "zedstoreonline:40841",
     "zedstoreonline:40842",
@@ -6460,11 +6459,12 @@
     "bnddeals:51558",
     "aniscoupons:36661",
     "lodydeals:47260",
-    "bnddeals:51559"
+    "bnddeals:51559",
+    "aniscoupons:36663"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796891709.9445715,
+  "last_run_time": 1796892085.3301039,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6495,8 +6495,8 @@
       "last_check_time": 1796891535.2229307
     },
     "aniscoupons": {
-      "last_message_id": 36662,
-      "last_check_time": 1796891894.0869262
+      "last_message_id": 36663,
+      "last_check_time": 1796892087.450179
     },
     "bnddeals": {
       "last_message_id": 51560,
@@ -48059,6 +48059,16 @@
       "price": 10.8,
       "timestamp": 1796891709.9445715,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36663": {
+      "channel_msg_id": 5046,
+      "product_id": "1005012726037568",
+      "title": "Kootion SSD SATA  128GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36663,
+      "price": 7.31,
+      "timestamp": 1796892085.3301039,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48067,17 +48077,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796891712.23538,
+    "last_deal_post_time": 1796892088.7982259,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796891899.9624329,
+    "last_sweep_time": 1796892093.6516287,
     "last_sweep_times": {
-      "algeria": 1796891896.43392,
-      "france": 1796891899.9624329
+      "algeria": 1796892088.7451863,
+      "france": 1796892093.6516287
     },
     "last_deal_post_times": {
-      "algeria": 1796891712.23538
+      "algeria": 1796892088.7982259
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -51604,8 +51614,8 @@
     "CONCLUDED_ALERT_black_friday_and_cyber_monday_202611",
     "PROMO_POSTS_ENDED_black_friday_and_cyber_monday_202611"
   ],
-  "last_card_affiliate_time_dz": 1796805660.1877856,
-  "card_affiliate_variant_idx_dz": 0,
+  "last_card_affiliate_time_dz": 1796892072.8537457,
+  "card_affiliate_variant_idx_dz": 1,
   "last_tajmi3at_published_time": 1793910650.2404215,
   "published_deals_history": {},
   "settings": {},
@@ -53206,13 +53216,6 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005007791079105": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1796848867.0622733,
-        "price": 148.0
-      }
-    ],
     "1005009313079431": [
       {
         "channel": "aniscoupons",
@@ -53268,6 +53271,13 @@
         "channel": "bnddeals",
         "ts": 1796891706.526111,
         "price": 10.8
+      }
+    ],
+    "1005012726037568": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796892081.6175447,
+        "price": 7.31
       }
     ]
   },
