@@ -1851,7 +1851,7 @@
     "1005010155263623": 1794129971.1690388,
     "1005011572208218": 1794471958.5920799,
     "1005012374550298": 1796722689.5283017,
-    "1005009851407234": 1794852909.5572178,
+    "1005009851407234": 1796903589.9149163,
     "1005009738356108": 1794473432.2937162,
     "1005012953027259": 1794133977.9005425,
     "1005012048332402": 1794136369.073103,
@@ -4621,7 +4621,7 @@
     "Honor Pad V9 (8/256)": 1796207715.2293124,
     "HONOR Pad X8b (LTE 6/128GB)": 1794136369.073103,
     "[Clearance] realme 14T 5G Smartphone NFC Dimensity 6300 5G Processor": 1793613966.8608465,
-    "RYZEN 5 9600X": 1793613978.6202738,
+    "RYZEN 5 9600X": 1796903589.9149163,
     "Magcubic HY300 Max Projector": 1794995842.2213447,
     "AMD RYZEN 7 9800X3D": 1795437259.7655225,
     "Anker Space One ANC Headset": 1793616557.8235445,
@@ -5473,7 +5473,6 @@
     "أشرررري و عاود راهم منقرضين في السوق🏃‍♂️🏃‍♂️🏃‍♂️": 1796900539.368476
   },
   "published_post_keys": [
-    "aniscoupons:35844",
     "aniscoupons:35845",
     "aniscoupons:35847",
     "aniscoupons:35853",
@@ -6472,11 +6471,12 @@
     "zedstoreonline:41610",
     "bnddeals:51562",
     "ecksdeal:6253",
-    "lodydeals:47264"
+    "lodydeals:47264",
+    "aniscoupons:36680"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796903422.0115972,
+  "last_run_time": 1796903589.9149163,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6254,
@@ -6507,8 +6507,8 @@
       "last_check_time": 1796901422.599234
     },
     "aniscoupons": {
-      "last_message_id": 36679,
-      "last_check_time": 1796903049.517547
+      "last_message_id": 36680,
+      "last_check_time": 1796903592.0092764
     },
     "bnddeals": {
       "last_message_id": 51562,
@@ -7102,7 +7102,7 @@
     "1005010155263623": 2.4,
     "1005011572208218": 217.8,
     "1005012374550298": 16.4,
-    "1005009851407234": 149.44,
+    "1005009851407234": 154.4,
     "1005012953027259": 279.32,
     "1005012048332402": 193.1,
     "1005011665465731": 3.2,
@@ -48283,6 +48283,16 @@
       "price": 111.59,
       "timestamp": 1796903422.0115972,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36680": {
+      "channel_msg_id": 5067,
+      "product_id": "1005009851407234",
+      "title": "RYZEN 5 9600X",
+      "channel": "aniscoupons",
+      "source_msg_id": 36680,
+      "price": 154.4,
+      "timestamp": 1796903589.9149163,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48291,17 +48301,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796903430.52162,
+    "last_deal_post_time": 1796903593.1753826,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796903435.9175777,
+    "last_sweep_time": 1796903597.4783485,
     "last_sweep_times": {
-      "algeria": 1796903430.439848,
-      "france": 1796903435.9175777
+      "algeria": 1796903593.1288443,
+      "france": 1796903597.4783485
     },
     "last_deal_post_times": {
-      "algeria": 1796903430.52162
+      "algeria": 1796903593.1753826
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -49004,7 +49014,7 @@
     "1005010155263623": "zedstoreonline",
     "1005011572208218": "aniscoupons",
     "1005012374550298": "zedstoreonline",
-    "1005009851407234": "lodydeals",
+    "1005009851407234": "aniscoupons",
     "1005009738356108": "zedstoreonline",
     "1005012953027259": "aniscoupons",
     "1005012048332402": "aniscoupons",
@@ -53714,6 +53724,13 @@
         "channel": "lodydeals",
         "ts": 1796903416.2095537,
         "price": 111.59
+      }
+    ],
+    "1005009851407234": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796903586.246769,
+        "price": 154.4
       }
     ]
   },
