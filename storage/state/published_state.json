@@ -1830,7 +1830,7 @@
     "1005012925301774": 1796810717.7541595,
     "1005012959738411": 1796642049.099968,
     "1005008357913212": 1796711536.417154,
-    "1005008703989845": 1796806393.2740123,
+    "1005008703989845": 1796896406.7220416,
     "1005007162099601": 1794524556.2538168,
     "1005007038130594": 1795291550.8320675,
     "1005008248187128": 1794057675.8729835,
@@ -2095,7 +2095,7 @@
     "1005012383444183": 1796228769.5945601,
     "1005013519635614": 1795546736.9831076,
     "33061115247": 1795547454.3449724,
-    "1005012374298987": 1796732774.452465,
+    "1005012374298987": 1796896396.0442753,
     "1005013583987856": 1796742683.3263438,
     "1005013621783525": 1796739442.3538227,
     "1005010637751071": 1796644395.061923,
@@ -4674,7 +4674,7 @@
     "GameSir T4 Nova Lite": 1796202124.9251568,
     "Xiaoxin Pad Pro GT 8/256GB": 1796326698.1401765,
     "EasyThreed 3D Printer Entry": 1793741666.9686077,
-    "CUSU SSD SATA 1TB": 1796806393.2740123,
+    "CUSU SSD SATA 1TB": 1796896406.7220416,
     "MAONO PD400X USB/XLR": 1793742770.1634803,
     "HyperX Cloud 3 DTS": 1794677799.9420233,
     "KOOTION X15 M.2 Nvme 512GB": 1793969920.9023197,
@@ -5139,7 +5139,7 @@
     "Digital weight scale": 1796830336.8892329,
     "Lefon F35 Wireless Mouse Vertical": 1795547454.3449724,
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
-    "Velec Tv Box 4/32GB": 1796732774.452465,
+    "Velec Tv Box 4/32GB": 1796896396.0442753,
     "HONOR Watch X5 Play": 1796742683.3263438,
     "HONOR CHOICE Watch 6i": 1796739442.3538227,
     "Godox C01 Kit 2 Microphone Lavalier": 1796644395.061923,
@@ -5469,8 +5469,6 @@
     "Kingston M.2 NVMe 1TB": 1796895496.1823635
   },
   "published_post_keys": [
-    "bnddeals:51450",
-    "ecksdeal:6159",
     "zedstoreonline:40844",
     "zedstoreonline:40845",
     "zedstoreonline:40847",
@@ -6468,11 +6466,13 @@
     "zedstoreonline:41603",
     "aniscoupons:36672",
     "aniscoupons:36673",
-    "zedstoreonline:41604"
+    "zedstoreonline:41604",
+    "zedstoreonline:41605",
+    "aniscoupons:36674"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796895856.7526603,
+  "last_run_time": 1796896406.7220416,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6499,12 +6499,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41604,
-      "last_check_time": 1796895858.8976464
+      "last_message_id": 41605,
+      "last_check_time": 1796896398.211025
     },
     "aniscoupons": {
-      "last_message_id": 36673,
-      "last_check_time": 1796895675.3569639
+      "last_message_id": 36674,
+      "last_check_time": 1796896408.889428
     },
     "bnddeals": {
       "last_message_id": 51561,
@@ -48188,6 +48188,26 @@
       "price": 27.3,
       "timestamp": 1796895856.7526603,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41605": {
+      "channel_msg_id": 5058,
+      "product_id": "1005012374298987",
+      "title": "Velec Tv Box 4/32GB",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41605,
+      "price": 24.9,
+      "timestamp": 1796896396.0442753,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36674": {
+      "channel_msg_id": 5059,
+      "product_id": "1005008703989845",
+      "title": "CUSU SSD SATA 1TB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36674,
+      "price": 74.8,
+      "timestamp": 1796896406.7220416,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48196,17 +48216,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796895862.129869,
+    "last_deal_post_time": 1796896410.574383,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796896210.0641348,
+    "last_sweep_time": 1796896415.4820807,
     "last_sweep_times": {
-      "algeria": 1796896206.3451025,
-      "france": 1796896210.0641348
+      "algeria": 1796896410.498975,
+      "france": 1796896415.4820807
     },
     "last_deal_post_times": {
-      "algeria": 1796895862.129869
+      "algeria": 1796896410.574383
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -53516,6 +53536,20 @@
         "channel": "zedstoreonline",
         "ts": 1796895852.925125,
         "price": 27.3
+      }
+    ],
+    "1005012374298987": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796896392.2660065,
+        "price": 24.9
+      }
+    ],
+    "1005008703989845": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796896403.2432768,
+        "price": 74.8
       }
     ]
   },
