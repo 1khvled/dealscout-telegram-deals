@@ -2030,7 +2030,7 @@
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1796217065.1704047,
     "1005013497504096": 1796830336.8892329,
-    "1005013482874428": 1796804772.8539321,
+    "1005013482874428": 1796894595.1363091,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
     "1005013048908707": 1795183557.3230655,
@@ -5045,7 +5045,7 @@
     "CUSU K5 Portable External SSD 512gb": 1795164006.096927,
     "UGREEN Nexode Air 65W GaN Charger": 1796131392.1160257,
     "Portable Wireless Electric Air Pump with LCD Display": 1795167145.0122104,
-    "Blackview Wave 7C": 1796804772.8539321,
+    "Blackview Wave 7C": 1796894595.1363091,
     "لي يحوس على حاجة أصلية ومضمونة": 1795175430.73419,
     "Soundcore by Anker Q20i": 1795180451.4710355,
     "HUAWEI Pura 90s Pro": 1795261651.3173792,
@@ -5465,7 +5465,6 @@
     "UGREEN 30W GaN Charger": 1796892428.8201144
   },
   "published_post_keys": [
-    "aniscoupons:35835",
     "aniscoupons:35837",
     "aniscoupons:35838",
     "aniscoupons:35839",
@@ -6464,11 +6463,12 @@
     "aniscoupons:36665",
     "zedstoreonline:41598",
     "aniscoupons:36669",
-    "zedstoreonline:41600"
+    "zedstoreonline:41600",
+    "aniscoupons:36670"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796894230.7598796,
+  "last_run_time": 1796894595.1363091,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6495,12 +6495,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41600,
-      "last_check_time": 1796894232.9306407
+      "last_message_id": 41601,
+      "last_check_time": 1796894588.7070208
     },
     "aniscoupons": {
-      "last_message_id": 36669,
-      "last_check_time": 1796894059.540982
+      "last_message_id": 36670,
+      "last_check_time": 1796894597.2326603
     },
     "bnddeals": {
       "last_message_id": 51561,
@@ -48124,6 +48124,16 @@
       "price": 9.7,
       "timestamp": 1796894230.7598796,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36670": {
+      "channel_msg_id": 5052,
+      "product_id": "1005013482874428",
+      "title": "Blackview Wave 7C",
+      "channel": "aniscoupons",
+      "source_msg_id": 36670,
+      "price": 83.64,
+      "timestamp": 1796894595.1363091,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48132,17 +48142,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796894236.8375797,
+    "last_deal_post_time": 1796894598.4203415,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796894412.4570737,
+    "last_sweep_time": 1796894602.1115227,
     "last_sweep_times": {
-      "algeria": 1796894408.7518249,
-      "france": 1796894412.4570737
+      "algeria": 1796894598.3729393,
+      "france": 1796894602.1115227
     },
     "last_deal_post_times": {
-      "algeria": 1796894236.8375797
+      "algeria": 1796894598.4203415
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -51677,7 +51687,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35908",
     "lodydeals:47028",
     "aniscoupons:35909",
     "zedstoreonline:40886",
@@ -52676,7 +52685,8 @@
     "lodydeals:47262",
     "aniscoupons:36667",
     "zedstoreonline:41599",
-    "aniscoupons:36668"
+    "aniscoupons:36668",
+    "zedstoreonline:41601"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -53410,6 +53420,13 @@
         "channel": "zedstoreonline",
         "ts": 1796894227.4764774,
         "price": 9.7
+      }
+    ],
+    "1005013482874428": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796894591.916093,
+        "price": 83.64
       }
     ]
   },
