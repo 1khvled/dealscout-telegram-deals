@@ -6495,12 +6495,12 @@
       "last_check_time": 1796891535.2229307
     },
     "aniscoupons": {
-      "last_message_id": 36661,
-      "last_check_time": 1796891358.462333
+      "last_message_id": 36662,
+      "last_check_time": 1796891894.0869262
     },
     "bnddeals": {
-      "last_message_id": 51559,
-      "last_check_time": 1796891712.0968924
+      "last_message_id": 51560,
+      "last_check_time": 1796891896.372371
     }
   },
   "published_product_prices": {
@@ -48071,10 +48071,10 @@
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796891716.3691456,
+    "last_sweep_time": 1796891899.9624329,
     "last_sweep_times": {
-      "algeria": 1796891712.1661577,
-      "france": 1796891716.3691456
+      "algeria": 1796891896.43392,
+      "france": 1796891899.9624329
     },
     "last_deal_post_times": {
       "algeria": 1796891712.23538
@@ -51610,8 +51610,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:47009",
-    "lodydeals:47010",
     "lodydeals:47011",
     "lodydeals:47012",
     "lodydeals:47018",
@@ -52609,7 +52607,9 @@
     "zedstoreonline:41591",
     "zedstoreonline:41592",
     "zedstoreonline:41593",
-    "zedstoreonline:41594"
+    "zedstoreonline:41594",
+    "aniscoupons:36662",
+    "bnddeals:51560"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -53206,13 +53206,6 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005012726037568": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1796848507.26303,
-        "price": 7.31
-      }
-    ],
     "1005007791079105": [
       {
         "channel": "ecksdeal",
@@ -53237,6 +53230,11 @@
         "channel": "aniscoupons",
         "ts": 1796890096.8294556,
         "price": 10.26
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796891893.8513117,
+        "price": 10.26
       }
     ],
     "1005012285327063": [
@@ -53251,6 +53249,11 @@
         "channel": "aniscoupons",
         "ts": 1796891353.7300396,
         "price": 9.74
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1796891896.1404595,
+        "price": 9.7
       }
     ],
     "1005009319376059": [
