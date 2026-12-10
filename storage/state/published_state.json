@@ -2060,7 +2060,7 @@
     "1005009649241196": 1795290145.0386395,
     "1005007097015654": 1795290732.7583535,
     "1005007805749110": 1795290738.086464,
-    "1005009319376059": 1796838086.3100069,
+    "1005009319376059": 1796891530.0616179,
     "1005011974295002": 1796063837.2071686,
     "1005010063967666": 1796131928.1519258,
     "1005009873824892": 1795346646.0617936,
@@ -5161,7 +5161,7 @@
     "خوذة حماية للأطفال مصممة للدراجات": 1795687649.9178689,
     "Anker Life Q30": 1795688028.1630735,
     "سارع بحجزه من هنا": 1795688271.3921025,
-    "WALRAM SSD M2 512GB": 1795972064.7172148,
+    "WALRAM SSD M2 512GB": 1796891530.0616179,
     "SomnAmbulist HDD 2.5Inch Portable External Hard Drive 320Gb": 1796060530.946581,
     "لووووووووووووز HTC": 1795690585.1949098,
     "Ulanzi MA35 MagSafe Smartphone Camera": 1796120502.7654176,
@@ -5461,7 +5461,6 @@
     "جنننننننننننننننننننح ©️©️©️©️🔋": 1796891176.8573
   },
   "published_post_keys": [
-    "zedstoreonline:40837",
     "zedstoreonline:40838",
     "zedstoreonline:40839",
     "zedstoreonline:40840",
@@ -6460,19 +6459,20 @@
     "aniscoupons:36658",
     "aniscoupons:36659",
     "bnddeals:51558",
-    "aniscoupons:36661"
+    "aniscoupons:36661",
+    "lodydeals:47260"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796891356.3471618,
+  "last_run_time": 1796891530.0616179,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
       "last_check_time": 1796848872.4012127
     },
     "lodydeals": {
-      "last_message_id": 47259,
-      "last_check_time": 1796820618.3383563
+      "last_message_id": 47260,
+      "last_check_time": 1796891532.2291749
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6491,8 +6491,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41593,
-      "last_check_time": 1796891170.433412
+      "last_message_id": 41594,
+      "last_check_time": 1796891535.2229307
     },
     "aniscoupons": {
       "last_message_id": 36661,
@@ -7289,7 +7289,7 @@
     "1005009649241196": 3.29,
     "1005007097015654": 5.69,
     "1005007805749110": 4.09,
-    "1005009319376059": 23.34,
+    "1005009319376059": 41.8,
     "1005011974295002": 876.6,
     "1005010063967666": 112.0,
     "1005009873824892": 211.5,
@@ -48039,6 +48039,16 @@
       "price": 9.74,
       "timestamp": 1796891356.3471618,
       "status": "ACTIVE"
+    },
+    "lodydeals:47260": {
+      "channel_msg_id": 5043,
+      "product_id": "1005009319376059",
+      "title": "WALRAM SSD M2 512GB",
+      "channel": "lodydeals",
+      "source_msg_id": 47260,
+      "price": 41.8,
+      "timestamp": 1796891530.0616179,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48047,17 +48057,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796891359.5165443,
+    "last_deal_post_time": 1796891538.6331065,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796891362.5999403,
+    "last_sweep_time": 1796891547.9123137,
     "last_sweep_times": {
-      "algeria": 1796891359.4674773,
-      "france": 1796891362.5999403
+      "algeria": 1796891538.5527334,
+      "france": 1796891547.9123137
     },
     "last_deal_post_times": {
-      "algeria": 1796891359.5165443
+      "algeria": 1796891538.6331065
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48966,7 +48976,7 @@
     "1005009649241196": "lodydeals",
     "1005007097015654": "lodydeals",
     "1005007805749110": "lodydeals",
-    "1005009319376059": "aniscoupons",
+    "1005009319376059": "lodydeals",
     "1005011974295002": "zedstoreonline",
     "1005010063967666": "aniscoupons",
     "1005009873824892": "bnddeals",
@@ -50494,7 +50504,7 @@
     "خوذة حماية للأطفال مصممة للدراجات": "zedstoreonline",
     "Anker Life Q30": "zedstoreonline",
     "سارع بحجزه من هنا": "aniscoupons",
-    "WALRAM SSD M2 512GB": "zedstoreonline",
+    "WALRAM SSD M2 512GB": "lodydeals",
     "SomnAmbulist HDD 2.5Inch Portable External Hard Drive 320Gb": "aniscoupons",
     "لووووووووووووز HTC": "bnddeals",
     "Ulanzi MA35 MagSafe Smartphone Camera": "zedstoreonline",
@@ -51590,7 +51600,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40876",
     "lodydeals:47009",
     "lodydeals:47010",
     "lodydeals:47011",
@@ -52589,7 +52598,8 @@
     "zedstoreonline:41590",
     "zedstoreonline:41591",
     "zedstoreonline:41592",
-    "zedstoreonline:41593"
+    "zedstoreonline:41593",
+    "zedstoreonline:41594"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -53231,6 +53241,13 @@
         "channel": "aniscoupons",
         "ts": 1796891353.7300396,
         "price": 9.74
+      }
+    ],
+    "1005009319376059": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796891527.2082677,
+        "price": 41.8
       }
     ]
   },
