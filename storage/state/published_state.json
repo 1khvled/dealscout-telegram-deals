@@ -1952,7 +1952,7 @@
     "1005010218815499": 1796329031.196366,
     "1005011897409757": 1794593403.339319,
     "1005013203288194": 1796215092.2247682,
-    "1005010305059795": 1796841666.8336027,
+    "1005010305059795": 1796895856.7526603,
     "1005013078612320": 1795256152.5715585,
     "1005007010612283": 1794599454.461018,
     "1005010788231460": 1794604060.7762444,
@@ -4925,7 +4925,7 @@
     "ماوس فخم Logitech G502 Hero": 1794591008.1982286,
     "ماوس لاسلكي Delux M800 Mini Series": 1796249118.1559148,
     "Lexar V400 USB3.0 64GB": 1794593403.339319,
-    "HAYLOU S40 ANC Wireless": 1796826370.0650976,
+    "HAYLOU S40 ANC Wireless": 1796895856.7526603,
     "CUSU Memory DDR5 (16GB) 6000MHz": 1796299701.7518456,
     "Realme 15 Pro (12/512GB)": 1794998227.2322433,
     "MAONO T1 Plus Dual-Capsule Wireless Lavalier Microphone Lapel Microphone": 1794599278.9506347,
@@ -5469,7 +5469,6 @@
     "Kingston M.2 NVMe 1TB": 1796895496.1823635
   },
   "published_post_keys": [
-    "aniscoupons:35843",
     "bnddeals:51450",
     "ecksdeal:6159",
     "zedstoreonline:40844",
@@ -6468,11 +6467,12 @@
     "aniscoupons:36671",
     "zedstoreonline:41603",
     "aniscoupons:36672",
-    "aniscoupons:36673"
+    "aniscoupons:36673",
+    "zedstoreonline:41604"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796895673.194398,
+  "last_run_time": 1796895856.7526603,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6499,8 +6499,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41603,
-      "last_check_time": 1796895498.3420987
+      "last_message_id": 41604,
+      "last_check_time": 1796895858.8976464
     },
     "aniscoupons": {
       "last_message_id": 36673,
@@ -48178,6 +48178,16 @@
       "price": 82.1,
       "timestamp": 1796895673.194398,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41604": {
+      "channel_msg_id": 5057,
+      "product_id": "1005010305059795",
+      "title": "HAYLOU S40 ANC Wireless",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41604,
+      "price": 27.3,
+      "timestamp": 1796895856.7526603,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48186,17 +48196,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796895676.872271,
+    "last_deal_post_time": 1796895862.129869,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796895683.2252674,
+    "last_sweep_time": 1796895866.5129564,
     "last_sweep_times": {
-      "algeria": 1796895676.798013,
-      "france": 1796895683.2252674
+      "algeria": 1796895862.065378,
+      "france": 1796895866.5129564
     },
     "last_deal_post_times": {
-      "algeria": 1796895676.872271
+      "algeria": 1796895862.129869
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48999,7 +49009,7 @@
     "1005010218815499": "aniscoupons",
     "1005011897409757": "lodydeals",
     "1005013203288194": "aniscoupons",
-    "1005010305059795": "aniscoupons",
+    "1005010305059795": "zedstoreonline",
     "1005013078612320": "zedstoreonline",
     "1005007010612283": "zedstoreonline",
     "1005010788231460": "zedstoreonline",
@@ -53332,11 +53342,6 @@
     "1005009313079431": [
       {
         "channel": "aniscoupons",
-        "ts": 1796852471.3282998,
-        "price": 32.1
-      },
-      {
-        "channel": "aniscoupons",
         "ts": 1796889369.9897664,
         "price": 32.1
       }
@@ -53504,6 +53509,13 @@
         "channel": "aniscoupons",
         "ts": 1796895670.0427625,
         "price": 82.1
+      }
+    ],
+    "1005010305059795": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796895852.925125,
+        "price": 27.3
       }
     ]
   },
