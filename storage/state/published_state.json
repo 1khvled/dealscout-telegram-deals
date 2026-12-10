@@ -1366,7 +1366,7 @@
     "1005011557896041": 1796294490.2892444,
     "1005011754993234": 1796654486.1952128,
     "1005011735727412": 1791943783.9162278,
-    "1005007916078341": 1796804227.7517157,
+    "1005007916078341": 1796893158.6653843,
     "1005006506862816": 1791947519.5815504,
     "1005008072923842": 1791968144.109348,
     "1005013336240375": 1791968149.7952893,
@@ -4692,7 +4692,7 @@
     "Haylou Solar NEO 2 Amoled": 1796768949.1545691,
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones": 1794313321.761044,
     "HAYLOU Solar Ultra GPS": 1796639887.2993274,
-    "NOTHING Watch 3 Pro": 1795943415.1311107,
+    "NOTHING Watch 3 Pro": 1796893158.6653843,
     "مشترك كهربائي ORICO PD25W – محطة شحن مكتبية تضم منفذي Type-C ومنفذي USB-A ومقبسين AC لشحن الأجهزة وت": 1793966711.2525856,
     "Baseus Mouse Bluetooth Wireless Computer 1600DPI": 1793966716.198834,
     "Soundcore by Anker Q20i Hybrid Active Noise Cancelling Headphones Wireless": 1794658033.5242174,
@@ -5465,7 +5465,6 @@
     "UGREEN 30W GaN Charger": 1796892428.8201144
   },
   "published_post_keys": [
-    "zedstoreonline:40842",
     "zedstoreonline:40843",
     "aniscoupons:35834",
     "aniscoupons:35835",
@@ -6464,11 +6463,12 @@
     "bnddeals:51559",
     "aniscoupons:36663",
     "lodydeals:47261",
-    "aniscoupons:36665"
+    "aniscoupons:36665",
+    "zedstoreonline:41598"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796892794.7170527,
+  "last_run_time": 1796893158.6653843,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6495,8 +6495,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41597,
-      "last_check_time": 1796892785.8873992
+      "last_message_id": 41598,
+      "last_check_time": 1796893160.791516
     },
     "aniscoupons": {
       "last_message_id": 36666,
@@ -6698,7 +6698,7 @@
     "1005011754993234": 85.4,
     "1005011735727412": 26.6,
     "1005013039644752": 265.7,
-    "1005007916078341": 52.6,
+    "1005007916078341": 52.0,
     "1005006506862816": 11.86,
     "1005008072923842": 2.21,
     "1005013336240375": 4.18,
@@ -48094,6 +48094,16 @@
       "price": 19.29,
       "timestamp": 1796892794.7170527,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41598": {
+      "channel_msg_id": 5049,
+      "product_id": "1005007916078341",
+      "title": "NOTHING Watch 3 Pro",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41598,
+      "price": 52.0,
+      "timestamp": 1796893158.6653843,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48102,17 +48112,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796892798.3235967,
+    "last_deal_post_time": 1796893163.7845542,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796892972.7300916,
+    "last_sweep_time": 1796893168.8522415,
     "last_sweep_times": {
-      "algeria": 1796892969.568302,
-      "france": 1796892972.7300916
+      "algeria": 1796893163.7286298,
+      "france": 1796893168.8522415
     },
     "last_deal_post_times": {
-      "algeria": 1796892798.3235967
+      "algeria": 1796893163.7845542
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48342,7 +48352,7 @@
     "1005011754993234": "lodydeals",
     "1005011735727412": "bnddeals",
     "1005013039644752": "aniscoupons",
-    "1005007916078341": "aniscoupons",
+    "1005007916078341": "zedstoreonline",
     "1005006506862816": "couponsglobal",
     "1005008072923842": "pcgamingpart",
     "1005013336240375": "pcgamingpart",
@@ -53339,6 +53349,13 @@
         "channel": "aniscoupons",
         "ts": 1796892789.1572418,
         "price": 19.29
+      }
+    ],
+    "1005007916078341": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796893155.365921,
+        "price": 52.0
       }
     ]
   },
