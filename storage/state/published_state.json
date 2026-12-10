@@ -1166,7 +1166,7 @@
     "9998887952": 1790887952.6119926,
     "9998887972": 1790887972.157133,
     "100500777666555": 1793956903.3513582,
-    "1005011778621042": 1796808192.8323371,
+    "1005011778621042": 1796903422.0115972,
     "9998888080": 1790888080.3099577,
     "1005009234854371": 1793543664.66204,
     "1005006533038973": 1791104468.758226,
@@ -4073,7 +4073,7 @@
     "ATTACK SHARK X5": 1791106544.154073,
     "ATTACK SHARK X2 Pro": 1791106853.9447496,
     "ATTACK SHARK L80PRO Ultralight": 1791107750.295487,
-    "AMD Ryzen 7 5700X": 1796654474.110545,
+    "AMD Ryzen 7 5700X": 1796903422.0115972,
     "هاتف ينسيك في شارجور🤣🤣": 1791109857.5190113,
     "CMF Smart Watch 3 pro AMOLED": 1796804227.7517157,
     "ATTACK SHARK V6 Tri-Mode": 1796657022.8780081,
@@ -5473,7 +5473,6 @@
     "أشرررري و عاود راهم منقرضين في السوق🏃‍♂️🏃‍♂️🏃‍♂️": 1796900539.368476
   },
   "published_post_keys": [
-    "zedstoreonline:40853",
     "aniscoupons:35844",
     "aniscoupons:35845",
     "aniscoupons:35847",
@@ -6472,19 +6471,20 @@
     "aniscoupons:36676",
     "zedstoreonline:41610",
     "bnddeals:51562",
-    "ecksdeal:6253"
+    "ecksdeal:6253",
+    "lodydeals:47264"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796901249.8412602,
+  "last_run_time": 1796903422.0115972,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6254,
       "last_check_time": 1796901420.2444122
     },
     "lodydeals": {
-      "last_message_id": 47263,
-      "last_check_time": 1796899985.339793
+      "last_message_id": 47264,
+      "last_check_time": 1796903424.1792307
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6529,7 +6529,7 @@
     "1005007279793099": 13.7,
     "1005008829227075": 24.76,
     "100500777666555": 20.0,
-    "1005011778621042": 123.5,
+    "1005011778621042": 111.59,
     "1005012312990781": 92.31,
     "1005009234854371": 13.3,
     "1005006533038973": 21.81,
@@ -48273,6 +48273,16 @@
       "price": 81.15,
       "timestamp": 1796901249.8412602,
       "status": "ACTIVE"
+    },
+    "lodydeals:47264": {
+      "channel_msg_id": 5066,
+      "product_id": "1005011778621042",
+      "title": "AMD Ryzen 7 5700X",
+      "channel": "lodydeals",
+      "source_msg_id": 47264,
+      "price": 111.59,
+      "timestamp": 1796903422.0115972,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48281,17 +48291,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796901256.605089,
+    "last_deal_post_time": 1796903430.52162,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796903244.0132322,
+    "last_sweep_time": 1796903435.9175777,
     "last_sweep_times": {
-      "algeria": 1796903238.2285001,
-      "france": 1796903244.0132322
+      "algeria": 1796903430.439848,
+      "france": 1796903435.9175777
     },
     "last_deal_post_times": {
-      "algeria": 1796901256.605089
+      "algeria": 1796903430.52162
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -48444,7 +48454,7 @@
     "1005007345108759": "aniscoupons",
     "1005007394028808": "aniscoupons",
     "1005007394197021": "lodydeals",
-    "1005011778621042": "aniscoupons",
+    "1005011778621042": "lodydeals",
     "1005012571601398": "aniscoupons",
     "1005013290515237": "aniscoupons",
     "1005012264415744": "megaphonna",
@@ -53697,6 +53707,13 @@
         "channel": "ecksdeal",
         "ts": 1796901246.8230174,
         "price": 81.15
+      }
+    ],
+    "1005011778621042": [
+      {
+        "channel": "lodydeals",
+        "ts": 1796903416.2095537,
+        "price": 111.59
       }
     ]
   },

@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 366,
-      "published": 326,
+      "seen": 367,
+      "published": 327,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1137,
-      "published": 1034,
+      "seen": 1138,
+      "published": 1035,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -301,7 +301,6 @@
     ],
     "1005011778621042": [
       119.5,
-      119.5,
       119.59,
       119.5,
       119.59,
@@ -309,7 +308,8 @@
       119.5,
       119.59,
       123.59,
-      123.5
+      123.5,
+      111.59
     ],
     "1005013222073946": [
       19.5
@@ -2585,23 +2585,15 @@
     ]
   },
   "counters": {
-    "scored": 2951,
-    "verdict_publish": 2851,
+    "scored": 2952,
+    "verdict_publish": 2852,
     "verdict_hold": 99,
     "verdict_skip": 1,
-    "published": 2522,
+    "published": 2523,
     "skipped": 0
   },
-  "score_sum": 217681.52,
+  "score_sum": 217754.44,
   "recent_decisions": [
-    {
-      "ts": 1796644380,
-      "channel": "ecksdeal",
-      "category": "accessories",
-      "product_id": "1005013406777246",
-      "score": 85.46,
-      "verdict": "publish"
-    },
     {
       "ts": 1796644391,
       "channel": "zedstoreonline",
@@ -4193,7 +4185,15 @@
       "product_id": "1005013574390301",
       "score": 81.65,
       "verdict": "publish"
+    },
+    {
+      "ts": 1796903416,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005011778621042",
+      "score": 72.92,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1796901249.9758236
+  "updated_at": 1796903422.140103
 }
