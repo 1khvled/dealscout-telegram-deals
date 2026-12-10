@@ -2197,7 +2197,7 @@
     "1005013687327842": 1795986676.67957,
     "1005010487249904": 1795990559.0113108,
     "1005012066096196": 1796024350.7084665,
-    "1005013604778071": 1796718190.1689878,
+    "1005013604778071": 1796894230.7598796,
     "ADHOC_lodydeals_47059": 1796026372.2066145,
     "1005006408136075": 1796200337.7911894,
     "1005007010638019": 1796722875.659196,
@@ -5269,7 +5269,7 @@
     "حامل عملي للحاسوب المحمول بتصميم ثلاثي الأبعاد": 1795990559.0113108,
     "ميزان الكتروني Electronic Body Scale": 1796021969.3145278,
     "ACEFAST B1795W Car Charger With Cable 70cm": 1796024350.7084665,
-    "Baseus Bass E19s ENC": 1796690490.2713993,
+    "Baseus Bass E19s ENC": 1796894230.7598796,
     "Baseus Bass EP10 ANC": 1796741237.9453056,
     "صباح الخير , ليكيب بالنسبة لهواتف الآيفون , لما تشري أي هاتف": 1796026372.2066145,
     "Baseus Enjoyment Pro Car Charger 60W": 1796026376.9178624,
@@ -5465,7 +5465,6 @@
     "UGREEN 30W GaN Charger": 1796892428.8201144
   },
   "published_post_keys": [
-    "aniscoupons:35834",
     "aniscoupons:35835",
     "aniscoupons:35837",
     "aniscoupons:35838",
@@ -6464,11 +6463,12 @@
     "lodydeals:47261",
     "aniscoupons:36665",
     "zedstoreonline:41598",
-    "aniscoupons:36669"
+    "aniscoupons:36669",
+    "zedstoreonline:41600"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796894057.389015,
+  "last_run_time": 1796894230.7598796,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6495,8 +6495,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41599,
-      "last_check_time": 1796893686.2932622
+      "last_message_id": 41600,
+      "last_check_time": 1796894232.9306407
     },
     "aniscoupons": {
       "last_message_id": 36669,
@@ -7395,7 +7395,7 @@
     "1005013687327842": 4.31,
     "1005010487249904": 3.2,
     "1005012066096196": 9.4,
-    "1005013604778071": 9.71,
+    "1005013604778071": 9.7,
     "1005006408136075": 9.92,
     "1005007010638019": 6.42,
     "1005012654322816": 25.9,
@@ -48114,6 +48114,16 @@
       "price": 66.47,
       "timestamp": 1796894057.389015,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41600": {
+      "channel_msg_id": 5051,
+      "product_id": "1005013604778071",
+      "title": "Baseus Bass E19s ENC",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41600,
+      "price": 9.7,
+      "timestamp": 1796894230.7598796,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48122,17 +48132,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796894060.8110332,
+    "last_deal_post_time": 1796894236.8375797,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796894064.959349,
+    "last_sweep_time": 1796894241.1750302,
     "last_sweep_times": {
-      "algeria": 1796894060.7505949,
-      "france": 1796894064.959349
+      "algeria": 1796894236.7582088,
+      "france": 1796894241.1750302
     },
     "last_deal_post_times": {
-      "algeria": 1796894060.8110332
+      "algeria": 1796894236.8375797
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -49175,7 +49185,7 @@
     "1005013687327842": "lodydeals",
     "1005010487249904": "zedstoreonline",
     "1005012066096196": "zedstoreonline",
-    "1005013604778071": "aniscoupons",
+    "1005013604778071": "zedstoreonline",
     "ADHOC_lodydeals_47059": "lodydeals",
     "1005006408136075": "aniscoupons",
     "1005007010638019": "aniscoupons",
@@ -53393,6 +53403,13 @@
         "channel": "aniscoupons",
         "ts": 1796894053.6295729,
         "price": 66.47
+      }
+    ],
+    "1005013604778071": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796894227.4764774,
+        "price": 9.7
       }
     ]
   },
