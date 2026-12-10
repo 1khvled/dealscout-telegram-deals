@@ -2265,7 +2265,7 @@
     "1005007543694300": 1796319136.7725945,
     "1005013293717224": 1796320207.9623303,
     "1005012913883306": 1796320594.7987163,
-    "1005013574390301": 1796339729.224474,
+    "1005013574390301": 1796901249.8412602,
     "TAJMI3AT_lodydeals_47150": 1796322905.8620884,
     "TAJMI3AT_aniscoupons_36401": 1796323656.8462315,
     "TAJMI3AT_lodydeals_47161": 1796326691.1521914,
@@ -5378,7 +5378,7 @@
     "سماعات الاذن 7Hz x Crinacle Zero:3 IEM": 1796320207.9623303,
     "OnePlus Nord Buds 4": 1796320594.7987163,
     "سماعات الاذن 7Hz x Crinacle Zero:2 IEM": 1796320944.0161335,
-    "رام Adata XPG GAMMIX D35 2x8GB 3200MHZ CL16": 1796321837.874465,
+    "رام Adata XPG GAMMIX D35 2x8GB 3200MHZ CL16": 1796901249.8412602,
     "ORETON M.2 Nvme N3000 256GB": 1796322556.519219,
     "⚡️تجميعة هواتف Realme  🔥": 1796322905.8620884,
     "اليـــوم الأخيـــر للتخفيضـــات 🚨🚨": 1796323656.8462315,
@@ -5473,7 +5473,6 @@
     "أشرررري و عاود راهم منقرضين في السوق🏃‍♂️🏃‍♂️🏃‍♂️": 1796900539.368476
   },
   "published_post_keys": [
-    "zedstoreonline:40852",
     "zedstoreonline:40853",
     "aniscoupons:35844",
     "aniscoupons:35845",
@@ -6472,15 +6471,16 @@
     "zedstoreonline:41607",
     "aniscoupons:36676",
     "zedstoreonline:41610",
-    "bnddeals:51562"
+    "bnddeals:51562",
+    "ecksdeal:6253"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796900539.368476,
+  "last_run_time": 1796901249.8412602,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6252,
-      "last_check_time": 1796848872.4012127
+      "last_message_id": 6253,
+      "last_check_time": 1796901252.016783
     },
     "lodydeals": {
       "last_message_id": 47263,
@@ -7455,7 +7455,7 @@
     "1005007543694300": 51.2,
     "1005013293717224": 16.54,
     "1005012913883306": 31.7,
-    "1005013574390301": 75.3,
+    "1005013574390301": 81.15,
     "1005013523117156": 491.0,
     "1005013648832571": 57.16,
     "1005013410659120": 23.54,
@@ -48263,6 +48263,16 @@
       "price": 80.0,
       "timestamp": 1796900539.368476,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6253": {
+      "channel_msg_id": 5065,
+      "product_id": "1005013574390301",
+      "title": "رام Adata XPG GAMMIX D35 2x8GB 3200MHZ CL16",
+      "channel": "ecksdeal",
+      "source_msg_id": 6253,
+      "price": 81.15,
+      "timestamp": 1796901249.8412602,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48271,17 +48281,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796900541.81106,
+    "last_deal_post_time": 1796901256.605089,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796901083.8028862,
+    "last_sweep_time": 1796901261.3342037,
     "last_sweep_times": {
-      "algeria": 1796901077.8941543,
-      "france": 1796901083.8028862
+      "algeria": 1796901256.5209432,
+      "france": 1796901261.3342037
     },
     "last_deal_post_times": {
-      "algeria": 1796900541.81106
+      "algeria": 1796901256.605089
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -49391,7 +49401,7 @@
     "1005007543694300": "ecksdeal",
     "1005013293717224": "ecksdeal",
     "1005012913883306": "aniscoupons",
-    "1005013574390301": "aniscoupons",
+    "1005013574390301": "ecksdeal",
     "TAJMI3AT_lodydeals_47150": "lodydeals",
     "TAJMI3AT_aniscoupons_36401": "aniscoupons",
     "TAJMI3AT_lodydeals_47161": "lodydeals",
@@ -53660,6 +53670,13 @@
         "channel": "bnddeals",
         "ts": 1796900535.516,
         "price": 80.0
+      }
+    ],
+    "1005013574390301": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1796901246.8230174,
+        "price": 81.15
       }
     ]
   },
