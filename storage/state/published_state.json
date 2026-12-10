@@ -2319,7 +2319,7 @@
     "TAJMI3AT_zedstoreonline_41551": 1796771837.40501,
     "1005013019709835": 1796806935.9010878,
     "1005012388650768": 1796807117.5462205,
-    "1005011778329608": 1796812337.8479807,
+    "1005011778329608": 1796906118.5675838,
     "1005013747739600": 1796891356.3471618,
     "1005009794798430": 1796834661.3725579,
     "1005008866166203": 1796891176.8573,
@@ -4052,7 +4052,7 @@
     "HONOR POWER 2 (12/256)": 1793467316.5435166,
     "New Sports Large Dial Men's Concept Watch Air Hole Men's Watch Night Light": 1791043842.6639822,
     "Nothing CMF Buds 2a TWS Earbuds 42dB Active Noise Cancellation ANC": 1791045040.5964694,
-    "RYZEN 7 7800X3D": 1796812337.8479807,
+    "RYZEN 7 7800X3D": 1796906118.5675838,
     "Redmi Note 14S  8/128GB": 1793712560.6780183,
     "Attack Shark X AJAZZ AK820": 1791217251.8495085,
     "Baseus Stylus Pen": 1791056153.3979695,
@@ -5477,7 +5477,6 @@
     "معالج Ryzen 5 5600": 1796904310.743798
   },
   "published_post_keys": [
-    "aniscoupons:35847",
     "aniscoupons:35853",
     "aniscoupons:35854",
     "bnddeals:51451",
@@ -6476,19 +6475,20 @@
     "ecksdeal:6253",
     "lodydeals:47264",
     "aniscoupons:36680",
-    "ecksdeal:6256"
+    "ecksdeal:6256",
+    "aniscoupons:36682"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796904310.743798,
+  "last_run_time": 1796906118.5675838,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6256,
       "last_check_time": 1796904312.9080021
     },
     "lodydeals": {
-      "last_message_id": 47266,
-      "last_check_time": 1796905923.937325
+      "last_message_id": 47267,
+      "last_check_time": 1796906106.9449508
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6511,12 +6511,12 @@
       "last_check_time": 1796905567.8109362
     },
     "aniscoupons": {
-      "last_message_id": 36681,
-      "last_check_time": 1796904136.285908
+      "last_message_id": 36682,
+      "last_check_time": 1796906120.7308712
     },
     "bnddeals": {
-      "last_message_id": 51564,
-      "last_check_time": 1796905389.2412431
+      "last_message_id": 51565,
+      "last_check_time": 1796906126.044501
     }
   },
   "published_product_prices": {
@@ -48308,6 +48308,16 @@
       "price": 89.26,
       "timestamp": 1796904310.743798,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36682": {
+      "channel_msg_id": 5069,
+      "product_id": "1005011778329608",
+      "title": "RYZEN 7 7800X3D",
+      "channel": "aniscoupons",
+      "source_msg_id": 36682,
+      "price": 251.56,
+      "timestamp": 1796906118.5675838,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48316,17 +48326,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796904316.7182846,
+    "last_deal_post_time": 1796906126.197342,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796905933.0552151,
+    "last_sweep_time": 1796906132.0046709,
     "last_sweep_times": {
-      "algeria": 1796905928.0903895,
-      "france": 1796905933.0552151
+      "algeria": 1796906126.12123,
+      "france": 1796906132.0046709
     },
     "last_deal_post_times": {
-      "algeria": 1796904316.7182846
+      "algeria": 1796906126.197342
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -51867,8 +51877,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35935",
-    "zedstoreonline:40916",
     "aniscoupons:35938",
     "zedstoreonline:40917",
     "aniscoupons:35940",
@@ -52866,7 +52874,9 @@
     "lodydeals:47265",
     "bnddeals:51564",
     "zedstoreonline:41614",
-    "lodydeals:47266"
+    "lodydeals:47266",
+    "lodydeals:47267",
+    "bnddeals:51565"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -53768,6 +53778,20 @@
         "channel": "aniscoupons",
         "ts": 1796903586.246769,
         "price": 154.4
+      }
+    ],
+    "1005011778329608": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796906114.6714606,
+        "price": 251.56
+      }
+    ],
+    "1005011530335612": [
+      {
+        "channel": "bnddeals",
+        "ts": 1796906125.7628083,
+        "price": 89.0
       }
     ]
   },
