@@ -1984,7 +1984,7 @@
     "1005010376374580": 1796064382.4929078,
     "1005010239860751": 1794689616.7178488,
     "1005009278862695": 1796120584.1914723,
-    "1005013005786079": 1796804059.01707,
+    "1005013005786079": 1796892794.7170527,
     "1005008627811107": 1795863778.4593413,
     "1005012892577195": 1794732862.0085351,
     "1005012594430190": 1795690585.1949098,
@@ -4967,7 +4967,7 @@
     "FIFINE Wireless Lavalier Recording Microphone": 1795883416.4245892,
     "MCHOSE A7 V2 Ultra Gaming Mouse": 1794684619.3058665,
     "NETUM XL-P801 Thermal A4 Printer": 1795950954.8752778,
-    "Nothing Buds 2 Neo": 1796804059.01707,
+    "Nothing Buds 2 Neo": 1796892794.7170527,
     "مقبس SONOFF ذكي بقوة 16A يتيح تشغيل وإيقاف الأجهزة الكهربائية عن": 1794689616.7178488,
     "Anker Soundcore P30i ANC": 1795249198.9372864,
     "Anker 735 GaN 3 Port 65W": 1795022632.7994065,
@@ -5465,7 +5465,6 @@
     "UGREEN 30W GaN Charger": 1796892428.8201144
   },
   "published_post_keys": [
-    "zedstoreonline:40841",
     "zedstoreonline:40842",
     "zedstoreonline:40843",
     "aniscoupons:35834",
@@ -6464,11 +6463,12 @@
     "lodydeals:47260",
     "bnddeals:51559",
     "aniscoupons:36663",
-    "lodydeals:47261"
+    "lodydeals:47261",
+    "aniscoupons:36665"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796892428.8201144,
+  "last_run_time": 1796892794.7170527,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6495,12 +6495,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41596,
-      "last_check_time": 1796892438.6858099
+      "last_message_id": 41597,
+      "last_check_time": 1796892785.8873992
     },
     "aniscoupons": {
-      "last_message_id": 36664,
-      "last_check_time": 1796892441.7050426
+      "last_message_id": 36665,
+      "last_check_time": 1796892796.8465874
     },
     "bnddeals": {
       "last_message_id": 51561,
@@ -48084,6 +48084,16 @@
       "price": 7.3,
       "timestamp": 1796892428.8201144,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36665": {
+      "channel_msg_id": 5048,
+      "product_id": "1005013005786079",
+      "title": "Nothing Buds 2 Neo",
+      "channel": "aniscoupons",
+      "source_msg_id": 36665,
+      "price": 19.29,
+      "timestamp": 1796892794.7170527,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48092,17 +48102,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796892443.025588,
+    "last_deal_post_time": 1796892798.3235967,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796892615.7489314,
+    "last_sweep_time": 1796892813.7030883,
     "last_sweep_times": {
-      "algeria": 1796892611.2590382,
-      "france": 1796892615.7489314
+      "algeria": 1796892798.2620404,
+      "france": 1796892813.7030883
     },
     "last_deal_post_times": {
-      "algeria": 1796892443.025588
+      "algeria": 1796892798.3235967
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -51637,7 +51647,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:47020",
     "lodydeals:47021",
     "aniscoupons:35906",
     "aniscoupons:35907",
@@ -52636,7 +52645,8 @@
     "zedstoreonline:41595",
     "zedstoreonline:41596",
     "aniscoupons:36664",
-    "bnddeals:51561"
+    "bnddeals:51561",
+    "zedstoreonline:41597"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -53255,6 +53265,11 @@
         "channel": "aniscoupons",
         "ts": 1796891893.8513117,
         "price": 10.26
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796892785.6648622,
+        "price": 10.2
       }
     ],
     "1005012285327063": [
@@ -53312,6 +53327,13 @@
         "channel": "bnddeals",
         "ts": 1796892610.8892272,
         "price": 7.3
+      }
+    ],
+    "1005013005786079": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796892789.1572418,
+        "price": 19.29
       }
     ]
   },
