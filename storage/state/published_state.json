@@ -2326,7 +2326,7 @@
     "1005008866166203": 1796891176.8573,
     "1005009191937554": 1796892428.8201144,
     "1005013036774439": 1796896933.2459524,
-    "1005011530335612": 1796904310.743798,
+    "1005011530335612": 1796922505.6723974,
     "TAJMI3AT_zedstoreonline_41616": 1796917832.4271607
   },
   "published_titles": [
@@ -3899,7 +3899,8 @@
     "WALRAM M.2 SSD NVME",
     "Kingston M.2 NVMe 1TB",
     "أشرررري و عاود راهم منقرضين في السوق🏃‍♂️🏃‍♂️🏃‍♂️",
-    "معالج Ryzen 5 5600"
+    "معالج Ryzen 5 5600",
+    "AMD RYZEN 5 5600"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5476,10 +5477,10 @@
     "WALRAM M.2 SSD NVME": 1796917641.7410827,
     "Kingston M.2 NVMe 1TB": 1796895496.1823635,
     "أشرررري و عاود راهم منقرضين في السوق🏃‍♂️🏃‍♂️🏃‍♂️": 1796900539.368476,
-    "معالج Ryzen 5 5600": 1796904310.743798
+    "معالج Ryzen 5 5600": 1796904310.743798,
+    "AMD RYZEN 5 5600": 1796922505.6723974
   },
   "published_post_keys": [
-    "zedstoreonline:40854",
     "aniscoupons:35855",
     "aniscoupons:35857",
     "aniscoupons:35859",
@@ -6478,11 +6479,12 @@
     "aniscoupons:36682",
     "aniscoupons:36685",
     "aniscoupons:36686",
-    "zedstoreonline:41616"
+    "zedstoreonline:41616",
+    "zedstoreonline:41617"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796917832.4271607,
+  "last_run_time": 1796922505.6723974,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6256,
@@ -6509,8 +6511,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41616,
-      "last_check_time": 1796917832.719284
+      "last_message_id": 41617,
+      "last_check_time": 1796922507.8318624
     },
     "aniscoupons": {
       "last_message_id": 36686,
@@ -7496,7 +7498,7 @@
     "1005008866166203": 13.8,
     "1005009191937554": 7.3,
     "1005013036774439": 3.6,
-    "1005011530335612": 89.26
+    "1005011530335612": 89.2
   },
   "channel_published_deals": {
     "aniscoupons:32590": {
@@ -48350,6 +48352,16 @@
       "price": null,
       "timestamp": 1796917832.4271607,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41617": {
+      "channel_msg_id": 5073,
+      "product_id": "1005011530335612",
+      "title": "AMD RYZEN 5 5600",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41617,
+      "price": 89.2,
+      "timestamp": 1796922505.6723974,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48358,17 +48370,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796917835.3009663,
+    "last_deal_post_time": 1796922510.5555282,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796922310.6875942,
+    "last_sweep_time": 1796922515.0462053,
     "last_sweep_times": {
-      "algeria": 1796922307.0953288,
-      "france": 1796922310.6875942
+      "algeria": 1796922510.4814422,
+      "france": 1796922515.0462053
     },
     "last_deal_post_times": {
-      "algeria": 1796917835.3009663
+      "algeria": 1796922510.5555282
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -49531,7 +49543,7 @@
     "1005008866166203": "bnddeals",
     "1005009191937554": "lodydeals",
     "1005013036774439": "zedstoreonline",
-    "1005011530335612": "ecksdeal",
+    "1005011530335612": "zedstoreonline",
     "TAJMI3AT_zedstoreonline_41616": "zedstoreonline"
   },
   "published_title_channels": {
@@ -51112,7 +51124,8 @@
     "WALRAM M.2 SSD NVME": "aniscoupons",
     "Kingston M.2 NVMe 1TB": "zedstoreonline",
     "أشرررري و عاود راهم منقرضين في السوق🏃‍♂️🏃‍♂️🏃‍♂️": "bnddeals",
-    "معالج Ryzen 5 5600": "ecksdeal"
+    "معالج Ryzen 5 5600": "ecksdeal",
+    "AMD RYZEN 5 5600": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -53830,6 +53843,11 @@
         "channel": "bnddeals",
         "ts": 1796906125.7628083,
         "price": 89.0
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796922496.8954432,
+        "price": 89.2
       }
     ],
     "1005006994956064": [
