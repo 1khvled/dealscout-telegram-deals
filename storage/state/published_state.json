@@ -2317,7 +2317,7 @@
     "1005013019709835": 1796806935.9010878,
     "1005012388650768": 1796807117.5462205,
     "1005011778329608": 1796812337.8479807,
-    "1005013747739600": 1796830522.420014,
+    "1005013747739600": 1796891356.3471618,
     "1005009794798430": 1796834661.3725579,
     "1005008866166203": 1796891176.8573
   },
@@ -4628,7 +4628,7 @@
     "كيبورد مغناطيسي فخم Epomaker HE68 Lite Magnetic 8K": 1796299335.3453133,
     "كيبورد مغناطيسي لاسلكي فخم Epomaker HE108 Wireless Magnetic 8K": 1794845615.4252245,
     "ماوسباد زجاجي Epomaker GP1 Tempered Glass": 1796320755.6496696,
-    "TCL Alcatel 3023": 1796830522.420014,
+    "TCL Alcatel 3023": 1796891356.3471618,
     "Toocki PD Cable 100W": 1793656107.995781,
     "Toocki 60W Car Charger": 1793656112.890115,
     "Baseus USB C Charger 25W": 1793656134.827825,
@@ -5461,7 +5461,6 @@
     "جنننننننننننننننننننح ©️©️©️©️🔋": 1796891176.8573
   },
   "published_post_keys": [
-    "zedstoreonline:40836",
     "zedstoreonline:40837",
     "zedstoreonline:40838",
     "zedstoreonline:40839",
@@ -6460,11 +6459,12 @@
     "aniscoupons:36657",
     "aniscoupons:36658",
     "aniscoupons:36659",
-    "bnddeals:51558"
+    "bnddeals:51558",
+    "aniscoupons:36661"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796891176.8573,
+  "last_run_time": 1796891356.3471618,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6495,8 +6495,8 @@
       "last_check_time": 1796891170.433412
     },
     "aniscoupons": {
-      "last_message_id": 36659,
-      "last_check_time": 1796890273.422318
+      "last_message_id": 36661,
+      "last_check_time": 1796891358.462333
     },
     "bnddeals": {
       "last_message_id": 51558,
@@ -7473,7 +7473,7 @@
     "1005013019709835": 6.5,
     "1005012388650768": 6.8,
     "1005011778329608": 251.56,
-    "1005013747739600": 11.7,
+    "1005013747739600": 9.74,
     "1005009794798430": 1.1,
     "1005008866166203": 13.8
   },
@@ -48029,6 +48029,16 @@
       "price": 13.8,
       "timestamp": 1796891176.8573,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36661": {
+      "channel_msg_id": 5042,
+      "product_id": "1005013747739600",
+      "title": "TCL Alcatel 3023",
+      "channel": "aniscoupons",
+      "source_msg_id": 36661,
+      "price": 9.74,
+      "timestamp": 1796891356.3471618,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48037,17 +48047,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796891179.1417985,
+    "last_deal_post_time": 1796891359.5165443,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796891183.4416442,
+    "last_sweep_time": 1796891362.5999403,
     "last_sweep_times": {
-      "algeria": 1796891179.0739465,
-      "france": 1796891183.4416442
+      "algeria": 1796891359.4674773,
+      "france": 1796891362.5999403
     },
     "last_deal_post_times": {
-      "algeria": 1796891179.1417985
+      "algeria": 1796891359.5165443
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -53214,6 +53224,13 @@
         "channel": "aniscoupons",
         "ts": 1796890267.4250891,
         "price": 11.22
+      }
+    ],
+    "1005013747739600": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796891353.7300396,
+        "price": 9.74
       }
     ]
   },
