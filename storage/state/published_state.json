@@ -1821,7 +1821,7 @@
     "1005007469003552": 1795257430.9310815,
     "1005010041181003": 1794994376.6272743,
     "1005010265542567": 1794131426.95932,
-    "1005003156756854": 1796740687.6513035,
+    "1005003156756854": 1796897652.9404893,
     "1005010142208108": 1794753124.2973137,
     "1005008534907844": 1795950803.8092916,
     "1005009577554629": 1793987289.8200357,
@@ -2014,7 +2014,7 @@
     "1005010538481521": 1795088201.579061,
     "1005009354317262": 1795079588.3610423,
     "1005007721842895": 1795083426.9610174,
-    "1005012325373696": 1796826377.0307138,
+    "1005012325373696": 1796897661.5767207,
     "1005012929627900": 1795283256.2680137,
     "1005009465190932": 1795095306.94495,
     "1005013270397194": 1795948018.4065475,
@@ -4727,7 +4727,7 @@
     "ميكروفون Ulanzi A100 لاسلكي صغير": 1795257430.9310815,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 1TB": 1794994376.6272743,
     "Ulanzi A200 Mini Wireless Lavalier Microphone": 1794131426.95932,
-    "حامل هاتف Ulanzi ST-06S": 1796740687.6513035,
+    "حامل هاتف Ulanzi ST-06S": 1796897652.9404893,
     "AULA MINI60 HE PRO": 1794753124.2973137,
     "Maono Wave T5 Wireless Mic": 1793987285.4130383,
     "SAMSUNG DDR3 8GB 1600v": 1793987289.8200357,
@@ -5028,7 +5028,7 @@
     "CUSU DDR4 8GBx2 3200MHz": 1795081588.9428203,
     "لأكثر طلباً شاحن": 1795081619.0346873,
     "HOCO CS25A 20W PD": 1795083426.9610174,
-    "Realme P4 (8/256GB)": 1796826377.0307138,
+    "Realme P4 (8/256GB)": 1796897661.5767207,
     "Ulanzi ST-06S ✅": 1795085808.5784442,
     "ESSAGER 45W Car Charger PD Fast Charging with Retractable": 1795086173.3845732,
     "Wireless Car Air Pump": 1795283256.2680137,
@@ -5471,8 +5471,6 @@
     "Kingston M.2 NVMe 1TB": 1796895496.1823635
   },
   "published_post_keys": [
-    "zedstoreonline:40845",
-    "zedstoreonline:40847",
     "zedstoreonline:40849",
     "zedstoreonline:40850",
     "zedstoreonline:40852",
@@ -6470,11 +6468,13 @@
     "zedstoreonline:41604",
     "zedstoreonline:41605",
     "aniscoupons:36674",
-    "zedstoreonline:41606"
+    "zedstoreonline:41606",
+    "zedstoreonline:41607",
+    "aniscoupons:36676"
   ],
   "last_disclaimer_time": 1795735529.6558404,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796896933.2459524,
+  "last_run_time": 1796897661.5767207,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6252,
@@ -6501,12 +6501,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41606,
-      "last_check_time": 1796896935.3746185
+      "last_message_id": 41607,
+      "last_check_time": 1796897655.0567906
     },
     "aniscoupons": {
-      "last_message_id": 36675,
-      "last_check_time": 1796897118.0877285
+      "last_message_id": 36676,
+      "last_check_time": 1796897663.6942284
     },
     "bnddeals": {
       "last_message_id": 51561,
@@ -48221,6 +48221,26 @@
       "price": 3.6,
       "timestamp": 1796896933.2459524,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41607": {
+      "channel_msg_id": 5061,
+      "product_id": "1005003156756854",
+      "title": "حامل هاتف Ulanzi ST-06S",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41607,
+      "price": 12.7,
+      "timestamp": 1796897652.9404893,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36676": {
+      "channel_msg_id": 5062,
+      "product_id": "1005012325373696",
+      "title": "Realme P4 (8/256GB)",
+      "channel": "aniscoupons",
+      "source_msg_id": 36676,
+      "price": 209.3,
+      "timestamp": 1796897661.5767207,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48229,17 +48249,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796896939.6266568,
+    "last_deal_post_time": 1796897664.9868727,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796897472.4853976,
+    "last_sweep_time": 1796897669.4414604,
     "last_sweep_times": {
-      "algeria": 1796897468.7883453,
-      "france": 1796897472.4853976
+      "algeria": 1796897664.9315193,
+      "france": 1796897669.4414604
     },
     "last_deal_post_times": {
-      "algeria": 1796896939.6266568
+      "algeria": 1796897664.9868727
     }
   },
   "last_coin_reminder_time": 1796726819.5107405,
@@ -53569,6 +53589,20 @@
         "channel": "aniscoupons",
         "ts": 1796896403.2432768,
         "price": 74.8
+      }
+    ],
+    "1005003156756854": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796897649.393476,
+        "price": 12.7
+      }
+    ],
+    "1005012325373696": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796897658.221684,
+        "price": 209.3
       }
     ]
   },
