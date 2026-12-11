@@ -2297,7 +2297,7 @@
     "1005009935678268": 1796820616.2231624,
     "1005013708348963": 1796669054.3463438,
     "TAJMI3AT_lodydeals_47237": 1796690468.7694504,
-    "1005007791079105": 1796895496.1823635,
+    "1005007791079105": 1796984048.6601844,
     "1005006994956064": 1796911872.591175,
     "1005007864145958": 1796719100.097963,
     "1005013419059063": 1796741252.8828404,
@@ -5454,7 +5454,7 @@
     "Gaomon S620 Graphics Tablet 6.5*4 Inch": 1796740516.2580607,
     "HUION Note 2-in-1 Digital Notebook Drawing Tablet With": 1796742138.6255136,
     "CUSU RAM DDR4 8GBX2 3200MZH": 1796895673.194398,
-    "Kingston NV3 PCIe 4.0 M.2 1TB": 1796806946.6212578,
+    "Kingston NV3 PCIe 4.0 M.2 1TB": 1796984048.6601844,
     "realme SUPERVOOC 80W Charger": 1796752933.620483,
     "MJ-Tech M8 Thermal  Grease 4g": 1796754378.160792,
     "Essager 30W PD Charger": 1796755278.018102,
@@ -5483,7 +5483,6 @@
     "AMD RYZEN 5 5600": 1796922505.6723974
   },
   "published_post_keys": [
-    "aniscoupons:35874",
     "aniscoupons:35865",
     "aniscoupons:35866",
     "aniscoupons:35873",
@@ -6482,11 +6481,12 @@
     "aniscoupons:36697",
     "zedstoreonline:41627",
     "aniscoupons:36699",
-    "aniscoupons:36702"
+    "aniscoupons:36702",
+    "aniscoupons:36703"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796983692.2490182,
+  "last_run_time": 1796984048.6601844,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6257,
@@ -6517,8 +6517,8 @@
       "last_check_time": 1796983863.2027164
     },
     "aniscoupons": {
-      "last_message_id": 36702,
-      "last_check_time": 1796983694.4133434
+      "last_message_id": 36703,
+      "last_check_time": 1796984050.7544985
     },
     "bnddeals": {
       "last_message_id": 51567,
@@ -7475,7 +7475,7 @@
     "1005008908985423": 22.3,
     "1005009935678268": 42.41,
     "1005013708348963": 131.9,
-    "1005007791079105": 108.0,
+    "1005007791079105": 108.9,
     "1005006994956064": 59.5,
     "1005007864145958": 9.8,
     "1005013419059063": 12.42,
@@ -48485,6 +48485,16 @@
       "price": 209.3,
       "timestamp": 1796983692.2490182,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36703": {
+      "channel_msg_id": 5091,
+      "product_id": "1005007791079105",
+      "title": "Kingston NV3 PCIe 4.0 M.2 1TB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36703,
+      "price": 108.9,
+      "timestamp": 1796984048.6601844,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48493,17 +48503,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796983696.0183086,
+    "last_deal_post_time": 1796984051.8199365,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796983869.0609212,
+    "last_sweep_time": 1796984055.1213524,
     "last_sweep_times": {
-      "algeria": 1796983865.2021568,
-      "france": 1796983869.0609212
+      "algeria": 1796984051.7748888,
+      "france": 1796984055.1213524
     },
     "last_deal_post_times": {
-      "algeria": 1796983696.0183086
+      "algeria": 1796984051.8199365
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -49638,7 +49648,7 @@
     "1005009935678268": "lodydeals",
     "1005013708348963": "aniscoupons",
     "TAJMI3AT_lodydeals_47237": "lodydeals",
-    "1005007791079105": "zedstoreonline",
+    "1005007791079105": "aniscoupons",
     "1005006994956064": "aniscoupons",
     "1005007864145958": "bnddeals",
     "1005013419059063": "aniscoupons",
@@ -53741,6 +53751,13 @@
         "channel": "aniscoupons",
         "ts": 1796983689.0647523,
         "price": 209.3
+      }
+    ],
+    "1005007791079105": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796984041.460043,
+        "price": 108.9
       }
     ]
   },
