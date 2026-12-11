@@ -2311,7 +2311,7 @@
     "COUPONS_الححححححححق كوبون 55 متوفر للجمع": 1796733860.116705,
     "1005009260763251": 1796740516.2580607,
     "1005009251524768": 1796742138.6255136,
-    "1005010784024239": 1796932028.6859264,
+    "1005010784024239": 1796977937.6375988,
     "1005007785406149": 1796895673.194398,
     "1005012723101736": 1796754378.160792,
     "1005013760604939": 1796812868.151025,
@@ -5144,7 +5144,7 @@
     "SomnAmbulist SSD 120Gb": 1795891116.2684255,
     "سماعات الاذن KZ EDX PRO X": 1795967650.0644734,
     "طابعة XL-P801 الحرارية المتنقلة: طباعة A4 فورية، قابلة لإعادة": 1795535124.479775,
-    "TCL Alcatel 1023": 1796932028.6859264,
+    "TCL Alcatel 1023": 1796977937.6375988,
     "ULTRALIGHT TRAVEL HAMMOCK": 1795540462.4924362,
     "OPPO Enco Buds3 True Wireless Earbuds": 1795954249.963055,
     "Digital weight scale": 1796830336.8892329,
@@ -5483,7 +5483,6 @@
     "AMD RYZEN 5 5600": 1796922505.6723974
   },
   "published_post_keys": [
-    "aniscoupons:35863",
     "aniscoupons:35864",
     "ecksdeal:6160",
     "zedstoreonline:40855",
@@ -6482,11 +6481,12 @@
     "ecksdeal:6257",
     "zedstoreonline:41622",
     "bnddeals:51567",
-    "zedstoreonline:41623"
+    "zedstoreonline:41623",
+    "aniscoupons:36692"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796977578.3973355,
+  "last_run_time": 1796977937.6375988,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6257,
@@ -6513,12 +6513,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41623,
-      "last_check_time": 1796977580.5162642
+      "last_message_id": 41624,
+      "last_check_time": 1796977931.1020849
     },
     "aniscoupons": {
-      "last_message_id": 36690,
-      "last_check_time": 1796936886.0878248
+      "last_message_id": 36692,
+      "last_check_time": 1796977939.7738369
     },
     "bnddeals": {
       "last_message_id": 51567,
@@ -48415,6 +48415,16 @@
       "price": 11.2,
       "timestamp": 1796977578.3973355,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36692": {
+      "channel_msg_id": 5083,
+      "product_id": "1005010784024239",
+      "title": "TCL Alcatel 1023",
+      "channel": "aniscoupons",
+      "source_msg_id": 36692,
+      "price": 6.79,
+      "timestamp": 1796977937.6375988,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48423,17 +48433,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796977582.810969,
+    "last_deal_post_time": 1796977941.0799465,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796977752.7535021,
+    "last_sweep_time": 1796977944.7125554,
     "last_sweep_times": {
-      "algeria": 1796977749.120482,
-      "france": 1796977752.7535021
+      "algeria": 1796977941.0178552,
+      "france": 1796977944.7125554
     },
     "last_deal_post_times": {
-      "algeria": 1796977582.810969
+      "algeria": 1796977941.0799465
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -51977,8 +51987,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35954",
-    "zedstoreonline:40932",
     "aniscoupons:35955",
     "aniscoupons:35957",
     "aniscoupons:35958",
@@ -52976,7 +52984,9 @@
     "lodydeals:47276",
     "zedstoreonline:41619",
     "zedstoreonline:41620",
-    "zedstoreonline:41621"
+    "zedstoreonline:41621",
+    "zedstoreonline:41624",
+    "aniscoupons:36691"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -53578,6 +53588,11 @@
         "channel": "zedstoreonline",
         "ts": 1796977212.261635,
         "price": 10.2
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1796977933.0125072,
+        "price": 10.26
       }
     ],
     "1005013497504096": [
@@ -53592,6 +53607,13 @@
         "channel": "zedstoreonline",
         "ts": 1796977573.984981,
         "price": 11.2
+      }
+    ],
+    "1005010784024239": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1796977934.8653717,
+        "price": 6.79
       }
     ]
   },
