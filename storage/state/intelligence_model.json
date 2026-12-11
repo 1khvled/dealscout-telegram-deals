@@ -40,8 +40,8 @@
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1402,
-      "published": 1276,
+      "seen": 1404,
+      "published": 1278,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 896,
-      "published": 667,
+      "seen": 898,
+      "published": 669,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1674,7 +1674,6 @@
       24.9
     ],
     "1005013583987856": [
-      22.6,
       22.59,
       22.59,
       22.6,
@@ -1682,6 +1681,7 @@
       22.6,
       22.59,
       21.53,
+      19.2,
       19.2,
       19.2
     ],
@@ -1691,11 +1691,11 @@
       29.9,
       29.9,
       29.9,
-      29.9,
       26.04,
       23.7,
       23.7,
-      23.7
+      23.7,
+      23.69
     ],
     "1005010637751071": [
       25.3,
@@ -2600,31 +2600,15 @@
     ]
   },
   "counters": {
-    "scored": 2985,
-    "verdict_publish": 2885,
+    "scored": 2987,
+    "verdict_publish": 2887,
     "verdict_hold": 99,
     "verdict_skip": 1,
-    "published": 2556,
+    "published": 2558,
     "skipped": 0
   },
-  "score_sum": 220177.97,
+  "score_sum": 220343.19,
   "recent_decisions": [
-    {
-      "ts": 1796669048,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005013708348963",
-      "score": 86.18,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796670672,
-      "channel": "aniscoupons",
-      "category": "phones",
-      "product_id": "1005005875379717",
-      "score": 79.12,
-      "verdict": "publish"
-    },
     {
       "ts": 1796690474,
       "channel": "ecksdeal",
@@ -4208,7 +4192,23 @@
       "product_id": "1005013572273568",
       "score": 75.05,
       "verdict": "publish"
+    },
+    {
+      "ts": 1797027959,
+      "channel": "aniscoupons",
+      "category": "phones",
+      "product_id": "1005013621783525",
+      "score": 81.67,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1797027966,
+      "channel": "aniscoupons",
+      "category": "phones",
+      "product_id": "1005013583987856",
+      "score": 83.55,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1797015380.2811902
+  "updated_at": 1797027969.02412
 }
