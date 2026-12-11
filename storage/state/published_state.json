@@ -1581,7 +1581,7 @@
     "1005012839355198": 1794822570.4027405,
     "1005010133081414": 1793467151.9364934,
     "1005005373032877": 1796641689.635933,
-    "1005007869955343": 1796307082.9084697,
+    "1005007869955343": 1797015012.5577297,
     "1005012644570693": 1793441338.6619778,
     "1005003949106838": 1796301497.646095,
     "1005012436082838": 1793733101.535615,
@@ -4731,7 +4731,7 @@
     "هذون سماعات جدد من   HAYLOU⌚": 1795077914.4967594,
     "HAYLOU WATCH 3 NEW": 1795806207.848745,
     "Vivo Y600 Pro": 1793969543.5771117,
-    "MAONO PD100X USB/XL": 1793969903.1419857,
+    "MAONO PD100X USB/XL": 1797015012.5577297,
     "Realme C100D 4G 4/128GB": 1794913830.7898324,
     "HAYLOU Flowbuds N50 ANC": 1796769511.1673388,
     "Honor 600 Pro 12/256": 1795952240.3391898,
@@ -5495,7 +5495,6 @@
     "WALRAM SSD SATA 1TB": 1797014836.8252912
   },
   "published_post_keys": [
-    "aniscoupons:35881",
     "aniscoupons:35882",
     "aniscoupons:35883",
     "aniscoupons:35884",
@@ -6494,19 +6493,20 @@
     "lodydeals:47279",
     "lodydeals:47280",
     "lodydeals:47281",
-    "lodydeals:47282"
+    "lodydeals:47282",
+    "lodydeals:47283"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797014836.8252912,
+  "last_run_time": 1797015012.5577297,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6257,
       "last_check_time": 1796943367.8485312
     },
     "lodydeals": {
-      "last_message_id": 47282,
-      "last_check_time": 1797014838.9159188
+      "last_message_id": 47283,
+      "last_check_time": 1797015014.6925375
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6875,7 +6875,7 @@
     "1005012839355198": 157.29,
     "1005010133081414": 715.0,
     "1005005373032877": 61.1,
-    "1005007869955343": 35.9,
+    "1005007869955343": 39.8,
     "1005012644570693": 558.0,
     "1005003949106838": 115.9,
     "1005012436082838": 123.6,
@@ -48619,6 +48619,16 @@
       "price": 66.53,
       "timestamp": 1797014836.8252912,
       "status": "ACTIVE"
+    },
+    "lodydeals:47283": {
+      "channel_msg_id": 5105,
+      "product_id": "1005007869955343",
+      "title": "MAONO PD100X USB/XL",
+      "channel": "lodydeals",
+      "source_msg_id": 47283,
+      "price": 39.8,
+      "timestamp": 1797015012.5577297,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48627,17 +48637,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797014842.7566519,
+    "last_deal_post_time": 1797015018.9123054,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797014847.297372,
+    "last_sweep_time": 1797015022.4290059,
     "last_sweep_times": {
-      "algeria": 1797014842.714884,
-      "france": 1797014847.297372
+      "algeria": 1797015018.8487015,
+      "france": 1797015022.4290059
     },
     "last_deal_post_times": {
-      "algeria": 1797014842.7566519
+      "algeria": 1797015018.9123054
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -49076,7 +49086,7 @@
     "1005012839355198": "lodydeals",
     "1005010133081414": "aniscoupons",
     "1005005373032877": "zedstoreonline",
-    "1005007869955343": "aniscoupons",
+    "1005007869955343": "lodydeals",
     "1005012644570693": "zedstoreonline",
     "1005009118633225": "lodydeals",
     "1005003949106838": "aniscoupons",
@@ -53973,6 +53983,13 @@
         "channel": "lodydeals",
         "ts": 1797013392.6453695,
         "price": 11.4
+      }
+    ],
+    "1005007869955343": [
+      {
+        "channel": "lodydeals",
+        "ts": 1797015008.7658427,
+        "price": 39.8
       }
     ]
   },
