@@ -1248,7 +1248,7 @@
     "1005008901941749": 1796030412.7782784,
     "1005010178295650": 1793743848.9735239,
     "1005006861002512": 1791151259.5667012,
-    "1005012285327063": 1796890271.2177002,
+    "1005012285327063": 1796977578.3973355,
     "1005006581583862": 1796807480.4724915,
     "1005012816171978": 1792157876.0860639,
     "1005006248571160": 1791012946.4110153,
@@ -4001,7 +4001,7 @@
     "Attack Shark X1": 1790972445.6591878,
     "KUULAA USB C Cable": 1790973051.970508,
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": 1790974856.4783835,
-    "HAYLOU Watch Faro": 1796890271.2177002,
+    "HAYLOU Watch Faro": 1796977578.3973355,
     "HAYLOU S30": 1796767147.8782265,
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": 1790976654.120254,
     "VIVO Y600 Pro 8/128GB": 1793656161.7382708,
@@ -5483,7 +5483,6 @@
     "AMD RYZEN 5 5600": 1796922505.6723974
   },
   "published_post_keys": [
-    "aniscoupons:35862",
     "aniscoupons:35863",
     "aniscoupons:35864",
     "ecksdeal:6160",
@@ -6482,11 +6481,12 @@
     "aniscoupons:36689",
     "ecksdeal:6257",
     "zedstoreonline:41622",
-    "bnddeals:51567"
+    "bnddeals:51567",
+    "zedstoreonline:41623"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796387336.9667256,
-  "last_run_time": 1796977223.9747221,
+  "last_run_time": 1796977578.3973355,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6257,
@@ -6513,8 +6513,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41622,
-      "last_check_time": 1796977217.7904506
+      "last_message_id": 41623,
+      "last_check_time": 1796977580.5162642
     },
     "aniscoupons": {
       "last_message_id": 36690,
@@ -6608,7 +6608,7 @@
     "1005012554205120": 7.22,
     "1005008901941749": 1.24,
     "1005006861002512": 13.56,
-    "1005012285327063": 11.22,
+    "1005012285327063": 11.2,
     "1005006581583862": 19.0,
     "1005012816171978": 274.46,
     "1005009834132291": 20.04,
@@ -48405,6 +48405,16 @@
       "price": 2.3,
       "timestamp": 1796977223.9747221,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41623": {
+      "channel_msg_id": 5082,
+      "product_id": "1005012285327063",
+      "title": "HAYLOU Watch Faro",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41623,
+      "price": 11.2,
+      "timestamp": 1796977578.3973355,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48413,17 +48423,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1796977226.2432013,
+    "last_deal_post_time": 1796977582.810969,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1796977387.8716393,
+    "last_sweep_time": 1796977587.7373602,
     "last_sweep_times": {
-      "algeria": 1796977384.228384,
-      "france": 1796977387.8716393
+      "algeria": 1796977582.7605379,
+      "france": 1796977587.7373602
     },
     "last_deal_post_times": {
-      "algeria": 1796977226.2432013
+      "algeria": 1796977582.810969
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -48514,7 +48524,7 @@
     "1005008901941749": "lodydeals",
     "1005012881256093": "lodydeals",
     "1005006861002512": "lodydeals",
-    "1005012285327063": "aniscoupons",
+    "1005012285327063": "zedstoreonline",
     "1005006581583862": "bnddeals",
     "1005012816171978": "lodydeals",
     "1005009834132291": "lodydeals",
@@ -49663,7 +49673,7 @@
     "KUULAA USB C Cable": "lodydeals",
     "Honor Watch X5i": "aniscoupons",
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": "bnddeals",
-    "HAYLOU Watch Faro": "aniscoupons",
+    "HAYLOU Watch Faro": "zedstoreonline",
     "HAYLOU S30": "aniscoupons",
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": "aniscoupons",
     "VIVO Y600 Pro 8/128GB": "lodydeals",
@@ -53575,6 +53585,13 @@
         "channel": "bnddeals",
         "ts": 1796977220.7363544,
         "price": 2.3
+      }
+    ],
+    "1005012285327063": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1796977573.984981,
+        "price": 11.2
       }
     ]
   },
