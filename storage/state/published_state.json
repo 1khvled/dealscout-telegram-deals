@@ -2303,7 +2303,7 @@
     "1005006994956064": 1796911872.591175,
     "1005007864145958": 1796719100.097963,
     "1005013419059063": 1797028512.869854,
-    "1005013622115773": 1796740705.460134,
+    "1005013622115773": 1797028693.794959,
     "1005009861338990": 1796730427.3355246,
     "1005013423940262": 1796732232.5373576,
     "1005009944644912": 1796803873.306966,
@@ -3911,7 +3911,8 @@
     "Digital weight scale high-precision bathroom scale digital display",
     "Ajazz NJ08 PAW3311 DPI12800",
     "WALRAM SSD SATA 1TB",
-    "ADATA XPG  8GB×2 3200MHZ"
+    "ADATA XPG  8GB×2 3200MHZ",
+    "HONOR CHOICE X8i NC"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5494,10 +5495,10 @@
     "Digital weight scale high-precision bathroom scale digital display": 1797002596.6655705,
     "Ajazz NJ08 PAW3311 DPI12800": 1797013398.6353943,
     "WALRAM SSD SATA 1TB": 1797014836.8252912,
-    "ADATA XPG  8GB×2 3200MHZ": 1797015380.1840813
+    "ADATA XPG  8GB×2 3200MHZ": 1797015380.1840813,
+    "HONOR CHOICE X8i NC": 1797028693.794959
   },
   "published_post_keys": [
-    "aniscoupons:35889",
     "aniscoupons:35890",
     "aniscoupons:35891",
     "aniscoupons:35892",
@@ -6496,11 +6497,12 @@
     "aniscoupons:36716",
     "aniscoupons:36717",
     "aniscoupons:36718",
-    "aniscoupons:36719"
+    "aniscoupons:36719",
+    "aniscoupons:36720"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797028512.869854,
+  "last_run_time": 1797028693.794959,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6257,
@@ -6531,8 +6533,8 @@
       "last_check_time": 1797002225.4500642
     },
     "aniscoupons": {
-      "last_message_id": 36719,
-      "last_check_time": 1797028515.0232506
+      "last_message_id": 36721,
+      "last_check_time": 1797028697.1956675
     },
     "bnddeals": {
       "last_message_id": 51567,
@@ -48691,6 +48693,16 @@
       "price": 12.4,
       "timestamp": 1797028512.869854,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36720": {
+      "channel_msg_id": 5112,
+      "product_id": "1005013622115773",
+      "title": "HONOR CHOICE X8i NC",
+      "channel": "aniscoupons",
+      "source_msg_id": 36720,
+      "price": 15.83,
+      "timestamp": 1797028693.794959,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48699,17 +48711,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797028516.4623888,
+    "last_deal_post_time": 1797028698.7055058,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797028519.9686353,
+    "last_sweep_time": 1797028702.973269,
     "last_sweep_times": {
-      "algeria": 1797028516.3914254,
-      "france": 1797028519.9686353
+      "algeria": 1797028698.6430268,
+      "france": 1797028702.973269
     },
     "last_deal_post_times": {
-      "algeria": 1797028516.4623888
+      "algeria": 1797028698.7055058
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -51462,7 +51474,8 @@
     "Digital weight scale high-precision bathroom scale digital display": "aniscoupons",
     "Ajazz NJ08 PAW3311 DPI12800": "lodydeals",
     "WALRAM SSD SATA 1TB": "lodydeals",
-    "ADATA XPG  8GB×2 3200MHZ": "lodydeals"
+    "ADATA XPG  8GB×2 3200MHZ": "lodydeals",
+    "HONOR CHOICE X8i NC": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -52260,7 +52273,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:35981",
     "aniscoupons:35985",
     "zedstoreonline:40957",
     "aniscoupons:35991",
@@ -53259,7 +53271,8 @@
     "zedstoreonline:41636",
     "aniscoupons:36713",
     "aniscoupons:36714",
-    "aniscoupons:36715"
+    "aniscoupons:36715",
+    "aniscoupons:36721"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -53903,11 +53916,6 @@
     ],
     "1005007916078341": [
       {
-        "channel": "aniscoupons",
-        "ts": 1796985315.079111,
-        "price": 52.6
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1796986044.7101755,
         "price": 52.0
@@ -53984,6 +53992,13 @@
         "channel": "aniscoupons",
         "ts": 1797028510.044374,
         "price": 12.4
+      }
+    ],
+    "1005013622115773": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797028690.4566462,
+        "price": 15.83
       }
     ]
   },
