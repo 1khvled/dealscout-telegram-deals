@@ -1151,7 +1151,9 @@
     "1005013036774439",
     "1005011530335612",
     "TAJMI3AT_zedstoreonline_41616",
-    "1005007784099637"
+    "1005007784099637",
+    "1005013787076352",
+    "1005013750348031"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2329,7 +2331,9 @@
     "1005013036774439": 1796896933.2459524,
     "1005011530335612": 1796922505.6723974,
     "TAJMI3AT_zedstoreonline_41616": 1796917832.4271607,
-    "1005007784099637": 1796943365.740199
+    "1005007784099637": 1796943365.740199,
+    "1005013787076352": 1797013211.260626,
+    "1005013750348031": 1797013219.090079
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -4679,7 +4683,7 @@
     "CUSU SSD SATA 256GB": 1793728844.5794795,
     "Blackview OSCAL MARINE 2 8/128": 1793728859.1630292,
     "HAYLOU S30 Headphones 43dB": 1794500368.8434355,
-    "UGREEN 65W GaN Charger": 1796656997.7338374,
+    "UGREEN 65W GaN Charger": 1797013219.090079,
     "MAONO Wave T1 Wireless": 1793733452.578614,
     "Huawei Pura 90 Pro Max 12/256GB": 1793735141.9083512,
     "سماعات لاسلكية Mchose V9 Pro 2 7.1 Wireless": 1794935185.3140237,
@@ -4866,7 +4870,7 @@
     "OPPO FIND X9s Pro": 1794394415.6108775,
     "Vivo X300  12/256GB": 1794394604.3664222,
     "CMF Buds 2a Bluetooth 5.4 Up to 31H of playback 12.4mm Driver 42dB ANC 4HD": 1794396619.5833008,
-    "Electronic Body Scale": 1794400568.4819298,
+    "Electronic Body Scale": 1797013211.260626,
     "Kootiion X15 M.2 SSD NVMe 256GB": 1796333719.1030324,
     "SoundPEATS C30 Hybrid ANC -52dB": 1794407013.7230165,
     "Somnambulist SSD 120GB": 1794524556.2538168,
@@ -5487,8 +5491,6 @@
     "Digital weight scale high-precision bathroom scale digital display": 1797002596.6655705
   },
   "published_post_keys": [
-    "aniscoupons:35877",
-    "aniscoupons:35878",
     "aniscoupons:35879",
     "aniscoupons:35880",
     "aniscoupons:35881",
@@ -6486,19 +6488,21 @@
     "aniscoupons:36708",
     "lodydeals:47278",
     "aniscoupons:36711",
-    "aniscoupons:36712"
+    "aniscoupons:36712",
+    "lodydeals:47279",
+    "lodydeals:47280"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797002596.6655705,
+  "last_run_time": 1797013219.090079,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6257,
       "last_check_time": 1796943367.8485312
     },
     "lodydeals": {
-      "last_message_id": 47278,
-      "last_check_time": 1796986569.17606
+      "last_message_id": 47280,
+      "last_check_time": 1797013221.2180483
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7505,7 +7509,9 @@
     "1005009191937554": 7.3,
     "1005013036774439": 3.6,
     "1005011530335612": 89.2,
-    "1005007784099637": 24.83
+    "1005007784099637": 24.83,
+    "1005013787076352": 6.2,
+    "1005013750348031": 17.57
   },
   "channel_published_deals": {
     "aniscoupons:32590": {
@@ -48569,6 +48575,26 @@
       "price": 2.5,
       "timestamp": 1797002596.6655705,
       "status": "ACTIVE"
+    },
+    "lodydeals:47279": {
+      "channel_msg_id": 5101,
+      "product_id": "1005013787076352",
+      "title": "Electronic Body Scale",
+      "channel": "lodydeals",
+      "source_msg_id": 47279,
+      "price": 6.2,
+      "timestamp": 1797013211.260626,
+      "status": "ACTIVE"
+    },
+    "lodydeals:47280": {
+      "channel_msg_id": 5102,
+      "product_id": "1005013750348031",
+      "title": "UGREEN 65W GaN Charger",
+      "channel": "lodydeals",
+      "source_msg_id": 47280,
+      "price": 17.57,
+      "timestamp": 1797013219.090079,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48577,17 +48603,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797002599.8720033,
+    "last_deal_post_time": 1797013225.6499033,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797013030.235448,
+    "last_sweep_time": 1797013230.007619,
     "last_sweep_times": {
-      "algeria": 1797013026.1944501,
-      "france": 1797013030.235448
+      "algeria": 1797013225.5901175,
+      "france": 1797013230.007619
     },
     "last_deal_post_times": {
-      "algeria": 1797002599.8720033
+      "algeria": 1797013225.6499033
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -49752,7 +49778,9 @@
     "1005013036774439": "zedstoreonline",
     "1005011530335612": "zedstoreonline",
     "TAJMI3AT_zedstoreonline_41616": "zedstoreonline",
-    "1005007784099637": "ecksdeal"
+    "1005007784099637": "ecksdeal",
+    "1005013787076352": "lodydeals",
+    "1005013750348031": "lodydeals"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -50716,7 +50744,7 @@
     "OPPO FIND X9s Pro": "bnddeals",
     "Vivo X300  12/256GB": "bnddeals",
     "CMF Buds 2a Bluetooth 5.4 Up to 31H of playback 12.4mm Driver 42dB ANC 4HD": "zedstoreonline",
-    "Electronic Body Scale": "aniscoupons",
+    "Electronic Body Scale": "lodydeals",
     "Kootiion X15 M.2 SSD NVMe 256GB": "aniscoupons",
     "SoundPEATS C30 Hybrid ANC -52dB": "lodydeals",
     "Somnambulist SSD 120GB": "lodydeals",
