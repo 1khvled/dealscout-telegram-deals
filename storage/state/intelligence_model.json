@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 373,
-      "published": 333,
+      "seen": 375,
+      "published": 335,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1156,
-      "published": 1053,
+      "seen": 1158,
+      "published": 1055,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1537,7 +1537,8 @@
       76.8,
       71.99,
       74.18,
-      80.0
+      80.0,
+      80.23
     ],
     "1005006444231276": [
       6.8
@@ -2552,7 +2553,8 @@
     ],
     "1005011778329608": [
       251.56,
-      251.56
+      251.56,
+      251.8
     ],
     "1005007805638431": [
       23.02
@@ -2598,31 +2600,15 @@
     ]
   },
   "counters": {
-    "scored": 2983,
-    "verdict_publish": 2883,
+    "scored": 2985,
+    "verdict_publish": 2885,
     "verdict_hold": 99,
     "verdict_skip": 1,
-    "published": 2554,
+    "published": 2556,
     "skipped": 0
   },
-  "score_sum": 220028.16,
+  "score_sum": 220177.97,
   "recent_decisions": [
-    {
-      "ts": 1796664004,
-      "channel": "lodydeals",
-      "category": "other",
-      "product_id": "1005013005786079",
-      "score": 68.09,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796666891,
-      "channel": "aniscoupons",
-      "category": "pc",
-      "product_id": "1005008357913212",
-      "score": 70.8,
-      "verdict": "publish"
-    },
     {
       "ts": 1796669048,
       "channel": "aniscoupons",
@@ -4206,7 +4192,23 @@
       "product_id": "1005007869955343",
       "score": 74.91,
       "verdict": "publish"
+    },
+    {
+      "ts": 1797015367,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005011778329608",
+      "score": 74.76,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1797015376,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005013572273568",
+      "score": 75.05,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1797015012.6618316
+  "updated_at": 1797015380.2811902
 }

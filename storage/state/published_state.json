@@ -2079,7 +2079,7 @@
     "1005013572353302": 1796725930.4655015,
     "1005012172081619": 1796209868.3835084,
     "1005007869625249": 1795794071.5091987,
-    "1005013572273568": 1796900539.368476,
+    "1005013572273568": 1797015380.1840813,
     "COUPONBULLETIN_lodydeals_46823": 1795474088.8029113,
     "1005006444231276": 1795501553.790957,
     "1005012841531067": 1795521179.58605,
@@ -2323,7 +2323,7 @@
     "TAJMI3AT_zedstoreonline_41551": 1796771837.40501,
     "1005013019709835": 1796806935.9010878,
     "1005012388650768": 1796807117.5462205,
-    "1005011778329608": 1796906118.5675838,
+    "1005011778329608": 1797015370.9470124,
     "1005013747739600": 1796891356.3471618,
     "1005009794798430": 1796834661.3725579,
     "1005008866166203": 1796891176.8573,
@@ -3910,7 +3910,8 @@
     "WALRAM 2.5  sata 1TB",
     "Digital weight scale high-precision bathroom scale digital display",
     "Ajazz NJ08 PAW3311 DPI12800",
-    "WALRAM SSD SATA 1TB"
+    "WALRAM SSD SATA 1TB",
+    "ADATA XPG  8GB×2 3200MHZ"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -4165,7 +4166,7 @@
     "ATTACK SHARK X11SE Wireless Gaming Mouse PixArt PAW3311": 1791942658.9081998,
     "لووووووووووووز controller 🎮": 1791942667.867043,
     "جديد علامة ©️©️©️©️🆕": 1791942676.1983886,
-    "AMD Ryzen 7 7800X3D": 1794845264.512838,
+    "AMD Ryzen 7 7800X3D": 1797015370.9470124,
     "AMD Ryzen 5 8400F": 1796654486.1952128,
     "Disco Duro SSD CUSU 1TB 512GB 240GB 480GB SATA 2.5'' SATA3 Disco SSD 128GB": 1791943777.8506553,
     "🔝 مانات قووووة ل جماعة mobile gaming 🎮": 1792017738.3981204,
@@ -5492,11 +5493,10 @@
     "WALRAM 2.5  sata 1TB": 1796997196.6663215,
     "Digital weight scale high-precision bathroom scale digital display": 1797002596.6655705,
     "Ajazz NJ08 PAW3311 DPI12800": 1797013398.6353943,
-    "WALRAM SSD SATA 1TB": 1797014836.8252912
+    "WALRAM SSD SATA 1TB": 1797014836.8252912,
+    "ADATA XPG  8GB×2 3200MHZ": 1797015380.1840813
   },
   "published_post_keys": [
-    "aniscoupons:35882",
-    "aniscoupons:35883",
     "aniscoupons:35884",
     "aniscoupons:35886",
     "aniscoupons:35887",
@@ -6494,19 +6494,21 @@
     "lodydeals:47280",
     "lodydeals:47281",
     "lodydeals:47282",
-    "lodydeals:47283"
+    "lodydeals:47283",
+    "lodydeals:47284",
+    "lodydeals:47285"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797015012.5577297,
+  "last_run_time": 1797015380.1840813,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6257,
       "last_check_time": 1796943367.8485312
     },
     "lodydeals": {
-      "last_message_id": 47283,
-      "last_check_time": 1797015014.6925375
+      "last_message_id": 47285,
+      "last_check_time": 1797015382.3120377
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7335,7 +7337,7 @@
     "1005013572353302": 12.0,
     "1005012172081619": 22.49,
     "1005007869625249": 82.7,
-    "1005013572273568": 80.0,
+    "1005013572273568": 80.23,
     "1005006444231276": 6.8,
     "1005012841531067": 171.97,
     "1005012927159948": 188.71,
@@ -7506,7 +7508,7 @@
     "1005013308447154": 28.5,
     "1005013019709835": 6.5,
     "1005012388650768": 6.8,
-    "1005011778329608": 251.56,
+    "1005011778329608": 251.8,
     "1005013747739600": 9.74,
     "1005009794798430": 1.1,
     "1005008866166203": 13.8,
@@ -48629,6 +48631,26 @@
       "price": 39.8,
       "timestamp": 1797015012.5577297,
       "status": "ACTIVE"
+    },
+    "lodydeals:47284": {
+      "channel_msg_id": 5106,
+      "product_id": "1005011778329608",
+      "title": "AMD Ryzen 7 7800X3D",
+      "channel": "lodydeals",
+      "source_msg_id": 47284,
+      "price": 251.8,
+      "timestamp": 1797015370.9470124,
+      "status": "ACTIVE"
+    },
+    "lodydeals:47285": {
+      "channel_msg_id": 5107,
+      "product_id": "1005013572273568",
+      "title": "ADATA XPG  8GB×2 3200MHZ",
+      "channel": "lodydeals",
+      "source_msg_id": 47285,
+      "price": 80.23,
+      "timestamp": 1797015380.1840813,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48637,17 +48659,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797015018.9123054,
+    "last_deal_post_time": 1797015386.3746727,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797015188.9868543,
+    "last_sweep_time": 1797015389.7431161,
     "last_sweep_times": {
-      "algeria": 1797015185.6414313,
-      "france": 1797015188.9868543
+      "algeria": 1797015386.3164594,
+      "france": 1797015389.7431161
     },
     "last_deal_post_times": {
-      "algeria": 1797015018.9123054
+      "algeria": 1797015386.3746727
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -49568,7 +49590,7 @@
     "1005013572353302": "aniscoupons",
     "1005012172081619": "aniscoupons",
     "1005007869625249": "aniscoupons",
-    "1005013572273568": "bnddeals",
+    "1005013572273568": "lodydeals",
     "COUPONBULLETIN_lodydeals_46823": "lodydeals",
     "1005006444231276": "zedstoreonline",
     "1005012841531067": "lodydeals",
@@ -49804,7 +49826,7 @@
     "TAJMI3AT_zedstoreonline_41551": "zedstoreonline",
     "1005013019709835": "zedstoreonline",
     "1005012388650768": "zedstoreonline",
-    "1005011778329608": "aniscoupons",
+    "1005011778329608": "lodydeals",
     "1005013747739600": "aniscoupons",
     "1005009794798430": "aniscoupons",
     "1005008866166203": "bnddeals",
@@ -50033,7 +50055,7 @@
     "CMF by Nothing Buds 2A 12.4mm Driver 42dB ANC 4HD MicsLong Battery Life Up": "aniscoupons",
     "REALME 15 5G (12/512)": "megaphonna",
     "Attack Shark X1 PAW3395PRO": "lodydeals",
-    "AMD Ryzen 7 7800X3D": "zedstoreonline",
+    "AMD Ryzen 7 7800X3D": "lodydeals",
     "UGREEN MAX5S ANC -45dB": "lodydeals",
     "Attack Shark G300 ANC": "lodydeals",
     "POCO X8 5G 6/128": "zedstoreonline",
@@ -51399,7 +51421,8 @@
     "WALRAM 2.5  sata 1TB": "aniscoupons",
     "Digital weight scale high-precision bathroom scale digital display": "aniscoupons",
     "Ajazz NJ08 PAW3311 DPI12800": "lodydeals",
-    "WALRAM SSD SATA 1TB": "lodydeals"
+    "WALRAM SSD SATA 1TB": "lodydeals",
+    "ADATA XPG  8GB×2 3200MHZ": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -53990,6 +54013,20 @@
         "channel": "lodydeals",
         "ts": 1797015008.7658427,
         "price": 39.8
+      }
+    ],
+    "1005011778329608": [
+      {
+        "channel": "lodydeals",
+        "ts": 1797015367.2379508,
+        "price": 251.8
+      }
+    ],
+    "1005013572273568": [
+      {
+        "channel": "lodydeals",
+        "ts": 1797015376.8899786,
+        "price": 80.23
       }
     ]
   },
