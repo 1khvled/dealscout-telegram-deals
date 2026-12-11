@@ -2190,7 +2190,7 @@
     "1005012370985425": 1795952240.3391898,
     "1005011796602981": 1795892587.348878,
     "TAJMI3AT_aniscoupons_35952": 1795899555.7929502,
-    "1005011824838108": 1796723767.1802573,
+    "1005011824838108": 1797013398.6353943,
     "1005013649231202": 1795948749.2091415,
     "1005013511170381": 1795950243.5708447,
     "1005013566265068": 1796071371.9603288,
@@ -3908,7 +3908,8 @@
     "معالج Ryzen 5 5600",
     "AMD RYZEN 5 5600",
     "WALRAM 2.5  sata 1TB",
-    "Digital weight scale high-precision bathroom scale digital display"
+    "Digital weight scale high-precision bathroom scale digital display",
+    "Ajazz NJ08 PAW3311 DPI12800"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5488,10 +5489,10 @@
     "معالج Ryzen 5 5600": 1796904310.743798,
     "AMD RYZEN 5 5600": 1796922505.6723974,
     "WALRAM 2.5  sata 1TB": 1796997196.6663215,
-    "Digital weight scale high-precision bathroom scale digital display": 1797002596.6655705
+    "Digital weight scale high-precision bathroom scale digital display": 1797002596.6655705,
+    "Ajazz NJ08 PAW3311 DPI12800": 1797013398.6353943
   },
   "published_post_keys": [
-    "aniscoupons:35879",
     "aniscoupons:35880",
     "aniscoupons:35881",
     "aniscoupons:35882",
@@ -6490,19 +6491,20 @@
     "aniscoupons:36711",
     "aniscoupons:36712",
     "lodydeals:47279",
-    "lodydeals:47280"
+    "lodydeals:47280",
+    "lodydeals:47281"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797013219.090079,
+  "last_run_time": 1797013398.6353943,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6257,
       "last_check_time": 1796943367.8485312
     },
     "lodydeals": {
-      "last_message_id": 47280,
-      "last_check_time": 1797013221.2180483
+      "last_message_id": 47281,
+      "last_check_time": 1797013400.7412992
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7409,7 +7411,7 @@
     "1005011648649269": 668.0,
     "1005012370985425": 473.0,
     "1005011796602981": 38.3,
-    "1005011824838108": 10.4,
+    "1005011824838108": 11.4,
     "1005013649231202": 1.5,
     "1005013511170381": 549.0,
     "1005013566265068": 2.4,
@@ -48595,6 +48597,16 @@
       "price": 17.57,
       "timestamp": 1797013219.090079,
       "status": "ACTIVE"
+    },
+    "lodydeals:47281": {
+      "channel_msg_id": 5103,
+      "product_id": "1005011824838108",
+      "title": "Ajazz NJ08 PAW3311 DPI12800",
+      "channel": "lodydeals",
+      "source_msg_id": 47281,
+      "price": 11.4,
+      "timestamp": 1797013398.6353943,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48603,17 +48615,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797013225.6499033,
+    "last_deal_post_time": 1797013404.8902564,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797013230.007619,
+    "last_sweep_time": 1797013409.3770056,
     "last_sweep_times": {
-      "algeria": 1797013225.5901175,
-      "france": 1797013230.007619
+      "algeria": 1797013404.8407464,
+      "france": 1797013409.3770056
     },
     "last_deal_post_times": {
-      "algeria": 1797013225.6499033
+      "algeria": 1797013404.8902564
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -49643,7 +49655,7 @@
     "1005012370985425": "zedstoreonline",
     "1005011796602981": "zedstoreonline",
     "TAJMI3AT_aniscoupons_35952": "aniscoupons",
-    "1005011824838108": "aniscoupons",
+    "1005011824838108": "lodydeals",
     "1005013649231202": "zedstoreonline",
     "1005013511170381": "zedstoreonline",
     "1005013566265068": "zedstoreonline",
@@ -51363,7 +51375,8 @@
     "معالج Ryzen 5 5600": "ecksdeal",
     "AMD RYZEN 5 5600": "zedstoreonline",
     "WALRAM 2.5  sata 1TB": "aniscoupons",
-    "Digital weight scale high-precision bathroom scale digital display": "aniscoupons"
+    "Digital weight scale high-precision bathroom scale digital display": "aniscoupons",
+    "Ajazz NJ08 PAW3311 DPI12800": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -53935,6 +53948,13 @@
         "channel": "lodydeals",
         "ts": 1796986040.0554233,
         "price": 7.58
+      }
+    ],
+    "1005011824838108": [
+      {
+        "channel": "lodydeals",
+        "ts": 1797013392.6453695,
+        "price": 11.4
       }
     ]
   },
