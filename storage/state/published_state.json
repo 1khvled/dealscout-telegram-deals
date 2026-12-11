@@ -1803,7 +1803,7 @@
     "1005006972551834": 1793793774.6743867,
     "1005010169268165": 1795880491.1723037,
     "1005010702038861": 1794935200.9462438,
-    "1005009313079431": 1796997196.6663215,
+    "1005009313079431": 1797014836.8252912,
     "1005010702511858": 1795011758.367623,
     "1005008554218453": 1793908979.1776278,
     "1005012499433797": 1794683885.7547128,
@@ -3909,7 +3909,8 @@
     "AMD RYZEN 5 5600",
     "WALRAM 2.5  sata 1TB",
     "Digital weight scale high-precision bathroom scale digital display",
-    "Ajazz NJ08 PAW3311 DPI12800"
+    "Ajazz NJ08 PAW3311 DPI12800",
+    "WALRAM SSD SATA 1TB"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5490,10 +5491,10 @@
     "AMD RYZEN 5 5600": 1796922505.6723974,
     "WALRAM 2.5  sata 1TB": 1796997196.6663215,
     "Digital weight scale high-precision bathroom scale digital display": 1797002596.6655705,
-    "Ajazz NJ08 PAW3311 DPI12800": 1797013398.6353943
+    "Ajazz NJ08 PAW3311 DPI12800": 1797013398.6353943,
+    "WALRAM SSD SATA 1TB": 1797014836.8252912
   },
   "published_post_keys": [
-    "aniscoupons:35880",
     "aniscoupons:35881",
     "aniscoupons:35882",
     "aniscoupons:35883",
@@ -6492,19 +6493,20 @@
     "aniscoupons:36712",
     "lodydeals:47279",
     "lodydeals:47280",
-    "lodydeals:47281"
+    "lodydeals:47281",
+    "lodydeals:47282"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797013398.6353943,
+  "last_run_time": 1797014836.8252912,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6257,
       "last_check_time": 1796943367.8485312
     },
     "lodydeals": {
-      "last_message_id": 47281,
-      "last_check_time": 1797013400.7412992
+      "last_message_id": 47282,
+      "last_check_time": 1797014838.9159188
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7075,7 +7077,7 @@
     "1005006972551834": 31.07,
     "1005010169268165": 17.3,
     "1005010702038861": 18.12,
-    "1005009313079431": 66.5,
+    "1005009313079431": 66.53,
     "1005010702511858": 59.81,
     "1005008554218453": 52.55,
     "1005012499433797": 134.3,
@@ -48607,6 +48609,16 @@
       "price": 11.4,
       "timestamp": 1797013398.6353943,
       "status": "ACTIVE"
+    },
+    "lodydeals:47282": {
+      "channel_msg_id": 5104,
+      "product_id": "1005009313079431",
+      "title": "WALRAM SSD SATA 1TB",
+      "channel": "lodydeals",
+      "source_msg_id": 47282,
+      "price": 66.53,
+      "timestamp": 1797014836.8252912,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48615,17 +48627,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797013404.8902564,
+    "last_deal_post_time": 1797014842.7566519,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797014654.7565281,
+    "last_sweep_time": 1797014847.297372,
     "last_sweep_times": {
-      "algeria": 1797014650.7960324,
-      "france": 1797014654.7565281
+      "algeria": 1797014842.714884,
+      "france": 1797014847.297372
     },
     "last_deal_post_times": {
-      "algeria": 1797013404.8902564
+      "algeria": 1797014842.7566519
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -49275,7 +49287,7 @@
     "1005006972551834": "lodydeals",
     "1005010169268165": "zedstoreonline",
     "1005010702038861": "ecksdeal",
-    "1005009313079431": "aniscoupons",
+    "1005009313079431": "lodydeals",
     "1005010702511858": "lodydeals",
     "1005008554218453": "lodydeals",
     "1005012499433797": "aniscoupons",
@@ -51376,7 +51388,8 @@
     "AMD RYZEN 5 5600": "zedstoreonline",
     "WALRAM 2.5  sata 1TB": "aniscoupons",
     "Digital weight scale high-precision bathroom scale digital display": "aniscoupons",
-    "Ajazz NJ08 PAW3311 DPI12800": "lodydeals"
+    "Ajazz NJ08 PAW3311 DPI12800": "lodydeals",
+    "WALRAM SSD SATA 1TB": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -53872,6 +53885,11 @@
         "channel": "aniscoupons",
         "ts": 1796997192.27574,
         "price": 66.5
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1797014826.6821146,
+        "price": 66.53
       }
     ],
     "1005013604778071": [
