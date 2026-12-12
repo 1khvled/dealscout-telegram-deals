@@ -2305,7 +2305,7 @@
     "1005006994956064": 1796911872.591175,
     "1005007864145958": 1796719100.097963,
     "1005013419059063": 1797028512.869854,
-    "1005013622115773": 1797028693.794959,
+    "1005013622115773": 1797087543.8121905,
     "1005009861338990": 1796730427.3355246,
     "1005013423940262": 1796732232.5373576,
     "1005009944644912": 1796803873.306966,
@@ -3917,7 +3917,8 @@
     "WALRAM SSD SATA 1TB",
     "ADATA XPG  8GB×2 3200MHZ",
     "HONOR CHOICE X8i NC",
-    "HONOR Choice Watch 2 Epic Dual Case Design"
+    "HONOR Choice Watch 2 Epic Dual Case Design",
+    "HONOR Choice X8i NC"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5502,10 +5503,10 @@
     "WALRAM SSD SATA 1TB": 1797014836.8252912,
     "ADATA XPG  8GB×2 3200MHZ": 1797015380.1840813,
     "HONOR CHOICE X8i NC": 1797028693.794959,
-    "HONOR Choice Watch 2 Epic Dual Case Design": 1797029243.138675
+    "HONOR Choice Watch 2 Epic Dual Case Design": 1797029243.138675,
+    "HONOR Choice X8i NC": 1797087543.8121905
   },
   "published_post_keys": [
-    "aniscoupons:35904",
     "zedstoreonline:40874",
     "aniscoupons:35905",
     "lodydeals:46999",
@@ -6504,19 +6505,20 @@
     "aniscoupons:36740",
     "aniscoupons:36741",
     "zedstoreonline:41645",
-    "aniscoupons:36742"
+    "aniscoupons:36742",
+    "lodydeals:47290"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797087017.4678903,
+  "last_run_time": 1797087543.8121905,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6258,
       "last_check_time": 1797078732.630773
     },
     "lodydeals": {
-      "last_message_id": 47289,
-      "last_check_time": 1797070459.1734595
+      "last_message_id": 47290,
+      "last_check_time": 1797087545.957727
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -48930,6 +48932,16 @@
       "price": 7.5,
       "timestamp": 1797087017.4678903,
       "status": "ACTIVE"
+    },
+    "lodydeals:47290": {
+      "channel_msg_id": 5136,
+      "product_id": "1005013622115773",
+      "title": "HONOR Choice X8i NC",
+      "channel": "lodydeals",
+      "source_msg_id": 47290,
+      "price": 15.83,
+      "timestamp": 1797087543.8121905,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48938,17 +48950,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797087020.9352937,
+    "last_deal_post_time": 1797087550.0611947,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797087381.6726828,
+    "last_sweep_time": 1797087554.8745117,
     "last_sweep_times": {
-      "algeria": 1797087376.277419,
-      "france": 1797087381.6726828
+      "algeria": 1797087549.997681,
+      "france": 1797087554.8745117
     },
     "last_deal_post_times": {
-      "algeria": 1797087020.9352937
+      "algeria": 1797087550.0611947
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -50087,7 +50099,7 @@
     "1005006994956064": "aniscoupons",
     "1005007864145958": "bnddeals",
     "1005013419059063": "aniscoupons",
-    "1005013622115773": "aniscoupons",
+    "1005013622115773": "lodydeals",
     "1005009861338990": "zedstoreonline",
     "1005013423940262": "aniscoupons",
     "1005009944644912": "aniscoupons",
@@ -51705,7 +51717,8 @@
     "WALRAM SSD SATA 1TB": "lodydeals",
     "ADATA XPG  8GB×2 3200MHZ": "lodydeals",
     "HONOR CHOICE X8i NC": "aniscoupons",
-    "HONOR Choice Watch 2 Epic Dual Case Design": "aniscoupons"
+    "HONOR Choice Watch 2 Epic Dual Case Design": "aniscoupons",
+    "HONOR Choice X8i NC": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -54271,6 +54284,13 @@
         "channel": "aniscoupons",
         "ts": 1797087013.836262,
         "price": 7.5
+      }
+    ],
+    "1005013622115773": [
+      {
+        "channel": "lodydeals",
+        "ts": 1797087540.8569634,
+        "price": 15.83
       }
     ]
   },
