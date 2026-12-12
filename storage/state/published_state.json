@@ -2325,7 +2325,7 @@
     "TAJMI3AT_zedstoreonline_41551": 1796771837.40501,
     "1005013019709835": 1796806935.9010878,
     "1005012388650768": 1796807117.5462205,
-    "1005011778329608": 1797015370.9470124,
+    "1005011778329608": 1797070991.4187655,
     "1005013747739600": 1796891356.3471618,
     "1005009794798430": 1796834661.3725579,
     "1005008866166203": 1796891176.8573,
@@ -4072,7 +4072,7 @@
     "HONOR POWER 2 (12/256)": 1793467316.5435166,
     "New Sports Large Dial Men's Concept Watch Air Hole Men's Watch Night Light": 1791043842.6639822,
     "Nothing CMF Buds 2a TWS Earbuds 42dB Active Noise Cancellation ANC": 1791045040.5964694,
-    "RYZEN 7 7800X3D": 1796906118.5675838,
+    "RYZEN 7 7800X3D": 1797070991.4187655,
     "Redmi Note 14S  8/128GB": 1793712560.6780183,
     "Attack Shark X AJAZZ AK820": 1791217251.8495085,
     "Baseus Stylus Pen": 1791056153.3979695,
@@ -5505,7 +5505,6 @@
     "HONOR Choice Watch 2 Epic Dual Case Design": 1797029243.138675
   },
   "published_post_keys": [
-    "zedstoreonline:40868",
     "zedstoreonline:40869",
     "zedstoreonline:40870",
     "zedstoreonline:40871",
@@ -6504,11 +6503,12 @@
     "aniscoupons:36737",
     "zedstoreonline:41642",
     "lodydeals:47289",
-    "aniscoupons:36738"
+    "aniscoupons:36738",
+    "aniscoupons:36739"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797070818.6931207,
+  "last_run_time": 1797070991.4187655,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6257,
@@ -6539,8 +6539,8 @@
       "last_check_time": 1797070278.0399966
     },
     "aniscoupons": {
-      "last_message_id": 36738,
-      "last_check_time": 1797070820.9423478
+      "last_message_id": 36739,
+      "last_check_time": 1797070993.549952
     },
     "bnddeals": {
       "last_message_id": 51567,
@@ -7516,7 +7516,7 @@
     "1005013308447154": 28.5,
     "1005013019709835": 6.5,
     "1005012388650768": 6.8,
-    "1005011778329608": 251.8,
+    "1005011778329608": 251.56,
     "1005013747739600": 9.74,
     "1005009794798430": 1.1,
     "1005008866166203": 13.8,
@@ -48880,6 +48880,16 @@
       "price": 111.5,
       "timestamp": 1797070818.6931207,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36739": {
+      "channel_msg_id": 5131,
+      "product_id": "1005011778329608",
+      "title": "RYZEN 7 7800X3D",
+      "channel": "aniscoupons",
+      "source_msg_id": 36739,
+      "price": 251.56,
+      "timestamp": 1797070991.4187655,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48888,17 +48898,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797070822.4112327,
+    "last_deal_post_time": 1797070994.8144505,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797070827.5030115,
+    "last_sweep_time": 1797070999.176245,
     "last_sweep_times": {
-      "algeria": 1797070822.351333,
-      "france": 1797070827.5030115
+      "algeria": 1797070994.7571504,
+      "france": 1797070999.176245
     },
     "last_deal_post_times": {
-      "algeria": 1797070822.4112327
+      "algeria": 1797070994.8144505
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -50055,7 +50065,7 @@
     "TAJMI3AT_zedstoreonline_41551": "zedstoreonline",
     "1005013019709835": "zedstoreonline",
     "1005012388650768": "zedstoreonline",
-    "1005011778329608": "lodydeals",
+    "1005011778329608": "aniscoupons",
     "1005013747739600": "aniscoupons",
     "1005009794798430": "aniscoupons",
     "1005008866166203": "bnddeals",
@@ -54211,6 +54221,13 @@
         "channel": "aniscoupons",
         "ts": 1797070814.9307659,
         "price": 111.5
+      }
+    ],
+    "1005011778329608": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797070987.3000917,
+        "price": 251.56
       }
     ]
   },
