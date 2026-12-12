@@ -1702,7 +1702,7 @@
     "1005006915475056": 1793553788.666037,
     "1005008460932629": 1793600294.7888756,
     "1005008147206532": 1793554730.1566968,
-    "1005006398880142": 1793554757.8937938,
+    "1005006398880142": 1797087726.9440691,
     "1005008755897663": 1793554764.2266893,
     "1005012887486015": 1793600112.7686548,
     "1005013478918892": 1794230539.4652834,
@@ -3918,7 +3918,8 @@
     "ADATA XPG  8GB×2 3200MHZ",
     "HONOR CHOICE X8i NC",
     "HONOR Choice Watch 2 Epic Dual Case Design",
-    "HONOR Choice X8i NC"
+    "HONOR Choice X8i NC",
+    "CRUCIAL DDR3 8GB 1866MHZ"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5504,10 +5505,10 @@
     "ADATA XPG  8GB×2 3200MHZ": 1797015380.1840813,
     "HONOR CHOICE X8i NC": 1797028693.794959,
     "HONOR Choice Watch 2 Epic Dual Case Design": 1797029243.138675,
-    "HONOR Choice X8i NC": 1797087543.8121905
+    "HONOR Choice X8i NC": 1797087543.8121905,
+    "CRUCIAL DDR3 8GB 1866MHZ": 1797087726.9440691
   },
   "published_post_keys": [
-    "zedstoreonline:40874",
     "aniscoupons:35905",
     "lodydeals:46999",
     "lodydeals:47002",
@@ -6506,19 +6507,20 @@
     "aniscoupons:36741",
     "zedstoreonline:41645",
     "aniscoupons:36742",
-    "lodydeals:47290"
+    "lodydeals:47290",
+    "lodydeals:47291"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797087543.8121905,
+  "last_run_time": 1797087726.9440691,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6258,
       "last_check_time": 1797078732.630773
     },
     "lodydeals": {
-      "last_message_id": 47290,
-      "last_check_time": 1797087545.957727
+      "last_message_id": 47291,
+      "last_check_time": 1797087729.1133578
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7000,7 +7002,7 @@
     "1005006915475056": 35.49,
     "1005008460932629": 32.63,
     "1005008147206532": 79.44,
-    "1005006398880142": 10.49,
+    "1005006398880142": 9.25,
     "1005008755897663": 101.4,
     "1005012887486015": 146.25,
     "1005010758512904": 177.01,
@@ -48942,6 +48944,16 @@
       "price": 15.83,
       "timestamp": 1797087543.8121905,
       "status": "ACTIVE"
+    },
+    "lodydeals:47291": {
+      "channel_msg_id": 5137,
+      "product_id": "1005006398880142",
+      "title": "CRUCIAL DDR3 8GB 1866MHZ",
+      "channel": "lodydeals",
+      "source_msg_id": 47291,
+      "price": 9.25,
+      "timestamp": 1797087726.9440691,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48950,17 +48962,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797087550.0611947,
+    "last_deal_post_time": 1797087734.2530804,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797087554.8745117,
+    "last_sweep_time": 1797087738.9065232,
     "last_sweep_times": {
-      "algeria": 1797087549.997681,
-      "france": 1797087554.8745117
+      "algeria": 1797087734.1775255,
+      "france": 1797087738.9065232
     },
     "last_deal_post_times": {
-      "algeria": 1797087550.0611947
+      "algeria": 1797087734.2530804
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -51718,7 +51730,8 @@
     "ADATA XPG  8GB×2 3200MHZ": "lodydeals",
     "HONOR CHOICE X8i NC": "aniscoupons",
     "HONOR Choice Watch 2 Epic Dual Case Design": "aniscoupons",
-    "HONOR Choice X8i NC": "lodydeals"
+    "HONOR Choice X8i NC": "lodydeals",
+    "CRUCIAL DDR3 8GB 1866MHZ": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -54291,6 +54304,13 @@
         "channel": "lodydeals",
         "ts": 1797087540.8569634,
         "price": 15.83
+      }
+    ],
+    "1005006398880142": [
+      {
+        "channel": "lodydeals",
+        "ts": 1797087723.796138,
+        "price": 9.25
       }
     ]
   },
