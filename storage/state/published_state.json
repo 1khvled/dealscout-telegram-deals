@@ -2253,7 +2253,7 @@
     "1005013621343840": 1796204648.1876926,
     "1005013582266859": 1796322556.519219,
     "TAJMI3AT_lodydeals_47094": 1796208964.990034,
-    "1005013319158763": 1796984237.3977585,
+    "1005013319158763": 1797063072.1345296,
     "1005012614920867": 1796766624.838936,
     "1005010706839405": 1796224818.767131,
     "1005012141800074": 1796225551.0021634,
@@ -5370,7 +5370,7 @@
     "ORETON DDR4 8GB 3200Mhz": 1796204648.1876926,
     "Oreton M.2 2280 NVMe 1TB": 1796283309.375652,
     "تجمييعة أفضل عروض الـ Mouse 🏈": 1796208964.990034,
-    "Blackview WAVE 10": 1796984237.3977585,
+    "Blackview WAVE 10": 1797063072.1345296,
     "Realme P4 4G 8/256GB": 1796222827.9513009,
     "2⃣CUSU CV3500  M.2 NVMe SSD (1tb)": 1796322386.3049405,
     "HAYLOU Watch Hyper AMOLED": 1796224264.5467677,
@@ -5505,7 +5505,6 @@
     "HONOR Choice Watch 2 Epic Dual Case Design": 1797029243.138675
   },
   "published_post_keys": [
-    "ecksdeal:6173",
     "aniscoupons:35896",
     "zedstoreonline:40860",
     "aniscoupons:35897",
@@ -6504,11 +6503,12 @@
     "aniscoupons:36726",
     "aniscoupons:36727",
     "aniscoupons:36728",
-    "aniscoupons:36729"
+    "aniscoupons:36729",
+    "aniscoupons:36730"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797062890.5449545,
+  "last_run_time": 1797063072.1345296,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6257,
@@ -6535,12 +6535,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41638,
-      "last_check_time": 1797031213.0607893
+      "last_message_id": 41639,
+      "last_check_time": 1797063067.5590796
     },
     "aniscoupons": {
-      "last_message_id": 36729,
-      "last_check_time": 1797062892.7086833
+      "last_message_id": 36730,
+      "last_check_time": 1797063074.302714
     },
     "bnddeals": {
       "last_message_id": 51567,
@@ -48770,6 +48770,16 @@
       "price": 80.8,
       "timestamp": 1797062890.5449545,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36730": {
+      "channel_msg_id": 5119,
+      "product_id": "1005013319158763",
+      "title": "Blackview WAVE 10",
+      "channel": "aniscoupons",
+      "source_msg_id": 36730,
+      "price": 108.8,
+      "timestamp": 1797063072.1345296,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48778,17 +48788,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797062894.2521443,
+    "last_deal_post_time": 1797063075.9380217,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797062898.5533457,
+    "last_sweep_time": 1797063080.6853144,
     "last_sweep_times": {
-      "algeria": 1797062894.174114,
-      "france": 1797062898.5533457
+      "algeria": 1797063075.8636494,
+      "france": 1797063080.6853144
     },
     "last_deal_post_times": {
-      "algeria": 1797062894.2521443
+      "algeria": 1797063075.9380217
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -52343,7 +52353,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:40962",
     "lodydeals:47029",
     "lodydeals:47031",
     "lodydeals:47032",
@@ -53342,7 +53351,8 @@
     "aniscoupons:36723",
     "aniscoupons:36724",
     "aniscoupons:36725",
-    "zedstoreonline:41638"
+    "zedstoreonline:41638",
+    "zedstoreonline:41639"
   ],
   "last_france_cross_promo_time": 1796797920.2019045,
   "next_france_cross_promo_interval_seconds": 286151,
@@ -53998,6 +54008,11 @@
         "channel": "aniscoupons",
         "ts": 1797062524.4383245,
         "price": 2.5
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1797063067.2739186,
+        "price": 2.5
       }
     ],
     "1005007785406149": [
@@ -54005,6 +54020,13 @@
         "channel": "aniscoupons",
         "ts": 1797062887.777486,
         "price": 80.8
+      }
+    ],
+    "1005013319158763": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797063069.3299844,
+        "price": 108.8
       }
     ]
   },
