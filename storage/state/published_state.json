@@ -2124,7 +2124,7 @@
     "TAJMI3AT_aniscoupons_35659": 1795651154.4471684,
     "1005013126607681": 1795651532.6317441,
     "TAJMI3AT_lodydeals_46912": 1795687609.2309065,
-    "1005007398627941": 1797063789.2168522,
+    "1005007398627941": 1797111309.4669924,
     "1005006860970176": 1795687649.9178689,
     "1005011859459973": 1795688271.3921025,
     "TAJMI3AT_aniscoupons_35676": 1795689543.3716838,
@@ -4241,7 +4241,7 @@
     "RYZEN 7 5700X": 1797070818.6931207,
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": 1792160262.8028278,
     "Ⓜ  TCL 60 NXT PAPER 8/256📱": 1792160269.0502243,
-    "HAYLOU Mori Pro ANC": 1796977215.6581817,
+    "HAYLOU Mori Pro ANC": 1797111309.4669924,
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones 43dB Adaptive Noise": 1792166326.0335298,
     "HAYLOU Watch Faro Voice Calling Smart Watch": 1792360422.5608404,
     "Redmi Note 12 5G 4/128": 1793543770.1912897,
@@ -5519,7 +5519,6 @@
     "الأكــثر طلـــبا 🚨⤵️": 1797091500.052268
   },
   "published_post_keys": [
-    "lodydeals:47014",
     "lodydeals:47015",
     "lodydeals:47016",
     "lodydeals:47017",
@@ -6518,11 +6517,12 @@
     "aniscoupons:36748",
     "aniscoupons:36749",
     "bnddeals:51568",
-    "aniscoupons:36750"
+    "aniscoupons:36750",
+    "zedstoreonline:41646"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797104474.524975,
+  "last_run_time": 1797111309.4669924,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6258,
@@ -6549,8 +6549,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41645,
-      "last_check_time": 1797085931.0031037
+      "last_message_id": 41646,
+      "last_check_time": 1797111311.5776594
     },
     "aniscoupons": {
       "last_message_id": 36750,
@@ -7390,7 +7390,7 @@
     "1005013311318316": 20.79,
     "1005013511994544": 249.4,
     "1005013126607681": 24.5,
-    "1005007398627941": 10.26,
+    "1005007398627941": 10.2,
     "1005006860970176": 18.7,
     "1005011859459973": 30.0,
     "1005004504846008": 49.0,
@@ -49035,6 +49035,16 @@
       "price": 27.3,
       "timestamp": 1797104474.524975,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41646": {
+      "channel_msg_id": 5145,
+      "product_id": "1005007398627941",
+      "title": "HAYLOU Mori Pro ANC",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41646,
+      "price": 10.2,
+      "timestamp": 1797111309.4669924,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49043,17 +49053,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797104478.29497,
+    "last_deal_post_time": 1797111313.2953153,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797111139.137265,
+    "last_sweep_time": 1797111317.0106754,
     "last_sweep_times": {
-      "algeria": 1797111134.4496236,
-      "france": 1797111139.137265
+      "algeria": 1797111313.2476106,
+      "france": 1797111317.0106754
     },
     "last_deal_post_times": {
-      "algeria": 1797104478.29497
+      "algeria": 1797111313.2953153
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -50015,7 +50025,7 @@
     "TAJMI3AT_aniscoupons_35659": "aniscoupons",
     "1005013126607681": "zedstoreonline",
     "TAJMI3AT_lodydeals_46912": "lodydeals",
-    "1005007398627941": "aniscoupons",
+    "1005007398627941": "zedstoreonline",
     "1005006860970176": "zedstoreonline",
     "1005011859459973": "aniscoupons",
     "TAJMI3AT_aniscoupons_35676": "aniscoupons",
@@ -54213,11 +54223,6 @@
   "competitor_product_sightings": {
     "1005013621783525": [
       {
-        "channel": "aniscoupons",
-        "ts": 1797066308.9566739,
-        "price": 23.69
-      },
-      {
         "channel": "lodydeals",
         "ts": 1797068833.6171768,
         "price": 23.73
@@ -54225,34 +54230,12 @@
     ],
     "1005013583987856": [
       {
-        "channel": "aniscoupons",
-        "ts": 1797066667.5864582,
-        "price": 19.18
-      },
-      {
         "channel": "lodydeals",
         "ts": 1797069542.6829958,
         "price": 19.2
       }
     ],
-    "1005012899224314": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797067395.5954635,
-        "price": 21.66
-      }
-    ],
     "1005012726037568": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797061984.4401522,
-        "price": 7.31
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1797066121.578193,
-        "price": 7.3
-      },
       {
         "channel": "aniscoupons",
         "ts": 1797099433.7455242,
@@ -54262,11 +54245,6 @@
     "1005010784024239": [
       {
         "channel": "aniscoupons",
-        "ts": 1797062348.7976286,
-        "price": 6.79
-      },
-      {
-        "channel": "aniscoupons",
         "ts": 1797082515.032561,
         "price": 6.79
       }
@@ -54274,47 +54252,18 @@
     "1005013497504096": [
       {
         "channel": "aniscoupons",
-        "ts": 1797062524.4383245,
-        "price": 2.5
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1797063067.2739186,
-        "price": 2.5
-      },
-      {
-        "channel": "aniscoupons",
         "ts": 1797078557.6668901,
         "price": 2.5
       }
     ],
-    "1005007785406149": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797062887.777486,
-        "price": 80.8
-      }
-    ],
-    "1005013319158763": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797063069.3299844,
-        "price": 108.8
-      }
-    ],
     "1005007398627941": [
       {
-        "channel": "aniscoupons",
-        "ts": 1797063785.8488135,
-        "price": 10.26
+        "channel": "zedstoreonline",
+        "ts": 1797111306.3284018,
+        "price": 10.2
       }
     ],
     "1005012285327063": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797064507.113113,
-        "price": 11.22
-      },
       {
         "channel": "zedstoreonline",
         "ts": 1797085925.5833097,
@@ -54322,11 +54271,6 @@
       }
     ],
     "1005012325373696": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797064858.6002414,
-        "price": 209.3
-      },
       {
         "channel": "lodydeals",
         "ts": 1797068285.7290013,
@@ -54339,11 +54283,6 @@
       }
     ],
     "1005007791079105": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797065772.6118555,
-        "price": 104.25
-      },
       {
         "channel": "ecksdeal",
         "ts": 1797078732.3498132,
