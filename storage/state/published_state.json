@@ -1173,7 +1173,7 @@
     "9998887952": 1790887952.6119926,
     "9998887972": 1790887972.157133,
     "100500777666555": 1793956903.3513582,
-    "1005011778621042": 1796982973.083222,
+    "1005011778621042": 1797070818.6931207,
     "9998888080": 1790888080.3099577,
     "1005009234854371": 1793543664.66204,
     "1005006533038973": 1791104468.758226,
@@ -4229,7 +4229,7 @@
     "Honor X60 GT 12/256GB": 1792157902.7999656,
     "EasySMX X05 Pro Wireless Gamepad PC Controller": 1795943387.9646018,
     "MACHENIKE G5Pro Max SE Gaming Controller With Charging Dock": 1792157933.6814291,
-    "RYZEN 7 5700X": 1796982973.083222,
+    "RYZEN 7 5700X": 1797070818.6931207,
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": 1792160262.8028278,
     "Ⓜ  TCL 60 NXT PAPER 8/256📱": 1792160269.0502243,
     "HAYLOU Mori Pro ANC": 1796977215.6581817,
@@ -5505,7 +5505,6 @@
     "HONOR Choice Watch 2 Epic Dual Case Design": 1797029243.138675
   },
   "published_post_keys": [
-    "aniscoupons:35901",
     "zedstoreonline:40868",
     "zedstoreonline:40869",
     "zedstoreonline:40870",
@@ -6504,11 +6503,12 @@
     "aniscoupons:36736",
     "aniscoupons:36737",
     "zedstoreonline:41642",
-    "lodydeals:47289"
+    "lodydeals:47289",
+    "aniscoupons:36738"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797070457.0544896,
+  "last_run_time": 1797070818.6931207,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6257,
@@ -6539,8 +6539,8 @@
       "last_check_time": 1797070278.0399966
     },
     "aniscoupons": {
-      "last_message_id": 36737,
-      "last_check_time": 1797067401.2764938
+      "last_message_id": 36738,
+      "last_check_time": 1797070820.9423478
     },
     "bnddeals": {
       "last_message_id": 51567,
@@ -48870,6 +48870,16 @@
       "price": 19.29,
       "timestamp": 1797070457.0544896,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36738": {
+      "channel_msg_id": 5130,
+      "product_id": "1005011778621042",
+      "title": "RYZEN 7 5700X",
+      "channel": "aniscoupons",
+      "source_msg_id": 36738,
+      "price": 111.5,
+      "timestamp": 1797070818.6931207,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48878,17 +48888,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797070463.3448975,
+    "last_deal_post_time": 1797070822.4112327,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797070645.0234926,
+    "last_sweep_time": 1797070827.5030115,
     "last_sweep_times": {
-      "algeria": 1797070639.096053,
-      "france": 1797070645.0234926
+      "algeria": 1797070822.351333,
+      "france": 1797070827.5030115
     },
     "last_deal_post_times": {
-      "algeria": 1797070463.3448975
+      "algeria": 1797070822.4112327
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -54194,6 +54204,13 @@
         "channel": "lodydeals",
         "ts": 1797070453.5075195,
         "price": 19.29
+      }
+    ],
+    "1005011778621042": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797070814.9307659,
+        "price": 111.5
       }
     ]
   },
