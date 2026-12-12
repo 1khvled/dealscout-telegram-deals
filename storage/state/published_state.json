@@ -1258,7 +1258,7 @@
     "1005006581583862": 1796807480.4724915,
     "1005012816171978": 1792157876.0860639,
     "1005006248571160": 1791012946.4110153,
-    "1005009390995992": 1796768231.373017,
+    "1005009390995992": 1797104474.524975,
     "1005006196428484": 1791026745.7640984,
     "1005012390398338": 1791027348.2517543,
     "1005012297674623": 1791103551.065819,
@@ -5040,7 +5040,7 @@
     "Magcubic C Pro Projector": 1794863018.2939777,
     "MSI PRO B650-P WIFI 6E USED": 1794863026.9329176,
     "MSI PRO B850M-VC WIFI 6E": 1794863220.9848075,
-    "HAYLOU S40 ANC": 1796841666.8336027,
+    "HAYLOU S40 ANC": 1797104474.524975,
     "معالج Ryzen 7 5600XT": 1794936833.9811888,
     "معالج بكرت شاشة مدمج Ryzen 5 3400G": 1794936842.146349,
     "QY6 0082 Printhead for Canon IP7210 IP7250 IP7280 MG5420 MG5460": 1795812098.2787094,
@@ -5519,7 +5519,6 @@
     "الأكــثر طلـــبا 🚨⤵️": 1797091500.052268
   },
   "published_post_keys": [
-    "lodydeals:47013",
     "lodydeals:47014",
     "lodydeals:47015",
     "lodydeals:47016",
@@ -6518,11 +6517,12 @@
     "lodydeals:47296",
     "aniscoupons:36748",
     "aniscoupons:36749",
-    "bnddeals:51568"
+    "bnddeals:51568",
+    "aniscoupons:36750"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797103039.6604874,
+  "last_run_time": 1797104474.524975,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6258,
@@ -6553,8 +6553,8 @@
       "last_check_time": 1797085931.0031037
     },
     "aniscoupons": {
-      "last_message_id": 36749,
-      "last_check_time": 1797099439.2315772
+      "last_message_id": 36750,
+      "last_check_time": 1797104476.689739
     },
     "bnddeals": {
       "last_message_id": 51568,
@@ -6650,7 +6650,7 @@
     "1005009834132291": 20.04,
     "1005010585654037": 22.78,
     "1005006248571160": 16.8,
-    "1005009390995992": 27.36,
+    "1005009390995992": 27.3,
     "1005006196428484": 7.09,
     "1005012390398338": 5.09,
     "1005012297674623": 6.89,
@@ -49025,6 +49025,16 @@
       "price": 83.5,
       "timestamp": 1797103039.6604874,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36750": {
+      "channel_msg_id": 5144,
+      "product_id": "1005009390995992",
+      "title": "HAYLOU S40 ANC",
+      "channel": "aniscoupons",
+      "source_msg_id": 36750,
+      "price": 27.3,
+      "timestamp": 1797104474.524975,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49033,17 +49043,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797103041.8824868,
+    "last_deal_post_time": 1797104478.29497,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797104288.1853046,
+    "last_sweep_time": 1797104483.294917,
     "last_sweep_times": {
-      "algeria": 1797104282.6188493,
-      "france": 1797104288.1853046
+      "algeria": 1797104478.2181878,
+      "france": 1797104483.294917
     },
     "last_deal_post_times": {
-      "algeria": 1797103041.8824868
+      "algeria": 1797104478.29497
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -49140,7 +49150,7 @@
     "1005009834132291": "lodydeals",
     "1005010585654037": "lodydeals",
     "1005006248571160": "bnddeals",
-    "1005009390995992": "lodydeals",
+    "1005009390995992": "aniscoupons",
     "1005006196428484": "lodydeals",
     "1005012390398338": "lodydeals",
     "1005012297674623": "aniscoupons",
@@ -54411,6 +54421,13 @@
         "channel": "bnddeals",
         "ts": 1797103035.760913,
         "price": 83.5
+      }
+    ],
+    "1005009390995992": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797104471.1501496,
+        "price": 27.3
       }
     ]
   },
