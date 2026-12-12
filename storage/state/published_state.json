@@ -2315,7 +2315,7 @@
     "COUPONS_الححححححححق كوبون 55 متوفر للجمع": 1796733860.116705,
     "1005009260763251": 1796740516.2580607,
     "1005009251524768": 1796742138.6255136,
-    "1005010784024239": 1797062352.7939157,
+    "1005010784024239": 1797082526.9887123,
     "1005007785406149": 1797062890.5449545,
     "1005012723101736": 1796754378.160792,
     "1005013760604939": 1796812868.151025,
@@ -5159,7 +5159,7 @@
     "SomnAmbulist SSD 120Gb": 1795891116.2684255,
     "سماعات الاذن KZ EDX PRO X": 1795967650.0644734,
     "طابعة XL-P801 الحرارية المتنقلة: طباعة A4 فورية، قابلة لإعادة": 1795535124.479775,
-    "TCL Alcatel 1023": 1797062352.7939157,
+    "TCL Alcatel 1023": 1797082526.9887123,
     "ULTRALIGHT TRAVEL HAMMOCK": 1795540462.4924362,
     "OPPO Enco Buds3 True Wireless Earbuds": 1795954249.963055,
     "Digital weight scale": 1796830336.8892329,
@@ -5505,7 +5505,6 @@
     "HONOR Choice Watch 2 Epic Dual Case Design": 1797029243.138675
   },
   "published_post_keys": [
-    "zedstoreonline:40870",
     "zedstoreonline:40871",
     "zedstoreonline:40872",
     "aniscoupons:35904",
@@ -6504,11 +6503,12 @@
     "lodydeals:47289",
     "aniscoupons:36738",
     "aniscoupons:36739",
-    "aniscoupons:36740"
+    "aniscoupons:36740",
+    "aniscoupons:36741"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797078561.3020158,
+  "last_run_time": 1797082526.9887123,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6258,
@@ -6539,8 +6539,8 @@
       "last_check_time": 1797078735.8782036
     },
     "aniscoupons": {
-      "last_message_id": 36740,
-      "last_check_time": 1797078563.422574
+      "last_message_id": 36741,
+      "last_check_time": 1797082529.1578588
     },
     "bnddeals": {
       "last_message_id": 51567,
@@ -48900,6 +48900,16 @@
       "price": 2.5,
       "timestamp": 1797078561.3020158,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36741": {
+      "channel_msg_id": 5133,
+      "product_id": "1005010784024239",
+      "title": "TCL Alcatel 1023",
+      "channel": "aniscoupons",
+      "source_msg_id": 36741,
+      "price": 6.79,
+      "timestamp": 1797082526.9887123,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -48908,17 +48918,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797078565.0228553,
+    "last_deal_post_time": 1797082531.243898,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797082332.7170126,
+    "last_sweep_time": 1797082536.489715,
     "last_sweep_times": {
-      "algeria": 1797082327.4555743,
-      "france": 1797082332.7170126
+      "algeria": 1797082531.166607,
+      "france": 1797082536.489715
     },
     "last_deal_post_times": {
-      "algeria": 1797078565.0228553
+      "algeria": 1797082531.243898
     }
   },
   "last_coin_reminder_time": 1796932921.9335623,
@@ -54116,6 +54126,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1797062348.7976286,
+        "price": 6.79
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1797082515.032561,
         "price": 6.79
       }
     ],
