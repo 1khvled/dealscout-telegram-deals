@@ -1985,7 +1985,7 @@
     "1005010444603559": 1794675044.3030443,
     "1005012781081420": 1794675219.0916212,
     "1005009806804463": 1794845311.5281317,
-    "1005007096763939": 1796660604.3406715,
+    "1005007096763939": 1797151094.1515977,
     "1005008341428946": 1795023205.68955,
     "1005007173814545": 1794676695.2288063,
     "1005008077424799": 1794748963.317494,
@@ -4993,7 +4993,7 @@
     "Vention Elf E07": 1794675044.3030443,
     "مكبر صوت Awei المغناطيسي اللاسلكي": 1794675219.0916212,
     "HONGTOP P30 PRO Smart Projector": 1794845311.5281317,
-    "H20PRO TV Box 2/16GB": 1796327774.8248172,
+    "H20PRO TV Box 2/16GB": 1797151094.1515977,
     "DOOV R77 4G Touch (3/32GB)": 1794676338.751973,
     "Picun G1 Casque Gaming Sans Fil": 1794676695.2288063,
     "Baseus GH02 Gaming Headphones": 1797094209.2399452,
@@ -5523,7 +5523,6 @@
     "MEN BUSINESS QUARTZ WATCH": 1797148030.2666194
   },
   "published_post_keys": [
-    "lodydeals:47016",
     "lodydeals:47017",
     "lodydeals:47018",
     "zedstoreonline:40877",
@@ -6522,11 +6521,12 @@
     "bnddeals:51568",
     "aniscoupons:36750",
     "zedstoreonline:41646",
-    "aniscoupons:36751"
+    "aniscoupons:36751",
+    "aniscoupons:36752"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797148030.2666194,
+  "last_run_time": 1797151094.1515977,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6258,
@@ -6557,8 +6557,8 @@
       "last_check_time": 1797111311.5776594
     },
     "aniscoupons": {
-      "last_message_id": 36751,
-      "last_check_time": 1797148032.4363973
+      "last_message_id": 36752,
+      "last_check_time": 1797151096.2500963
     },
     "bnddeals": {
       "last_message_id": 51568,
@@ -7269,7 +7269,7 @@
     "1005010444603559": 7.53,
     "1005012781081420": 11.3,
     "1005009806804463": 42.7,
-    "1005007096763939": 20.21,
+    "1005007096763939": 20.1,
     "1005008341428946": 63.4,
     "1005007173814545": 34.9,
     "1005008077424799": 19.5,
@@ -49060,6 +49060,16 @@
       "price": 5.4,
       "timestamp": 1797148030.2666194,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36752": {
+      "channel_msg_id": 5151,
+      "product_id": "1005007096763939",
+      "title": "H20PRO TV Box 2/16GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36752,
+      "price": 20.1,
+      "timestamp": 1797151094.1515977,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49068,17 +49078,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797148034.1509233,
+    "last_deal_post_time": 1797151097.2810547,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797150918.3887131,
+    "last_sweep_time": 1797151101.585856,
     "last_sweep_times": {
-      "algeria": 1797150909.371197,
-      "france": 1797150918.3887131
+      "algeria": 1797151097.240987,
+      "france": 1797151101.585856
     },
     "last_deal_post_times": {
-      "algeria": 1797148034.1509233
+      "algeria": 1797151097.2810547
     }
   },
   "last_coin_reminder_time": 1797113452.6850462,
@@ -49903,7 +49913,7 @@
     "1005010444603559": "aniscoupons",
     "1005012781081420": "zedstoreonline",
     "1005009806804463": "zedstoreonline",
-    "1005007096763939": "lodydeals",
+    "1005007096763939": "aniscoupons",
     "1005008341428946": "lodydeals",
     "1005007173814545": "zedstoreonline",
     "1005008077424799": "zedstoreonline",
@@ -54239,41 +54249,6 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005013621783525": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797068833.6171768,
-        "price": 23.73
-      }
-    ],
-    "1005013583987856": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797069542.6829958,
-        "price": 19.2
-      }
-    ],
-    "1005012726037568": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797099433.7455242,
-        "price": 7.31
-      }
-    ],
-    "1005010784024239": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797082515.032561,
-        "price": 6.79
-      }
-    ],
-    "1005013497504096": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797078557.6668901,
-        "price": 2.5
-      }
-    ],
     "1005007398627941": [
       {
         "channel": "zedstoreonline",
@@ -54281,115 +54256,11 @@
         "price": 10.2
       }
     ],
-    "1005012285327063": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1797085925.5833097,
-        "price": 11.2
-      }
-    ],
-    "1005012325373696": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797068285.7290013,
-        "price": 209.3
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1797074049.8887143,
-        "price": 209.3
-      }
-    ],
-    "1005007791079105": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1797078732.3498132,
-        "price": 148.0
-      },
-      {
-        "channel": "lodydeals",
-        "ts": 1797088265.4750886,
-        "price": 104.2
-      }
-    ],
-    "1005007916078341": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1797070267.8023674,
-        "price": 52.0
-      }
-    ],
-    "1005013005786079": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797070453.5075195,
-        "price": 19.29
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1797078735.5930274,
-        "price": 19.2
-      }
-    ],
-    "1005011778621042": [
+    "1005007096763939": [
       {
         "channel": "aniscoupons",
-        "ts": 1797070814.9307659,
-        "price": 111.5
-      }
-    ],
-    "1005011778329608": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797070987.3000917,
-        "price": 251.56
-      }
-    ],
-    "1005010759680003": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797087013.836262,
-        "price": 7.5
-      }
-    ],
-    "1005013622115773": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797087540.8569634,
-        "price": 15.83
-      }
-    ],
-    "1005006398880142": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797087723.796138,
-        "price": 9.25
-      }
-    ],
-    "1005005875379717": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797094205.4892645,
-        "price": 25.9
-      },
-      {
-        "channel": "lodydeals",
-        "ts": 1797104645.7506046,
-        "price": 25.91
-      }
-    ],
-    "1005013482874428": [
-      {
-        "channel": "bnddeals",
-        "ts": 1797103035.760913,
-        "price": 83.5
-      }
-    ],
-    "1005009390995992": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797104471.1501496,
-        "price": 27.3
+        "ts": 1797151088.5934346,
+        "price": 20.1
       }
     ]
   },
