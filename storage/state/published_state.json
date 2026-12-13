@@ -1259,7 +1259,7 @@
     "1005010178295650": 1793743848.9735239,
     "1005006861002512": 1791151259.5667012,
     "1005012285327063": 1797153430.7697043,
-    "1005006581583862": 1796807480.4724915,
+    "1005006581583862": 1797164584.8204849,
     "1005012816171978": 1792157876.0860639,
     "1005006248571160": 1791012946.4110153,
     "1005009390995992": 1797151813.552244,
@@ -4039,7 +4039,7 @@
     "KUULAA USB C Cable": 1790973051.970508,
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": 1790974856.4783835,
     "HAYLOU Watch Faro": 1797153430.7697043,
-    "HAYLOU S30": 1796767147.8782265,
+    "HAYLOU S30": 1797164584.8204849,
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": 1790976654.120254,
     "VIVO Y600 Pro 8/128GB": 1793656161.7382708,
     "EasySMX X05 Pro Wireless Gamepad Gaming Controller": 1790976959.5801246,
@@ -5537,7 +5537,6 @@
     "الحححححححق أقل سعر ⤵️": 1797163151.0515018
   },
   "published_post_keys": [
-    "zedstoreonline:40881",
     "zedstoreonline:40882",
     "zedstoreonline:40883",
     "zedstoreonline:40884",
@@ -6536,11 +6535,12 @@
     "lodydeals:47299",
     "lodydeals:47302",
     "lodydeals:47303",
-    "lodydeals:47304"
+    "lodydeals:47304",
+    "aniscoupons:36758"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797163151.0515018,
+  "last_run_time": 1797164584.8204849,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6258,
@@ -6571,8 +6571,8 @@
       "last_check_time": 1797158288.9735029
     },
     "aniscoupons": {
-      "last_message_id": 36757,
-      "last_check_time": 1797163330.965387
+      "last_message_id": 36758,
+      "last_check_time": 1797164586.914301
     },
     "bnddeals": {
       "last_message_id": 51568,
@@ -49186,6 +49186,16 @@
       "price": null,
       "timestamp": 1797163151.0515018,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36758": {
+      "channel_msg_id": 5163,
+      "product_id": "1005006581583862",
+      "title": "HAYLOU S30",
+      "channel": "aniscoupons",
+      "source_msg_id": 36758,
+      "price": 19.0,
+      "timestamp": 1797164584.8204849,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49194,17 +49204,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797163155.738195,
+    "last_deal_post_time": 1797164588.1569483,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797164408.1683526,
+    "last_sweep_time": 1797164592.2803926,
     "last_sweep_times": {
-      "algeria": 1797164404.2874646,
-      "france": 1797164408.1683526
+      "algeria": 1797164588.1134987,
+      "france": 1797164592.2803926
     },
     "last_deal_post_times": {
-      "algeria": 1797163155.738195
+      "algeria": 1797164588.1569483
     }
   },
   "last_coin_reminder_time": 1797113452.6850462,
@@ -49296,7 +49306,7 @@
     "1005012881256093": "lodydeals",
     "1005006861002512": "lodydeals",
     "1005012285327063": "zedstoreonline",
-    "1005006581583862": "bnddeals",
+    "1005006581583862": "aniscoupons",
     "1005012816171978": "lodydeals",
     "1005009834132291": "lodydeals",
     "1005010585654037": "lodydeals",
@@ -54451,6 +54461,13 @@
         "channel": "aniscoupons",
         "ts": 1797162967.0964036,
         "price": 20.5
+      }
+    ],
+    "1005006581583862": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797164581.842788,
+        "price": 19.0
       }
     ]
   },
