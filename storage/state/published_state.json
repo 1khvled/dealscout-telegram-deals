@@ -1255,7 +1255,7 @@
     "1005008901941749": 1796030412.7782784,
     "1005010178295650": 1793743848.9735239,
     "1005006861002512": 1791151259.5667012,
-    "1005012285327063": 1797085928.87237,
+    "1005012285327063": 1797153430.7697043,
     "1005006581583862": 1796807480.4724915,
     "1005012816171978": 1792157876.0860639,
     "1005006248571160": 1791012946.4110153,
@@ -2125,7 +2125,7 @@
     "TAJMI3AT_aniscoupons_35659": 1795651154.4471684,
     "1005013126607681": 1795651532.6317441,
     "TAJMI3AT_lodydeals_46912": 1795687609.2309065,
-    "1005007398627941": 1797111309.4669924,
+    "1005007398627941": 1797153437.8264532,
     "1005006860970176": 1795687649.9178689,
     "1005011859459973": 1795688271.3921025,
     "TAJMI3AT_aniscoupons_35676": 1795689543.3716838,
@@ -4029,7 +4029,7 @@
     "Attack Shark X1": 1790972445.6591878,
     "KUULAA USB C Cable": 1790973051.970508,
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": 1790974856.4783835,
-    "HAYLOU Watch Faro": 1797085928.87237,
+    "HAYLOU Watch Faro": 1797153430.7697043,
     "HAYLOU S30": 1796767147.8782265,
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": 1790976654.120254,
     "VIVO Y600 Pro 8/128GB": 1793656161.7382708,
@@ -4872,7 +4872,7 @@
     "AULA WIN68 HE Gaming Mechanical Keyboard": 1794312953.1830955,
     "CMF Buds 2a ANC -42dB  السعر: 11.7": 1794312964.1163073,
     "MACHENIKE G1 Wireless Gaming Controller": 1796031332.4512954,
-    "HAYLOU Mori Pro": 1797063789.2168522,
+    "HAYLOU Mori Pro": 1797153437.8264532,
     "KOOTION SATA3 SSD 128GB": 1796711536.417154,
     "Inphic YuanChuang Cyber Gaming Mouse": 1794320674.833981,
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": 1794331533.1223195,
@@ -5525,8 +5525,6 @@
     "AMD RYZEN 7 5700X": 1797153071.8585238
   },
   "published_post_keys": [
-    "lodydeals:47022",
-    "lodydeals:47023",
     "lodydeals:47024",
     "zedstoreonline:40879",
     "lodydeals:47025",
@@ -6524,11 +6522,13 @@
     "aniscoupons:36753",
     "lodydeals:47298",
     "zedstoreonline:41647",
-    "zedstoreonline:41649"
+    "zedstoreonline:41649",
+    "zedstoreonline:41650",
+    "aniscoupons:36754"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797153071.8585238,
+  "last_run_time": 1797153437.8264532,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6258,
@@ -6555,12 +6555,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41649,
-      "last_check_time": 1797153074.024502
+      "last_message_id": 41650,
+      "last_check_time": 1797153432.9378066
     },
     "aniscoupons": {
-      "last_message_id": 36753,
-      "last_check_time": 1797151633.6833858
+      "last_message_id": 36754,
+      "last_check_time": 1797153439.9919736
     },
     "bnddeals": {
       "last_message_id": 51568,
@@ -7396,7 +7396,7 @@
     "1005013311318316": 20.79,
     "1005013511994544": 249.4,
     "1005013126607681": 24.5,
-    "1005007398627941": 10.2,
+    "1005007398627941": 10.26,
     "1005006860970176": 18.7,
     "1005011859459973": 30.0,
     "1005004504846008": 49.0,
@@ -49112,6 +49112,26 @@
       "price": 111.5,
       "timestamp": 1797153071.8585238,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41650": {
+      "channel_msg_id": 5157,
+      "product_id": "1005012285327063",
+      "title": "HAYLOU Watch Faro",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41650,
+      "price": 11.2,
+      "timestamp": 1797153430.7697043,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36754": {
+      "channel_msg_id": 5158,
+      "product_id": "1005007398627941",
+      "title": "HAYLOU Mori Pro",
+      "channel": "aniscoupons",
+      "source_msg_id": 36754,
+      "price": 10.26,
+      "timestamp": 1797153437.8264532,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49120,17 +49140,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797153076.4852161,
+    "last_deal_post_time": 1797153441.570484,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797153259.379827,
+    "last_sweep_time": 1797153445.316153,
     "last_sweep_times": {
-      "algeria": 1797153254.3251667,
-      "france": 1797153259.379827
+      "algeria": 1797153441.4921572,
+      "france": 1797153445.316153
     },
     "last_deal_post_times": {
-      "algeria": 1797153076.4852161
+      "algeria": 1797153441.570484
     }
   },
   "last_coin_reminder_time": 1797113452.6850462,
@@ -50092,7 +50112,7 @@
     "TAJMI3AT_aniscoupons_35659": "aniscoupons",
     "1005013126607681": "zedstoreonline",
     "TAJMI3AT_lodydeals_46912": "lodydeals",
-    "1005007398627941": "zedstoreonline",
+    "1005007398627941": "aniscoupons",
     "1005006860970176": "zedstoreonline",
     "1005011859459973": "aniscoupons",
     "TAJMI3AT_aniscoupons_35676": "aniscoupons",
@@ -54297,6 +54317,11 @@
         "channel": "zedstoreonline",
         "ts": 1797111306.3284018,
         "price": 10.2
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1797153434.9040017,
+        "price": 10.26
       }
     ],
     "1005007096763939": [
@@ -54332,6 +54357,13 @@
         "channel": "zedstoreonline",
         "ts": 1797153068.6406136,
         "price": 111.5
+      }
+    ],
+    "1005012285327063": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1797153427.462589,
+        "price": 11.2
       }
     ]
   },
