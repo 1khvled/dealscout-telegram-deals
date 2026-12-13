@@ -22,14 +22,14 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 380,
-      "published": 340,
+      "seen": 381,
+      "published": 341,
       "skipped": 0,
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 926,
-      "published": 728,
+      "seen": 927,
+      "published": 729,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1174,
-      "published": 1071,
+      "seen": 1176,
+      "published": 1073,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -965,7 +965,6 @@
     ],
     "1005009390995992": [
       29.33,
-      29.33,
       27.0,
       27.59,
       27.59,
@@ -973,7 +972,8 @@
       27.59,
       27.1,
       27.36,
-      27.3
+      27.3,
+      27.36
     ],
     "1005008913425060": [
       59.1
@@ -1656,6 +1656,7 @@
       26.6,
       26.6,
       25.02,
+      24.9,
       24.9,
       24.9,
       24.9
@@ -2612,31 +2613,15 @@
     ]
   },
   "counters": {
-    "scored": 3023,
-    "verdict_publish": 2923,
+    "scored": 3025,
+    "verdict_publish": 2925,
     "verdict_hold": 99,
     "verdict_skip": 1,
-    "published": 2594,
+    "published": 2596,
     "skipped": 0
   },
-  "score_sum": 223000.48,
+  "score_sum": 223145.54,
   "recent_decisions": [
-    {
-      "ts": 1796728269,
-      "channel": "aniscoupons",
-      "category": "phones",
-      "product_id": "1005013485724377",
-      "score": 51.59,
-      "verdict": "hold"
-    },
-    {
-      "ts": 1796728460,
-      "channel": "aniscoupons",
-      "category": "phones",
-      "product_id": "1005012398164621",
-      "score": 70.75,
-      "verdict": "publish"
-    },
     {
       "ts": 1796730423,
       "channel": "zedstoreonline",
@@ -4220,7 +4205,23 @@
       "product_id": "1005011778329608",
       "score": 75.34,
       "verdict": "publish"
+    },
+    {
+      "ts": 1797151809,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005009390995992",
+      "score": 74.47,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1797151819,
+      "channel": "zedstoreonline",
+      "category": "other",
+      "product_id": "1005012374298987",
+      "score": 70.59,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1797151631.6455038
+  "updated_at": 1797151822.758972
 }
