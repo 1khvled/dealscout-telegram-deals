@@ -1573,7 +1573,7 @@
     "1005006990064696": 1796133193.5466998,
     "1005013254642366": 1796725035.025836,
     "1005012725188908": 1793467076.3852122,
-    "1005013224329670": 1796660232.662139,
+    "1005013224329670": 1797162069.895053,
     "1005010039614599": 1796290869.8648849,
     "1005004828097942": 1793380362.9885337,
     "1005006495503659": 1796315196.9192488,
@@ -4591,7 +4591,7 @@
     "Baseus 20W PD Charger": 1794861693.0207138,
     "Realme Neo 8  12/256GB": 1793569553.2022223,
     "Blackview MEGA 5 AI 8/256GB": 1793569904.419889,
-    "Anker Nano Smart Display 45W": 1796660232.662139,
+    "Anker Nano Smart Display 45W": 1797162069.895053,
     "Zeblaze Btalk 4 Pro": 1796234212.1748636,
     "Anker Soundcore 2": 1793571013.3288968,
     "MACHENIKE G5Pro Max SE": 1793571550.5645735,
@@ -5525,7 +5525,6 @@
     "AMD RYZEN 7 5700X": 1797153071.8585238
   },
   "published_post_keys": [
-    "lodydeals:47024",
     "zedstoreonline:40879",
     "lodydeals:47025",
     "zedstoreonline:40880",
@@ -6524,19 +6523,20 @@
     "zedstoreonline:41647",
     "zedstoreonline:41649",
     "zedstoreonline:41650",
-    "aniscoupons:36754"
+    "aniscoupons:36754",
+    "lodydeals:47299"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797153437.8264532,
+  "last_run_time": 1797162069.895053,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6258,
       "last_check_time": 1797078732.630773
     },
     "lodydeals": {
-      "last_message_id": 47298,
-      "last_check_time": 1797151815.7712588
+      "last_message_id": 47299,
+      "last_check_time": 1797162072.0567834
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6892,7 +6892,7 @@
     "1005006990064696": 42.1,
     "1005013254642366": 23.51,
     "1005012725188908": 35.4,
-    "1005013224329670": 19.6,
+    "1005013224329670": 20.5,
     "1005010039614599": 43.24,
     "1005004828097942": 58.4,
     "1005006495503659": 27.41,
@@ -49132,6 +49132,16 @@
       "price": 10.26,
       "timestamp": 1797153437.8264532,
       "status": "ACTIVE"
+    },
+    "lodydeals:47299": {
+      "channel_msg_id": 5159,
+      "product_id": "1005013224329670",
+      "title": "Anker Nano Smart Display 45W",
+      "channel": "lodydeals",
+      "source_msg_id": 47299,
+      "price": 20.5,
+      "timestamp": 1797162069.895053,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49140,17 +49150,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797153441.570484,
+    "last_deal_post_time": 1797162076.71026,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797161891.827303,
+    "last_sweep_time": 1797162086.1381228,
     "last_sweep_times": {
-      "algeria": 1797161887.0081832,
-      "france": 1797161891.827303
+      "algeria": 1797162076.6458783,
+      "france": 1797162086.1381228
     },
     "last_deal_post_times": {
-      "algeria": 1797153441.570484
+      "algeria": 1797162076.71026
     }
   },
   "last_coin_reminder_time": 1797113452.6850462,
@@ -54364,6 +54374,13 @@
         "channel": "aniscoupons",
         "ts": 1797157209.709569,
         "price": 11.22
+      }
+    ],
+    "1005013224329670": [
+      {
+        "channel": "lodydeals",
+        "ts": 1797162066.570806,
+        "price": 20.5
       }
     ]
   },
