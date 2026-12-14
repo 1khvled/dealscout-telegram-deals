@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 384,
-      "published": 344,
+      "seen": 386,
+      "published": 346,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -72,14 +72,14 @@
       "ewma": 0.9994
     },
     "home": {
-      "seen": 167,
-      "published": 159,
+      "seen": 168,
+      "published": 160,
       "skipped": 0,
       "ewma": 0.9994
     },
     "accessories": {
-      "seen": 125,
-      "published": 110,
+      "seen": 126,
+      "published": 111,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,21 +91,6 @@
     }
   },
   "product_prices": {
-    "1005010706590867": [
-      16.1,
-      16.0,
-      16.1,
-      16.0,
-      16.1,
-      16.1,
-      16.1,
-      16.1,
-      10.1,
-      16.1
-    ],
-    "1005008248133489": [
-      15.61
-    ],
     "1005013525374520": [
       68.85
     ],
@@ -2604,34 +2589,24 @@
     ],
     "1005008637113849": [
       29.9
+    ],
+    "1005009391458996": [
+      5.59
+    ],
+    "1005007627500007": [
+      3.6
     ]
   },
   "counters": {
-    "scored": 3035,
-    "verdict_publish": 2935,
+    "scored": 3037,
+    "verdict_publish": 2937,
     "verdict_hold": 99,
     "verdict_skip": 1,
-    "published": 2606,
+    "published": 2608,
     "skipped": 0
   },
-  "score_sum": 223889.39,
+  "score_sum": 224051.67,
   "recent_decisions": [
-    {
-      "ts": 1796740508,
-      "channel": "aniscoupons",
-      "category": "pc",
-      "product_id": "1005009260763251",
-      "score": 86.55,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796740684,
-      "channel": "zedstoreonline",
-      "category": "phones",
-      "product_id": "1005003156756854",
-      "score": 77.77,
-      "verdict": "publish"
-    },
     {
       "ts": 1796740692,
       "channel": "aniscoupons",
@@ -4215,7 +4190,23 @@
       "product_id": "1005009319376059",
       "score": 66.52,
       "verdict": "publish"
+    },
+    {
+      "ts": 1797285896,
+      "channel": "lodydeals",
+      "category": "home",
+      "product_id": "1005009391458996",
+      "score": 77.37,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1797285904,
+      "channel": "lodydeals",
+      "category": "accessories",
+      "product_id": "1005007627500007",
+      "score": 84.91,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1797210857.5591302
+  "updated_at": 1797285908.2994401
 }
