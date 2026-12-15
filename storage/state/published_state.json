@@ -1728,7 +1728,7 @@
     "1005013438789813": 1793569553.2022223,
     "1005012823102793": 1793569904.419889,
     "1005012773302941": 1796234212.1748636,
-    "1005008430147176": 1796726470.416973,
+    "1005008430147176": 1797359545.9378514,
     "1005011742851856": 1796743765.8050785,
     "1005006304425302": 1793656107.995781,
     "1005010487426245": 1793573558.2913802,
@@ -5378,7 +5378,7 @@
     "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي": 1796056484.285143,
     "Lenovo Legion Y70 2026 Gaming 12/512": 1796057589.526915,
     "مقياس حرارة ذكي مزوّد بمسبار معدني يُستخدم لقياس درجة الحرارة": 1796058686.1380436,
-    "MACHENIKE G1 Wireless": 1796726470.416973,
+    "MACHENIKE G1 Wireless": 1797359545.9378514,
     "ساعة من علامة VA VA VOOM⌚": 1796062564.4370735,
     "سماعات احترافية مخصصة للاستماع الدقيق ومراقبة الصوت أثناء": 1796064199.4946666,
     "POEDAGAR 785    5.4": 1796066787.1772182,
@@ -5557,7 +5557,6 @@
     "HONOR CHOICE Watch 2 Pro": 1797324792.640707
   },
   "published_post_keys": [
-    "aniscoupons:35913",
     "zedstoreonline:40897",
     "aniscoupons:35915",
     "zedstoreonline:40898",
@@ -6556,19 +6555,20 @@
     "aniscoupons:36767",
     "aniscoupons:36768",
     "zedstoreonline:41664",
-    "aniscoupons:36769"
+    "aniscoupons:36769",
+    "lodydeals:47310"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797355578.600266,
+  "last_run_time": 1797359545.9378514,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
       "last_check_time": 1797196441.175909
     },
     "lodydeals": {
-      "last_message_id": 47309,
-      "last_check_time": 1797358441.912617
+      "last_message_id": 47310,
+      "last_check_time": 1797359550.965819
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7067,7 +7067,7 @@
     "1005013438789813": 408.02,
     "1005012823102793": 226.25,
     "1005012773302941": 15.5,
-    "1005008430147176": 21.1,
+    "1005008430147176": 22.3,
     "1005011742851856": 5.2,
     "1005006304425302": 2.24,
     "1005010487426245": 7.74,
@@ -49394,6 +49394,16 @@
       "price": 2.5,
       "timestamp": 1797355578.600266,
       "status": "ACTIVE"
+    },
+    "lodydeals:47310": {
+      "channel_msg_id": 5187,
+      "product_id": "1005008430147176",
+      "title": "MACHENIKE G1 Wireless",
+      "channel": "lodydeals",
+      "source_msg_id": 47310,
+      "price": 22.3,
+      "timestamp": 1797359545.9378514,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49402,17 +49412,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797355583.9772737,
+    "last_deal_post_time": 1797359560.1630576,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797359369.6952307,
+    "last_sweep_time": 1797359578.56313,
     "last_sweep_times": {
-      "algeria": 1797359350.2706695,
-      "france": 1797359369.6952307
+      "algeria": 1797359560.109641,
+      "france": 1797359578.56313
     },
     "last_deal_post_times": {
-      "algeria": 1797355583.9772737
+      "algeria": 1797359560.1630576
     }
   },
   "last_coin_reminder_time": 1797298857.6860929,
@@ -49989,7 +49999,7 @@
     "1005013438789813": "lodydeals",
     "1005012823102793": "lodydeals",
     "1005012773302941": "aniscoupons",
-    "1005008430147176": "aniscoupons",
+    "1005008430147176": "lodydeals",
     "1005011742851856": "zedstoreonline",
     "1005006304425302": "lodydeals",
     "1005010487426245": "lodydeals",
@@ -52018,7 +52028,7 @@
     "ساعة POEDAGAR رجالية بتصميم أنيق حزام جلدي": "zedstoreonline",
     "Lenovo Legion Y70 2026 Gaming 12/512": "zedstoreonline",
     "مقياس حرارة ذكي مزوّد بمسبار معدني يُستخدم لقياس درجة الحرارة": "zedstoreonline",
-    "MACHENIKE G1 Wireless": "aniscoupons",
+    "MACHENIKE G1 Wireless": "lodydeals",
     "ساعة من علامة VA VA VOOM⌚": "bnddeals",
     "سماعات احترافية مخصصة للاستماع الدقيق ومراقبة الصوت أثناء": "zedstoreonline",
     "POEDAGAR 785    5.4": "zedstoreonline",
@@ -54638,6 +54648,13 @@
         "channel": "lodydeals",
         "ts": 1797358441.7308965,
         "price": 2.51
+      }
+    ],
+    "1005008430147176": [
+      {
+        "channel": "lodydeals",
+        "ts": 1797359540.3787374,
+        "price": 22.3
       }
     ]
   },
