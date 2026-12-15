@@ -2001,7 +2001,7 @@
     "1005010376374580": 1796064382.4929078,
     "1005010239860751": 1794689616.7178488,
     "1005009278862695": 1796120584.1914723,
-    "1005013005786079": 1797070457.0544896,
+    "1005013005786079": 1797323179.9172614,
     "1005008627811107": 1795863778.4593413,
     "1005012892577195": 1794732862.0085351,
     "1005012594430190": 1795690585.1949098,
@@ -5028,7 +5028,7 @@
     "FIFINE Wireless Lavalier Recording Microphone": 1795883416.4245892,
     "MCHOSE A7 V2 Ultra Gaming Mouse": 1794684619.3058665,
     "NETUM XL-P801 Thermal A4 Printer": 1795950954.8752778,
-    "Nothing Buds 2 Neo": 1796892794.7170527,
+    "Nothing Buds 2 Neo": 1797323179.9172614,
     "مقبس SONOFF ذكي بقوة 16A يتيح تشغيل وإيقاف الأجهزة الكهربائية عن": 1794689616.7178488,
     "Anker Soundcore P30i ANC": 1795249198.9372864,
     "Anker 735 GaN 3 Port 65W": 1795022632.7994065,
@@ -5551,7 +5551,6 @@
     "شوية كوبونات تاع جبر الخواطر برك احجزوهم في طريقكم :": 1797321905.3292875
   },
   "published_post_keys": [
-    "zedstoreonline:40891",
     "zedstoreonline:40892",
     "zedstoreonline:40893",
     "aniscoupons:35911",
@@ -6550,11 +6549,12 @@
     "zedstoreonline:41654",
     "lodydeals:47306",
     "lodydeals:47307",
-    "aniscoupons:36763"
+    "aniscoupons:36763",
+    "aniscoupons:36764"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797321905.3292875,
+  "last_run_time": 1797323179.9172614,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
@@ -6585,8 +6585,8 @@
       "last_check_time": 1797213540.5832927
     },
     "aniscoupons": {
-      "last_message_id": 36763,
-      "last_check_time": 1797321905.5997622
+      "last_message_id": 36764,
+      "last_check_time": 1797323182.0343525
     },
     "bnddeals": {
       "last_message_id": 51569,
@@ -7307,7 +7307,7 @@
     "1005010376374580": 21.1,
     "1005010239860751": 4.8,
     "1005009278862695": 31.0,
-    "1005013005786079": 19.29,
+    "1005013005786079": 21.29,
     "1005008627811107": 8.52,
     "1005012892577195": 16.27,
     "1005012594430190": 3.0,
@@ -49316,6 +49316,16 @@
       "price": null,
       "timestamp": 1797321905.3292875,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36764": {
+      "channel_msg_id": 5177,
+      "product_id": "1005013005786079",
+      "title": "Nothing Buds 2 Neo",
+      "channel": "aniscoupons",
+      "source_msg_id": 36764,
+      "price": 21.29,
+      "timestamp": 1797323179.9172614,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49324,17 +49334,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797321906.8659363,
+    "last_deal_post_time": 1797323183.5212708,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797322995.7766385,
+    "last_sweep_time": 1797323193.5178995,
     "last_sweep_times": {
-      "algeria": 1797322990.3415868,
-      "france": 1797322995.7766385
+      "algeria": 1797323183.4699917,
+      "france": 1797323193.5178995
     },
     "last_deal_post_times": {
-      "algeria": 1797321906.8659363
+      "algeria": 1797323183.5212708
     }
   },
   "last_coin_reminder_time": 1797298857.6860929,
@@ -50169,7 +50179,7 @@
     "1005010376374580": "zedstoreonline",
     "1005010239860751": "zedstoreonline",
     "1005009278862695": "bnddeals",
-    "1005013005786079": "lodydeals",
+    "1005013005786079": "aniscoupons",
     "1005008627811107": "ecksdeal",
     "1005012892577195": "lodydeals",
     "1005012594430190": "bnddeals",
@@ -54513,25 +54523,11 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005008637113849": [
-      {
-        "channel": "bnddeals",
-        "ts": 1797172688.0655627,
-        "price": 29.9
-      }
-    ],
-    "1005007916078341": [
+    "1005013005786079": [
       {
         "channel": "aniscoupons",
-        "ts": 1797180783.9171338,
-        "price": 52.6
-      }
-    ],
-    "1005009319376059": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1797210853.715229,
-        "price": 23.3
+        "ts": 1797323175.8828886,
+        "price": 21.29
       }
     ]
   },
