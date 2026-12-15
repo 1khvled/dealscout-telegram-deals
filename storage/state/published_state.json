@@ -2115,7 +2115,7 @@
     "1005013519635614": 1795546736.9831076,
     "33061115247": 1795547454.3449724,
     "1005012374298987": 1797151822.63263,
-    "1005013583987856": 1797066670.4122627,
+    "1005013583987856": 1797359731.802228,
     "1005013621783525": 1797066311.8429258,
     "1005010637751071": 1796644395.061923,
     "COUPONBULLETIN_zedstoreonline_40658": 1795561391.491517,
@@ -2203,7 +2203,7 @@
     "1005012370985425": 1795952240.3391898,
     "1005011796602981": 1795892587.348878,
     "TAJMI3AT_aniscoupons_35952": 1795899555.7929502,
-    "1005011824838108": 1797013398.6353943,
+    "1005011824838108": 1797359720.218413,
     "1005013649231202": 1795948749.2091415,
     "1005013511170381": 1795950243.5708447,
     "1005013566265068": 1796071371.9603288,
@@ -5204,7 +5204,7 @@
     "Lefon F35 Wireless Mouse Vertical": 1795547454.3449724,
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
     "Velec Tv Box 4/32GB": 1797151822.63263,
-    "HONOR Watch X5 Play": 1797066670.4122627,
+    "HONOR Watch X5 Play": 1797359731.802228,
     "HONOR CHOICE Watch 6i": 1797066311.8429258,
     "Godox C01 Kit 2 Microphone Lavalier": 1796644395.061923,
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": 1795718888.2253578,
@@ -5536,7 +5536,7 @@
     "AMD RYZEN 5 5600": 1796922505.6723974,
     "WALRAM 2.5  sata 1TB": 1796997196.6663215,
     "Digital weight scale high-precision bathroom scale digital display": 1797355578.600266,
-    "Ajazz NJ08 PAW3311 DPI12800": 1797013398.6353943,
+    "Ajazz NJ08 PAW3311 DPI12800": 1797359720.218413,
     "WALRAM SSD SATA 1TB": 1797014836.8252912,
     "ADATA XPG  8GB×2 3200MHZ": 1797015380.1840813,
     "HONOR CHOICE X8i NC": 1797028693.794959,
@@ -5557,8 +5557,6 @@
     "HONOR CHOICE Watch 2 Pro": 1797324792.640707
   },
   "published_post_keys": [
-    "zedstoreonline:40897",
-    "aniscoupons:35915",
     "zedstoreonline:40898",
     "zedstoreonline:40899",
     "zedstoreonline:40900",
@@ -6556,19 +6554,21 @@
     "aniscoupons:36768",
     "zedstoreonline:41664",
     "aniscoupons:36769",
-    "lodydeals:47310"
+    "lodydeals:47310",
+    "lodydeals:47311",
+    "lodydeals:47312"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797359545.9378514,
+  "last_run_time": 1797359731.802228,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
       "last_check_time": 1797196441.175909
     },
     "lodydeals": {
-      "last_message_id": 47310,
-      "last_check_time": 1797359550.965819
+      "last_message_id": 47312,
+      "last_check_time": 1797359733.9516969
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7417,7 +7417,7 @@
     "1005013519635614": 273.26,
     "33061115247": 10.09,
     "1005012374298987": 24.9,
-    "1005013583987856": 19.18,
+    "1005013583987856": 19.2,
     "1005013621783525": 23.69,
     "1005010637751071": 25.9,
     "1005006678271047": 6.09,
@@ -49404,6 +49404,26 @@
       "price": 22.3,
       "timestamp": 1797359545.9378514,
       "status": "ACTIVE"
+    },
+    "lodydeals:47311": {
+      "channel_msg_id": 5188,
+      "product_id": "1005011824838108",
+      "title": "Ajazz NJ08 PAW3311 DPI12800",
+      "channel": "lodydeals",
+      "source_msg_id": 47311,
+      "price": 11.4,
+      "timestamp": 1797359720.218413,
+      "status": "ACTIVE"
+    },
+    "lodydeals:47312": {
+      "channel_msg_id": 5189,
+      "product_id": "1005013583987856",
+      "title": "HONOR Watch X5 Play",
+      "channel": "lodydeals",
+      "source_msg_id": 47312,
+      "price": 19.2,
+      "timestamp": 1797359731.802228,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49412,17 +49432,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797359560.1630576,
+    "last_deal_post_time": 1797359743.5733778,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797359578.56313,
+    "last_sweep_time": 1797359759.7454524,
     "last_sweep_times": {
-      "algeria": 1797359560.109641,
-      "france": 1797359578.56313
+      "algeria": 1797359743.5036182,
+      "france": 1797359759.7454524
     },
     "last_deal_post_times": {
-      "algeria": 1797359560.1630576
+      "algeria": 1797359743.5733778
     }
   },
   "last_coin_reminder_time": 1797298857.6860929,
@@ -50366,7 +50386,7 @@
     "1005013519635614": "aniscoupons",
     "33061115247": "lodydeals",
     "1005012374298987": "zedstoreonline",
-    "1005013583987856": "aniscoupons",
+    "1005013583987856": "lodydeals",
     "1005013621783525": "aniscoupons",
     "1005010637751071": "zedstoreonline",
     "COUPONBULLETIN_zedstoreonline_40658": "zedstoreonline",
@@ -51852,7 +51872,7 @@
     "Lefon F35 Wireless Mouse Vertical": "lodydeals",
     "SoundPEATS Space Hybrid ANC": "lodydeals",
     "Velec Tv Box 4/32GB": "zedstoreonline",
-    "HONOR Watch X5 Play": "aniscoupons",
+    "HONOR Watch X5 Play": "lodydeals",
     "HONOR CHOICE Watch 6i": "aniscoupons",
     "Godox C01 Kit 2 Microphone Lavalier": "zedstoreonline",
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": "zedstoreonline",
@@ -54655,6 +54675,20 @@
         "channel": "lodydeals",
         "ts": 1797359540.3787374,
         "price": 22.3
+      }
+    ],
+    "1005011824838108": [
+      {
+        "channel": "lodydeals",
+        "ts": 1797359706.8381753,
+        "price": 11.4
+      }
+    ],
+    "1005013583987856": [
+      {
+        "channel": "lodydeals",
+        "ts": 1797359724.6439645,
+        "price": 19.2
       }
     ]
   },
