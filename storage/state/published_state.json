@@ -1833,7 +1833,7 @@
     "9998887678": 1793967678.8184059,
     "9998887703": 1793967703.2348685,
     "1005008708333999": 1796326336.595812,
-    "1005012254132930": 1796820245.3399715,
+    "1005012254132930": 1797425961.772515,
     "1005013028124905": 1796054817.5490806,
     "1005012691642623": 1794074230.5173922,
     "1005010266233059": 1793977272.9654846,
@@ -5526,7 +5526,7 @@
     "KODAK USB 2.0 Type-C USB Flash Drive 64GB": 1796807117.5462205,
     "HAYLOU S30 ANC": 1796807480.4724915,
     "WALRAM SSD M2 256GB": 1796818093.7026434,
-    "HAYLOU Flowbuds N50": 1796820245.3399715,
+    "HAYLOU Flowbuds N50": 1797425961.772515,
     "EPOMAKER RT82 LCD Screen": 1796820616.2231624,
     "[World Premiere]Blackshark GS3 Smart Watch 1.43\"AMOLED Display 5ATM 21 Day": 1796827094.505507,
     "TOOCKI 30W CAR CHARGER": 1796834661.3725579,
@@ -5563,7 +5563,6 @@
     "HONOR CHOICE VZ Sport Mate": 1797423805.778481
   },
   "published_post_keys": [
-    "zedstoreonline:40903",
     "zedstoreonline:40904",
     "zedstoreonline:40905",
     "aniscoupons:35918",
@@ -6562,11 +6561,12 @@
     "aniscoupons:36772",
     "aniscoupons:36773",
     "aniscoupons:36775",
-    "aniscoupons:36776"
+    "aniscoupons:36776",
+    "bnddeals:51572"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797423988.2582655,
+  "last_run_time": 1797425961.772515,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
@@ -6601,8 +6601,8 @@
       "last_check_time": 1797423990.3909948
     },
     "bnddeals": {
-      "last_message_id": 51571,
-      "last_check_time": 1797425773.7023737
+      "last_message_id": 51572,
+      "last_check_time": 1797425963.9245355
     }
   },
   "published_product_prices": {
@@ -49481,6 +49481,16 @@
       "price": 10.7,
       "timestamp": 1797423988.2582655,
       "status": "ACTIVE"
+    },
+    "bnddeals:51572": {
+      "channel_msg_id": 5195,
+      "product_id": "1005012254132930",
+      "title": "HAYLOU Flowbuds N50",
+      "channel": "bnddeals",
+      "source_msg_id": 51572,
+      "price": 14.4,
+      "timestamp": 1797425961.772515,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49489,17 +49499,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797423992.1528623,
+    "last_deal_post_time": 1797425964.0630286,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797425781.6730926,
+    "last_sweep_time": 1797425969.599939,
     "last_sweep_times": {
-      "algeria": 1797425773.764587,
-      "france": 1797425781.6730926
+      "algeria": 1797425963.9944303,
+      "france": 1797425969.599939
     },
     "last_deal_post_times": {
-      "algeria": 1797423992.1528623
+      "algeria": 1797425964.0630286
     }
   },
   "last_coin_reminder_time": 1797298857.6860929,
@@ -54721,6 +54731,13 @@
         "channel": "bnddeals",
         "ts": 1797425773.4725857,
         "price": 10.4
+      }
+    ],
+    "1005012254132930": [
+      {
+        "channel": "bnddeals",
+        "ts": 1797425952.3231575,
+        "price": 14.4
       }
     ]
   },
