@@ -1736,7 +1736,7 @@
     "1005007171113381": 1793573945.0580306,
     "1005008144944225": 1793574309.4810557,
     "INDEX_ECKSDEAL_6008": 1793599383.3882716,
-    "1005012172791497": 1793993517.4065924,
+    "1005012172791497": 1797423437.4208329,
     "1005012479560861": 1793599553.1122265,
     "1005011867856141": 1793599912.232469,
     "1005006515379868": 1793600128.145566,
@@ -3955,7 +3955,8 @@
     "Netac SSD NVME M.23500MB/s 250GB",
     "Men's Watch Leisure",
     "شوية كوبونات تاع جبر الخواطر برك احجزوهم في طريقكم :",
-    "HONOR CHOICE Watch 2 Pro"
+    "HONOR CHOICE Watch 2 Pro",
+    "T1 Android TV Box"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5554,10 +5555,10 @@
     "Netac SSD NVME M.23500MB/s 250GB": 1797172691.1222763,
     "Men's Watch Leisure": 1797285900.160222,
     "شوية كوبونات تاع جبر الخواطر برك احجزوهم في طريقكم :": 1797321905.3292875,
-    "HONOR CHOICE Watch 2 Pro": 1797324792.640707
+    "HONOR CHOICE Watch 2 Pro": 1797324792.640707,
+    "T1 Android TV Box": 1797423437.4208329
   },
   "published_post_keys": [
-    "zedstoreonline:40900",
     "zedstoreonline:40901",
     "zedstoreonline:40902",
     "zedstoreonline:40903",
@@ -6556,11 +6557,12 @@
     "lodydeals:47311",
     "lodydeals:47312",
     "aniscoupons:36771",
-    "aniscoupons:36772"
+    "aniscoupons:36772",
+    "aniscoupons:36773"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797423081.2666013,
+  "last_run_time": 1797423437.4208329,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
@@ -6591,8 +6593,8 @@
       "last_check_time": 1797355758.646684
     },
     "aniscoupons": {
-      "last_message_id": 36772,
-      "last_check_time": 1797423083.4024618
+      "last_message_id": 36773,
+      "last_check_time": 1797423439.5384235
     },
     "bnddeals": {
       "last_message_id": 51569,
@@ -7074,7 +7076,7 @@
     "1005012865939059": 14.89,
     "1005007171113381": 8.44,
     "1005008144944225": 7.34,
-    "1005012172791497": 20.11,
+    "1005012172791497": 22.1,
     "1005012479560861": 12.98,
     "1005011867856141": 7.82,
     "1005006515379868": 9.37,
@@ -49444,6 +49446,16 @@
       "price": 11.22,
       "timestamp": 1797423081.2666013,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36773": {
+      "channel_msg_id": 5192,
+      "product_id": "1005012172791497",
+      "title": "T1 Android TV Box",
+      "channel": "aniscoupons",
+      "source_msg_id": 36773,
+      "price": 22.1,
+      "timestamp": 1797423437.4208329,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49452,17 +49464,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797423085.3250492,
+    "last_deal_post_time": 1797423441.0502503,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797423259.8370023,
+    "last_sweep_time": 1797423448.6378026,
     "last_sweep_times": {
-      "algeria": 1797423251.9239273,
-      "france": 1797423259.8370023
+      "algeria": 1797423440.9959319,
+      "france": 1797423448.6378026
     },
     "last_deal_post_times": {
-      "algeria": 1797423085.3250492
+      "algeria": 1797423441.0502503
     }
   },
   "last_coin_reminder_time": 1797298857.6860929,
@@ -50047,7 +50059,7 @@
     "1005007171113381": "lodydeals",
     "1005008144944225": "lodydeals",
     "INDEX_ECKSDEAL_6008": "ecksdeal",
-    "1005012172791497": "lodydeals",
+    "1005012172791497": "aniscoupons",
     "1005012479560861": "lodydeals",
     "TAJMI3A_PC_PARTS_1582": "dzaliexpress0",
     "1005011867856141": "lodydeals",
@@ -52244,7 +52256,8 @@
     "Netac SSD NVME M.23500MB/s 250GB": "bnddeals",
     "Men's Watch Leisure": "lodydeals",
     "شوية كوبونات تاع جبر الخواطر برك احجزوهم في طريقكم :": "aniscoupons",
-    "HONOR CHOICE Watch 2 Pro": "aniscoupons"
+    "HONOR CHOICE Watch 2 Pro": "aniscoupons",
+    "T1 Android TV Box": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -54657,6 +54670,13 @@
         "channel": "aniscoupons",
         "ts": 1797423073.9568663,
         "price": 11.22
+      }
+    ],
+    "1005012172791497": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797423429.7411532,
+        "price": 22.1
       }
     ]
   },
