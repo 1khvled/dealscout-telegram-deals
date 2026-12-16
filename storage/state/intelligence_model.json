@@ -40,8 +40,8 @@
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1444,
-      "published": 1318,
+      "seen": 1445,
+      "published": 1319,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 913,
-      "published": 684,
+      "seen": 914,
+      "published": 685,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,18 +91,6 @@
     }
   },
   "product_prices": {
-    "1005012773302941": [
-      17.8,
-      17.8,
-      17.3,
-      15.3,
-      9.8,
-      15.54,
-      15.5,
-      15.5,
-      15.5,
-      15.5
-    ],
     "1005012135177627": [
       177.87,
       177.8,
@@ -2595,26 +2583,21 @@
     ],
     "1005013394768852": [
       20.8
+    ],
+    "1005008684239370": [
+      10.7
     ]
   },
   "counters": {
-    "scored": 3051,
-    "verdict_publish": 2951,
+    "scored": 3052,
+    "verdict_publish": 2952,
     "verdict_hold": 99,
     "verdict_skip": 1,
-    "published": 2622,
+    "published": 2623,
     "skipped": 0
   },
-  "score_sum": 225200.31,
+  "score_sum": 225282.04,
   "recent_decisions": [
-    {
-      "ts": 1796755265,
-      "channel": "lodydeals",
-      "category": "accessories",
-      "product_id": "1005010044163415",
-      "score": 73.09,
-      "verdict": "publish"
-    },
     {
       "ts": 1796755639,
       "channel": "zedstoreonline",
@@ -4206,7 +4189,15 @@
       "product_id": "1005013394768852",
       "score": 83.5,
       "verdict": "publish"
+    },
+    {
+      "ts": 1797423974,
+      "channel": "aniscoupons",
+      "category": "phones",
+      "product_id": "1005008684239370",
+      "score": 81.73,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1797423805.891377
+  "updated_at": 1797423988.359569
 }
