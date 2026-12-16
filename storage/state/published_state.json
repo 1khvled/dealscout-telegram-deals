@@ -1263,7 +1263,7 @@
     "1005008901941749": 1796030412.7782784,
     "1005010178295650": 1793743848.9735239,
     "1005006861002512": 1791151259.5667012,
-    "1005012285327063": 1797153430.7697043,
+    "1005012285327063": 1797423081.2666013,
     "1005006581583862": 1797164584.8204849,
     "1005012816171978": 1792157876.0860639,
     "1005006248571160": 1791012946.4110153,
@@ -4054,7 +4054,7 @@
     "Attack Shark X1": 1790972445.6591878,
     "KUULAA USB C Cable": 1790973051.970508,
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": 1790974856.4783835,
-    "HAYLOU Watch Faro": 1797153430.7697043,
+    "HAYLOU Watch Faro": 1797423081.2666013,
     "HAYLOU S30": 1797164584.8204849,
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": 1790976654.120254,
     "VIVO Y600 Pro 8/128GB": 1793656161.7382708,
@@ -5557,7 +5557,6 @@
     "HONOR CHOICE Watch 2 Pro": 1797324792.640707
   },
   "published_post_keys": [
-    "zedstoreonline:40899",
     "zedstoreonline:40900",
     "zedstoreonline:40901",
     "zedstoreonline:40902",
@@ -6556,11 +6555,12 @@
     "lodydeals:47310",
     "lodydeals:47311",
     "lodydeals:47312",
-    "aniscoupons:36771"
+    "aniscoupons:36771",
+    "aniscoupons:36772"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797422900.3120482,
+  "last_run_time": 1797423081.2666013,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
@@ -6591,8 +6591,8 @@
       "last_check_time": 1797355758.646684
     },
     "aniscoupons": {
-      "last_message_id": 36771,
-      "last_check_time": 1797422902.475837
+      "last_message_id": 36772,
+      "last_check_time": 1797423083.4024618
     },
     "bnddeals": {
       "last_message_id": 51569,
@@ -6682,7 +6682,7 @@
     "1005012554205120": 7.22,
     "1005008901941749": 1.24,
     "1005006861002512": 13.56,
-    "1005012285327063": 11.2,
+    "1005012285327063": 11.22,
     "1005006581583862": 19.0,
     "1005012816171978": 274.46,
     "1005009834132291": 20.04,
@@ -49434,6 +49434,16 @@
       "price": 10.4,
       "timestamp": 1797422900.3120482,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36772": {
+      "channel_msg_id": 5191,
+      "product_id": "1005012285327063",
+      "title": "HAYLOU Watch Faro",
+      "channel": "aniscoupons",
+      "source_msg_id": 36772,
+      "price": 11.22,
+      "timestamp": 1797423081.2666013,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49442,17 +49452,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797422904.306694,
+    "last_deal_post_time": 1797423085.3250492,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797422914.2332695,
+    "last_sweep_time": 1797423098.0827105,
     "last_sweep_times": {
-      "algeria": 1797422904.2307122,
-      "france": 1797422914.2332695
+      "algeria": 1797423085.2504842,
+      "france": 1797423098.0827105
     },
     "last_deal_post_times": {
-      "algeria": 1797422904.306694
+      "algeria": 1797423085.3250492
     }
   },
   "last_coin_reminder_time": 1797298857.6860929,
@@ -49543,7 +49553,7 @@
     "1005008901941749": "lodydeals",
     "1005012881256093": "lodydeals",
     "1005006861002512": "lodydeals",
-    "1005012285327063": "zedstoreonline",
+    "1005012285327063": "aniscoupons",
     "1005006581583862": "aniscoupons",
     "1005012816171978": "lodydeals",
     "1005009834132291": "lodydeals",
@@ -50707,7 +50717,7 @@
     "KUULAA USB C Cable": "lodydeals",
     "Honor Watch X5i": "aniscoupons",
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": "bnddeals",
-    "HAYLOU Watch Faro": "zedstoreonline",
+    "HAYLOU Watch Faro": "aniscoupons",
     "HAYLOU S30": "aniscoupons",
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": "aniscoupons",
     "VIVO Y600 Pro 8/128GB": "lodydeals",
@@ -54640,6 +54650,13 @@
         "channel": "aniscoupons",
         "ts": 1797422893.2683241,
         "price": 10.4
+      }
+    ],
+    "1005012285327063": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797423073.9568663,
+        "price": 11.22
       }
     ]
   },
