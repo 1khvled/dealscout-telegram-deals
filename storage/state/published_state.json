@@ -1424,7 +1424,7 @@
     "9998883963": 1792073963.7339156,
     "1005010620269829": 1796064755.1910355,
     "9998886219": 1792086219.2668676,
-    "1005005875379717": 1797353073.9897752,
+    "1005005875379717": 1797456747.2922788,
     "9998887185": 1792087185.8637784,
     "9998888020": 1792098020.7307658,
     "9998888253": 1792098253.077623,
@@ -5029,7 +5029,7 @@
     "H20PRO TV Box 2/16GB": 1797151094.1515977,
     "DOOV R77 4G Touch (3/32GB)": 1794676338.751973,
     "Picun G1 Casque Gaming Sans Fil": 1794676695.2288063,
-    "Baseus GH02 Gaming Headphones": 1797094209.2399452,
+    "Baseus GH02 Gaming Headphones": 1797456747.2922788,
     "E-YOOSO X-39 USB Wired RGB Gaming Mouse": 1794748963.317494,
     "Ajazz AHW10 Head-mounted Wired Gaming": 1794735719.2115917,
     "AJAZZ AJ179 PRO PAW3395 Wireless Gaming Mouse with RGB Charging Base": 1794677812.6238942,
@@ -5567,7 +5567,6 @@
     "خيار قطعتان كما في الصورة": 1797426502.326145
   },
   "published_post_keys": [
-    "aniscoupons:35920",
     "aniscoupons:35922",
     "zedstoreonline:40907",
     "aniscoupons:35923",
@@ -6566,11 +6565,12 @@
     "bnddeals:51572",
     "bnddeals:51573",
     "bnddeals:51575",
-    "aniscoupons:36777"
+    "aniscoupons:36777",
+    "aniscoupons:36778"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797447938.6364505,
+  "last_run_time": 1797456747.2922788,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
@@ -6601,8 +6601,8 @@
       "last_check_time": 1797429200.394956
     },
     "aniscoupons": {
-      "last_message_id": 36777,
-      "last_check_time": 1797447940.8057294
+      "last_message_id": 36778,
+      "last_check_time": 1797456749.4101276
     },
     "bnddeals": {
       "last_message_id": 51575,
@@ -49526,6 +49526,16 @@
       "price": 7.5,
       "timestamp": 1797447938.6364505,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36778": {
+      "channel_msg_id": 5199,
+      "product_id": "1005005875379717",
+      "title": "Baseus GH02 Gaming Headphones",
+      "channel": "aniscoupons",
+      "source_msg_id": 36778,
+      "price": 27.9,
+      "timestamp": 1797456747.2922788,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49534,17 +49544,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797447945.8575852,
+    "last_deal_post_time": 1797456750.7291987,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797456548.2483473,
+    "last_sweep_time": 1797456755.6100204,
     "last_sweep_times": {
-      "algeria": 1797456544.2795424,
-      "france": 1797456548.2483473
+      "algeria": 1797456750.6773455,
+      "france": 1797456755.6100204
     },
     "last_deal_post_times": {
-      "algeria": 1797447945.8575852
+      "algeria": 1797456750.7291987
     }
   },
   "last_coin_reminder_time": 1797298857.6860929,
@@ -49809,7 +49819,7 @@
     "1005010620269829": "zedstoreonline",
     "1005010149868688": "aniscoupons",
     "9998886219": "test_channel",
-    "1005005875379717": "zedstoreonline",
+    "1005005875379717": "aniscoupons",
     "9998887185": "test_channel",
     "1005013137396211": "bnddeals",
     "1005012575455222": "bnddeals",
@@ -54804,6 +54814,13 @@
         "channel": "aniscoupons",
         "ts": 1797447922.463629,
         "price": 7.5
+      }
+    ],
+    "1005005875379717": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797456739.8525221,
+        "price": 27.9
       }
     ]
   },
