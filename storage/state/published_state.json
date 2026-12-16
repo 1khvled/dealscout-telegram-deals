@@ -1447,7 +1447,7 @@
     "9998882360": 1792162360.6633363,
     "9998882475": 1793282475.663889,
     "9998882568": 1792162568.078144,
-    "1005010369693975": 1796804422.1525888,
+    "1005010369693975": 1797426133.2704682,
     "1005006442452857": 1792166326.0335298,
     "9998886462": 1792166462.200491,
     "1005009948598802": 1793500786.1935658,
@@ -5521,7 +5521,7 @@
     "HAYLOU Flowbuds N55 ANC": 1796769854.5366693,
     "📣 تجميعة عروض منتجات HAYLOU .": 1797031212.766038,
     "WALRAM M.2 SSD NVMe 256GB": 1797210857.4347997,
-    "🔝سماعات ذات جودة عالية مزودة ب 6 ميكرفون لمكالمات أكثر نقاوة": 1796804422.1525888,
+    "🔝سماعات ذات جودة عالية مزودة ب 6 ميكرفون لمكالمات أكثر نقاوة": 1797426133.2704682,
     "KODAK USB 3.1 Type-C USB Flash Drive 64GB": 1796896933.2459524,
     "KODAK USB 2.0 Type-C USB Flash Drive 64GB": 1796807117.5462205,
     "HAYLOU S30 ANC": 1796807480.4724915,
@@ -5563,7 +5563,6 @@
     "HONOR CHOICE VZ Sport Mate": 1797423805.778481
   },
   "published_post_keys": [
-    "zedstoreonline:40904",
     "zedstoreonline:40905",
     "aniscoupons:35918",
     "aniscoupons:35920",
@@ -6562,11 +6561,12 @@
     "aniscoupons:36773",
     "aniscoupons:36775",
     "aniscoupons:36776",
-    "bnddeals:51572"
+    "bnddeals:51572",
+    "bnddeals:51573"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797425961.772515,
+  "last_run_time": 1797426133.2704682,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
@@ -6601,8 +6601,8 @@
       "last_check_time": 1797423990.3909948
     },
     "bnddeals": {
-      "last_message_id": 51572,
-      "last_check_time": 1797425963.9245355
+      "last_message_id": 51574,
+      "last_check_time": 1797426138.1766276
     }
   },
   "published_product_prices": {
@@ -6834,7 +6834,7 @@
     "1005012671337268": 4.02,
     "1005012331836106": 268.0,
     "1005007760080474": 75.0,
-    "1005010369693975": 10.6,
+    "1005010369693975": 10.0,
     "1005006442452857": 24.7,
     "1005012751475098": 2.28,
     "1005012545304504": 123.1,
@@ -49491,6 +49491,16 @@
       "price": 14.4,
       "timestamp": 1797425961.772515,
       "status": "ACTIVE"
+    },
+    "bnddeals:51573": {
+      "channel_msg_id": 5196,
+      "product_id": "1005010369693975",
+      "title": "🔝سماعات ذات جودة عالية مزودة ب 6 ميكرفون لمكالمات أكثر نقاوة",
+      "channel": "bnddeals",
+      "source_msg_id": 51573,
+      "price": 10.0,
+      "timestamp": 1797426133.2704682,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49499,17 +49509,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797425964.0630286,
+    "last_deal_post_time": 1797426138.2742186,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797425969.599939,
+    "last_sweep_time": 1797426147.6323156,
     "last_sweep_times": {
-      "algeria": 1797425963.9944303,
-      "france": 1797425969.599939
+      "algeria": 1797426138.2260444,
+      "france": 1797426147.6323156
     },
     "last_deal_post_times": {
-      "algeria": 1797425964.0630286
+      "algeria": 1797426138.2742186
     }
   },
   "last_coin_reminder_time": 1797298857.6860929,
@@ -53097,7 +53107,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:47050",
     "lodydeals:47051",
     "ecksdeal:6187",
     "aniscoupons:36044",
@@ -54096,7 +54105,8 @@
     "aniscoupons:36770",
     "aniscoupons:36774",
     "bnddeals:51570",
-    "bnddeals:51571"
+    "bnddeals:51571",
+    "bnddeals:51574"
   ],
   "last_france_cross_promo_time": 1797298858.5071137,
   "next_france_cross_promo_interval_seconds": 324226,
@@ -54707,6 +54717,11 @@
         "channel": "aniscoupons",
         "ts": 1797423073.9568663,
         "price": 11.22
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1797426137.9936554,
+        "price": 11.22
       }
     ],
     "1005012172791497": [
@@ -54738,6 +54753,13 @@
         "channel": "bnddeals",
         "ts": 1797425952.3231575,
         "price": 14.4
+      }
+    ],
+    "1005010369693975": [
+      {
+        "channel": "bnddeals",
+        "ts": 1797426127.7329504,
+        "price": 10.0
       }
     ]
   },
