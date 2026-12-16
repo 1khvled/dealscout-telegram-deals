@@ -2133,7 +2133,7 @@
     "TAJMI3AT_aniscoupons_35659": 1795651154.4471684,
     "1005013126607681": 1795651532.6317441,
     "TAJMI3AT_lodydeals_46912": 1795687609.2309065,
-    "1005007398627941": 1797153437.8264532,
+    "1005007398627941": 1797422900.3120482,
     "1005006860970176": 1795687649.9178689,
     "1005011859459973": 1795688271.3921025,
     "TAJMI3AT_aniscoupons_35676": 1795689543.3716838,
@@ -4897,7 +4897,7 @@
     "AULA WIN68 HE Gaming Mechanical Keyboard": 1794312953.1830955,
     "CMF Buds 2a ANC -42dB  السعر: 11.7": 1794312964.1163073,
     "MACHENIKE G1 Wireless Gaming Controller": 1796031332.4512954,
-    "HAYLOU Mori Pro": 1797153437.8264532,
+    "HAYLOU Mori Pro": 1797422900.3120482,
     "KOOTION SATA3 SSD 128GB": 1796711536.417154,
     "Inphic YuanChuang Cyber Gaming Mouse": 1794320674.833981,
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": 1794331533.1223195,
@@ -5557,7 +5557,6 @@
     "HONOR CHOICE Watch 2 Pro": 1797324792.640707
   },
   "published_post_keys": [
-    "zedstoreonline:40898",
     "zedstoreonline:40899",
     "zedstoreonline:40900",
     "zedstoreonline:40901",
@@ -6556,11 +6555,12 @@
     "aniscoupons:36769",
     "lodydeals:47310",
     "lodydeals:47311",
-    "lodydeals:47312"
+    "lodydeals:47312",
+    "aniscoupons:36771"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797359731.802228,
+  "last_run_time": 1797422900.3120482,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
@@ -6591,8 +6591,8 @@
       "last_check_time": 1797355758.646684
     },
     "aniscoupons": {
-      "last_message_id": 36770,
-      "last_check_time": 1797361338.907128
+      "last_message_id": 36771,
+      "last_check_time": 1797422902.475837
     },
     "bnddeals": {
       "last_message_id": 51569,
@@ -7428,7 +7428,7 @@
     "1005013311318316": 20.79,
     "1005013511994544": 249.4,
     "1005013126607681": 24.5,
-    "1005007398627941": 10.26,
+    "1005007398627941": 10.4,
     "1005006860970176": 18.7,
     "1005011859459973": 30.0,
     "1005004504846008": 49.0,
@@ -49424,6 +49424,16 @@
       "price": 19.2,
       "timestamp": 1797359731.802228,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36771": {
+      "channel_msg_id": 5190,
+      "product_id": "1005007398627941",
+      "title": "HAYLOU Mori Pro",
+      "channel": "aniscoupons",
+      "source_msg_id": 36771,
+      "price": 10.4,
+      "timestamp": 1797422900.3120482,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49432,17 +49442,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797359743.5733778,
+    "last_deal_post_time": 1797422904.306694,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797422732.6491616,
+    "last_sweep_time": 1797422914.2332695,
     "last_sweep_times": {
-      "algeria": 1797422714.685789,
-      "france": 1797422732.6491616
+      "algeria": 1797422904.2307122,
+      "france": 1797422914.2332695
     },
     "last_deal_post_times": {
-      "algeria": 1797359743.5733778
+      "algeria": 1797422904.306694
     }
   },
   "last_coin_reminder_time": 1797298857.6860929,
@@ -54625,70 +54635,11 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005013005786079": [
+    "1005007398627941": [
       {
         "channel": "aniscoupons",
-        "ts": 1797323175.8828886,
-        "price": 21.29
-      }
-    ],
-    "1005007916078341": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797323526.845611,
-        "price": 54.6
-      }
-    ],
-    "1005013319158763": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797324071.9598377,
-        "price": 105.8
-      }
-    ],
-    "1005005875379717": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1797353061.7325585,
-        "price": 27.9
-      }
-    ],
-    "1005013497504096": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797355573.3570006,
-        "price": 2.5
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1797355758.4187438,
-        "price": 2.5
-      },
-      {
-        "channel": "lodydeals",
-        "ts": 1797358441.7308965,
-        "price": 2.51
-      }
-    ],
-    "1005008430147176": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797359540.3787374,
-        "price": 22.3
-      }
-    ],
-    "1005011824838108": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797359706.8381753,
-        "price": 11.4
-      }
-    ],
-    "1005013583987856": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797359724.6439645,
-        "price": 19.2
+        "ts": 1797422893.2683241,
+        "price": 10.4
       }
     ]
   },
