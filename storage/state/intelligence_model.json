@@ -34,8 +34,8 @@
       "ewma": 0.9994
     },
     "bnddeals": {
-      "seen": 170,
-      "published": 108,
+      "seen": 171,
+      "published": 109,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1190,
-      "published": 1087,
+      "seen": 1191,
+      "published": 1088,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,17 +91,6 @@
     }
   },
   "product_prices": {
-    "1005012135177627": [
-      177.87,
-      177.8,
-      177.8,
-      177.8,
-      177.9,
-      177.9,
-      177.9,
-      177.9,
-      177.9
-    ],
     "1005007822635375": [
       20.6,
       20.3,
@@ -2587,26 +2576,21 @@
     ],
     "1005008684239370": [
       10.7
+    ],
+    "1005011748466156": [
+      6.9
     ]
   },
   "counters": {
-    "scored": 3054,
-    "verdict_publish": 2954,
+    "scored": 3055,
+    "verdict_publish": 2955,
     "verdict_hold": 99,
     "verdict_skip": 1,
-    "published": 2625,
+    "published": 2626,
     "skipped": 0
   },
-  "score_sum": 225448.9,
+  "score_sum": 225529.94,
   "recent_decisions": [
-    {
-      "ts": 1796758145,
-      "channel": "aniscoupons",
-      "category": "home",
-      "product_id": "1005007916078341",
-      "score": 72.8,
-      "verdict": "publish"
-    },
     {
       "ts": 1796758690,
       "channel": "aniscoupons",
@@ -4198,7 +4182,15 @@
       "product_id": "1005010369693975",
       "score": 85.49,
       "verdict": "publish"
+    },
+    {
+      "ts": 1797426496,
+      "channel": "bnddeals",
+      "category": "other",
+      "product_id": "1005011748466156",
+      "score": 81.04,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1797426133.34847
+  "updated_at": 1797426502.4296277
 }
