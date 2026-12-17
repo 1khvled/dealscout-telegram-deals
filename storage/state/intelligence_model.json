@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 392,
-      "published": 352,
+      "seen": 394,
+      "published": 354,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -72,8 +72,8 @@
       "ewma": 0.9994
     },
     "home": {
-      "seen": 172,
-      "published": 164,
+      "seen": 174,
+      "published": 166,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,13 +91,6 @@
     }
   },
   "product_prices": {
-    "1005013089015192": [
-      261.9,
-      261.9,
-      261.9,
-      261.9,
-      264.6
-    ],
     "1005012484784752": [
       98.7,
       98.7,
@@ -2545,7 +2538,8 @@
       5.7
     ],
     "1005013685013601": [
-      15.0
+      15.0,
+      15.25
     ],
     "1005011903899006": [
       5.0
@@ -2558,34 +2552,21 @@
     ],
     "1005013798704715": [
       7.22
+    ],
+    "1005013759612613": [
+      6.65
     ]
   },
   "counters": {
-    "scored": 3065,
-    "verdict_publish": 2965,
+    "scored": 3067,
+    "verdict_publish": 2967,
     "verdict_hold": 99,
     "verdict_skip": 1,
-    "published": 2636,
+    "published": 2638,
     "skipped": 0
   },
-  "score_sum": 226346.31,
+  "score_sum": 226501.5,
   "recent_decisions": [
-    {
-      "ts": 1796767145,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005006581583862",
-      "score": 80.59,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796767688,
-      "channel": "lodydeals",
-      "category": "home",
-      "product_id": "1005010470699571",
-      "score": 76.17,
-      "verdict": "publish"
-    },
     {
       "ts": 1796768043,
       "channel": "lodydeals",
@@ -4169,7 +4150,23 @@
       "product_id": "1005013798704715",
       "score": 82.17,
       "verdict": "publish"
+    },
+    {
+      "ts": 1797518850,
+      "channel": "lodydeals",
+      "category": "home",
+      "product_id": "1005013759612613",
+      "score": 77.9,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1797518867,
+      "channel": "lodydeals",
+      "category": "home",
+      "product_id": "1005013685013601",
+      "score": 77.29,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1797518660.2539868
+  "updated_at": 1797518877.7425752
 }
