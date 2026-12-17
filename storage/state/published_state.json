@@ -2350,7 +2350,7 @@
     "1005013747739600": 1796891356.3471618,
     "1005009794798430": 1796834661.3725579,
     "1005008866166203": 1796891176.8573,
-    "1005009191937554": 1797522621.3569875,
+    "1005009191937554": 1797538816.0407472,
     "1005013036774439": 1796896933.2459524,
     "1005011530335612": 1796922505.6723974,
     "TAJMI3AT_zedstoreonline_41616": 1796917832.4271607,
@@ -5561,7 +5561,7 @@
     "TOOCKI 30W CAR CHARGER": 1796834661.3725579,
     "WALRAM M.2 SSD NVME 256GB": 1796980459.9150443,
     "جنننننننننننننننننننح ©️©️©️©️🔋": 1796891709.9445715,
-    "UGREEN 30W GaN Charger": 1797522621.3569875,
+    "UGREEN 30W GaN Charger": 1797538816.0407472,
     "WALRAM M.2 SSD NVME": 1796917641.7410827,
     "Kingston M.2 NVMe 1TB": 1796895496.1823635,
     "أشرررري و عاود راهم منقرضين في السوق🏃‍♂️🏃‍♂️🏃‍♂️": 1796900539.368476,
@@ -5603,7 +5603,6 @@
     "BOYA BY-V3 Wireless Microphone Combo": 1797525145.529781
   },
   "published_post_keys": [
-    "zedstoreonline:40914",
     "aniscoupons:35933",
     "ecksdeal:6174",
     "aniscoupons:35936",
@@ -6602,11 +6601,12 @@
     "lodydeals:47318",
     "lodydeals:47319",
     "aniscoupons:36785",
-    "lodydeals:47320"
+    "lodydeals:47320",
+    "aniscoupons:36786"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797530354.018274,
+  "last_run_time": 1797538816.0407472,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
@@ -6637,8 +6637,8 @@
       "last_check_time": 1797502086.6947913
     },
     "aniscoupons": {
-      "last_message_id": 36785,
-      "last_check_time": 1797526062.686761
+      "last_message_id": 36786,
+      "last_check_time": 1797538818.2014832
     },
     "bnddeals": {
       "last_message_id": 51577,
@@ -49720,6 +49720,16 @@
       "price": 17.89,
       "timestamp": 1797530354.018274,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36786": {
+      "channel_msg_id": 5216,
+      "product_id": "1005009191937554",
+      "title": "UGREEN 30W GaN Charger",
+      "channel": "aniscoupons",
+      "source_msg_id": 36786,
+      "price": 8.6,
+      "timestamp": 1797538816.0407472,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49728,17 +49738,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797530365.3218868,
+    "last_deal_post_time": 1797538819.7062683,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797538640.6138113,
+    "last_sweep_time": 1797538824.0342307,
     "last_sweep_times": {
-      "algeria": 1797538635.463945,
-      "france": 1797538640.6138113
+      "algeria": 1797538819.6299336,
+      "france": 1797538824.0342307
     },
     "last_deal_post_times": {
-      "algeria": 1797530365.3218868
+      "algeria": 1797538819.7062683
     }
   },
   "last_coin_reminder_time": 1797482638.88265,
@@ -50899,7 +50909,7 @@
     "1005013747739600": "aniscoupons",
     "1005009794798430": "aniscoupons",
     "1005008866166203": "bnddeals",
-    "1005009191937554": "lodydeals",
+    "1005009191937554": "aniscoupons",
     "1005013036774439": "zedstoreonline",
     "1005011530335612": "zedstoreonline",
     "TAJMI3AT_zedstoreonline_41616": "zedstoreonline",
@@ -52504,7 +52514,7 @@
     "TOOCKI 30W CAR CHARGER": "aniscoupons",
     "WALRAM M.2 SSD NVME 256GB": "aniscoupons",
     "جنننننننننننننننننننح ©️©️©️©️🔋": "bnddeals",
-    "UGREEN 30W GaN Charger": "lodydeals",
+    "UGREEN 30W GaN Charger": "aniscoupons",
     "WALRAM M.2 SSD NVME": "aniscoupons",
     "Kingston M.2 NVMe 1TB": "zedstoreonline",
     "أشرررري و عاود راهم منقرضين في السوق🏃‍♂️🏃‍♂️🏃‍♂️": "bnddeals",
@@ -54979,6 +54989,11 @@
       {
         "channel": "lodydeals",
         "ts": 1797522614.7489512,
+        "price": 8.6
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1797538812.96965,
         "price": 8.6
       }
     ],
