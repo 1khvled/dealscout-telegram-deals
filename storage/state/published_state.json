@@ -1771,7 +1771,7 @@
     "1005010285419688": 1793613895.6129942,
     "1005007805750092": 1793613900.590816,
     "1005006966360399": 1793613905.8870661,
-    "1005010706590867": 1796233269.6819427,
+    "1005010706590867": 1797530354.018274,
     "1005010428947440": 1796323996.3099093,
     "1005010585654037": 1795088190.1400514,
     "1005013137304827": 1793613926.9213502,
@@ -4748,7 +4748,7 @@
     "CMF Buds 2a ANC -42dB": 1794565826.9368062,
     "CUSU SSD 256GB M2 NVMe": 1793707081.0327315,
     "OPPO A6 PRO 12/256GB": 1793793726.6494405,
-    "Attack Shark R1 PAW3311": 1795521204.0838814,
+    "Attack Shark R1 PAW3311": 1797530354.018274,
     "GIGABYTE B550M K": 1793707102.1529818,
     "Black Shark Gaming Tab 12/255GB": 1795022829.6892593,
     "POCO F9 Pro 5G 12/256GB": 1793707119.4932482,
@@ -5603,7 +5603,6 @@
     "BOYA BY-V3 Wireless Microphone Combo": 1797525145.529781
   },
   "published_post_keys": [
-    "aniscoupons:35931",
     "zedstoreonline:40914",
     "aniscoupons:35933",
     "ecksdeal:6174",
@@ -6602,19 +6601,20 @@
     "lodydeals:47317",
     "lodydeals:47318",
     "lodydeals:47319",
-    "aniscoupons:36785"
+    "aniscoupons:36785",
+    "lodydeals:47320"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797526060.57048,
+  "last_run_time": 1797530354.018274,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
       "last_check_time": 1797196441.175909
     },
     "lodydeals": {
-      "last_message_id": 47319,
-      "last_check_time": 1797525147.6651344
+      "last_message_id": 47320,
+      "last_check_time": 1797530356.1490238
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7142,7 +7142,7 @@
     "1005007060644375": 3.2,
     "1005007805750092": 4.4,
     "1005006966360399": 6.5,
-    "1005010706590867": 16.1,
+    "1005010706590867": 17.89,
     "1005012648097890": 430.0,
     "1005012871436251": 200.96,
     "1005010385663278": 54.55,
@@ -49710,6 +49710,16 @@
       "price": 86.6,
       "timestamp": 1797526060.57048,
       "status": "ACTIVE"
+    },
+    "lodydeals:47320": {
+      "channel_msg_id": 5215,
+      "product_id": "1005010706590867",
+      "title": "Attack Shark R1 PAW3311",
+      "channel": "lodydeals",
+      "source_msg_id": 47320,
+      "price": 17.89,
+      "timestamp": 1797530354.018274,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49718,17 +49728,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797526064.1202981,
+    "last_deal_post_time": 1797530365.3218868,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797530205.9765482,
+    "last_sweep_time": 1797530391.2567227,
     "last_sweep_times": {
-      "algeria": 1797530174.802776,
-      "france": 1797530205.9765482
+      "algeria": 1797530365.2604616,
+      "france": 1797530391.2567227
     },
     "last_deal_post_times": {
-      "algeria": 1797526064.1202981
+      "algeria": 1797530365.3218868
     }
   },
   "last_coin_reminder_time": 1797482638.88265,
@@ -50336,7 +50346,7 @@
     "1005007060644375": "zedstoreonline",
     "1005007805750092": "aniscoupons",
     "1005006966360399": "aniscoupons",
-    "1005010706590867": "zedstoreonline",
+    "1005010706590867": "lodydeals",
     "1005012648097890": "aniscoupons",
     "1005012871436251": "lodydeals",
     "1005009504965110": "zedstoreonline",
@@ -54977,6 +54987,13 @@
         "channel": "aniscoupons",
         "ts": 1797526053.9548113,
         "price": 86.6
+      }
+    ],
+    "1005010706590867": [
+      {
+        "channel": "lodydeals",
+        "ts": 1797530347.222065,
+        "price": 17.89
       }
     ]
   },
