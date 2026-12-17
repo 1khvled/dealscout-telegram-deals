@@ -2059,7 +2059,7 @@
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1796217065.1704047,
     "1005013497504096": 1797499941.5128183,
-    "1005013482874428": 1797103039.6604874,
+    "1005013482874428": 1797526060.57048,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
     "1005013048908707": 1795183557.3230655,
@@ -5144,7 +5144,7 @@
     "CUSU K5 Portable External SSD 512gb": 1795164006.096927,
     "UGREEN Nexode Air 65W GaN Charger": 1796131392.1160257,
     "Portable Wireless Electric Air Pump with LCD Display": 1795167145.0122104,
-    "Blackview Wave 7C": 1797103039.6604874,
+    "Blackview Wave 7C": 1797526060.57048,
     "لي يحوس على حاجة أصلية ومضمونة": 1795175430.73419,
     "Soundcore by Anker Q20i": 1795180451.4710355,
     "HUAWEI Pura 90s Pro": 1795261651.3173792,
@@ -5603,7 +5603,6 @@
     "BOYA BY-V3 Wireless Microphone Combo": 1797525145.529781
   },
   "published_post_keys": [
-    "aniscoupons:35930",
     "aniscoupons:35931",
     "zedstoreonline:40914",
     "aniscoupons:35933",
@@ -6602,11 +6601,12 @@
     "lodydeals:47316",
     "lodydeals:47317",
     "lodydeals:47318",
-    "lodydeals:47319"
+    "lodydeals:47319",
+    "aniscoupons:36785"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797525145.529781,
+  "last_run_time": 1797526060.57048,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
@@ -6637,8 +6637,8 @@
       "last_check_time": 1797502086.6947913
     },
     "aniscoupons": {
-      "last_message_id": 36784,
-      "last_check_time": 1797522630.5438766
+      "last_message_id": 36785,
+      "last_check_time": 1797526062.686761
     },
     "bnddeals": {
       "last_message_id": 51577,
@@ -7403,7 +7403,7 @@
     "1005013603023857": 42.14,
     "1005009693337727": 116.4,
     "1005013497504096": 2.8,
-    "1005013482874428": 83.5,
+    "1005013482874428": 86.6,
     "1005013354356242": 11.8,
     "1005013117620640": 61.51,
     "1005013048908707": 276.5,
@@ -49700,6 +49700,16 @@
       "price": 45.59,
       "timestamp": 1797525145.529781,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36785": {
+      "channel_msg_id": 5214,
+      "product_id": "1005013482874428",
+      "title": "Blackview Wave 7C",
+      "channel": "aniscoupons",
+      "source_msg_id": 36785,
+      "price": 86.6,
+      "timestamp": 1797526060.57048,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49708,17 +49718,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797525154.394172,
+    "last_deal_post_time": 1797526064.1202981,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797525878.4354978,
+    "last_sweep_time": 1797526078.9284532,
     "last_sweep_times": {
-      "algeria": 1797525860.178935,
-      "france": 1797525878.4354978
+      "algeria": 1797526064.0694523,
+      "france": 1797526078.9284532
     },
     "last_deal_post_times": {
-      "algeria": 1797525154.394172
+      "algeria": 1797526064.1202981
     }
   },
   "last_coin_reminder_time": 1797482638.88265,
@@ -50598,7 +50608,7 @@
     "1005013603023857": "lodydeals",
     "1005009693337727": "aniscoupons",
     "1005013497504096": "aniscoupons",
-    "1005013482874428": "bnddeals",
+    "1005013482874428": "aniscoupons",
     "1005013354356242": "zedstoreonline",
     "1005013117620640": "ecksdeal",
     "1005013048908707": "aniscoupons",
@@ -51193,7 +51203,7 @@
     "Smart Body Fat Scale Accurate": "couponsglobal",
     "ماوس ألعاب سلكي خفيف الوزن من GameSir GM500 مزود بمستشعر بصري يصل إلى 12000 DPI": "zedstoreonline",
     "Anker Nano 3 Pro 45W GaN + Cable": "zedstoreonline",
-    "Blackview Wave 7C": "bnddeals",
+    "Blackview Wave 7C": "aniscoupons",
     "محبوبة الجماهير controller🎮": "bnddeals",
     "EasySMX X05 Pro Wireless Gamepad": "bnddeals",
     "MACHENIKE G5Pro Max SE Gaming Controller": "zedstoreonline",
@@ -54960,6 +54970,13 @@
         "channel": "lodydeals",
         "ts": 1797522614.7489512,
         "price": 8.6
+      }
+    ],
+    "1005013482874428": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797526053.9548113,
+        "price": 86.6
       }
     ]
   },
