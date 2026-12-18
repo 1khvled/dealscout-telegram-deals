@@ -2375,7 +2375,7 @@
     "1005013394768852": 1797423805.778481,
     "1005011748466156": 1797426502.326145,
     "1005011749768319": 1797457106.738479,
-    "1005013685013601": 1797518877.6463656,
+    "1005013685013601": 1797586885.9678023,
     "1005011903899006": 1797460151.3607821,
     "1005006421695189": 1797460509.9640474,
     "1005009082539486": 1797518109.7554274,
@@ -5269,7 +5269,7 @@
     "Ulanzi MA35 MagSafe Smartphone Camera": 1796120502.7654176,
     "NETUM L5 / NT-L8": 1795808964.2742283,
     "العرض الأكثر طلباً": 1795714990.9149463,
-    "16.8V Cordless Drill Driver": 1797518877.6463656,
+    "16.8V Cordless Drill Driver": 1797586885.9678023,
     "يد تحكم   Flydigi Dune Wireless Hall Effect": 1795717019.2725039,
     "Realme Adapter SUPERVOOC Charger": 1796657711.005265,
     "يد تحكم لاسلكية مع شاحن GameSir G7 PRO 8K Global Version": 1796644384.773088,
@@ -5603,7 +5603,6 @@
     "BOYA BY-V3 Wireless Microphone Combo": 1797525145.529781
   },
   "published_post_keys": [
-    "ecksdeal:6174",
     "aniscoupons:35936",
     "aniscoupons:35937",
     "aniscoupons:35939",
@@ -6602,11 +6601,12 @@
     "aniscoupons:36785",
     "lodydeals:47320",
     "aniscoupons:36786",
-    "bnddeals:51578"
+    "bnddeals:51578",
+    "zedstoreonline:41670"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1796992138.6526434,
-  "last_run_time": 1797548005.0284913,
+  "last_run_time": 1797586885.9678023,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
@@ -6633,8 +6633,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41669,
-      "last_check_time": 1797502086.6947913
+      "last_message_id": 41670,
+      "last_check_time": 1797586888.1935015
     },
     "aniscoupons": {
       "last_message_id": 36786,
@@ -7636,7 +7636,7 @@
     "1005013394768852": 20.8,
     "1005011748466156": 6.9,
     "1005011749768319": 5.7,
-    "1005013685013601": 15.25,
+    "1005013685013601": 13.4,
     "1005011903899006": 5.0,
     "1005006421695189": 4.8,
     "1005009082539486": 0.38,
@@ -49740,6 +49740,16 @@
       "price": 86.5,
       "timestamp": 1797548005.0284913,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41670": {
+      "channel_msg_id": 5220,
+      "product_id": "1005013685013601",
+      "title": "16.8V Cordless Drill Driver",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41670,
+      "price": 13.4,
+      "timestamp": 1797586885.9678023,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49748,17 +49758,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797548007.354858,
+    "last_deal_post_time": 1797586891.0245173,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797586692.333126,
+    "last_sweep_time": 1797586898.6349587,
     "last_sweep_times": {
-      "algeria": 1797586686.5592778,
-      "france": 1797586692.333126
+      "algeria": 1797586890.9573276,
+      "france": 1797586898.6349587
     },
     "last_deal_post_times": {
-      "algeria": 1797548007.354858
+      "algeria": 1797586891.0245173
     }
   },
   "last_coin_reminder_time": 1797482638.88265,
@@ -50942,7 +50952,7 @@
     "1005013394768852": "aniscoupons",
     "1005011748466156": "bnddeals",
     "1005011749768319": "aniscoupons",
-    "1005013685013601": "lodydeals",
+    "1005013685013601": "zedstoreonline",
     "1005011903899006": "aniscoupons",
     "1005006421695189": "aniscoupons",
     "1005009082539486": "lodydeals",
@@ -52231,7 +52241,7 @@
     "Ulanzi MA35 MagSafe Smartphone Camera": "zedstoreonline",
     "NETUM L5 / NT-L8": "zedstoreonline",
     "العرض الأكثر طلباً": "lodydeals",
-    "16.8V Cordless Drill Driver": "lodydeals",
+    "16.8V Cordless Drill Driver": "zedstoreonline",
     "يد تحكم   Flydigi Dune Wireless Hall Effect": "ecksdeal",
     "Realme Adapter SUPERVOOC Charger": "lodydeals",
     "يد تحكم لاسلكية مع شاحن GameSir G7 PRO 8K Global Version": "ecksdeal",
@@ -54964,54 +54974,18 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005013565686677": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797518472.7256868,
-        "price": 12.92
-      }
-    ],
     "1005013685013601": [
       {
-        "channel": "lodydeals",
-        "ts": 1797518867.8001966,
-        "price": 15.25
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1797522630.2814891,
-        "price": 13.2
-      }
-    ],
-    "1005009191937554": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797522614.7489512,
-        "price": 8.6
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1797538812.96965,
-        "price": 8.6
+        "channel": "zedstoreonline",
+        "ts": 1797586881.9819524,
+        "price": 13.4
       }
     ],
     "1005013482874428": [
       {
-        "channel": "aniscoupons",
-        "ts": 1797526053.9548113,
-        "price": 86.6
-      },
-      {
         "channel": "bnddeals",
         "ts": 1797547999.3250096,
         "price": 86.5
-      }
-    ],
-    "1005010706590867": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797530347.222065,
-        "price": 17.89
       }
     ]
   },
