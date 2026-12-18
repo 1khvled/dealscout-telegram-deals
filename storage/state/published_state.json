@@ -1176,7 +1176,8 @@
     "1005009082539486",
     "1005013798704715",
     "1005013759612613",
-    "1005007959642276"
+    "1005007959642276",
+    "1005013596178806"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -1273,7 +1274,7 @@
     "1005008901941749": 1796030412.7782784,
     "1005010178295650": 1793743848.9735239,
     "1005006861002512": 1791151259.5667012,
-    "1005012285327063": 1797423081.2666013,
+    "1005012285327063": 1797599480.640478,
     "1005006581583862": 1797164584.8204849,
     "1005012816171978": 1792157876.0860639,
     "1005006248571160": 1791012946.4110153,
@@ -2381,7 +2382,8 @@
     "1005009082539486": 1797518109.7554274,
     "1005013798704715": 1797518660.1564069,
     "1005013759612613": 1797518864.988066,
-    "1005007959642276": 1797525145.529781
+    "1005007959642276": 1797525145.529781,
+    "1005013596178806": 1797599490.6935887
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -4087,7 +4089,7 @@
     "Attack Shark X1": 1790972445.6591878,
     "KUULAA USB C Cable": 1790973051.970508,
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": 1790974856.4783835,
-    "HAYLOU Watch Faro": 1797423081.2666013,
+    "HAYLOU Watch Faro": 1797599480.640478,
     "HAYLOU S30": 1797164584.8204849,
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": 1790976654.120254,
     "VIVO Y600 Pro 8/128GB": 1793656161.7382708,
@@ -5237,7 +5239,7 @@
     "Lefon F35 Wireless Mouse Vertical": 1795547454.3449724,
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
     "Velec Tv Box 4/32GB": 1797151822.63263,
-    "HONOR Watch X5 Play": 1797359731.802228,
+    "HONOR Watch X5 Play": 1797599490.6935887,
     "HONOR CHOICE Watch 6i": 1797066311.8429258,
     "Godox C01 Kit 2 Microphone Lavalier": 1796644395.061923,
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": 1795718888.2253578,
@@ -5603,8 +5605,6 @@
     "BOYA BY-V3 Wireless Microphone Combo": 1797525145.529781
   },
   "published_post_keys": [
-    "aniscoupons:35937",
-    "aniscoupons:35939",
     "zedstoreonline:40918",
     "zedstoreonline:40919",
     "zedstoreonline:40920",
@@ -6602,11 +6602,13 @@
     "aniscoupons:36786",
     "bnddeals:51578",
     "zedstoreonline:41670",
-    "aniscoupons:36789"
+    "aniscoupons:36789",
+    "aniscoupons:36790",
+    "aniscoupons:36791"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797599127.3420854,
+  "last_run_time": 1797599490.6935887,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
@@ -6637,8 +6639,8 @@
       "last_check_time": 1797598389.438551
     },
     "aniscoupons": {
-      "last_message_id": 36789,
-      "last_check_time": 1797599129.504496
+      "last_message_id": 36791,
+      "last_check_time": 1797599492.8244488
     },
     "bnddeals": {
       "last_message_id": 51578,
@@ -7642,7 +7644,8 @@
     "1005009082539486": 0.38,
     "1005013798704715": 7.22,
     "1005013759612613": 6.65,
-    "1005007959642276": 45.59
+    "1005007959642276": 45.59,
+    "1005013596178806": 18.8
   },
   "channel_published_deals": {
     "aniscoupons:32590": {
@@ -49760,6 +49763,26 @@
       "price": 10.4,
       "timestamp": 1797599127.3420854,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36790": {
+      "channel_msg_id": 5223,
+      "product_id": "1005012285327063",
+      "title": "HAYLOU Watch Faro",
+      "channel": "aniscoupons",
+      "source_msg_id": 36790,
+      "price": 11.22,
+      "timestamp": 1797599480.640478,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36791": {
+      "channel_msg_id": 5224,
+      "product_id": "1005013596178806",
+      "title": "HONOR Watch X5 Play",
+      "channel": "aniscoupons",
+      "source_msg_id": 36791,
+      "price": 18.8,
+      "timestamp": 1797599490.6935887,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49768,17 +49791,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797599131.4066846,
+    "last_deal_post_time": 1797599494.3283927,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797599330.1484792,
+    "last_sweep_time": 1797599505.2132955,
     "last_sweep_times": {
-      "algeria": 1797599315.893175,
-      "france": 1797599330.1484792
+      "algeria": 1797599494.2714977,
+      "france": 1797599505.2132955
     },
     "last_deal_post_times": {
-      "algeria": 1797599131.4066846
+      "algeria": 1797599494.3283927
     }
   },
   "last_coin_reminder_time": 1797482638.88265,
@@ -50968,7 +50991,8 @@
     "1005009082539486": "lodydeals",
     "1005013798704715": "lodydeals",
     "1005013759612613": "lodydeals",
-    "1005007959642276": "lodydeals"
+    "1005007959642276": "lodydeals",
+    "1005013596178806": "aniscoupons"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -52218,7 +52242,7 @@
     "Lefon F35 Wireless Mouse Vertical": "lodydeals",
     "SoundPEATS Space Hybrid ANC": "lodydeals",
     "Velec Tv Box 4/32GB": "zedstoreonline",
-    "HONOR Watch X5 Play": "lodydeals",
+    "HONOR Watch X5 Play": "aniscoupons",
     "HONOR CHOICE Watch 6i": "aniscoupons",
     "Godox C01 Kit 2 Microphone Lavalier": "zedstoreonline",
     "CMF Buds Neo 12.4 mm Titanium‑coated Driver": "zedstoreonline",
@@ -55001,6 +55025,13 @@
         "channel": "aniscoupons",
         "ts": 1797599115.7360253,
         "price": 10.4
+      }
+    ],
+    "1005012285327063": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797599474.6963592,
+        "price": 11.22
       }
     ]
   },

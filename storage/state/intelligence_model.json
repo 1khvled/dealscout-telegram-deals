@@ -40,8 +40,8 @@
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1454,
-      "published": 1328,
+      "seen": 1456,
+      "published": 1330,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,14 +66,14 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 917,
-      "published": 688,
+      "seen": 918,
+      "published": 689,
       "skipped": 0,
       "ewma": 0.9994
     },
     "home": {
-      "seen": 175,
-      "published": 167,
+      "seen": 176,
+      "published": 168,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,18 +91,6 @@
     }
   },
   "product_prices": {
-    "1005010210432531": [
-      133.8,
-      133.8,
-      133.8,
-      133.8,
-      133.8,
-      133.8,
-      133.8,
-      133.8,
-      133.8,
-      133.8
-    ],
     "1005010470699571": [
       17.8,
       18.8,
@@ -2097,7 +2085,6 @@
       15.2
     ],
     "1005012285327063": [
-      13.77,
       11.22,
       11.22,
       11.2,
@@ -2106,6 +2093,7 @@
       11.22,
       11.2,
       11.2,
+      11.22,
       11.22
     ],
     "1005012918178910": [
@@ -2548,34 +2536,21 @@
     ],
     "1005010706590867": [
       17.89
+    ],
+    "1005013596178806": [
+      18.8
     ]
   },
   "counters": {
-    "scored": 3075,
-    "verdict_publish": 2975,
+    "scored": 3077,
+    "verdict_publish": 2977,
     "verdict_hold": 99,
     "verdict_skip": 1,
-    "published": 2646,
+    "published": 2648,
     "skipped": 0
   },
-  "score_sum": 227105.59,
+  "score_sum": 227253.67,
   "recent_decisions": [
-    {
-      "ts": 1796802248,
-      "channel": "zedstoreonline",
-      "category": "pc",
-      "product_id": "1005009319376059",
-      "score": 87.64,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796802422,
-      "channel": "aniscoupons",
-      "category": "home",
-      "product_id": "1005012285327063",
-      "score": 72.28,
-      "verdict": "publish"
-    },
     {
       "ts": 1796803503,
       "channel": "zedstoreonline",
@@ -4159,7 +4134,23 @@
       "product_id": "1005007398627941",
       "score": 72.42,
       "verdict": "publish"
+    },
+    {
+      "ts": 1797599474,
+      "channel": "aniscoupons",
+      "category": "home",
+      "product_id": "1005012285327063",
+      "score": 72.22,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1797599487,
+      "channel": "aniscoupons",
+      "category": "phones",
+      "product_id": "1005013596178806",
+      "score": 75.86,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1797599127.4692812
+  "updated_at": 1797599490.7938156
 }
