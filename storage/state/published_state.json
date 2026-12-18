@@ -2122,7 +2122,7 @@
     "1005008304362437": 1795526475.8421245,
     "1005006995294624": 1795967650.0644734,
     "1005012899783721": 1796332092.3225877,
-    "1005013423776757": 1795603012.8186684,
+    "1005013423776757": 1797601108.8596199,
     "1005012383444183": 1796228769.5945601,
     "1005013519635614": 1795546736.9831076,
     "33061115247": 1795547454.3449724,
@@ -5250,7 +5250,7 @@
     "OPPO Enco Buds 3": 1796228769.5945601,
     "realme P4  8/256": 1795947325.016372,
     "ATTACK SHARK V6": 1796233102.1131034,
-    "Outdoor Camping Hammock": 1795603012.8186684,
+    "Outdoor Camping Hammock": 1797601108.8596199,
     "HOMEFISH Vertical Mouse": 1795603024.1222618,
     "2.4G 300Mbps WiFi Repeater": 1795603029.6819038,
     "Adapter 7 in 1 Type C Hub": 1795603036.3181872,
@@ -5609,7 +5609,6 @@
     "12V CORDLESS IMPACT DRILL": 1797599843.9010062
   },
   "published_post_keys": [
-    "zedstoreonline:40920",
     "zedstoreonline:40921",
     "zedstoreonline:40925",
     "aniscoupons:35952",
@@ -6608,11 +6607,12 @@
     "aniscoupons:36790",
     "aniscoupons:36791",
     "aniscoupons:36792",
-    "aniscoupons:36794"
+    "aniscoupons:36794",
+    "aniscoupons:36795"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797600027.8489957,
+  "last_run_time": 1797601108.8596199,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
@@ -6643,8 +6643,8 @@
       "last_check_time": 1797598389.438551
     },
     "aniscoupons": {
-      "last_message_id": 36794,
-      "last_check_time": 1797600030.061679
+      "last_message_id": 36795,
+      "last_check_time": 1797601111.0646272
     },
     "bnddeals": {
       "last_message_id": 51579,
@@ -7464,7 +7464,7 @@
     "1005008304362437": 26.26,
     "1005006995294624": 12.27,
     "1005012899783721": 7.8,
-    "1005013423776757": 3.52,
+    "1005013423776757": 2.9,
     "1005012383444183": 22.3,
     "1005013519635614": 273.26,
     "33061115247": 10.09,
@@ -49808,6 +49808,16 @@
       "price": 2.8,
       "timestamp": 1797600027.8489957,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36795": {
+      "channel_msg_id": 5227,
+      "product_id": "1005013423776757",
+      "title": "Outdoor Camping Hammock",
+      "channel": "aniscoupons",
+      "source_msg_id": 36795,
+      "price": 2.9,
+      "timestamp": 1797601108.8596199,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49816,17 +49826,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797600031.9166343,
+    "last_deal_post_time": 1797601112.8873444,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797600929.702703,
+    "last_sweep_time": 1797601119.9153793,
     "last_sweep_times": {
-      "algeria": 1797600918.7851624,
-      "france": 1797600929.702703
+      "algeria": 1797601112.8266804,
+      "france": 1797601119.9153793
     },
     "last_deal_post_times": {
-      "algeria": 1797600031.9166343
+      "algeria": 1797601112.8873444
     }
   },
   "last_coin_reminder_time": 1797482638.88265,
@@ -50765,7 +50775,7 @@
     "1005008304362437": "ecksdeal",
     "1005006995294624": "ecksdeal",
     "1005012899783721": "aniscoupons",
-    "1005013423776757": "lodydeals",
+    "1005013423776757": "aniscoupons",
     "1005012383444183": "zedstoreonline",
     "1005013519635614": "aniscoupons",
     "33061115247": "lodydeals",
@@ -52277,7 +52287,7 @@
     "SomnAmbulist SSD 2.5 120GB": "zedstoreonline",
     "realme P4  8/256": "zedstoreonline",
     "ATTACK SHARK V6": "zedstoreonline",
-    "Outdoor Camping Hammock": "lodydeals",
+    "Outdoor Camping Hammock": "aniscoupons",
     "HOMEFISH Vertical Mouse": "lodydeals",
     "2.4G 300Mbps WiFi Repeater": "lodydeals",
     "Adapter 7 in 1 Type C Hub": "lodydeals",
@@ -55073,6 +55083,13 @@
         "channel": "bnddeals",
         "ts": 1797600203.1007652,
         "price": 9.0
+      }
+    ],
+    "1005013423776757": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797601096.5877829,
+        "price": 2.9
       }
     ]
   },
