@@ -2381,7 +2381,7 @@
     "1005013784262460": 1797324792.640707,
     "1005009622556283": 1797325705.3165748,
     "1005013394768852": 1797423805.778481,
-    "1005011748466156": 1797426502.326145,
+    "1005011748466156": 1797887669.5941763,
     "1005011749768319": 1797457106.738479,
     "1005013685013601": 1797586885.9678023,
     "1005011903899006": 1797460151.3607821,
@@ -4163,7 +4163,7 @@
     "ONEPLUS TURBO 6X 5G": 1793448884.6592717,
     "XUNYOU-LINK 4G LTE WiFi Router WiFi 6 300Mpbs 4G Modem": 1794754455.951501,
     "️ POCO X6 Pro (12/256)": 1791037857.3485136,
-    "LENOVO LE257": 1791038145.1521833,
+    "LENOVO LE257": 1797887669.5941763,
     "Lenovo XT53": 1791038753.5097415,
     "HONOR WIN TURBO 12/256GB": 1795776482.9066448,
     "HONOR POWER 2 (12/256)": 1793467316.5435166,
@@ -5637,7 +5637,6 @@
     "لافااااتااااار مستــــــمرة ⚡️": 1797883150.164307
   },
   "published_post_keys": [
-    "zedstoreonline:40946",
     "aniscoupons:35968",
     "aniscoupons:35971",
     "aniscoupons:35974",
@@ -6636,11 +6635,12 @@
     "bnddeals:51580",
     "lodydeals:47333",
     "lodydeals:47335",
-    "bnddeals:51581"
+    "bnddeals:51581",
+    "bnddeals:51582"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797887293.6665413,
+  "last_run_time": 1797887669.5941763,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6265,
@@ -6675,8 +6675,8 @@
       "last_check_time": 1797880996.2841935
     },
     "bnddeals": {
-      "last_message_id": 51581,
-      "last_check_time": 1797887295.8114047
+      "last_message_id": 51582,
+      "last_check_time": 1797887671.7340963
     }
   },
   "published_product_prices": {
@@ -7668,7 +7668,7 @@
     "1005013784262460": 36.79,
     "1005009622556283": 32.0,
     "1005013394768852": 20.8,
-    "1005011748466156": 6.9,
+    "1005011748466156": 2.6,
     "1005011749768319": 5.7,
     "1005013685013601": 13.4,
     "1005011903899006": 5.0,
@@ -50109,6 +50109,16 @@
       "price": 29.5,
       "timestamp": 1797887293.6665413,
       "status": "ACTIVE"
+    },
+    "bnddeals:51582": {
+      "channel_msg_id": 5265,
+      "product_id": "1005011748466156",
+      "title": "LENOVO LE257",
+      "channel": "bnddeals",
+      "source_msg_id": 51582,
+      "price": 2.6,
+      "timestamp": 1797887669.5941763,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50117,17 +50127,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797887295.93853,
+    "last_deal_post_time": 1797887671.8618634,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797887472.431976,
+    "last_sweep_time": 1797887678.7689273,
     "last_sweep_times": {
-      "algeria": 1797887468.0771763,
-      "france": 1797887472.431976
+      "algeria": 1797887671.798346,
+      "france": 1797887678.7689273
     },
     "last_deal_post_times": {
-      "algeria": 1797887295.93853
+      "algeria": 1797887671.8618634
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -55488,6 +55498,13 @@
         "channel": "zedstoreonline",
         "ts": 1797883513.7331395,
         "price": 7.5
+      }
+    ],
+    "1005011748466156": [
+      {
+        "channel": "bnddeals",
+        "ts": 1797887665.5176823,
+        "price": 2.6
       }
     ]
   },
