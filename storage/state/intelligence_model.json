@@ -46,16 +46,16 @@
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 120,
-      "published": 117,
+      "seen": 122,
+      "published": 119,
       "skipped": 0,
       "ewma": 0.9994
     }
   },
   "category_stats": {
     "other": {
-      "seen": 1205,
-      "published": 1102,
+      "seen": 1207,
+      "published": 1104,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -101,7 +101,6 @@
       44.8
     ],
     "1005011778621042": [
-      119.59,
       119.5,
       119.5,
       119.59,
@@ -110,7 +109,8 @@
       111.59,
       111.5,
       111.5,
-      111.5
+      111.5,
+      108.67
     ],
     "1005013222073946": [
       19.5
@@ -2429,7 +2429,8 @@
     ],
     "1005011530335612": [
       89.26,
-      89.2
+      89.2,
+      87.48
     ],
     "1005007784099637": [
       24.83
@@ -2528,31 +2529,15 @@
     ]
   },
   "counters": {
-    "scored": 3086,
-    "verdict_publish": 2986,
+    "scored": 3088,
+    "verdict_publish": 2988,
     "verdict_hold": 99,
     "verdict_skip": 1,
-    "published": 2657,
+    "published": 2659,
     "skipped": 0
   },
-  "score_sum": 227915.5,
+  "score_sum": 228078.49,
   "recent_decisions": [
-    {
-      "ts": 1796805490,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005013319158763",
-      "score": 72.99,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796805495,
-      "channel": "aniscoupons",
-      "category": "pc",
-      "product_id": "1005007785406149",
-      "score": 68.61,
-      "verdict": "publish"
-    },
     {
       "ts": 1796806390,
       "channel": "aniscoupons",
@@ -4136,7 +4121,23 @@
       "product_id": "1005009319376059",
       "score": 76.2,
       "verdict": "publish"
+    },
+    {
+      "ts": 1797847158,
+      "channel": "ecksdeal",
+      "category": "other",
+      "product_id": "1005011778621042",
+      "score": 84.74,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1797847170,
+      "channel": "ecksdeal",
+      "category": "other",
+      "product_id": "1005011530335612",
+      "score": 78.25,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1797846620.1884058
+  "updated_at": 1797847174.2520287
 }
