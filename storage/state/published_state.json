@@ -1804,7 +1804,7 @@
     "1005012774075728": 1793656103.0944026,
     "1005006783028347": 1794771190.3471751,
     "1005007010104970": 1796724500.649447,
-    "1005008637113849": 1797859049.2485852,
+    "1005008637113849": 1797887293.6665413,
     "1005010419207841": 1796132475.555868,
     "1005011891052345": 1793706864.9165008,
     "1005009648930854": 1793707047.5983977,
@@ -5610,7 +5610,7 @@
     "CRUCIAL DDR3 8GB  1866Mhz": 1797162606.2148483,
     "APAYADO G5PRO Tri-Mode": 1797162793.510656,
     "الحححححححق أقل سعر ⤵️": 1797163151.0515018,
-    "Netac SSD NVME M.23500MB/s 250GB": 1797172691.1222763,
+    "Netac SSD NVME M.23500MB/s 250GB": 1797887293.6665413,
     "Men's Watch Leisure": 1797285900.160222,
     "شوية كوبونات تاع جبر الخواطر برك احجزوهم في طريقكم :": 1797321905.3292875,
     "HONOR CHOICE Watch 2 Pro": 1797324792.640707,
@@ -5637,7 +5637,6 @@
     "لافااااتااااار مستــــــمرة ⚡️": 1797883150.164307
   },
   "published_post_keys": [
-    "zedstoreonline:40945",
     "zedstoreonline:40946",
     "aniscoupons:35968",
     "aniscoupons:35971",
@@ -6636,11 +6635,12 @@
     "lodydeals:47332",
     "bnddeals:51580",
     "lodydeals:47333",
-    "lodydeals:47335"
+    "lodydeals:47335",
+    "bnddeals:51581"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797883150.164307,
+  "last_run_time": 1797887293.6665413,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6265,
@@ -6675,8 +6675,8 @@
       "last_check_time": 1797880996.2841935
     },
     "bnddeals": {
-      "last_message_id": 51580,
-      "last_check_time": 1797880115.5958529
+      "last_message_id": 51581,
+      "last_check_time": 1797887295.8114047
     }
   },
   "published_product_prices": {
@@ -50099,6 +50099,16 @@
       "price": null,
       "timestamp": 1797883150.164307,
       "status": "ACTIVE"
+    },
+    "bnddeals:51581": {
+      "channel_msg_id": 5264,
+      "product_id": "1005008637113849",
+      "title": "Netac SSD NVME M.23500MB/s 250GB",
+      "channel": "bnddeals",
+      "source_msg_id": 51581,
+      "price": 29.5,
+      "timestamp": 1797887293.6665413,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50107,17 +50117,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797883156.171762,
+    "last_deal_post_time": 1797887295.93853,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797887125.4447496,
+    "last_sweep_time": 1797887300.1176753,
     "last_sweep_times": {
-      "algeria": 1797887121.6723168,
-      "france": 1797887125.4447496
+      "algeria": 1797887295.874936,
+      "france": 1797887300.1176753
     },
     "last_deal_post_times": {
-      "algeria": 1797883156.171762
+      "algeria": 1797887295.93853
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -50740,7 +50750,7 @@
     "1005012774075728": "lodydeals",
     "1005006783028347": "zedstoreonline",
     "1005007010104970": "zedstoreonline",
-    "1005008637113849": "aniscoupons",
+    "1005008637113849": "bnddeals",
     "1005010419207841": "ecksdeal",
     "1005011891052345": "ecksdeal",
     "1005009648930854": "lodydeals",
@@ -55431,6 +55441,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1797859045.2597747,
+        "price": 29.5
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1797887290.6135883,
         "price": 29.5
       }
     ],
