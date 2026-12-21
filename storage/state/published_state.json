@@ -1179,7 +1179,8 @@
     "1005007959642276",
     "1005013596178806",
     "1005013803615115",
-    "1005008563854017"
+    "1005008563854017",
+    "COUPONBULLETIN_ECKSDEAL_6262"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2387,7 +2388,10 @@
     "1005007959642276": 1797525145.529781,
     "1005013596178806": 1797599490.6935887,
     "1005013803615115": 1797599843.9010062,
-    "1005008563854017": 1797602361.683562
+    "1005008563854017": 1797602361.683562,
+    "COUPONBULLETIN_ECKSDEAL_6262": 1797846072.1028764,
+    "COUPONS_bb976e3b": 1797846072.1729405,
+    "COUPONS_Brand Day": 1797846072.1729405
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -3996,7 +4000,8 @@
     "Round Shell Quartz Watch",
     "BOYA BY-V3 Wireless Microphone Combo",
     "12V CORDLESS IMPACT DRILL",
-    "MEN LEATHER QUARTZ WATCH"
+    "MEN LEATHER QUARTZ WATCH",
+    "انطلاق تخفيضات Brand Day"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5610,10 +5615,10 @@
     "Round Shell Quartz Watch": 1797518864.988066,
     "BOYA BY-V3 Wireless Microphone Combo": 1797525145.529781,
     "12V CORDLESS IMPACT DRILL": 1797599843.9010062,
-    "MEN LEATHER QUARTZ WATCH": 1797602361.683562
+    "MEN LEATHER QUARTZ WATCH": 1797602361.683562,
+    "انطلاق تخفيضات Brand Day": 1797846072.1028764
   },
   "published_post_keys": [
-    "zedstoreonline:40929",
     "zedstoreonline:40930",
     "zedstoreonline:40931",
     "zedstoreonline:40933",
@@ -6612,15 +6617,16 @@
     "aniscoupons:36798",
     "aniscoupons:36800",
     "zedstoreonline:41673",
-    "lodydeals:47322"
+    "lodydeals:47322",
+    "ecksdeal:6262"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797845345.0041945,
+  "last_run_time": 1797846072.1028764,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6261,
-      "last_check_time": 1797196441.175909
+      "last_message_id": 6262,
+      "last_check_time": 1797846072.3830552
     },
     "lodydeals": {
       "last_message_id": 47322,
@@ -49883,6 +49889,16 @@
       "price": 2.51,
       "timestamp": 1797845345.0041945,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6262": {
+      "channel_msg_id": 5242,
+      "product_id": "COUPONBULLETIN_ECKSDEAL_6262",
+      "title": "انطلاق تخفيضات Brand Day",
+      "channel": "ecksdeal",
+      "source_msg_id": 6262,
+      "price": null,
+      "timestamp": 1797846072.1028764,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49891,17 +49907,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797845351.7889595,
+    "last_deal_post_time": 1797846076.6601088,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797845894.5431747,
+    "last_sweep_time": 1797846085.980246,
     "last_sweep_times": {
-      "algeria": 1797845888.4269848,
-      "france": 1797845894.5431747
+      "algeria": 1797846076.5295613,
+      "france": 1797846085.980246
     },
     "last_deal_post_times": {
-      "algeria": 1797845351.7889595
+      "algeria": 1797846076.6601088
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -51094,7 +51110,8 @@
     "1005007959642276": "lodydeals",
     "1005013596178806": "aniscoupons",
     "1005013803615115": "aniscoupons",
-    "1005008563854017": "aniscoupons"
+    "1005008563854017": "aniscoupons",
+    "COUPONBULLETIN_ECKSDEAL_6262": "ecksdeal"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -52711,7 +52728,8 @@
     "Round Shell Quartz Watch": "lodydeals",
     "BOYA BY-V3 Wireless Microphone Combo": "lodydeals",
     "12V CORDLESS IMPACT DRILL": "aniscoupons",
-    "MEN LEATHER QUARTZ WATCH": "aniscoupons"
+    "MEN LEATHER QUARTZ WATCH": "aniscoupons",
+    "انطلاق تخفيضات Brand Day": "ecksdeal"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -53517,7 +53535,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:41009",
     "bnddeals:51457",
     "bnddeals:51458",
     "aniscoupons:36051",
@@ -54516,23 +54533,13 @@
     "zedstoreonline:41672",
     "lodydeals:47321",
     "aniscoupons:36801",
-    "aniscoupons:36802"
+    "aniscoupons:36802",
+    "ecksdeal:6262"
   ],
   "last_france_cross_promo_time": 1797628806.041894,
   "next_france_cross_promo_interval_seconds": 319539,
   "france_cross_promo_variant_idx": 0,
   "published_coupon_bulletins": [
-    {
-      "promo": "Test Event 2026",
-      "hash": "d9b8b196",
-      "codes": [
-        "TEST04",
-        "TEST06"
-      ],
-      "channel_msg_id": 9999,
-      "channel": "@DzAliexpress0",
-      "timestamp": 1792182112.7283456
-    },
     {
       "promo": "Test Event 2026",
       "hash": "d9b8b196",
@@ -55098,6 +55105,20 @@
       "channel_msg_id": 5176,
       "channel": "@DzAliexpress0",
       "timestamp": 1797321905.3969545
+    },
+    {
+      "promo": "Brand Day",
+      "hash": "bb976e3b",
+      "codes": [
+        "BDQT02",
+        "BDQT06",
+        "BDQT10",
+        "BDQT15",
+        "BDQT30"
+      ],
+      "channel_msg_id": 5242,
+      "channel": "@DzAliexpress0",
+      "timestamp": 1797846072.1729405
     }
   ],
   "last_pre_11_11_advisory_time": 1794277956.9993703,
