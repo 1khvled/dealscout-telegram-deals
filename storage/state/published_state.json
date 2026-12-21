@@ -1800,7 +1800,7 @@
     "1005012774075728": 1793656103.0944026,
     "1005006783028347": 1794771190.3471751,
     "1005007010104970": 1796724500.649447,
-    "1005008637113849": 1797172691.1222763,
+    "1005008637113849": 1797859049.2485852,
     "1005010419207841": 1796132475.555868,
     "1005011891052345": 1793706864.9165008,
     "1005009648930854": 1793707047.5983977,
@@ -4866,7 +4866,7 @@
     "Ulanzi ST-06S Vertical Shooting": 1794130692.4786665,
     "ميكروفون MAONO DGM20W لاسلكي للألعاب": 1794074230.5173922,
     "CUSU 512GB External SSD Drive": 1796288713.5612886,
-    "Netac M.2 NVME 250GB": 1795169898.6012874,
+    "Netac M.2 NVME 250GB": 1797859049.2485852,
     "EPOMAKER X AULA F87 Pro": 1794250569.5221198,
     "SIX PCIe 4.0 7350MB/s  1TB": 1794079741.7808652,
     "SMAILWOLF L80 Bluetooth wireless wired three-mode gaming headset laptop": 1794490594.9899428,
@@ -5621,7 +5621,6 @@
     "WALRAM M.2 SSD NVME 512GB": 1797846620.1146765
   },
   "published_post_keys": [
-    "aniscoupons:35961",
     "aniscoupons:35962",
     "aniscoupons:35963",
     "aniscoupons:35964",
@@ -6620,11 +6619,12 @@
     "ecksdeal:6265",
     "aniscoupons:36806",
     "aniscoupons:36809",
-    "aniscoupons:36810"
+    "aniscoupons:36810",
+    "aniscoupons:36812"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797849696.30396,
+  "last_run_time": 1797859049.2485852,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6265,
@@ -6655,8 +6655,8 @@
       "last_check_time": 1797792264.2144434
     },
     "aniscoupons": {
-      "last_message_id": 36811,
-      "last_check_time": 1797855804.9802938
+      "last_message_id": 36812,
+      "last_check_time": 1797859051.4371784
     },
     "bnddeals": {
       "last_message_id": 51579,
@@ -7176,7 +7176,7 @@
     "1005012774075728": 6.81,
     "1005006783028347": 2.7,
     "1005007010104970": 8.4,
-    "1005008637113849": 29.9,
+    "1005008637113849": 29.5,
     "1005010419207841": 28.53,
     "1005011891052345": 50.64,
     "1005009648930854": 7.56,
@@ -49971,6 +49971,16 @@
       "price": 76.7,
       "timestamp": 1797849696.30396,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36812": {
+      "channel_msg_id": 5253,
+      "product_id": "1005008637113849",
+      "title": "Netac M.2 NVME 250GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36812,
+      "price": 29.5,
+      "timestamp": 1797859049.2485852,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49979,17 +49989,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797849700.0336807,
+    "last_deal_post_time": 1797859053.2894263,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797858870.205112,
+    "last_sweep_time": 1797859062.574829,
     "last_sweep_times": {
-      "algeria": 1797858861.271585,
-      "france": 1797858870.205112
+      "algeria": 1797859053.2170136,
+      "france": 1797859062.574829
     },
     "last_deal_post_times": {
-      "algeria": 1797849700.0336807
+      "algeria": 1797859053.2894263
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -50612,7 +50622,7 @@
     "1005012774075728": "lodydeals",
     "1005006783028347": "zedstoreonline",
     "1005007010104970": "zedstoreonline",
-    "1005008637113849": "bnddeals",
+    "1005008637113849": "aniscoupons",
     "1005010419207841": "ecksdeal",
     "1005011891052345": "ecksdeal",
     "1005009648930854": "lodydeals",
@@ -55274,6 +55284,13 @@
         "channel": "aniscoupons",
         "ts": 1797849692.201439,
         "price": 76.7
+      }
+    ],
+    "1005008637113849": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797859045.2597747,
+        "price": 29.5
       }
     ]
   },
