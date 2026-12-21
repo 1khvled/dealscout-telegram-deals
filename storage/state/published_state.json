@@ -1863,7 +1863,7 @@
     "1005012925301774": 1796810717.7541595,
     "1005012959738411": 1796642049.099968,
     "1005008357913212": 1796711536.417154,
-    "1005008703989845": 1796896406.7220416,
+    "1005008703989845": 1797860125.9264662,
     "1005007162099601": 1794524556.2538168,
     "1005007038130594": 1795291550.8320675,
     "1005008248187128": 1794057675.8729835,
@@ -4785,7 +4785,7 @@
     "GameSir T4 Nova Lite": 1796202124.9251568,
     "Xiaoxin Pad Pro GT 8/256GB": 1796326698.1401765,
     "EasyThreed 3D Printer Entry": 1793741666.9686077,
-    "CUSU SSD SATA 1TB": 1796896406.7220416,
+    "CUSU SSD SATA 1TB": 1797860125.9264662,
     "MAONO PD400X USB/XLR": 1793742770.1634803,
     "HyperX Cloud 3 DTS": 1794677799.9420233,
     "KOOTION X15 M.2 Nvme 512GB": 1793969920.9023197,
@@ -5621,7 +5621,6 @@
     "WALRAM M.2 SSD NVME 512GB": 1797846620.1146765
   },
   "published_post_keys": [
-    "aniscoupons:35962",
     "aniscoupons:35963",
     "aniscoupons:35964",
     "zedstoreonline:40937",
@@ -6620,11 +6619,12 @@
     "aniscoupons:36806",
     "aniscoupons:36809",
     "aniscoupons:36810",
-    "aniscoupons:36812"
+    "aniscoupons:36812",
+    "aniscoupons:36814"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797859049.2485852,
+  "last_run_time": 1797860125.9264662,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6265,
@@ -6655,8 +6655,8 @@
       "last_check_time": 1797792264.2144434
     },
     "aniscoupons": {
-      "last_message_id": 36813,
-      "last_check_time": 1797859757.9701097
+      "last_message_id": 36814,
+      "last_check_time": 1797860128.0768151
     },
     "bnddeals": {
       "last_message_id": 51579,
@@ -7214,7 +7214,7 @@
     "1005009738356108": 17.2,
     "1005008636930795": 31.5,
     "1005013083645836": 304.4,
-    "1005008703989845": 74.8,
+    "1005008703989845": 76.2,
     "1005008060391372": 29.9,
     "1005012593794312": 241.5,
     "1005008357913212": 7.7,
@@ -49981,6 +49981,16 @@
       "price": 29.5,
       "timestamp": 1797859049.2485852,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36814": {
+      "channel_msg_id": 5254,
+      "product_id": "1005008703989845",
+      "title": "CUSU SSD SATA 1TB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36814,
+      "price": 76.2,
+      "timestamp": 1797860125.9264662,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49989,17 +49999,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797859053.2894263,
+    "last_deal_post_time": 1797860129.97879,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797859946.7919548,
+    "last_sweep_time": 1797860138.722303,
     "last_sweep_times": {
-      "algeria": 1797859936.3796842,
-      "france": 1797859946.7919548
+      "algeria": 1797860129.9059544,
+      "france": 1797860138.722303
     },
     "last_deal_post_times": {
-      "algeria": 1797859053.2894263
+      "algeria": 1797860129.97879
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -55291,6 +55301,13 @@
         "channel": "aniscoupons",
         "ts": 1797859045.2597747,
         "price": 29.5
+      }
+    ],
+    "1005008703989845": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797860118.6309187,
+        "price": 76.2
       }
     ]
   },
