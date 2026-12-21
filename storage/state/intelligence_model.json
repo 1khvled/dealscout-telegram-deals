@@ -40,28 +40,28 @@
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1463,
-      "published": 1337,
+      "seen": 1464,
+      "published": 1338,
       "skipped": 0,
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 122,
-      "published": 119,
+      "seen": 123,
+      "published": 120,
       "skipped": 0,
       "ewma": 0.9994
     }
   },
   "category_stats": {
     "other": {
-      "seen": 1207,
-      "published": 1104,
+      "seen": 1208,
+      "published": 1105,
       "skipped": 0,
       "ewma": 0.9994
     },
     "pc": {
-      "seen": 532,
-      "published": 462,
+      "seen": 533,
+      "published": 463,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1231,14 +1231,14 @@
     "1005009313079431": [
       37.7,
       37.7,
-      37.7,
       32.1,
       32.1,
       32.1,
       32.1,
       32.1,
       66.5,
-      66.53
+      66.53,
+      37.7
     ],
     "1005009319376059": [
       47.2,
@@ -2277,7 +2277,8 @@
       108.0,
       108.9,
       104.25,
-      104.2
+      104.2,
+      95.33
     ],
     "1005007345108759": [
       23.4
@@ -2529,31 +2530,15 @@
     ]
   },
   "counters": {
-    "scored": 3088,
-    "verdict_publish": 2988,
+    "scored": 3090,
+    "verdict_publish": 2990,
     "verdict_hold": 99,
     "verdict_skip": 1,
-    "published": 2659,
+    "published": 2661,
     "skipped": 0
   },
-  "score_sum": 228078.49,
+  "score_sum": 228251.17,
   "recent_decisions": [
-    {
-      "ts": 1796806390,
-      "channel": "aniscoupons",
-      "category": "pc",
-      "product_id": "1005008703989845",
-      "score": 66.68,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1796806932,
-      "channel": "zedstoreonline",
-      "category": "other",
-      "product_id": "1005013019709835",
-      "score": 79.25,
-      "verdict": "publish"
-    },
     {
       "ts": 1796806942,
       "channel": "aniscoupons",
@@ -4137,7 +4122,23 @@
       "product_id": "1005011530335612",
       "score": 78.25,
       "verdict": "publish"
+    },
+    {
+      "ts": 1797847692,
+      "channel": "ecksdeal",
+      "category": "other",
+      "product_id": "1005007791079105",
+      "score": 79.74,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1797847703,
+      "channel": "aniscoupons",
+      "category": "pc",
+      "product_id": "1005009313079431",
+      "score": 92.94,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1797847174.2520287
+  "updated_at": 1797847706.9375033
 }
