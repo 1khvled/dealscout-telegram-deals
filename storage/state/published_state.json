@@ -1200,7 +1200,7 @@
     "9998887952": 1790887952.6119926,
     "9998887972": 1790887972.157133,
     "100500777666555": 1793956903.3513582,
-    "1005011778621042": 1797847164.5646572,
+    "1005011778621042": 1797867852.0836744,
     "9998888080": 1790888080.3099577,
     "1005009234854371": 1793543664.66204,
     "1005006533038973": 1791104468.758226,
@@ -4186,7 +4186,7 @@
     "ATTACK SHARK X5": 1791106544.154073,
     "ATTACK SHARK X2 Pro": 1791106853.9447496,
     "ATTACK SHARK L80PRO Ultralight": 1791107750.295487,
-    "AMD Ryzen 7 5700X": 1796903422.0115972,
+    "AMD Ryzen 7 5700X": 1797867852.0836744,
     "هاتف ينسيك في شارجور🤣🤣": 1791109857.5190113,
     "CMF Smart Watch 3 pro AMOLED": 1797323530.0879855,
     "ATTACK SHARK V6 Tri-Mode": 1796657022.8780081,
@@ -5627,7 +5627,6 @@
     "FIFINE K688 USB/XLR Dynamic Mic": 1797861027.1646986
   },
   "published_post_keys": [
-    "zedstoreonline:40939",
     "zedstoreonline:40940",
     "zedstoreonline:40941",
     "zedstoreonline:40943",
@@ -6626,19 +6625,20 @@
     "aniscoupons:36815",
     "lodydeals:47324",
     "lodydeals:47326",
-    "lodydeals:47328"
+    "lodydeals:47328",
+    "lodydeals:47330"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797867134.3538852,
+  "last_run_time": 1797867852.0836744,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6265,
       "last_check_time": 1797847697.8328755
     },
     "lodydeals": {
-      "last_message_id": 47329,
-      "last_check_time": 1797867311.169565
+      "last_message_id": 47330,
+      "last_check_time": 1797867854.2178767
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -50039,6 +50039,16 @@
       "price": 27.64,
       "timestamp": 1797867134.3538852,
       "status": "ACTIVE"
+    },
+    "lodydeals:47330": {
+      "channel_msg_id": 5259,
+      "product_id": "1005011778621042",
+      "title": "AMD Ryzen 7 5700X",
+      "channel": "lodydeals",
+      "source_msg_id": 47330,
+      "price": 108.67,
+      "timestamp": 1797867852.0836744,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50047,17 +50057,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797867142.4007833,
+    "last_deal_post_time": 1797867858.7166228,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797867683.1509097,
+    "last_sweep_time": 1797867873.3800843,
     "last_sweep_times": {
-      "algeria": 1797867673.393574,
-      "france": 1797867683.1509097
+      "algeria": 1797867858.6602383,
+      "france": 1797867873.3800843
     },
     "last_deal_post_times": {
-      "algeria": 1797867142.4007833
+      "algeria": 1797867858.7166228
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -50210,7 +50220,7 @@
     "1005007345108759": "aniscoupons",
     "1005007394028808": "aniscoupons",
     "1005007394197021": "lodydeals",
-    "1005011778621042": "ecksdeal",
+    "1005011778621042": "lodydeals",
     "1005012571601398": "aniscoupons",
     "1005013290515237": "aniscoupons",
     "1005012264415744": "megaphonna",
@@ -55309,6 +55319,11 @@
       {
         "channel": "ecksdeal",
         "ts": 1797847158.3903344,
+        "price": 108.67
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1797867848.6941419,
         "price": 108.67
       }
     ],
