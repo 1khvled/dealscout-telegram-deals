@@ -1825,7 +1825,7 @@
     "1005008429979494": 1793741666.9686077,
     "1005004795387201": 1793742770.1634803,
     "1005010702983351": 1794998780.0409262,
-    "1005008366962319": 1797849135.2382753,
+    "1005008366962319": 1797867134.3538852,
     "1005005058037424": 1793779907.9964287,
     "1005012946895000": 1793793714.105913,
     "1005012150344482": 1796768949.1545691,
@@ -4957,7 +4957,7 @@
     "KOOTION SATA SSD 128GB": 1796230033.1455755,
     "Kingston DataTraveler 128GB": 1796327595.0519242,
     "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
-    "Kootion X15 M.2 NVMe 256GB": 1794346230.0535362,
+    "Kootion X15 M.2 NVMe 256GB": 1797867134.3538852,
     "Baseus BS2 Lite": 1796636823.8302295,
     "حجز وتجدد كوبونات 11.11": 1794363974.314961,
     "Huawei Pura 90s Pro Max 12/256GB": 1794390200.6061625,
@@ -5627,7 +5627,6 @@
     "FIFINE K688 USB/XLR Dynamic Mic": 1797861027.1646986
   },
   "published_post_keys": [
-    "zedstoreonline:40938",
     "zedstoreonline:40939",
     "zedstoreonline:40940",
     "zedstoreonline:40941",
@@ -6626,19 +6625,20 @@
     "aniscoupons:36814",
     "aniscoupons:36815",
     "lodydeals:47324",
-    "lodydeals:47326"
+    "lodydeals:47326",
+    "lodydeals:47328"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797866234.753157,
+  "last_run_time": 1797867134.3538852,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6265,
       "last_check_time": 1797847697.8328755
     },
     "lodydeals": {
-      "last_message_id": 47327,
-      "last_check_time": 1797866591.6646106
+      "last_message_id": 47328,
+      "last_check_time": 1797867136.4903328
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7203,7 +7203,7 @@
     "1005008429979494": 72.7,
     "1005004795387201": 115.5,
     "1005010702983351": 69.6,
-    "1005008366962319": 27.6,
+    "1005008366962319": 27.64,
     "1005005058037424": 34.67,
     "1005012946895000": 142.59,
     "1005006972551834": 31.07,
@@ -50029,6 +50029,16 @@
       "price": 2.02,
       "timestamp": 1797866234.753157,
       "status": "ACTIVE"
+    },
+    "lodydeals:47328": {
+      "channel_msg_id": 5258,
+      "product_id": "1005008366962319",
+      "title": "Kootion X15 M.2 NVMe 256GB",
+      "channel": "lodydeals",
+      "source_msg_id": 47328,
+      "price": 27.64,
+      "timestamp": 1797867134.3538852,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50037,17 +50047,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797866247.5990198,
+    "last_deal_post_time": 1797867142.4007833,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797866963.6799254,
+    "last_sweep_time": 1797867149.5355394,
     "last_sweep_times": {
-      "algeria": 1797866953.1058626,
-      "france": 1797866963.6799254
+      "algeria": 1797867142.338034,
+      "france": 1797867149.5355394
     },
     "last_deal_post_times": {
-      "algeria": 1797866247.5990198
+      "algeria": 1797867142.4007833
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -50691,7 +50701,7 @@
     "1005008429979494": "lodydeals",
     "1005004795387201": "lodydeals",
     "1005010702983351": "zedstoreonline",
-    "1005008366962319": "aniscoupons",
+    "1005008366962319": "lodydeals",
     "1005005058037424": "lodydeals",
     "1005012946895000": "lodydeals",
     "1005006972551834": "lodydeals",
@@ -55328,6 +55338,11 @@
         "channel": "aniscoupons",
         "ts": 1797849131.63464,
         "price": 27.6
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1797867130.5719388,
+        "price": 27.64
       }
     ],
     "1005013480169843": [
