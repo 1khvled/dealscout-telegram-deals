@@ -1823,7 +1823,7 @@
     "1005008429979494": 1793741666.9686077,
     "1005004795387201": 1793742770.1634803,
     "1005010702983351": 1794998780.0409262,
-    "1005008366962319": 1796659150.7121665,
+    "1005008366962319": 1797849135.2382753,
     "1005005058037424": 1793779907.9964287,
     "1005012946895000": 1793793714.105913,
     "1005012150344482": 1796768949.1545691,
@@ -4965,7 +4965,7 @@
     "Vivo X300  12/256GB": 1794394604.3664222,
     "CMF Buds 2a Bluetooth 5.4 Up to 31H of playback 12.4mm Driver 42dB ANC 4HD": 1794396619.5833008,
     "Electronic Body Scale": 1797013211.260626,
-    "Kootiion X15 M.2 SSD NVMe 256GB": 1796333719.1030324,
+    "Kootiion X15 M.2 SSD NVMe 256GB": 1797849135.2382753,
     "SoundPEATS C30 Hybrid ANC -52dB": 1794407013.7230165,
     "Somnambulist SSD 120GB": 1794524556.2538168,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 M.2 1TB": 1794492627.75024,
@@ -5621,7 +5621,6 @@
     "WALRAM M.2 SSD NVME 512GB": 1797846620.1146765
   },
   "published_post_keys": [
-    "zedstoreonline:40936",
     "aniscoupons:35956",
     "aniscoupons:35961",
     "aniscoupons:35962",
@@ -6620,11 +6619,12 @@
     "ecksdeal:6263",
     "ecksdeal:6264",
     "ecksdeal:6265",
-    "aniscoupons:36806"
+    "aniscoupons:36806",
+    "aniscoupons:36809"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797847706.8192768,
+  "last_run_time": 1797849135.2382753,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6265,
@@ -6655,8 +6655,8 @@
       "last_check_time": 1797792264.2144434
     },
     "aniscoupons": {
-      "last_message_id": 36808,
-      "last_check_time": 1797848947.5929542
+      "last_message_id": 36809,
+      "last_check_time": 1797849137.3899395
     },
     "bnddeals": {
       "last_message_id": 51579,
@@ -7197,7 +7197,7 @@
     "1005008429979494": 72.7,
     "1005004795387201": 115.5,
     "1005010702983351": 69.6,
-    "1005008366962319": 25.88,
+    "1005008366962319": 27.6,
     "1005005058037424": 34.67,
     "1005012946895000": 142.59,
     "1005006972551834": 31.07,
@@ -49951,6 +49951,16 @@
       "price": 37.7,
       "timestamp": 1797847706.8192768,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36809": {
+      "channel_msg_id": 5251,
+      "product_id": "1005008366962319",
+      "title": "Kootiion X15 M.2 SSD NVMe 256GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36809,
+      "price": 27.6,
+      "timestamp": 1797849135.2382753,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49959,17 +49969,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797847710.3522136,
+    "last_deal_post_time": 1797849139.168766,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797848954.0302823,
+    "last_sweep_time": 1797849145.0653675,
     "last_sweep_times": {
-      "algeria": 1797848948.5704186,
-      "france": 1797848954.0302823
+      "algeria": 1797849139.0979075,
+      "france": 1797849145.0653675
     },
     "last_deal_post_times": {
-      "algeria": 1797847710.3522136
+      "algeria": 1797849139.168766
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -50613,7 +50623,7 @@
     "1005008429979494": "lodydeals",
     "1005004795387201": "lodydeals",
     "1005010702983351": "zedstoreonline",
-    "1005008366962319": "lodydeals",
+    "1005008366962319": "aniscoupons",
     "1005005058037424": "lodydeals",
     "1005012946895000": "lodydeals",
     "1005006972551834": "lodydeals",
@@ -55240,6 +55250,13 @@
         "channel": "aniscoupons",
         "ts": 1797847703.8944898,
         "price": 37.7
+      }
+    ],
+    "1005008366962319": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797849131.63464,
+        "price": 27.6
       }
     ]
   },
