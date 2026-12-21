@@ -1368,7 +1368,7 @@
     "9998887499": 1791627499.229838,
     "9998887532": 1791627532.2548609,
     "9998887893": 1791627893.027416,
-    "1005006007773971": 1791638433.4352653,
+    "1005006007773971": 1797861027.1646986,
     "1005013067004815": 1795093445.0153434,
     "9998885318": 1791675318.975821,
     "9998885569": 1791675569.6911583,
@@ -4002,7 +4002,8 @@
     "12V CORDLESS IMPACT DRILL",
     "MEN LEATHER QUARTZ WATCH",
     "انطلاق تخفيضات Brand Day",
-    "WALRAM M.2 SSD NVME 512GB"
+    "WALRAM M.2 SSD NVME 512GB",
+    "FIFINE K688 USB/XLR Dynamic Mic"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5618,10 +5619,10 @@
     "12V CORDLESS IMPACT DRILL": 1797599843.9010062,
     "MEN LEATHER QUARTZ WATCH": 1797602361.683562,
     "انطلاق تخفيضات Brand Day": 1797846072.1028764,
-    "WALRAM M.2 SSD NVME 512GB": 1797846620.1146765
+    "WALRAM M.2 SSD NVME 512GB": 1797846620.1146765,
+    "FIFINE K688 USB/XLR Dynamic Mic": 1797861027.1646986
   },
   "published_post_keys": [
-    "aniscoupons:35963",
     "aniscoupons:35964",
     "zedstoreonline:40937",
     "zedstoreonline:40938",
@@ -6620,11 +6621,12 @@
     "aniscoupons:36809",
     "aniscoupons:36810",
     "aniscoupons:36812",
-    "aniscoupons:36814"
+    "aniscoupons:36814",
+    "aniscoupons:36815"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797860125.9264662,
+  "last_run_time": 1797861027.1646986,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6265,
@@ -6655,8 +6657,8 @@
       "last_check_time": 1797792264.2144434
     },
     "aniscoupons": {
-      "last_message_id": 36814,
-      "last_check_time": 1797860128.0768151
+      "last_message_id": 36815,
+      "last_check_time": 1797861029.3280342
     },
     "bnddeals": {
       "last_message_id": 51579,
@@ -6839,7 +6841,7 @@
     "1005012651158292": 9.78,
     "1005010289640412": 32.06,
     "1005013313539058": 6.52,
-    "1005006007773971": 54.15,
+    "1005006007773971": 56.0,
     "1005013067004815": 7.28,
     "1005006966177706": 3.09,
     "1005012234106869": 1.71,
@@ -49991,6 +49993,16 @@
       "price": 76.2,
       "timestamp": 1797860125.9264662,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36815": {
+      "channel_msg_id": 5255,
+      "product_id": "1005006007773971",
+      "title": "FIFINE K688 USB/XLR Dynamic Mic",
+      "channel": "aniscoupons",
+      "source_msg_id": 36815,
+      "price": 56.0,
+      "timestamp": 1797861027.1646986,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49999,17 +50011,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797860129.97879,
+    "last_deal_post_time": 1797861031.2451785,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797860837.7039754,
+    "last_sweep_time": 1797861038.5420835,
     "last_sweep_times": {
-      "algeria": 1797860830.473397,
-      "france": 1797860837.7039754
+      "algeria": 1797861031.1686943,
+      "france": 1797861038.5420835
     },
     "last_deal_post_times": {
-      "algeria": 1797860129.97879
+      "algeria": 1797861031.2451785
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -50211,7 +50223,7 @@
     "9998887499": "test_channel",
     "9998887532": "test_channel",
     "9998887893": "test_channel",
-    "1005006007773971": "ecksdeal",
+    "1005006007773971": "aniscoupons",
     "1005013067004815": "lodydeals",
     "9998885318": "test_channel",
     "9998885569": "test_channel",
@@ -52822,7 +52834,8 @@
     "12V CORDLESS IMPACT DRILL": "aniscoupons",
     "MEN LEATHER QUARTZ WATCH": "aniscoupons",
     "انطلاق تخفيضات Brand Day": "ecksdeal",
-    "WALRAM M.2 SSD NVME 512GB": "aniscoupons"
+    "WALRAM M.2 SSD NVME 512GB": "aniscoupons",
+    "FIFINE K688 USB/XLR Dynamic Mic": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -55313,6 +55326,13 @@
         "channel": "lodydeals",
         "ts": 1797860656.6921682,
         "price": 76.29
+      }
+    ],
+    "1005006007773971": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797861018.9829166,
+        "price": 56.0
       }
     ]
   },
