@@ -2061,7 +2061,7 @@
     "1005012274502051": 1796131392.1160257,
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1796217065.1704047,
-    "1005013497504096": 1797792262.0419781,
+    "1005013497504096": 1797845345.0041945,
     "1005013482874428": 1797548005.0284913,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
@@ -5362,7 +5362,7 @@
     "KUULAA 35W Mini GaN Charger": 1795950765.0202482,
     "Realme GT8 5G 12/256GB": 1795950774.140443,
     "MAONO T5 Wireless Mic": 1795950803.8092916,
-    "Digital Weight Scale": 1795954437.2204785,
+    "Digital Weight Scale": 1797845345.0041945,
     "SounPeats Space": 1796292137.5356364,
     "Ajazz NJ08 PAW3311  12800DPI": 1795968202.9523904,
     "Adapter Type C to A": 1795969125.1059716,
@@ -5613,7 +5613,6 @@
     "MEN LEATHER QUARTZ WATCH": 1797602361.683562
   },
   "published_post_keys": [
-    "zedstoreonline:40928",
     "zedstoreonline:40929",
     "zedstoreonline:40930",
     "zedstoreonline:40931",
@@ -6612,19 +6611,20 @@
     "aniscoupons:36797",
     "aniscoupons:36798",
     "aniscoupons:36800",
-    "zedstoreonline:41673"
+    "zedstoreonline:41673",
+    "lodydeals:47322"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797792262.0419781,
+  "last_run_time": 1797845345.0041945,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6261,
       "last_check_time": 1797196441.175909
     },
     "lodydeals": {
-      "last_message_id": 47321,
-      "last_check_time": 1797714305.1238039
+      "last_message_id": 47322,
+      "last_check_time": 1797845347.1088645
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7412,7 +7412,7 @@
     "1005012274502051": 20.9,
     "1005013603023857": 42.14,
     "1005009693337727": 116.4,
-    "1005013497504096": 2.9,
+    "1005013497504096": 2.51,
     "1005013482874428": 86.5,
     "1005013354356242": 11.8,
     "1005013117620640": 61.51,
@@ -49873,6 +49873,16 @@
       "price": 2.9,
       "timestamp": 1797792262.0419781,
       "status": "ACTIVE"
+    },
+    "lodydeals:47322": {
+      "channel_msg_id": 5241,
+      "product_id": "1005013497504096",
+      "title": "Digital Weight Scale",
+      "channel": "lodydeals",
+      "source_msg_id": 47322,
+      "price": 2.51,
+      "timestamp": 1797845345.0041945,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -49881,17 +49891,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797792267.584269,
+    "last_deal_post_time": 1797845351.7889595,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797845174.0876591,
+    "last_sweep_time": 1797845357.088832,
     "last_sweep_times": {
-      "algeria": 1797845167.8809645,
-      "france": 1797845174.0876591
+      "algeria": 1797845351.7422926,
+      "france": 1797845357.088832
     },
     "last_deal_post_times": {
-      "algeria": 1797792267.584269
+      "algeria": 1797845351.7889595
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -50770,7 +50780,7 @@
     "1005012274502051": "aniscoupons",
     "1005013603023857": "lodydeals",
     "1005009693337727": "aniscoupons",
-    "1005013497504096": "zedstoreonline",
+    "1005013497504096": "lodydeals",
     "1005013482874428": "bnddeals",
     "1005013354356242": "zedstoreonline",
     "1005013117620640": "ecksdeal",
@@ -55107,14 +55117,9 @@
   "competitor_product_sightings": {
     "1005013497504096": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1797792257.7917738,
-        "price": 2.9
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1797793148.069414,
-        "price": 2.9
+        "channel": "lodydeals",
+        "ts": 1797845340.706579,
+        "price": 2.51
       }
     ]
   },
