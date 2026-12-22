@@ -2153,7 +2153,7 @@
     "TAJMI3AT_aniscoupons_35659": 1795651154.4471684,
     "1005013126607681": 1795651532.6317441,
     "TAJMI3AT_lodydeals_46912": 1795687609.2309065,
-    "1005007398627941": 1797599127.3420854,
+    "1005007398627941": 1797936074.2307577,
     "1005006860970176": 1795687649.9178689,
     "1005011859459973": 1795688271.3921025,
     "TAJMI3AT_aniscoupons_35676": 1795689543.3716838,
@@ -4962,7 +4962,7 @@
     "AULA WIN68 HE Gaming Mechanical Keyboard": 1794312953.1830955,
     "CMF Buds 2a ANC -42dB  السعر: 11.7": 1794312964.1163073,
     "MACHENIKE G1 Wireless Gaming Controller": 1796031332.4512954,
-    "HAYLOU Mori Pro": 1797599127.3420854,
+    "HAYLOU Mori Pro": 1797936074.2307577,
     "KOOTION SATA3 SSD 128GB": 1797880113.425935,
     "Inphic YuanChuang Cyber Gaming Mouse": 1794320674.833981,
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": 1794331533.1223195,
@@ -5645,7 +5645,6 @@
     "WALRAM SSD SATA 512GB": 1797934639.761442
   },
   "published_post_keys": [
-    "zedstoreonline:40948",
     "zedstoreonline:40951",
     "zedstoreonline:40952",
     "aniscoupons:35975",
@@ -6644,11 +6643,12 @@
     "ecksdeal:6267",
     "lodydeals:47336",
     "aniscoupons:36822",
-    "aniscoupons:36823"
+    "aniscoupons:36823",
+    "aniscoupons:36824"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797935740.6499395,
+  "last_run_time": 1797936074.2307577,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6267,
@@ -6679,8 +6679,8 @@
       "last_check_time": 1797894499.351884
     },
     "aniscoupons": {
-      "last_message_id": 36823,
-      "last_check_time": 1797935742.7693932
+      "last_message_id": 36824,
+      "last_check_time": 1797936076.364099
     },
     "bnddeals": {
       "last_message_id": 51582,
@@ -7516,7 +7516,7 @@
     "1005013311318316": 20.79,
     "1005013511994544": 249.4,
     "1005013126607681": 24.5,
-    "1005007398627941": 10.4,
+    "1005007398627941": 11.1,
     "1005006860970176": 18.7,
     "1005011859459973": 30.0,
     "1005004504846008": 49.0,
@@ -50169,6 +50169,16 @@
       "price": 2.8,
       "timestamp": 1797935740.6499395,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36824": {
+      "channel_msg_id": 5271,
+      "product_id": "1005007398627941",
+      "title": "HAYLOU Mori Pro",
+      "channel": "aniscoupons",
+      "source_msg_id": 36824,
+      "price": 11.1,
+      "timestamp": 1797936074.2307577,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50177,17 +50187,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797935744.2808661,
+    "last_deal_post_time": 1797936077.8785138,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797935899.5134597,
+    "last_sweep_time": 1797936086.6837578,
     "last_sweep_times": {
-      "algeria": 1797935891.429261,
-      "france": 1797935899.5134597
+      "algeria": 1797936077.8163877,
+      "france": 1797936086.6837578
     },
     "last_deal_post_times": {
-      "algeria": 1797935744.2808661
+      "algeria": 1797936077.8785138
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -55432,6 +55442,13 @@
         "channel": "aniscoupons",
         "ts": 1797935543.9320173,
         "price": 7.5
+      }
+    ],
+    "1005007398627941": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797936070.6914177,
+        "price": 11.1
       }
     ]
   },
