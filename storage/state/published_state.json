@@ -1442,7 +1442,7 @@
     "9998883963": 1792073963.7339156,
     "1005010620269829": 1796064755.1910355,
     "9998886219": 1792086219.2668676,
-    "1005005875379717": 1797456747.2922788,
+    "1005005875379717": 1797937882.90485,
     "9998887185": 1792087185.8637784,
     "9998888020": 1792098020.7307658,
     "9998888253": 1792098253.077623,
@@ -5088,7 +5088,7 @@
     "H20PRO TV Box 2/16GB": 1797151094.1515977,
     "DOOV R77 4G Touch (3/32GB)": 1794676338.751973,
     "Picun G1 Casque Gaming Sans Fil": 1794676695.2288063,
-    "Baseus GH02 Gaming Headphones": 1797456747.2922788,
+    "Baseus GH02 Gaming Headphones": 1797937882.90485,
     "E-YOOSO X-39 USB Wired RGB Gaming Mouse": 1794748963.317494,
     "Ajazz AHW10 Head-mounted Wired Gaming": 1794735719.2115917,
     "AJAZZ AJ179 PRO PAW3395 Wireless Gaming Mouse with RGB Charging Base": 1794677812.6238942,
@@ -5647,7 +5647,6 @@
     "Netac M.2 NVME 1tb": 1797936979.450737
   },
   "published_post_keys": [
-    "aniscoupons:35984",
     "zedstoreonline:40955",
     "aniscoupons:35986",
     "aniscoupons:35987",
@@ -6646,19 +6645,20 @@
     "aniscoupons:36826",
     "aniscoupons:36827",
     "aniscoupons:36828",
-    "aniscoupons:36829"
+    "aniscoupons:36829",
+    "aniscoupons:36830"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797937692.8952682,
+  "last_run_time": 1797937882.90485,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6267,
       "last_check_time": 1797890733.9331408
     },
     "lodydeals": {
-      "last_message_id": 47336,
-      "last_check_time": 1797934641.8763032
+      "last_message_id": 47337,
+      "last_check_time": 1797937873.3987596
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6681,8 +6681,8 @@
       "last_check_time": 1797894499.351884
     },
     "aniscoupons": {
-      "last_message_id": 36829,
-      "last_check_time": 1797937695.0079107
+      "last_message_id": 36830,
+      "last_check_time": 1797937885.0711722
     },
     "bnddeals": {
       "last_message_id": 51582,
@@ -6908,7 +6908,7 @@
     "1005011908654312": 122.6,
     "1005010620269829": 231.2,
     "1005010149868688": 191.1,
-    "1005005875379717": 27.9,
+    "1005005875379717": 25.9,
     "1005013137396211": 316.0,
     "1005012575455222": 129.0,
     "1005010210432531": 133.8,
@@ -50231,6 +50231,16 @@
       "price": 2.5,
       "timestamp": 1797937692.8952682,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36830": {
+      "channel_msg_id": 5277,
+      "product_id": "1005005875379717",
+      "title": "Baseus GH02 Gaming Headphones",
+      "channel": "aniscoupons",
+      "source_msg_id": 36830,
+      "price": 25.9,
+      "timestamp": 1797937882.90485,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50239,17 +50249,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797937696.4120665,
+    "last_deal_post_time": 1797937887.0769556,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797937703.8797715,
+    "last_sweep_time": 1797937896.0890176,
     "last_sweep_times": {
-      "algeria": 1797937696.3559544,
-      "france": 1797937703.8797715
+      "algeria": 1797937886.9986858,
+      "france": 1797937896.0890176
     },
     "last_deal_post_times": {
-      "algeria": 1797937696.4120665
+      "algeria": 1797937887.0769556
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -53882,7 +53892,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "bnddeals:51467",
     "zedstoreonline:41025",
     "aniscoupons:36066",
     "aniscoupons:36067",
@@ -54881,7 +54890,8 @@
     "aniscoupons:36820",
     "aniscoupons:36821",
     "aniscoupons:36819",
-    "zedstoreonline:41676"
+    "zedstoreonline:41676",
+    "lodydeals:47337"
   ],
   "last_france_cross_promo_time": 1797628806.041894,
   "next_france_cross_promo_interval_seconds": 319539,
@@ -55537,6 +55547,13 @@
         "channel": "aniscoupons",
         "ts": 1797937689.5909,
         "price": 2.5
+      }
+    ],
+    "1005005875379717": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797937879.4628797,
+        "price": 25.9
       }
     ]
   },
