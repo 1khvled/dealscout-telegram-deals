@@ -1186,7 +1186,9 @@
     "TAJMI3AT_lodydeals_47332",
     "TAJMI3AT_lodydeals_47335",
     "1005013717148086",
-    "1005012822180880"
+    "1005012822180880",
+    "1005012161000373",
+    "1005013714874523"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2403,7 +2405,9 @@
     "TAJMI3AT_lodydeals_47332": 1797874695.082299,
     "TAJMI3AT_lodydeals_47335": 1797883150.164307,
     "1005013717148086": 1797934639.761442,
-    "1005012822180880": 1797935740.6499395
+    "1005012822180880": 1797935740.6499395,
+    "1005012161000373": 1797955158.0330446,
+    "1005013714874523": 1797955183.3830547
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -4021,7 +4025,9 @@
     "لافااااتااااار مستــــــمرة ⚡️",
     "تخزين Walram WAL00 Sata SSD 512GB",
     "WALRAM SSD SATA 512GB",
-    "Netac M.2 NVME 1tb"
+    "Netac M.2 NVME 1tb",
+    "Tenda AX12 Pro AX3000 WiFi 6",
+    "AK6 PRO WIRED IEM EARPHONES"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5644,11 +5650,11 @@
     "لافااااتااااار مستــــــمرة ⚡️": 1797883150.164307,
     "تخزين Walram WAL00 Sata SSD 512GB": 1797890731.799096,
     "WALRAM SSD SATA 512GB": 1797934639.761442,
-    "Netac M.2 NVME 1tb": 1797936979.450737
+    "Netac M.2 NVME 1tb": 1797936979.450737,
+    "Tenda AX12 Pro AX3000 WiFi 6": 1797955158.0330446,
+    "AK6 PRO WIRED IEM EARPHONES": 1797955183.3830547
   },
   "published_post_keys": [
-    "zedstoreonline:40955",
-    "aniscoupons:35986",
     "aniscoupons:35987",
     "aniscoupons:35988",
     "zedstoreonline:40956",
@@ -6646,19 +6652,21 @@
     "aniscoupons:36827",
     "aniscoupons:36828",
     "aniscoupons:36829",
-    "aniscoupons:36830"
+    "aniscoupons:36830",
+    "lodydeals:47339",
+    "aniscoupons:36834"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797937882.90485,
+  "last_run_time": 1797955183.3830547,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6267,
       "last_check_time": 1797890733.9331408
     },
     "lodydeals": {
-      "last_message_id": 47338,
-      "last_check_time": 1797954983.0811098
+      "last_message_id": 47339,
+      "last_check_time": 1797955160.1525424
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6681,8 +6689,8 @@
       "last_check_time": 1797894499.351884
     },
     "aniscoupons": {
-      "last_message_id": 36833,
-      "last_check_time": 1797943104.7782414
+      "last_message_id": 36834,
+      "last_check_time": 1797955185.4895198
     },
     "bnddeals": {
       "last_message_id": 51582,
@@ -7693,7 +7701,9 @@
     "1005011787747265": 87.4,
     "1005013652762410": 2.02,
     "1005013717148086": 30.57,
-    "1005012822180880": 2.8
+    "1005012822180880": 2.8,
+    "1005012161000373": 49.02,
+    "1005013714874523": 0.4
   },
   "channel_published_deals": {
     "aniscoupons:32590": {
@@ -50241,6 +50251,26 @@
       "price": 25.9,
       "timestamp": 1797937882.90485,
       "status": "ACTIVE"
+    },
+    "lodydeals:47339": {
+      "channel_msg_id": 5279,
+      "product_id": "1005012161000373",
+      "title": "Tenda AX12 Pro AX3000 WiFi 6",
+      "channel": "lodydeals",
+      "source_msg_id": 47339,
+      "price": 49.02,
+      "timestamp": 1797955158.0330446,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36834": {
+      "channel_msg_id": 5280,
+      "product_id": "1005013714874523",
+      "title": "AK6 PRO WIRED IEM EARPHONES",
+      "channel": "aniscoupons",
+      "source_msg_id": 36834,
+      "price": 0.4,
+      "timestamp": 1797955183.3830547,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50249,17 +50279,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797937887.0769556,
+    "last_deal_post_time": 1797955186.8019235,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797954998.8892694,
+    "last_sweep_time": 1797955196.9536831,
     "last_sweep_times": {
-      "algeria": 1797954991.320086,
-      "france": 1797954998.8892694
+      "algeria": 1797955186.7549598,
+      "france": 1797955196.9536831
     },
     "last_deal_post_times": {
-      "algeria": 1797937887.0769556
+      "algeria": 1797955186.8019235
     }
   },
   "last_coin_reminder_time": 1797941462.2332582,
@@ -51459,7 +51489,9 @@
     "TAJMI3AT_lodydeals_47332": "lodydeals",
     "TAJMI3AT_lodydeals_47335": "lodydeals",
     "1005013717148086": "lodydeals",
-    "1005012822180880": "aniscoupons"
+    "1005012822180880": "aniscoupons",
+    "1005012161000373": "lodydeals",
+    "1005013714874523": "aniscoupons"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -53085,7 +53117,9 @@
     "لافااااتااااار مستــــــمرة ⚡️": "lodydeals",
     "تخزين Walram WAL00 Sata SSD 512GB": "ecksdeal",
     "WALRAM SSD SATA 512GB": "lodydeals",
-    "Netac M.2 NVME 1tb": "aniscoupons"
+    "Netac M.2 NVME 1tb": "aniscoupons",
+    "Tenda AX12 Pro AX3000 WiFi 6": "lodydeals",
+    "AK6 PRO WIRED IEM EARPHONES": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
