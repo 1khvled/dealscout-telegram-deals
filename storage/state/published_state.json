@@ -1975,7 +1975,7 @@
     "1005013485724377": 1796813598.2920203,
     "1005012783197164": 1794606646.2896297,
     "1005012993724126": 1794515920.3397443,
-    "1005012726037568": 1797880113.425935,
+    "1005012726037568": 1797935550.0057435,
     "1005011940143389": 1795291139.3742876,
     "1005010374799328": 1794524370.7043138,
     "1005010487219975": 1794524381.8060858,
@@ -5402,7 +5402,7 @@
     "Baseus Bass EP10 ANC": 1796741237.9453056,
     "صباح الخير , ليكيب بالنسبة لهواتف الآيفون , لما تشري أي هاتف": 1796026372.2066145,
     "Baseus Enjoyment Pro Car Charger 60W": 1796026376.9178624,
-    "Kootion SSD SATA  128GB": 1797099437.064544,
+    "Kootion SSD SATA  128GB": 1797935550.0057435,
     "Baseus 30W GaN Charger PD": 1796294474.7294862,
     "Baseus 100W Fast Charge With Cable": 1796027107.1956697,
     "QCY Buds TWS Bluetooth 5.3 Wireless Earphones 10mm Dynamic Driver AI Wind": 1797602546.5373352,
@@ -5643,7 +5643,6 @@
     "WALRAM SSD SATA 512GB": 1797934639.761442
   },
   "published_post_keys": [
-    "aniscoupons:35974",
     "zedstoreonline:40947",
     "zedstoreonline:40948",
     "zedstoreonline:40951",
@@ -6642,11 +6641,12 @@
     "bnddeals:51581",
     "bnddeals:51582",
     "ecksdeal:6267",
-    "lodydeals:47336"
+    "lodydeals:47336",
+    "aniscoupons:36822"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797934639.761442,
+  "last_run_time": 1797935550.0057435,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6267,
@@ -6677,8 +6677,8 @@
       "last_check_time": 1797894499.351884
     },
     "aniscoupons": {
-      "last_message_id": 36821,
-      "last_check_time": 1797891977.5010552
+      "last_message_id": 36822,
+      "last_check_time": 1797935552.1235888
     },
     "bnddeals": {
       "last_message_id": 51582,
@@ -7352,7 +7352,7 @@
     "1005013485724377": 15.5,
     "1005012783197164": 36.46,
     "1005012993724126": 15.6,
-    "1005012726037568": 7.4,
+    "1005012726037568": 7.5,
     "1005011940143389": 3.89,
     "1005010374799328": 10.49,
     "1005010487219975": 5.49,
@@ -50146,6 +50146,16 @@
       "price": 30.57,
       "timestamp": 1797934639.761442,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36822": {
+      "channel_msg_id": 5269,
+      "product_id": "1005012726037568",
+      "title": "Kootion SSD SATA  128GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36822,
+      "price": 7.5,
+      "timestamp": 1797935550.0057435,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50154,17 +50164,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797934648.8798656,
+    "last_deal_post_time": 1797935553.4562316,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797935357.640963,
+    "last_sweep_time": 1797935558.9783688,
     "last_sweep_times": {
-      "algeria": 1797935351.4417698,
-      "france": 1797935357.640963
+      "algeria": 1797935553.4027646,
+      "france": 1797935558.9783688
     },
     "last_deal_post_times": {
-      "algeria": 1797934648.8798656
+      "algeria": 1797935553.4562316
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -50952,7 +50962,7 @@
     "1005013485724377": "aniscoupons",
     "1005012783197164": "lodydeals",
     "1005012993724126": "aniscoupons",
-    "1005012726037568": "bnddeals",
+    "1005012726037568": "aniscoupons",
     "1005011940143389": "lodydeals",
     "1005010374799328": "lodydeals",
     "1005010487219975": "lodydeals",
@@ -55398,14 +55408,16 @@
   "competitor_product_sightings": {
     "1005013717148086": [
       {
-        "channel": "aniscoupons",
-        "ts": 1797891977.367623,
-        "price": 30.5
-      },
-      {
         "channel": "lodydeals",
         "ts": 1797934632.9520571,
         "price": 30.57
+      }
+    ],
+    "1005012726037568": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797935543.9320173,
+        "price": 7.5
       }
     ]
   },
