@@ -40,8 +40,8 @@
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1479,
-      "published": 1353,
+      "seen": 1480,
+      "published": 1354,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1223,
-      "published": 1120,
+      "seen": 1224,
+      "published": 1121,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,11 +91,6 @@
     }
   },
   "product_prices": {
-    "1005010419207841": [
-      29.44,
-      28.53,
-      28.53
-    ],
     "1005011925142821": [
       258.5,
       258.5
@@ -2501,26 +2496,21 @@
     ],
     "1005012332264869": [
       87.99
+    ],
+    "1005006442452857": [
+      19.7
     ]
   },
   "counters": {
-    "scored": 3118,
-    "verdict_publish": 3017,
+    "scored": 3119,
+    "verdict_publish": 3018,
     "verdict_hold": 100,
     "verdict_skip": 1,
-    "published": 2689,
+    "published": 2690,
     "skipped": 0
   },
-  "score_sum": 230473.84,
+  "score_sum": 230564.0,
   "recent_decisions": [
-    {
-      "ts": 1796834657,
-      "channel": "aniscoupons",
-      "category": "accessories",
-      "product_id": "1005009794798430",
-      "score": 72.37,
-      "verdict": "publish"
-    },
     {
       "ts": 1796838076,
       "channel": "aniscoupons",
@@ -4112,7 +4102,15 @@
       "product_id": "1005012332264869",
       "score": 82.96,
       "verdict": "publish"
+    },
+    {
+      "ts": 1797957320,
+      "channel": "aniscoupons",
+      "category": "other",
+      "product_id": "1005006442452857",
+      "score": 90.16,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1797955361.2134578
+  "updated_at": 1797957326.9416697
 }
