@@ -1806,7 +1806,7 @@
     "1005012774075728": 1793656103.0944026,
     "1005006783028347": 1794771190.3471751,
     "1005007010104970": 1796724500.649447,
-    "1005008637113849": 1797887293.6665413,
+    "1005008637113849": 1797936979.450737,
     "1005010419207841": 1796132475.555868,
     "1005011891052345": 1793706864.9165008,
     "1005009648930854": 1793707047.5983977,
@@ -4020,7 +4020,8 @@
     "Blackview Wave 10C 4/32GB",
     "لافااااتااااار مستــــــمرة ⚡️",
     "تخزين Walram WAL00 Sata SSD 512GB",
-    "WALRAM SSD SATA 512GB"
+    "WALRAM SSD SATA 512GB",
+    "Netac M.2 NVME 1tb"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5642,10 +5643,10 @@
     "Blackview Wave 10C 4/32GB": 1797882431.3957586,
     "لافااااتااااار مستــــــمرة ⚡️": 1797883150.164307,
     "تخزين Walram WAL00 Sata SSD 512GB": 1797890731.799096,
-    "WALRAM SSD SATA 512GB": 1797934639.761442
+    "WALRAM SSD SATA 512GB": 1797934639.761442,
+    "Netac M.2 NVME 1tb": 1797936979.450737
   },
   "published_post_keys": [
-    "aniscoupons:35975",
     "aniscoupons:35982",
     "aniscoupons:35983",
     "aniscoupons:35984",
@@ -6644,11 +6645,12 @@
     "aniscoupons:36823",
     "aniscoupons:36824",
     "aniscoupons:36825",
-    "aniscoupons:36826"
+    "aniscoupons:36826",
+    "aniscoupons:36827"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797936801.6625633,
+  "last_run_time": 1797936979.450737,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6267,
@@ -6679,8 +6681,8 @@
       "last_check_time": 1797894499.351884
     },
     "aniscoupons": {
-      "last_message_id": 36826,
-      "last_check_time": 1797936803.9172075
+      "last_message_id": 36827,
+      "last_check_time": 1797936981.5920126
     },
     "bnddeals": {
       "last_message_id": 51582,
@@ -7200,7 +7202,7 @@
     "1005012774075728": 6.81,
     "1005006783028347": 2.7,
     "1005007010104970": 8.4,
-    "1005008637113849": 29.5,
+    "1005008637113849": 97.9,
     "1005010419207841": 28.53,
     "1005011891052345": 50.64,
     "1005009648930854": 7.56,
@@ -50199,6 +50201,16 @@
       "price": 108.6,
       "timestamp": 1797936801.6625633,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36827": {
+      "channel_msg_id": 5274,
+      "product_id": "1005008637113849",
+      "title": "Netac M.2 NVME 1tb",
+      "channel": "aniscoupons",
+      "source_msg_id": 36827,
+      "price": 97.9,
+      "timestamp": 1797936979.450737,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50207,17 +50219,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797936805.6086404,
+    "last_deal_post_time": 1797936983.1407533,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797936811.5753253,
+    "last_sweep_time": 1797936991.8664327,
     "last_sweep_times": {
-      "algeria": 1797936805.5607915,
-      "france": 1797936811.5753253
+      "algeria": 1797936983.0760028,
+      "france": 1797936991.8664327
     },
     "last_deal_post_times": {
-      "algeria": 1797936805.6086404
+      "algeria": 1797936983.1407533
     }
   },
   "last_coin_reminder_time": 1797691984.8645957,
@@ -50840,7 +50852,7 @@
     "1005012774075728": "lodydeals",
     "1005006783028347": "zedstoreonline",
     "1005007010104970": "zedstoreonline",
-    "1005008637113849": "bnddeals",
+    "1005008637113849": "aniscoupons",
     "1005010419207841": "ecksdeal",
     "1005011891052345": "ecksdeal",
     "1005009648930854": "lodydeals",
@@ -53042,7 +53054,8 @@
     "Blackview Wave 10C 4/32GB": "lodydeals",
     "لافااااتااااار مستــــــمرة ⚡️": "lodydeals",
     "تخزين Walram WAL00 Sata SSD 512GB": "ecksdeal",
-    "WALRAM SSD SATA 512GB": "lodydeals"
+    "WALRAM SSD SATA 512GB": "lodydeals",
+    "Netac M.2 NVME 1tb": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -55483,6 +55496,13 @@
         "channel": "aniscoupons",
         "ts": 1797936794.9603791,
         "price": 108.6
+      }
+    ],
+    "1005008637113849": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797936975.7240057,
+        "price": 97.9
       }
     ]
   },
