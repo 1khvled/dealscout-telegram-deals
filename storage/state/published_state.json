@@ -1781,7 +1781,7 @@
     "1005011625723042": 1793613515.3490868,
     "1005006280695304": 1793613524.8970137,
     "1005010149868688": 1793613530.8342392,
-    "1005007060644375": 1794598546.8080914,
+    "1005007060644375": 1797961291.080995,
     "1005012741268303": 1796660410.843511,
     "1005010285419688": 1793613895.6129942,
     "1005007805750092": 1793613900.590816,
@@ -4847,7 +4847,7 @@
     "Zeblaze GTS 3 Pro Voice Calling AMOLED": 1793966727.646043,
     "GameSir X5 Lite Game Controller": 1794779736.0691626,
     "Netac SSD NVME M2 250GB": 1794747089.3988028,
-    "Essager 20W GaN + cable": 1797285908.219075,
+    "Essager 20W GaN + cable": 1797961291.080995,
     "Redmi Note 17 Pro Max": 1793966798.7696738,
     "CUSU SSD 512GB 1TB 2.5 Inch SATA SATA3 2TB 4TB Hard Drive SSD 240GB 256GB": 1795337450.3762672,
     "Fifine Gaming Headset H9W": 1795003471.3645086,
@@ -5669,7 +5669,6 @@
     "LED Strip Light RGB 5050 LED": 1797960928.1495037
   },
   "published_post_keys": [
-    "zedstoreonline:40959",
     "aniscoupons:35992",
     "zedstoreonline:40960",
     "aniscoupons:35993",
@@ -6668,11 +6667,12 @@
     "aniscoupons:36836",
     "aniscoupons:36837",
     "lodydeals:47344",
-    "lodydeals:47345"
+    "lodydeals:47345",
+    "aniscoupons:36838"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1797960928.1495037,
+  "last_run_time": 1797961291.080995,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6267,
@@ -6703,8 +6703,8 @@
       "last_check_time": 1797894499.351884
     },
     "aniscoupons": {
-      "last_message_id": 36837,
-      "last_check_time": 1797958047.798598
+      "last_message_id": 36838,
+      "last_check_time": 1797961293.2110445
     },
     "bnddeals": {
       "last_message_id": 51582,
@@ -7205,7 +7205,7 @@
     "1005009231510301": 262.7,
     "1005011625723042": 7.59,
     "1005006280695304": 5.7,
-    "1005007060644375": 3.2,
+    "1005007060644375": 3.5,
     "1005007805750092": 4.4,
     "1005006966360399": 6.5,
     "1005010706590867": 17.89,
@@ -50348,6 +50348,16 @@
       "price": 1.44,
       "timestamp": 1797960928.1495037,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36838": {
+      "channel_msg_id": 5287,
+      "product_id": "1005007060644375",
+      "title": "Essager 20W GaN + cable",
+      "channel": "aniscoupons",
+      "source_msg_id": 36838,
+      "price": 3.5,
+      "timestamp": 1797961291.080995,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50356,17 +50366,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1797960937.633407,
+    "last_deal_post_time": 1797961295.0370526,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1797961105.1329775,
+    "last_sweep_time": 1797961309.8957622,
     "last_sweep_times": {
-      "algeria": 1797961092.4035804,
-      "france": 1797961105.1329775
+      "algeria": 1797961294.9735837,
+      "france": 1797961309.8957622
     },
     "last_deal_post_times": {
-      "algeria": 1797960937.633407
+      "algeria": 1797961295.0370526
     }
   },
   "last_coin_reminder_time": 1797941462.2332582,
@@ -50971,7 +50981,7 @@
     "1005009231510301": "aniscoupons",
     "1005011625723042": "aniscoupons",
     "1005006280695304": "aniscoupons",
-    "1005007060644375": "zedstoreonline",
+    "1005007060644375": "aniscoupons",
     "1005007805750092": "aniscoupons",
     "1005006966360399": "aniscoupons",
     "1005010706590867": "lodydeals",
@@ -52381,7 +52391,7 @@
     "Zeblaze GTS 3 Pro Voice Calling AMOLED": "zedstoreonline",
     "GameSir X5 Lite Game Controller": "aniscoupons",
     "Netac SSD NVME M2 250GB": "zedstoreonline",
-    "Essager 20W GaN + cable": "lodydeals",
+    "Essager 20W GaN + cable": "aniscoupons",
     "Redmi Note 17 Pro Max": "aniscoupons",
     "CUSU SSD 512GB 1TB 2.5 Inch SATA SATA3 2TB 4TB Hard Drive SSD 240GB 256GB": "aniscoupons",
     "Fifine Gaming Headset H9W": "aniscoupons",
@@ -55725,6 +55735,13 @@
         "channel": "lodydeals",
         "ts": 1797958956.833016,
         "price": 27.71
+      }
+    ],
+    "1005007060644375": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1797961286.5387318,
+        "price": 3.5
       }
     ]
   },
