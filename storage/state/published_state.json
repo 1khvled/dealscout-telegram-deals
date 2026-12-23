@@ -1646,7 +1646,7 @@
     "1005010033441204": 1796141294.30571,
     "1005008356663932": 1793707052.9762022,
     "1005010074161953": 1793543659.5887568,
-    "1005010498953493": 1795949856.8528087,
+    "1005010498953493": 1798062436.7062519,
     "1005010535660141": 1795947486.2427254,
     "1005010472570391": 1793571013.3288968,
     "1005012864293264": 1793570287.0210865,
@@ -4064,7 +4064,8 @@
     "HAYLOU Velo AMOLED",
     "Magnetic Laptop Phone Bracket",
     "Toocki 66W USB Type C",
-    "بروفيييتي قبل نهاية التخفيضات🕺"
+    "بروفيييتي قبل نهاية التخفيضات🕺",
+    "Anker 100W Max USB C"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5704,10 +5705,10 @@
     "HAYLOU Velo AMOLED": 1798059193.6328628,
     "Magnetic Laptop Phone Bracket": 1798059558.3989253,
     "Toocki 66W USB Type C": 1798060267.2194977,
-    "بروفيييتي قبل نهاية التخفيضات🕺": 1798060990.2455292
+    "بروفيييتي قبل نهاية التخفيضات🕺": 1798060990.2455292,
+    "Anker 100W Max USB C": 1798062436.7062519
   },
   "published_post_keys": [
-    "aniscoupons:36009",
     "zedstoreonline:40972",
     "aniscoupons:36010",
     "aniscoupons:36012",
@@ -6706,19 +6707,20 @@
     "lodydeals:47358",
     "lodydeals:47359",
     "lodydeals:47360",
-    "lodydeals:47361"
+    "lodydeals:47361",
+    "lodydeals:47363"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1798060990.2455292,
+  "last_run_time": 1798062436.7062519,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6269,
       "last_check_time": 1798058651.6651986
     },
     "lodydeals": {
-      "last_message_id": 47362,
-      "last_check_time": 1798061533.12993
+      "last_message_id": 47363,
+      "last_check_time": 1798062438.8611932
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7106,7 +7108,7 @@
     "1005010033441204": 13.6,
     "1005008356663932": 355.5,
     "1005010074161953": 130.08,
-    "1005010498953493": 51.15,
+    "1005010498953493": 51.1,
     "1005010535660141": 19.9,
     "1005010472570391": 25.77,
     "1005012864293264": 28.96,
@@ -50683,6 +50685,16 @@
       "price": null,
       "timestamp": 1798060990.2455292,
       "status": "ACTIVE"
+    },
+    "lodydeals:47363": {
+      "channel_msg_id": 5320,
+      "product_id": "1005010498953493",
+      "title": "Anker 100W Max USB C",
+      "channel": "lodydeals",
+      "source_msg_id": 47363,
+      "price": 51.1,
+      "timestamp": 1798062436.7062519,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50691,17 +50703,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798060995.379854,
+    "last_deal_post_time": 1798062442.522404,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798062249.972875,
+    "last_sweep_time": 1798062446.1411765,
     "last_sweep_times": {
-      "algeria": 1798062246.0403607,
-      "france": 1798062249.972875
+      "algeria": 1798062442.4540431,
+      "france": 1798062446.1411765
     },
     "last_deal_post_times": {
-      "algeria": 1798060995.379854
+      "algeria": 1798062442.522404
     }
   },
   "last_coin_reminder_time": 1797941462.2332582,
@@ -51160,7 +51172,7 @@
     "1005010033441204": "aniscoupons",
     "1005008356663932": "lodydeals",
     "1005010074161953": "lodydeals",
-    "1005010498953493": "aniscoupons",
+    "1005010498953493": "lodydeals",
     "1005010535660141": "zedstoreonline",
     "1005010472570391": "lodydeals",
     "1005012864293264": "lodydeals",
@@ -53557,7 +53569,8 @@
     "HAYLOU Velo AMOLED": "lodydeals",
     "Magnetic Laptop Phone Bracket": "lodydeals",
     "Toocki 66W USB Type C": "lodydeals",
-    "بروفيييتي قبل نهاية التخفيضات🕺": "lodydeals"
+    "بروفيييتي قبل نهاية التخفيضات🕺": "lodydeals",
+    "Anker 100W Max USB C": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -55968,11 +55981,6 @@
     "1005013717148086": [
       {
         "channel": "aniscoupons",
-        "ts": 1798019229.5012527,
-        "price": 30.5
-      },
-      {
-        "channel": "aniscoupons",
         "ts": 1798054164.3771086,
         "price": 30.5
       },
@@ -56117,6 +56125,13 @@
         "channel": "lodydeals",
         "ts": 1798059727.703996,
         "price": 2.51
+      }
+    ],
+    "1005010498953493": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798062432.901119,
+        "price": 51.1
       }
     ]
   },
