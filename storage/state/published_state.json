@@ -1694,7 +1694,7 @@
     "1005011550075220": 1794847073.6855137,
     "1005009806856302": 1796639374.8690107,
     "1005009980316035": 1796760852.2875385,
-    "1005005905462505": 1796653756.2593644,
+    "1005005905462505": 1798058295.696137,
     "1005008248133489": 1794475825.54016,
     "1005008684239370": 1797423988.2582655,
     "1005011583202464": 1796315184.153901,
@@ -4050,7 +4050,8 @@
     "LED Strip Light RGB 5050 LED",
     "CUSU RAM DDR4 16GB 3200MZH",
     "QKZ AK6 HIFI Wired Earbuds",
-    "UGREEN USB Mic With Touch"
+    "UGREEN USB Mic With Touch",
+    "FIFINE DYNAMIC AM8"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5682,10 +5683,10 @@
     "LED Strip Light RGB 5050 LED": 1797960928.1495037,
     "CUSU RAM DDR4 16GB 3200MZH": 1798018876.1554027,
     "QKZ AK6 HIFI Wired Earbuds": 1798022296.359573,
-    "UGREEN USB Mic With Touch": 1798057936.589118
+    "UGREEN USB Mic With Touch": 1798057936.589118,
+    "FIFINE DYNAMIC AM8": 1798058295.696137
   },
   "published_post_keys": [
-    "aniscoupons:36000",
     "lodydeals:47045",
     "zedstoreonline:40966",
     "aniscoupons:36001",
@@ -6684,19 +6685,20 @@
     "lodydeals:47347",
     "aniscoupons:36855",
     "aniscoupons:36856",
-    "lodydeals:47349"
+    "lodydeals:47349",
+    "lodydeals:47350"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1798057936.589118,
+  "last_run_time": 1798058295.696137,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6268,
       "last_check_time": 1797962557.152298
     },
     "lodydeals": {
-      "last_message_id": 47349,
-      "last_check_time": 1798057938.698587
+      "last_message_id": 47350,
+      "last_check_time": 1798058297.8369477
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7129,7 +7131,7 @@
     "1005011550075220": 124.53,
     "1005009806856302": 19.0,
     "1005009980316035": 28.85,
-    "1005005905462505": 54.1,
+    "1005005905462505": 55.4,
     "1005008248133489": 15.61,
     "1005008684239370": 10.7,
     "1005011583202464": 57.09,
@@ -50559,6 +50561,16 @@
       "price": 39.88,
       "timestamp": 1798057936.589118,
       "status": "ACTIVE"
+    },
+    "lodydeals:47350": {
+      "channel_msg_id": 5310,
+      "product_id": "1005005905462505",
+      "title": "FIFINE DYNAMIC AM8",
+      "channel": "lodydeals",
+      "source_msg_id": 47350,
+      "price": 55.4,
+      "timestamp": 1798058295.696137,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50567,17 +50579,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798057942.3415735,
+    "last_deal_post_time": 1798058301.602193,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798058115.540885,
+    "last_sweep_time": 1798058306.0043902,
     "last_sweep_times": {
-      "algeria": 1798058111.2289844,
-      "france": 1798058115.540885
+      "algeria": 1798058301.4271705,
+      "france": 1798058306.0043902
     },
     "last_deal_post_times": {
-      "algeria": 1798057942.3415735
+      "algeria": 1798058301.602193
     }
   },
   "last_coin_reminder_time": 1797941462.2332582,
@@ -51088,7 +51100,7 @@
     "1005011550075220": "ecksdeal",
     "1005009806856302": "bnddeals",
     "1005009980316035": "ecksdeal",
-    "1005005905462505": "zedstoreonline",
+    "1005005905462505": "lodydeals",
     "1005008248133489": "lodydeals",
     "1005008684239370": "aniscoupons",
     "1005011583202464": "ecksdeal",
@@ -53422,7 +53434,8 @@
     "LED Strip Light RGB 5050 LED": "lodydeals",
     "CUSU RAM DDR4 16GB 3200MZH": "aniscoupons",
     "QKZ AK6 HIFI Wired Earbuds": "aniscoupons",
-    "UGREEN USB Mic With Touch": "lodydeals"
+    "UGREEN USB Mic With Touch": "lodydeals",
+    "FIFINE DYNAMIC AM8": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -55923,6 +55936,13 @@
         "channel": "aniscoupons",
         "ts": 1798052366.4832242,
         "price": 76.2
+      }
+    ],
+    "1005005905462505": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798058291.0930605,
+        "price": 55.4
       }
     ]
   },
