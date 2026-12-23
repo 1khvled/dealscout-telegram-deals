@@ -2163,7 +2163,7 @@
     "TAJMI3AT_aniscoupons_35659": 1795651154.4471684,
     "1005013126607681": 1795651532.6317441,
     "TAJMI3AT_lodydeals_46912": 1795687609.2309065,
-    "1005007398627941": 1797936074.2307577,
+    "1005007398627941": 1798059368.8103414,
     "1005006860970176": 1795687649.9178689,
     "1005011859459973": 1795688271.3921025,
     "TAJMI3AT_aniscoupons_35676": 1795689543.3716838,
@@ -4370,7 +4370,7 @@
     "RYZEN 7 5700X": 1798020502.4316533,
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": 1792160262.8028278,
     "Ⓜ  TCL 60 NXT PAPER 8/256📱": 1792160269.0502243,
-    "HAYLOU Mori Pro ANC": 1797111309.4669924,
+    "HAYLOU Mori Pro ANC": 1798059368.8103414,
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones 43dB Adaptive Noise": 1792166326.0335298,
     "HAYLOU Watch Faro Voice Calling Smart Watch": 1792360422.5608404,
     "Redmi Note 12 5G 4/128": 1793543770.1912897,
@@ -5695,7 +5695,6 @@
     "HAYLOU Velo AMOLED": 1798059193.6328628
   },
   "published_post_keys": [
-    "aniscoupons:36003",
     "aniscoupons:36006",
     "lodydeals:47046",
     "zedstoreonline:40971",
@@ -6694,19 +6693,20 @@
     "lodydeals:47352",
     "lodydeals:47353",
     "lodydeals:47354",
-    "lodydeals:47355"
+    "lodydeals:47355",
+    "lodydeals:47357"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1798059193.6328628,
+  "last_run_time": 1798059368.8103414,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6269,
       "last_check_time": 1798058651.6651986
     },
     "lodydeals": {
-      "last_message_id": 47356,
-      "last_check_time": 1798059199.5638552
+      "last_message_id": 47357,
+      "last_check_time": 1798059370.9239619
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7566,7 +7566,7 @@
     "1005013311318316": 20.79,
     "1005013511994544": 249.4,
     "1005013126607681": 24.5,
-    "1005007398627941": 11.1,
+    "1005007398627941": 11.14,
     "1005006860970176": 18.7,
     "1005011859459973": 30.0,
     "1005004504846008": 49.0,
@@ -50619,6 +50619,16 @@
       "price": 24.51,
       "timestamp": 1798059193.6328628,
       "status": "ACTIVE"
+    },
+    "lodydeals:47357": {
+      "channel_msg_id": 5315,
+      "product_id": "1005007398627941",
+      "title": "HAYLOU Mori Pro ANC",
+      "channel": "lodydeals",
+      "source_msg_id": 47357,
+      "price": 11.14,
+      "timestamp": 1798059368.8103414,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50627,17 +50637,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798059203.949725,
+    "last_deal_post_time": 1798059374.2363343,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798059207.385722,
+    "last_sweep_time": 1798059377.6219645,
     "last_sweep_times": {
-      "algeria": 1798059203.8874676,
-      "france": 1798059207.385722
+      "algeria": 1798059374.186975,
+      "france": 1798059377.6219645
     },
     "last_deal_post_times": {
-      "algeria": 1798059203.949725
+      "algeria": 1798059374.2363343
     }
   },
   "last_coin_reminder_time": 1797941462.2332582,
@@ -51599,7 +51609,7 @@
     "TAJMI3AT_aniscoupons_35659": "aniscoupons",
     "1005013126607681": "zedstoreonline",
     "TAJMI3AT_lodydeals_46912": "lodydeals",
-    "1005007398627941": "aniscoupons",
+    "1005007398627941": "lodydeals",
     "1005006860970176": "zedstoreonline",
     "1005011859459973": "aniscoupons",
     "TAJMI3AT_aniscoupons_35676": "aniscoupons",
@@ -52166,7 +52176,7 @@
     "MACHENIKE G5Pro Max SE Gaming Controller With Charging Dock": "aniscoupons",
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": "megaphonna",
     "RYZEN 7 5700X": "aniscoupons",
-    "HAYLOU Mori Pro ANC": "zedstoreonline",
+    "HAYLOU Mori Pro ANC": "lodydeals",
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones 43dB Adaptive Noise": "zedstoreonline",
     "HAYLOU Watch Faro Voice Calling Smart Watch": "couponsglobal",
     "Redmi Note 12 5G 4/128": "lodydeals",
@@ -56028,6 +56038,13 @@
         "channel": "lodydeals",
         "ts": 1798059189.2723923,
         "price": 24.51
+      }
+    ],
+    "1005007398627941": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798059365.4276073,
+        "price": 11.14
       }
     ]
   },
