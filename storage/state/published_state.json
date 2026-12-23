@@ -2423,7 +2423,7 @@
     "1005013812933378": 1798019772.9246607,
     "1005008295718953": 1798022109.279403,
     "1005007871648778": 1798018876.1554027,
-    "1005012478031200": 1798022296.359573,
+    "1005012478031200": 1798059731.9284196,
     "1005010360796223": 1798057936.589118,
     "1005006678173394": 1798059558.3989253
   },
@@ -5689,7 +5689,7 @@
     "UGREEN 3A USB-A to USB-C": 1797960372.6115124,
     "LED Strip Light RGB 5050 LED": 1797960928.1495037,
     "CUSU RAM DDR4 16GB 3200MZH": 1798018876.1554027,
-    "QKZ AK6 HIFI Wired Earbuds": 1798022296.359573,
+    "QKZ AK6 HIFI Wired Earbuds": 1798059731.9284196,
     "UGREEN USB Mic With Touch": 1798057936.589118,
     "FIFINE DYNAMIC AM8": 1798058295.696137,
     "Haylou Solar Neo 2  AMOLED": 1798058496.2799478,
@@ -5699,7 +5699,6 @@
     "Magnetic Laptop Phone Bracket": 1798059558.3989253
   },
   "published_post_keys": [
-    "lodydeals:47046",
     "zedstoreonline:40971",
     "aniscoupons:36008",
     "aniscoupons:36009",
@@ -6698,19 +6697,20 @@
     "lodydeals:47354",
     "lodydeals:47355",
     "lodydeals:47357",
-    "lodydeals:47358"
+    "lodydeals:47358",
+    "lodydeals:47359"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1798059558.3989253,
+  "last_run_time": 1798059731.9284196,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6269,
       "last_check_time": 1798058651.6651986
     },
     "lodydeals": {
-      "last_message_id": 47358,
-      "last_check_time": 1798059560.565908
+      "last_message_id": 47359,
+      "last_check_time": 1798059734.0460777
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7754,7 +7754,7 @@
     "1005013812933378": 22.6,
     "1005008295718953": 4.4,
     "1005007871648778": 82.1,
-    "1005012478031200": 2.5,
+    "1005012478031200": 2.51,
     "1005010360796223": 39.88,
     "1005006678173394": 2.74
   },
@@ -50644,6 +50644,16 @@
       "price": 2.74,
       "timestamp": 1798059558.3989253,
       "status": "ACTIVE"
+    },
+    "lodydeals:47359": {
+      "channel_msg_id": 5317,
+      "product_id": "1005012478031200",
+      "title": "QKZ AK6 HIFI Wired Earbuds",
+      "channel": "lodydeals",
+      "source_msg_id": 47359,
+      "price": 2.51,
+      "timestamp": 1798059731.9284196,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50652,17 +50662,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798059565.9415493,
+    "last_deal_post_time": 1798059737.6473546,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798059570.850051,
+    "last_sweep_time": 1798059741.9707422,
     "last_sweep_times": {
-      "algeria": 1798059565.863574,
-      "france": 1798059570.850051
+      "algeria": 1798059737.5760567,
+      "france": 1798059741.9707422
     },
     "last_deal_post_times": {
-      "algeria": 1798059565.9415493
+      "algeria": 1798059737.6473546
     }
   },
   "last_coin_reminder_time": 1797941462.2332582,
@@ -51871,7 +51881,7 @@
     "1005013812933378": "aniscoupons",
     "1005008295718953": "aniscoupons",
     "1005007871648778": "aniscoupons",
-    "1005012478031200": "aniscoupons",
+    "1005012478031200": "lodydeals",
     "1005010360796223": "lodydeals",
     "1005006678173394": "lodydeals"
   },
@@ -53507,7 +53517,7 @@
     "UGREEN 3A USB-A to USB-C": "lodydeals",
     "LED Strip Light RGB 5050 LED": "lodydeals",
     "CUSU RAM DDR4 16GB 3200MZH": "aniscoupons",
-    "QKZ AK6 HIFI Wired Earbuds": "aniscoupons",
+    "QKZ AK6 HIFI Wired Earbuds": "lodydeals",
     "UGREEN USB Mic With Touch": "lodydeals",
     "FIFINE DYNAMIC AM8": "lodydeals",
     "Haylou Solar Neo 2  AMOLED": "lodydeals",
@@ -56062,6 +56072,13 @@
         "channel": "lodydeals",
         "ts": 1798059365.4276073,
         "price": 11.14
+      }
+    ],
+    "1005012478031200": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798059727.703996,
+        "price": 2.51
       }
     ]
   },
