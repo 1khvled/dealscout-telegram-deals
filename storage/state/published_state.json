@@ -1212,7 +1212,7 @@
     "9998887952": 1790887952.6119926,
     "9998887972": 1790887972.157133,
     "100500777666555": 1793956903.3513582,
-    "1005011778621042": 1797936801.6625633,
+    "1005011778621042": 1798020502.4316533,
     "9998888080": 1790888080.3099577,
     "1005009234854371": 1793543664.66204,
     "1005006533038973": 1791104468.758226,
@@ -2076,7 +2076,7 @@
     "1005012274502051": 1796131392.1160257,
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1796217065.1704047,
-    "1005013497504096": 1797937692.8952682,
+    "1005013497504096": 1798020491.3734362,
     "1005013482874428": 1797548005.0284913,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
@@ -4356,7 +4356,7 @@
     "Honor X60 GT 12/256GB": 1792157902.7999656,
     "EasySMX X05 Pro Wireless Gamepad PC Controller": 1795943387.9646018,
     "MACHENIKE G5Pro Max SE Gaming Controller With Charging Dock": 1792157933.6814291,
-    "RYZEN 7 5700X": 1797936801.6625633,
+    "RYZEN 7 5700X": 1798020502.4316533,
     "Ⓜ BLACKVIEW WAVE 10C (4/32)": 1792160262.8028278,
     "Ⓜ  TCL 60 NXT PAPER 8/256📱": 1792160269.0502243,
     "HAYLOU Mori Pro ANC": 1797111309.4669924,
@@ -5624,7 +5624,7 @@
     "معالج Ryzen 5 5600": 1797847174.1516511,
     "AMD RYZEN 5 5600": 1797866060.408517,
     "WALRAM 2.5  sata 1TB": 1796997196.6663215,
-    "Digital weight scale high-precision bathroom scale digital display": 1797937692.8952682,
+    "Digital weight scale high-precision bathroom scale digital display": 1798020491.3734362,
     "Ajazz NJ08 PAW3311 DPI12800": 1797359720.218413,
     "WALRAM SSD SATA 1TB": 1797014836.8252912,
     "ADATA XPG  8GB×2 3200MHZ": 1797015380.1840813,
@@ -5677,8 +5677,6 @@
     "CUSU RAM DDR4 16GB 3200MZH": 1798018876.1554027
   },
   "published_post_keys": [
-    "aniscoupons:35998",
-    "lodydeals:47034",
     "lodydeals:47036",
     "lodydeals:47037",
     "lodydeals:47038",
@@ -6676,11 +6674,13 @@
     "aniscoupons:36844",
     "aniscoupons:36845",
     "aniscoupons:36846",
-    "aniscoupons:36847"
+    "aniscoupons:36847",
+    "aniscoupons:36848",
+    "aniscoupons:36849"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1798019963.1979377,
+  "last_run_time": 1798020502.4316533,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6268,
@@ -6711,8 +6711,8 @@
       "last_check_time": 1797894499.351884
     },
     "aniscoupons": {
-      "last_message_id": 36847,
-      "last_check_time": 1798019965.356565
+      "last_message_id": 36849,
+      "last_check_time": 1798020504.5570824
     },
     "bnddeals": {
       "last_message_id": 51584,
@@ -50449,6 +50449,26 @@
       "price": 97.9,
       "timestamp": 1798019963.1979377,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36848": {
+      "channel_msg_id": 5297,
+      "product_id": "1005013497504096",
+      "title": "Digital weight scale high-precision bathroom scale digital display",
+      "channel": "aniscoupons",
+      "source_msg_id": 36848,
+      "price": 2.5,
+      "timestamp": 1798020491.3734362,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36849": {
+      "channel_msg_id": 5298,
+      "product_id": "1005011778621042",
+      "title": "RYZEN 7 5700X",
+      "channel": "aniscoupons",
+      "source_msg_id": 36849,
+      "price": 108.6,
+      "timestamp": 1798020502.4316533,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50457,17 +50477,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798019966.812768,
+    "last_deal_post_time": 1798020505.7362115,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798020336.7645068,
+    "last_sweep_time": 1798020510.4715164,
     "last_sweep_times": {
-      "algeria": 1798020328.8524718,
-      "france": 1798020336.7645068
+      "algeria": 1798020505.6834383,
+      "france": 1798020510.4715164
     },
     "last_deal_post_times": {
-      "algeria": 1798019966.812768
+      "algeria": 1798020505.7362115
     }
   },
   "last_coin_reminder_time": 1797941462.2332582,
@@ -55735,6 +55755,20 @@
         "channel": "aniscoupons",
         "ts": 1798019955.176289,
         "price": 97.9
+      }
+    ],
+    "1005013497504096": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798020488.0644662,
+        "price": 2.5
+      }
+    ],
+    "1005011778621042": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798020496.5520046,
+        "price": 108.6
       }
     ]
   },
