@@ -1878,7 +1878,7 @@
     "1005012925301774": 1796810717.7541595,
     "1005012959738411": 1796642049.099968,
     "1005008357913212": 1796711536.417154,
-    "1005008703989845": 1797860125.9264662,
+    "1005008703989845": 1798052372.086569,
     "1005007162099601": 1794524556.2538168,
     "1005007038130594": 1795291550.8320675,
     "1005008248187128": 1794057675.8729835,
@@ -4830,7 +4830,7 @@
     "GameSir T4 Nova Lite": 1796202124.9251568,
     "Xiaoxin Pad Pro GT 8/256GB": 1796326698.1401765,
     "EasyThreed 3D Printer Entry": 1793741666.9686077,
-    "CUSU SSD SATA 1TB": 1797860125.9264662,
+    "CUSU SSD SATA 1TB": 1798052372.086569,
     "MAONO PD400X USB/XLR": 1793742770.1634803,
     "HyperX Cloud 3 DTS": 1794677799.9420233,
     "KOOTION X15 M.2 Nvme 512GB": 1793969920.9023197,
@@ -5681,7 +5681,6 @@
     "QKZ AK6 HIFI Wired Earbuds": 1798022296.359573
   },
   "published_post_keys": [
-    "lodydeals:47042",
     "aniscoupons:35999",
     "lodydeals:47044",
     "aniscoupons:36000",
@@ -6680,11 +6679,12 @@
     "aniscoupons:36852",
     "aniscoupons:36853",
     "aniscoupons:36854",
-    "lodydeals:47347"
+    "lodydeals:47347",
+    "aniscoupons:36855"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1798032197.8960042,
+  "last_run_time": 1798052372.086569,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6268,
@@ -6715,8 +6715,8 @@
       "last_check_time": 1798030762.489457
     },
     "aniscoupons": {
-      "last_message_id": 36854,
-      "last_check_time": 1798022298.526818
+      "last_message_id": 36855,
+      "last_check_time": 1798052374.3264246
     },
     "bnddeals": {
       "last_message_id": 51585,
@@ -50524,6 +50524,16 @@
       "price": 108.67,
       "timestamp": 1798032197.8960042,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36855": {
+      "channel_msg_id": 5307,
+      "product_id": "1005008703989845",
+      "title": "CUSU SSD SATA 1TB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36855,
+      "price": 76.2,
+      "timestamp": 1798052372.086569,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50532,17 +50542,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798032205.6967864,
+    "last_deal_post_time": 1798052376.0036552,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798052186.5715077,
+    "last_sweep_time": 1798052395.748514,
     "last_sweep_times": {
-      "algeria": 1798052175.9103992,
-      "france": 1798052186.5715077
+      "algeria": 1798052375.9412446,
+      "france": 1798052395.748514
     },
     "last_deal_post_times": {
-      "algeria": 1798032205.6967864
+      "algeria": 1798052376.0036552
     }
   },
   "last_coin_reminder_time": 1797941462.2332582,
@@ -55874,6 +55884,13 @@
         "channel": "lodydeals",
         "ts": 1798030390.3614628,
         "price": 83.19
+      }
+    ],
+    "1005008703989845": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798052366.4832242,
+        "price": 76.2
       }
     ]
   },
