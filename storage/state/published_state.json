@@ -2361,7 +2361,7 @@
     "1005012723101736": 1796754378.160792,
     "1005013760604939": 1796812868.151025,
     "1005005631304140": 1796810530.5374207,
-    "1005013308447154": 1796766615.0943077,
+    "1005013308447154": 1798059193.6328628,
     "TAJMI3AT_aniscoupons_36602": 1796769875.7352674,
     "TAJMI3AT_zedstoreonline_41551": 1796771837.40501,
     "1005013019709835": 1796806935.9010878,
@@ -4054,7 +4054,8 @@
     "FIFINE DYNAMIC AM8",
     "Haylou Solar Neo 2  AMOLED",
     "Haylou Solar Lite 2",
-    "HAYLOU Flowbuds N50 6mics"
+    "HAYLOU Flowbuds N50 6mics",
+    "HAYLOU Velo AMOLED"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5690,10 +5691,10 @@
     "FIFINE DYNAMIC AM8": 1798058295.696137,
     "Haylou Solar Neo 2  AMOLED": 1798058496.2799478,
     "Haylou Solar Lite 2": 1798058514.1324675,
-    "HAYLOU Flowbuds N50 6mics": 1798058835.0339098
+    "HAYLOU Flowbuds N50 6mics": 1798058835.0339098,
+    "HAYLOU Velo AMOLED": 1798059193.6328628
   },
   "published_post_keys": [
-    "zedstoreonline:40968",
     "aniscoupons:36003",
     "aniscoupons:36006",
     "lodydeals:47046",
@@ -6692,19 +6693,20 @@
     "lodydeals:47350",
     "lodydeals:47352",
     "lodydeals:47353",
-    "lodydeals:47354"
+    "lodydeals:47354",
+    "lodydeals:47355"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1798058835.0339098,
+  "last_run_time": 1798059193.6328628,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6269,
       "last_check_time": 1798058651.6651986
     },
     "lodydeals": {
-      "last_message_id": 47354,
-      "last_check_time": 1798058837.2084167
+      "last_message_id": 47356,
+      "last_check_time": 1798059199.5638552
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6727,8 +6729,8 @@
       "last_check_time": 1798055233.605125
     },
     "aniscoupons": {
-      "last_message_id": 36856,
-      "last_check_time": 1798054178.2760549
+      "last_message_id": 36857,
+      "last_check_time": 1798059202.9009514
     },
     "bnddeals": {
       "last_message_id": 51585,
@@ -7701,7 +7703,7 @@
     "1005012723101736": 0.17,
     "1005013760604939": 12.27,
     "1005005631304140": 21.22,
-    "1005013308447154": 28.5,
+    "1005013308447154": 24.51,
     "1005013019709835": 6.5,
     "1005012388650768": 6.8,
     "1005011778329608": 251.56,
@@ -50607,6 +50609,16 @@
       "price": 15.4,
       "timestamp": 1798058835.0339098,
       "status": "ACTIVE"
+    },
+    "lodydeals:47355": {
+      "channel_msg_id": 5314,
+      "product_id": "1005013308447154",
+      "title": "HAYLOU Velo AMOLED",
+      "channel": "lodydeals",
+      "source_msg_id": 47355,
+      "price": 24.51,
+      "timestamp": 1798059193.6328628,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50615,17 +50627,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798058842.570187,
+    "last_deal_post_time": 1798059203.949725,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798059023.483179,
+    "last_sweep_time": 1798059207.385722,
     "last_sweep_times": {
-      "algeria": 1798059018.80092,
-      "france": 1798059023.483179
+      "algeria": 1798059203.8874676,
+      "france": 1798059207.385722
     },
     "last_deal_post_times": {
-      "algeria": 1798058842.570187
+      "algeria": 1798059203.949725
     }
   },
   "last_coin_reminder_time": 1797941462.2332582,
@@ -51777,7 +51789,7 @@
     "1005012723101736": "lodydeals",
     "1005013760604939": "aniscoupons",
     "1005005631304140": "aniscoupons",
-    "1005013308447154": "zedstoreonline",
+    "1005013308447154": "lodydeals",
     "TAJMI3AT_aniscoupons_36602": "aniscoupons",
     "TAJMI3AT_zedstoreonline_41551": "zedstoreonline",
     "1005013019709835": "zedstoreonline",
@@ -53474,7 +53486,8 @@
     "FIFINE DYNAMIC AM8": "lodydeals",
     "Haylou Solar Neo 2  AMOLED": "lodydeals",
     "Haylou Solar Lite 2": "lodydeals",
-    "HAYLOU Flowbuds N50 6mics": "lodydeals"
+    "HAYLOU Flowbuds N50 6mics": "lodydeals",
+    "HAYLOU Velo AMOLED": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -54281,8 +54294,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:36082",
-    "zedstoreonline:41040",
     "aniscoupons:36086",
     "aniscoupons:36088",
     "lodydeals:47055",
@@ -55280,7 +55291,9 @@
     "zedstoreonline:41678",
     "lodydeals:47348",
     "lodydeals:47351",
-    "ecksdeal:6269"
+    "ecksdeal:6269",
+    "lodydeals:47356",
+    "aniscoupons:36857"
   ],
   "last_france_cross_promo_time": 1797990245.5421543,
   "next_france_cross_promo_interval_seconds": 300175,
@@ -55975,6 +55988,11 @@
         "channel": "aniscoupons",
         "ts": 1798052366.4832242,
         "price": 76.2
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1798059199.3313465,
+        "price": 76.29
       }
     ],
     "1005005905462505": [
@@ -56003,6 +56021,13 @@
         "channel": "lodydeals",
         "ts": 1798058828.5210197,
         "price": 15.4
+      }
+    ],
+    "1005013308447154": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798059189.2723923,
+        "price": 24.51
       }
     ]
   },
