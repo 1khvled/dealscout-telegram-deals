@@ -703,6 +703,16 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
     except Exception as e:
         print(f"[!] Card affiliate check error: {e}")
 
+    # Automated Check: Periodic DiaStore (@DiaSTORE1BOT) Digital Subscriptions Promo (every 36h)
+    try:
+        from app.publisher.diastore_promos import post_diastore_promo_algeria
+        force_diastore = "--diastore" in sys.argv or "--force-diastore" in sys.argv
+        dia_success, dia_msg = await post_diastore_promo_algeria(force=force_diastore)
+        if dia_success:
+            print(f"[DIASTORE AUTO-POST] {dia_msg}")
+    except Exception as e:
+        print(f"[!] DiaStore promo check error: {e}")
+
     # Automated Check: Strategic Cross-Promotion for France Channel (@francedealsdz in @DzAliexpress0)
     try:
         from app.publisher.france_cross_promo import check_and_post_france_cross_promo
@@ -1260,16 +1270,19 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                         # In @DzAliexpress0, all single product deals must be Coin deals
                         deal_type = "coin"
 
+                    backup_aff_link = None
                     if extracted.is_coupon_list and getattr(extracted, "is_restricted_event", False) and ("_c38iyTZR" in extracted.original_url or "brand" in raw_text.lower()):
                         aff_link = "https://s.click.aliexpress.com/e/_c3F40Fvf"
                     else:
-                        aff_link = await affiliate_service.create_affiliate_link(
+                        aff_link, backup_aff_link = await affiliate_service.create_affiliate_links_pair(
                             product_url=extracted.canonical_url,
                             product_id=extracted.product_id if not extracted.is_coupon_list else None,
                             deal_type=deal_type
                         )
                     from api.coin_bot import ensure_affiliate
                     aff_link = ensure_affiliate(aff_link, pid=extracted.product_id if not extracted.is_coupon_list else None)
+                    if backup_aff_link:
+                        backup_aff_link = ensure_affiliate(backup_aff_link, pid=extracted.product_id if not extracted.is_coupon_list else None)
 
                     # Ensure coin discount flag is active for coin deals
                     if deal_type == "coin" and not extracted.is_coupon_list:
@@ -1305,7 +1318,8 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                             extracted_title=effective_title,
                             deal_type=deal_type,
                             usd_price=extracted.current_price,
-                            eur_price=extracted.current_price_eur
+                            eur_price=extracted.current_price_eur,
+                            backup_affiliate_url=backup_aff_link,
                         )
                     elif ch.lower() in ["ecksdeal", "zedstoreonline", "aniscoupons", "bnddeals"]:
                         caption = format_competitor_to_lody_1to1(
@@ -1315,7 +1329,8 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                             extracted_title=effective_title,
                             deal_type=deal_type,
                             usd_price=extracted.current_price,
-                            eur_price=extracted.current_price_eur
+                            eur_price=extracted.current_price_eur,
+                            backup_affiliate_url=backup_aff_link,
                         )
                     else:
                         caption = await caption_generator.generate(
@@ -1333,7 +1348,8 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                             is_restock=is_restock,
                             coin_url=None,
                             raw_text=raw_text,
-                            deal_type=deal_type
+                            deal_type=deal_type,
+                            backup_affiliate_url=backup_aff_link,
                         )
 
                     if is_hot_repost:

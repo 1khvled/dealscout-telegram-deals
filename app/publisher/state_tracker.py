@@ -1134,7 +1134,7 @@ async def is_coin_reminder_eligible(min_hours: float = 48.0) -> Tuple[bool, str]
         return False, f"Coin reminder cooldown active ({hours_left:.1f} hours remaining)"
 
     for t in _CACHED_CHANNEL_TEXTS:
-        if any(k in t for k in ["دليل متسوقي الحاسوب", "اجمع رصيد عملاتك اليومية", "جامع العملات التلقائي", "دليل جامع العملات", "دليل جمع العملات", "جامع العملات"]):
+        if any(k in t for k in ["دليل متسوقي الحاسوب", "تشري من البيسي", "اجمع رصيد عملاتك اليومية", "ما تنساش تلمّ العملات", "جامع العملات التلقائي", "دليل جامع العملات", "دليل جمع العملات", "جامع العملات"]):
             state["last_coin_reminder_time"] = now
             save_persistent_state(state)
             return False, "Coin reminder already visible in recent channel messages"

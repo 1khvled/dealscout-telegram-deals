@@ -40,6 +40,7 @@ def test_ensure_affiliate_guarantees():
 @pytest.mark.asyncio
 async def test_coin_discount_response_monetization():
     from api.coin_bot import generate_coin_discount_response
+    from app.aliexpress.admitad import is_admitad_link
 
     pid = "1005008080932874"
     res = await generate_coin_discount_response(pid)
@@ -47,18 +48,19 @@ async def test_coin_discount_response_monetization():
     for key in ["product_link", "coin_link", "bundle_link", "super_link", "limited_link"]:
         link = res.get(key, "")
         assert link, f"Missing {key}"
-        assert ("s.click.aliexpress.com" in link or "aff_fcid=" in link), f"{key} ({link}) is not monetized!"
+        assert ("s.click.aliexpress.com" in link or "aff_fcid=" in link or is_admitad_link(link)), f"{key} ({link}) is not monetized!"
 
     # Verify inline keyboard buttons
     for row in res["reply_markup"]["inline_keyboard"]:
         for btn in row:
             url = btn.get("url", "")
             if "aliexpress.com" in url:
-                assert ("s.click.aliexpress.com" in url or "aff_fcid=" in url), f"Button {btn['text']} ({url}) is not monetized!"
+                assert ("s.click.aliexpress.com" in url or "aff_fcid=" in url or is_admitad_link(url)), f"Button {btn['text']} ({url}) is not monetized!"
 
 @pytest.mark.asyncio
 async def test_bundle_and_promo_links_integrity():
     from api.coin_bot import generate_coin_discount_response, ensure_affiliate
+    from app.aliexpress.admitad import is_admitad_link
 
     pid = "1005008080932874"
     res = await generate_coin_discount_response(pid)
@@ -73,13 +75,13 @@ async def test_bundle_and_promo_links_integrity():
     assert bundle_link and super_link and coin_link and product_link and limited_link
 
     # Bundle link must NEVER be the raw product link or coin link
-    if "s.click" not in bundle_link:
+    if "s.click" not in bundle_link and not is_admitad_link(bundle_link):
         assert "BundleDeals2" in bundle_link
         assert "productIds=" in bundle_link
-    if "s.click" not in super_link:
+    if "s.click" not in super_link and not is_admitad_link(super_link):
         assert "sourceType=561" in super_link
         assert "channel=superdeal" in super_link
-    if "s.click" not in coin_link:
+    if "s.click" not in coin_link and not is_admitad_link(coin_link):
         assert "coin-index" in coin_link
 
     # Promotional URLs must never be replaced by fallback_link

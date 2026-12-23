@@ -6,6 +6,14 @@ from typing import Optional
 from urllib.parse import urlencode, quote
 from app.config.settings import settings
 from app.utils.logger import logger
+from app.aliexpress.admitad import (
+    AdmitadClient,
+    AdmitadError,
+    list_admitad_websites,
+    find_admitad_aliexpress_campaign,
+    generate_admitad_deeplink,
+    get_admitad_balance,
+)
 
 class AffiliateProvider(ABC):
     @abstractmethod
@@ -153,16 +161,117 @@ class PortalsApiAffiliateProvider(AffiliateProvider):
                             continue
         return await self.fallback.generate_link(product_url, product_id, deal_type=deal_type)
 
+class AdmitadProvider(AffiliateProvider):
+    """
+    Admitad OAuth2 API affiliate provider.
+    Generates Admitad deeplinks for AliExpress product/deal URLs, with automatic backup
+    fallback to PortalsApiAffiliateProvider (if configured) and then DirectAffiliateProvider.
+    """
+    def __init__(
+        self,
+        client: Optional[AdmitadClient] = None,
+        client_id: Optional[str] = None,
+        client_secret: Optional[str] = None,
+        website_id: Optional[int] = None,
+        campaign_id: Optional[int] = None,
+        tracking_id: Optional[str] = None,
+        backup_provider: Optional[AffiliateProvider] = None,
+    ):
+        self.tracking_id = (
+            tracking_id
+            or settings.ALIEXPRESS_AFFILIATE_TRACKING_ID
+            or os.getenv("ALIEXPRESS_AFFILIATE_TRACKING_ID", "")
+            or "affiliate"
+        )
+        self.fallback = DirectAffiliateProvider(self.tracking_id)
+        if backup_provider is not None:
+            self.backup_provider: Optional[AffiliateProvider] = backup_provider
+        elif settings.ALIEXPRESS_AFFILIATE_APP_KEY and settings.ALIEXPRESS_AFFILIATE_APP_SECRET:
+            self.backup_provider = PortalsApiAffiliateProvider(
+                settings.ALIEXPRESS_AFFILIATE_APP_KEY,
+                settings.ALIEXPRESS_AFFILIATE_APP_SECRET,
+                self.tracking_id,
+            )
+        else:
+            self.backup_provider = None
+
+        self.client = client or AdmitadClient(
+            client_id=client_id,
+            client_secret=client_secret,
+            website_id=website_id,
+            campaign_id=campaign_id,
+        )
+
+    @staticmethod
+    def _build_target_url(product_url: str, product_id: Optional[str] = None, deal_type: str = "coin") -> str:
+        pid = product_id
+        if not pid:
+            m = re.search(r'/item/(\d+)\.html', product_url)
+            if m:
+                pid = m.group(1)
+            else:
+                m_pid = re.search(r'productIds?=(\d+)', product_url)
+                if m_pid:
+                    pid = m_pid.group(1)
+
+        if pid:
+            if deal_type == "bundle":
+                return f"https://www.aliexpress.com/ssr/300000512/BundleDeals2?disableNav=YES&pha_manifest=ssr&_immersiveMode=true&productIds={pid}"
+            elif deal_type == "super":
+                return f"https://www.aliexpress.com/item/{pid}.html?sourceType=561&channel=superdeal"
+            elif deal_type == "coin_item":
+                return f"https://www.aliexpress.com/item/{pid}.html?sourceType=620&channel=coin"
+            elif deal_type == "item":
+                return f"https://www.aliexpress.com/item/{pid}.html"
+            else:
+                return f"https://m.aliexpress.com/p/coin-index/index.html?_immersiveMode=true&tabname=configTab_1926001&productIds={pid}"
+
+        if deal_type == "bundle":
+            return "https://www.aliexpress.com/ssr/300000512/BundleDeals2?disableNav=YES&pha_manifest=ssr&_immersiveMode=true"
+        elif deal_type == "super":
+            sep = "&" if "?" in product_url else "?"
+            return f"{product_url}{sep}sourceType=561&channel=superdeal"
+        return product_url
+
+    async def generate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "coin") -> str:
+        target_url = self._build_target_url(product_url, product_id, deal_type=deal_type)
+        if self.client.is_configured:
+            try:
+                return await self.client.generate_deeplink(target_url)
+            except AdmitadError as e:
+                logger.warning(f"Admitad deeplink generation failed, falling back to backup provider: {e}")
+            except Exception as e:
+                logger.warning(f"Unexpected Admitad error, falling back to backup provider: {type(e).__name__}")
+        if self.backup_provider is not None:
+            try:
+                return await self.backup_provider.generate_link(product_url, product_id, deal_type=deal_type)
+            except Exception as e:
+                logger.warning(f"Backup affiliate provider failed, falling back to Direct: {type(e).__name__}")
+        return await self.fallback.generate_link(product_url, product_id, deal_type=deal_type)
+
+
+AdmitadAffiliateProvider = AdmitadProvider
+
+
 class AffiliateService:
     def __init__(self):
+        provider_pref = (settings.ALIEXPRESS_AFFILIATE_PROVIDER or "").strip().lower()
+        if provider_pref == "admitad" and settings.ADMITAD_CLIENT_ID and settings.ADMITAD_CLIENT_SECRET:
+            self.provider: AffiliateProvider = AdmitadProvider(
+                client_id=settings.ADMITAD_CLIENT_ID,
+                client_secret=settings.ADMITAD_CLIENT_SECRET,
+                website_id=settings.ADMITAD_WEBSITE_ID,
+                campaign_id=settings.ADMITAD_CAMPAIGN_ID,
+                tracking_id=settings.ALIEXPRESS_AFFILIATE_TRACKING_ID,
+            )
         # Automatically use Portals API if keys are configured, otherwise Direct
-        if settings.ALIEXPRESS_AFFILIATE_APP_KEY and settings.ALIEXPRESS_AFFILIATE_APP_SECRET:
-            self.provider: AffiliateProvider = PortalsApiAffiliateProvider(
+        elif settings.ALIEXPRESS_AFFILIATE_APP_KEY and settings.ALIEXPRESS_AFFILIATE_APP_SECRET:
+            self.provider = PortalsApiAffiliateProvider(
                 settings.ALIEXPRESS_AFFILIATE_APP_KEY,
                 settings.ALIEXPRESS_AFFILIATE_APP_SECRET,
                 settings.ALIEXPRESS_AFFILIATE_TRACKING_ID
             )
-        elif settings.ALIEXPRESS_AFFILIATE_PROVIDER == "custom" and settings.ALIEXPRESS_CUSTOM_AFFILIATE_PREFIX:
+        elif provider_pref == "custom" and settings.ALIEXPRESS_CUSTOM_AFFILIATE_PREFIX:
             self.provider = CustomNetworkAffiliateProvider(
                 settings.ALIEXPRESS_CUSTOM_AFFILIATE_PREFIX
             )
@@ -174,6 +283,50 @@ class AffiliateService:
     async def create_affiliate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "coin") -> str:
         """Converts raw/canonical AliExpress URL to our verified affiliate URL on aliexpress.com domain."""
         return await self.provider.generate_link(product_url, product_id, deal_type=deal_type)
+
+    async def create_affiliate_links_pair(
+        self,
+        product_url: str,
+        product_id: Optional[str] = None,
+        deal_type: str = "coin",
+    ) -> tuple[str, Optional[str]]:
+        """
+        Returns `(primary_url, backup_url)`.
+        When Admitad is active with a Portals backup provider, generates both in parallel
+        so captions can show the masked Admitad link with the `s.click` Portals link right under it.
+        """
+        if (
+            isinstance(self.provider, AdmitadProvider)
+            and self.provider.client.is_configured
+            and self.provider.backup_provider is not None
+        ):
+            target_url = self.provider._build_target_url(product_url, product_id, deal_type=deal_type)
+
+            async def _try_admitad() -> Optional[str]:
+                try:
+                    return await self.provider.client.generate_deeplink(target_url)
+                except Exception as e:
+                    logger.warning(f"Admitad primary link failed in pair generation: {type(e).__name__}")
+                    return None
+
+            async def _try_backup() -> Optional[str]:
+                try:
+                    return await self.provider.backup_provider.generate_link(
+                        product_url, product_id, deal_type=deal_type
+                    )
+                except Exception as e:
+                    logger.warning(f"Backup link failed in pair generation: {type(e).__name__}")
+                    return None
+
+            admitad_link, backup_link = await asyncio.gather(_try_admitad(), _try_backup())
+            if admitad_link:
+                return admitad_link, backup_link
+            if backup_link:
+                return backup_link, None
+            return await self.provider.fallback.generate_link(product_url, product_id, deal_type=deal_type), None
+
+        primary = await self.create_affiliate_link(product_url, product_id, deal_type=deal_type)
+        return primary, None
 
     generate_affiliate_link = create_affiliate_link
 

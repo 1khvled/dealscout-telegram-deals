@@ -19,6 +19,28 @@ def _get_final_day_banner_ar(raw_text: Optional[str] = None) -> Optional[str]:
     return None
 
 
+MASKED_ADMITAD_LABEL = "اضغط هنا للشراء من AliExpress 🛒"
+
+
+def format_deal_link_line(affiliate_url: str, backup_affiliate_url: Optional[str] = None) -> str:
+    """
+    Formats the deal link line(s):
+    - For Admitad URLs: hides the raw rzekl.com URL behind clean clickable Arabic text,
+      and appends the Portals s.click backup URL right underneath when available.
+    - For non-Admitad URLs (Portals / Direct): keeps the clean `رابط <url>` format.
+    """
+    import html as _html
+    from app.aliexpress.admitad import is_admitad_link
+
+    if affiliate_url and is_admitad_link(affiliate_url):
+        safe_href = _html.escape(affiliate_url, quote=True)
+        line = f'رابط <a href="{safe_href}">{MASKED_ADMITAD_LABEL}</a>'
+        if backup_affiliate_url and backup_affiliate_url.strip() and backup_affiliate_url.strip() != affiliate_url.strip():
+            line += f"\nرابط بديل {backup_affiliate_url.strip()}"
+        return line
+    return f"رابط {affiliate_url}"
+
+
 class DealCaptionGenerator:
     def __init__(self, api_key: Optional[str] = None, model: Optional[str] = None):
         self.api_key = api_key or settings.OPENAI_API_KEY
@@ -409,7 +431,8 @@ class DealCaptionGenerator:
         is_restock: bool = False,
         coin_url: str = None,
         deal_type: str = "item",
-        raw_text: str = None
+        raw_text: str = None,
+        backup_affiliate_url: Optional[str] = None,
     ) -> str:
         clean_title = title.strip() if title else ""
         clean_title = re.sub(r'^(?:✅|🔥|⚡|📦|🛒|⭐️|📌|Ⓜ|📎|🌷|💵|📱|✔️)\s*', '', clean_title).strip()
@@ -532,8 +555,8 @@ class DealCaptionGenerator:
             else:
                 lines.append(f"السعر : {usd_price:.2f}$ 🔥")
 
-        # 4. Link line (Lody format: رابط ...)
-        lines.append(f"رابط {affiliate_url}")
+        # 4. Link line (Lody format: masked Admitad + optional Portals backup, or plain رابط ...)
+        lines.append(format_deal_link_line(affiliate_url, backup_affiliate_url))
 
         # Points discount (Lody format: خصم النقاط 🪙)
         if has_points_discount or deal_type == "coin" or (raw_text and any(w in raw_text for w in ["نقاط", "العملات", "عملات", "coins", "coin"])):
@@ -606,7 +629,8 @@ class DealCaptionGenerator:
         is_restock: bool = False,
         coin_url: Optional[str] = None,
         raw_text: Optional[str] = None,
-        deal_type: str = "item"
+        deal_type: str = "item",
+        backup_affiliate_url: Optional[str] = None,
     ) -> str:
         """
         Generates authentic Algerian Telegram channel caption.
@@ -650,7 +674,8 @@ class DealCaptionGenerator:
             is_restock=is_restock,
             coin_url=coin_url,
             deal_type=deal_type,
-            raw_text=raw_text
+            raw_text=raw_text,
+            backup_affiliate_url=backup_affiliate_url,
         )
 
 caption_generator = DealCaptionGenerator()
@@ -768,7 +793,8 @@ def format_lodydeals_caption_1to1(
     extracted_title: Optional[str] = None,
     deal_type: Optional[str] = None,
     usd_price: Optional[float] = None,
-    eur_price: Optional[float] = None
+    eur_price: Optional[float] = None,
+    backup_affiliate_url: Optional[str] = None,
 ) -> str:
     """
     Standardizes @lodydeals deals using our unified, high-converting format:
@@ -783,7 +809,8 @@ def format_lodydeals_caption_1to1(
         extracted_title=extracted_title,
         deal_type=deal_type,
         usd_price=usd_price,
-        eur_price=eur_price
+        eur_price=eur_price,
+        backup_affiliate_url=backup_affiliate_url,
     )
 
 
@@ -1117,7 +1144,7 @@ def format_coupon_claim_caption(raw_text: str, link_mapping: Dict[str, str]) -> 
     return "\n".join(lines).strip()
 
 
-def format_competitor_to_lody_1to1(raw_text: str, affiliate_url: str, coupon_code: Optional[str] = None, extracted_title: Optional[str] = None, deal_type: Optional[str] = None, usd_price: Optional[float] = None, eur_price: Optional[float] = None) -> str:
+def format_competitor_to_lody_1to1(raw_text: str, affiliate_url: str, coupon_code: Optional[str] = None, extracted_title: Optional[str] = None, deal_type: Optional[str] = None, usd_price: Optional[float] = None, eur_price: Optional[float] = None, backup_affiliate_url: Optional[str] = None) -> str:
     """
     Transforms incoming posts from ANY monitored channel (Lodydeals, ECKSDEAL, ZedStore, AnisCoupons, BNDDeals)
     into our clean, standardized, high-converting deal format:
@@ -1344,7 +1371,7 @@ def format_competitor_to_lody_1to1(raw_text: str, affiliate_url: str, coupon_cod
     lines.append(f"تخفيض ممتاز لـ {title}")
     if price_line:
         lines.append(price_line)
-    lines.append(f"رابط {affiliate_url}")
+    lines.append(format_deal_link_line(affiliate_url, backup_affiliate_url))
     if store_coupon:
         lines.append(store_coupon)
     if code:
@@ -1370,7 +1397,8 @@ def format_ecksdeal_caption_1to1(
     extracted_title: Optional[str] = None,
     deal_type: Optional[str] = None,
     usd_price: Optional[float] = None,
-    eur_price: Optional[float] = None
+    eur_price: Optional[float] = None,
+    backup_affiliate_url: Optional[str] = None,
 ) -> str:
     return format_competitor_to_lody_1to1(
         raw_text=raw_text,
@@ -1379,5 +1407,6 @@ def format_ecksdeal_caption_1to1(
         extracted_title=extracted_title,
         deal_type=deal_type,
         usd_price=usd_price,
-        eur_price=eur_price
+        eur_price=eur_price,
+        backup_affiliate_url=backup_affiliate_url,
     )

@@ -58,17 +58,17 @@ DZ_VARIANTS = [
         "id": "dz_bybit_card_free",
         "title": "Bybit Free Card (Algeria)",
         "image_path": None,
-        "cta_text": "💳 اطلب بطاقة Bybit المجانية",
+        "cta_text": "💳 افتح بطاقة Bybit المجانية",
         "cta_url": BYBIT_URL,
-        "caption": """<blockquote>💳 <b>بطاقة Bybit ماستركارد — مجانية 100% للشراء من AliExpress 🇩🇿</b></blockquote>
+        "caption": """💳 <b>بطاقة Bybit للشراء من AliExpress — مجانية 100% 🇩🇿</b>
 
-بدون مصاريف فتح وبدون اشتراك شهري — تفتحها في دقائق وتشحنها بالدينار عبر BaridiMob.
+إذا مازال ما عندكش بطاقة تشري بيها من AliExpress، بطاقة Bybit الافتراضية تفتحها في دقائق بـ 0 دج مصاريف وبدون أي اشتراك شهري.
 
-• <b>0 دج رسوم:</b> بطاقة افتراضية مجانية مقبولة في AliExpress وPayPal
-• <b>شحن فوري:</b> عبر BaridiMob أو CCP من قسم P2P بأفضل سعر صرف
-• <b>كود الدعوة:</b> <code>L9LLRP5</code>
+تمشي في AliExpress وPayPal وتشحنها وحدك بـ BaridiMob من قسم P2P بسعر السكوار.
 
-📢 @DzAliexpress0  ·  🤖 @Alilo07BOT""",
+كود الدعوة: <code>L9LLRP5</code>
+
+@DzAliexpress0 · @Alilo07BOT""",
     },
 
     # Variant 1: RedotPay Card (Instant Virtual Visa + $5 Welcome Bonus)
@@ -76,17 +76,15 @@ DZ_VARIANTS = [
         "id": "dz_redotpay_visa",
         "title": "RedotPay Visa Card (Algeria)",
         "image_path": str(REDOTPAY_IMG) if REDOTPAY_IMG.exists() else None,
-        "cta_text": "🎁 سجّل واحصل على بونص 5$",
+        "cta_text": "🎁 سجّل في RedotPay (+5$)",
         "cta_url": REDOTPAY_URL,
-        "caption": """<blockquote>💳 <b>بطاقة RedotPay Visa + بونص 5$ هدية ترحيبية 🎁</b></blockquote>
+        "caption": """💳 <b>بطاقة RedotPay Visa + هدية 5$ عند التسجيل</b>
 
-بطاقة فيزا افتراضية جاهزة في ثوانٍ للشراء المباشر من AliExpress وتفعيل PayPal بدون تعقيدات.
+بطاقة فيزا افتراضية تمشي في AliExpress وAmazon وPayPal والاشتراكات، وتشحنها بالـ USDT وقت ما تحب.
 
-• <b>بونص 5$ فوري:</b> عند التسجيل بكود <code>djbt3</code>
-• <b>قبول عالمي:</b> AliExpress، Amazon، PayPal، واشتراكات الإنترنت
-• <b>شحن مرن:</b> عبر USDT في أي وقت
+كي تسجّل بكود <code>djbt3</code> يدخلوك 5$ هدية مباشرة في الحساب.
 
-📢 @DzAliexpress0  ·  🤖 @Alilo07BOT""",
+@DzAliexpress0 · @Alilo07BOT""",
     },
 
     # Variant 2: Complete Toolkit - Binance P2P BaridiMob + Cards
@@ -94,17 +92,17 @@ DZ_VARIANTS = [
         "id": "dz_binance_p2p_guide",
         "title": "Binance P2P BaridiMob Guide (Algeria)",
         "image_path": str(BINANCE_IMG) if BINANCE_IMG.exists() else None,
-        "cta_text": "🔗 فتح حساب Binance",
+        "cta_text": "🔗 افتح حساب Binance",
         "cta_url": BINANCE_URL,
-        "caption": """<blockquote>🛒 <b>كيفاش تشري من AliExpress بـ BaridiMob بأقل سعر؟ 🇩🇿</b></blockquote>
+        "caption": """🛒 <b>كيفاش تشحن وحدك بـ BaridiMob بلا وسطاء؟ 🇩🇿</b>
 
-بدل ما تشري الرصيد غالي عند الوسطاء، تقدر تشحن بطاقتك وحدك في دقيقتين:
+بدل ما تشري الأورو غالي عند الوسطاء، ديرها وحدك في دقيقتين:
 
-1. افتح حساب <b>Binance</b> وسجّل بكود <code>GRO_28502_3WGQR</code>
-2. اشري <b>USDT</b> مباشرة بـ <b>BaridiMob</b> من قسم P2P
-3. حوّل الرصيد لبطاقتك (<b>Bybit</b> أو <b>RedotPay</b>) واشري مباشرة من AliExpress
+1. افتح حساب <b>Binance</b> بكود <code>GRO_28502_3WGQR</code>
+2. اشري USDT مباشرة بـ <b>BaridiMob</b> من قسم P2P
+3. ابعثو لبطاقتك (Bybit ولا RedotPay) واشري من AliExpress مباشرة
 
-📢 @DzAliexpress0  ·  🤖 @Alilo07BOT""",
+@DzAliexpress0 · @Alilo07BOT""",
     },
 ]
 
@@ -121,16 +119,13 @@ FR_VARIANTS = [
         "image_path": None,
         "cta_text": "💳 Commander ma carte Bybit gratuite",
         "cta_url": BYBIT_URL,
-        "caption": """<blockquote>💳 <b>Carte Bybit 100% Gratuite — 0€ de frais & jusqu'à 10% de Cashback 🇪🇺</b></blockquote>
+        "caption": """💳 <b>Carte Bybit 100% Gratuite — 0€ de frais & Cashback sur AliExpress 🇪🇺</b>
 
-Évitez les frais de change bancaires et récupérez du cashback sur vos commandes AliExpress et achats en ligne.
+Pas d'abonnement mensuel, pas de frais de change, compatible Apple Pay / Google Pay et jusqu'à 10% de Cashback sur vos commandes.
 
-• <b>0€ de frais :</b> sans abonnement mensuel et sans frais de conversion
-• <b>Cashback :</b> jusqu'à 10% sur vos achats éligibles
-• <b>Apple Pay & Google Pay :</b> carte virtuelle utilisable immédiatement
-• <b>Code parrainage :</b> <code>L9LLRP5</code>
+Code parrainage : <code>L9LLRP5</code>
 
-📢 @francedealsdz""",
+@francedealsdz""",
     },
 
     # Variant 1: RedotPay Crypto Visa Card (5$ Welcome Gift)
@@ -140,15 +135,13 @@ FR_VARIANTS = [
         "image_path": str(REDOTPAY_IMG) if REDOTPAY_IMG.exists() else None,
         "cta_text": "🎁 Activer ma carte (+5$ offerts)",
         "cta_url": REDOTPAY_URL,
-        "caption": """<blockquote>💳 <b>Carte Visa RedotPay — 5$ offerts à l'ouverture 🎁</b></blockquote>
+        "caption": """💳 <b>Carte Visa RedotPay — 5$ offerts à l'ouverture</b>
 
-Une carte Visa virtuelle prête en quelques secondes pour payer sans friction sur AliExpress, Amazon et PayPal.
+Carte Visa virtuelle utilisable tout de suite sur AliExpress, Amazon et PayPal.
 
-• <b>5$ de bienvenue :</b> crédités avec le code <code>djbt3</code>
-• <b>Instantanée :</b> activation rapide sans paperasse
-• <b>Compatibilité :</b> AliExpress, Amazon, PayPal et paiements internationaux
+Inscrivez-vous avec le code <code>djbt3</code> pour recevoir les 5$ de bienvenue.
 
-📢 @francedealsdz""",
+@francedealsdz""",
     },
 
     # Variant 2: Binance Europe (Invest in Crypto + Stocks, P2P, Secured, 0€ SEPA)
@@ -158,15 +151,13 @@ Une carte Visa virtuelle prête en quelques secondes pour payer sans friction su
         "image_path": str(BINANCE_IMG) if BINANCE_IMG.exists() else None,
         "cta_text": "🔗 Créer un compte Binance",
         "cta_url": BINANCE_URL,
-        "caption": """<blockquote>🚀 <b>Binance Europe — Dépôts SEPA 0€ & P2P sécurisé 🇪🇺</b></blockquote>
+        "caption": """🚀 <b>Binance Europe — Dépôts SEPA 0€ & P2P 🇪🇺</b>
 
-La plateforme de référence pour gérer vos actifs, recharger vos cartes et profiter de dépôts en euros sans frais.
+Pratique pour investir (Crypto & Actions), recharger vos cartes ou faire du P2P avec virements SEPA gratuits et fonds protégés (Sécurité SAFU).
 
-• <b>0€ frais SEPA :</b> virements en euros rapides et P2P direct
-• <b>Sécurité :</b> fonds protégés (fonds SAFU) et plateforme régulée
-• <b>Code référent :</b> <code>GRO_28502_3WGQR</code>
+Code parrainage : <code>GRO_28502_3WGQR</code>
 
-📢 @francedealsdz""",
+@francedealsdz""",
     },
 ]
 

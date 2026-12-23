@@ -218,7 +218,7 @@ class AutonomousEngine:
 
                 # 8. Build affiliate link (Coin link 90%+, Bundle link for bundle deals)
                 deal_type = detect_deal_type(raw_text, extracted.canonical_url)
-                aff_link = await affiliate_service.create_affiliate_link(
+                aff_link, backup_aff_link = await affiliate_service.create_affiliate_links_pair(
                     product_url=extracted.canonical_url,
                     product_id=extracted.product_id if not extracted.is_coupon_list else None,
                     deal_type=deal_type
@@ -237,7 +237,8 @@ class AutonomousEngine:
                     country_info=extracted.country_info,
                     coupon_list=extracted.coupon_list if extracted.is_coupon_list else None,
                     promo_tag=promo_tag,
-                    deal_type=deal_type
+                    deal_type=deal_type,
+                    backup_affiliate_url=backup_aff_link,
                 )
 
                 # 10. Prepare Image with DealScout branding

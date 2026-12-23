@@ -387,7 +387,9 @@ def ensure_affiliate(link: Optional[str], fallback_link: Optional[str] = None, p
         if comp_key in target:
             return our_link
 
-    if "s.click.aliexpress.com" in target or "/e/_" in target or "/e/" in target:
+    from app.aliexpress.admitad import is_admitad_link
+
+    if "s.click.aliexpress.com" in target or "/e/_" in target or "/e/" in target or is_admitad_link(target):
         return target
 
     if "coin-index" in target:
@@ -396,8 +398,12 @@ def ensure_affiliate(link: Optional[str], fallback_link: Optional[str] = None, p
             return f"{target}{sep}aff_fcid={tracking_id}"
         return target
 
-    # Plain raw URLs can adopt official s.click fallback, but never promotional landing pages
-    if not is_promotional_ali_url(target) and fallback_link and ("s.click.aliexpress.com" in fallback_link or "/e/" in fallback_link):
+    # Plain raw URLs can adopt official s.click or Admitad fallback, but never promotional landing pages
+    if not is_promotional_ali_url(target) and fallback_link and (
+        "s.click.aliexpress.com" in fallback_link
+        or "/e/" in fallback_link
+        or is_admitad_link(fallback_link)
+    ):
         return fallback_link
 
     if "aff_fcid=" not in target:
@@ -610,18 +616,36 @@ async def generate_coin_discount_response(product_id: str, raw_user_text: str = 
             if img and ("alicdn.com" in img or "aliexpress-media.com" in img):
                 prod_image = img
 
-        # 2. Fetch s.click affiliate links cleanly in small pairs
+        # 2. Generate affiliate links: Admitad primary (single batch call) with Portals API as backup
         url_map = {}
-        for batch in [f"{direct_product},{direct_coin}", f"{direct_bundle},{direct_super}", direct_limited]:
-            try:
-                res = await safe_api_get_affiliate_links(api, batch)
-                for r in (res or []):
-                    sv = getattr(r, 'source_value', None)
-                    pl = getattr(r, 'promotion_link', None) or getattr(r, 'promotion_url', None)
-                    if sv and pl:
-                        url_map[sv] = pl
-            except Exception:
-                pass
+        ordered_targets = [direct_product, direct_coin, direct_bundle, direct_super, direct_limited]
+        try:
+            from app.config.settings import settings as _app_settings
+            from app.aliexpress.admitad import get_default_admitad_client
+
+            provider_pref = (_app_settings.ALIEXPRESS_AFFILIATE_PROVIDER or "").strip().lower()
+            admitad_client = get_default_admitad_client()
+            if provider_pref == "admitad" and admitad_client.is_configured:
+                admitad_links = await admitad_client.generate_deeplinks(ordered_targets)
+                for src, aff in zip(ordered_targets, admitad_links):
+                    if aff:
+                        url_map[src] = aff
+        except Exception:
+            pass
+
+        missing_targets = [u for u in ordered_targets if u not in url_map]
+        if missing_targets:
+            for i in range(0, len(missing_targets), 2):
+                batch = ",".join(missing_targets[i : i + 2])
+                try:
+                    res = await safe_api_get_affiliate_links(api, batch)
+                    for r in (res or []):
+                        sv = getattr(r, 'source_value', None)
+                        pl = getattr(r, 'promotion_link', None) or getattr(r, 'promotion_url', None)
+                        if sv and pl:
+                            url_map[sv] = pl
+                except Exception:
+                    pass
 
         s_prod = url_map.get(direct_product)
         s_coin = url_map.get(direct_coin)

@@ -174,7 +174,9 @@ class DealCaptionValidator:
             errors.append("Mandatory channel/bot CTA is missing")
 
         # Affiliate URL check
-        if expected_affiliate_url not in caption:
+        import html as _html
+        escaped_aff = _html.escape(expected_affiliate_url, quote=True) if expected_affiliate_url else ""
+        if expected_affiliate_url not in caption and (not escaped_aff or escaped_aff not in caption):
             errors.append("Affiliate URL is missing from the caption")
 
         # Zero-tolerance: Never post raw unmonetized homepage or naked links

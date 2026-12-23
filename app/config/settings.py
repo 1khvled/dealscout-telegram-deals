@@ -71,6 +71,13 @@ class Settings(BaseSettings):
     ALIEXPRESS_AFFILIATE_APP_SECRET: Optional[str] = None
     ALIEXPRESS_CUSTOM_AFFILIATE_PREFIX: Optional[str] = None
 
+    # Admitad Affiliate API (OAuth2)
+    ADMITAD_CLIENT_ID: Optional[str] = None
+    ADMITAD_CLIENT_SECRET: Optional[str] = None
+    ADMITAD_WEBSITE_ID: Optional[int] = None
+    ADMITAD_CAMPAIGN_ID: Optional[int] = None
+    ADMITAD_SCOPES: str = "websites advcampaigns advcampaigns_for_website deeplink_generator private_data_balance"
+
     # AI Provider
     OPENAI_API_KEY: Optional[str] = None
     AI_MODEL: str = "gpt-4o-mini"
@@ -88,6 +95,8 @@ class Settings(BaseSettings):
     @field_validator(
         "TELEGRAM_API_ID",
         "ADMIN_USER_ID",
+        "ADMITAD_WEBSITE_ID",
+        "ADMITAD_CAMPAIGN_ID",
         mode="before"
     )
     @classmethod
@@ -113,6 +122,8 @@ class Settings(BaseSettings):
         "ALIEXPRESS_AFFILIATE_APP_KEY",
         "ALIEXPRESS_AFFILIATE_APP_SECRET",
         "ALIEXPRESS_CUSTOM_AFFILIATE_PREFIX",
+        "ADMITAD_CLIENT_ID",
+        "ADMITAD_CLIENT_SECRET",
         "OPENAI_API_KEY",
         "GEMINI_API_KEY",
         "INTELLIGENCE_MODEL_PATH",

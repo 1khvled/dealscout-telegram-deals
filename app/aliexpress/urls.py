@@ -183,10 +183,10 @@ def check_competitor_contamination(caption: str = "", url: str = "") -> Tuple[bo
         if f"@{ch}" in combined or f"t.me/{ch}" in combined or "t.me/joinchat/" in combined:
             return True, f"Competitor channel handle or link detected: {ch}"
 
-    # 3. Unauthorized bots (only @Alilo07BOT is authorized)
+    # 3. Unauthorized bots (only our own bots @Alilo07BOT and @DiaSTORE1BOT are authorized)
     bot_matches = re.findall(r'@([a-zA-Z0-9_]{3,35}bot)\b', combined, re.IGNORECASE)
     for b in bot_matches:
-        if b.lower() != "alilo07bot":
+        if b.lower() not in {"alilo07bot", "diastore1bot"}:
             return True, f"Unauthorized external bot detected: @{b}"
 
     # 4. Check for unauthorized aff_fcid in AliExpress URLs
@@ -216,7 +216,7 @@ def strip_competitor_elements(text: str) -> str:
     # Strip unauthorized bots
     for b_match in re.finditer(r'@([a-zA-Z0-9_]{3,35}bot)\b', cleaned, re.IGNORECASE):
         bot_name = b_match.group(1)
-        if bot_name.lower() != "alilo07bot":
+        if bot_name.lower() not in {"alilo07bot", "diastore1bot"}:
             cleaned = cleaned.replace(b_match.group(0), '')
 
     return cleaned.strip()

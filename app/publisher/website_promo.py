@@ -18,23 +18,14 @@ from app.utils.network import enforce_ipv4
 WEBSITE_URL = "https://dealscoutgreen.vercel.app/"
 
 # --- ARABIC CAMPAIGN: For @DzAliexpress0 (Algeria Audience) ---
-POST_WEBSITE_PROMO_DZ = """<blockquote>🌐 <b>إطـلاق موقع DealScout DZ لصفقات AliExpress بالدينار! 🇩🇿⚡</b></blockquote>
+POST_WEBSITE_PROMO_DZ = """🌐 <b>موقع DealScout DZ لصفقات AliExpress بالدينار 🇩🇿</b>
 
-لكل متتبعي القناة.. طورنا لكم منصة <b>DealScout DZ</b> لاقتناص أقوى الصفقات بدقة واحترافية:
+تقدر تتصفح الصفقات مرتبة بالأقسام (هواتف، قيمنق، سماعات، شواحن) مع السعر بالدينار حسب السكوار، ونسخ كوبونات عروض الشتاء (<code>WOAE06</code> / <code>WOAE12</code> / <code>WOAE23</code> / <code>WOAE35</code>) بضغطة وحدة.
 
-✨ <b>أهم مزايا المنصة:</b>
-▫️ 💰 <b>أسعار بالدينار (DZD):</b> حساب فوري بسعر السكوار الحقيقي (SquareAlgérie).
-▫️ ❄️ <b>أكواد عروض الشتاء:</b> نسخ مباشر لكل الكوبونات (<code>WOAE06</code> / <code>WOAE12</code> / <code>WOAE23</code> / <code>WOAE35</code>).
-▫️ 📱 <b>تصفح بالأقسام:</b> هواتف، قيمنق، سماعات، شواحن وتجميعات عروض.
-▫️ 💳 <b>دليل الشراء بـ BaridiMob:</b> بطاقات Bybit و RedotPay عبر Binance P2P.
-▫️ 🪙 <b>دمج بوت العملات:</b> خصم عملات يصل لـ 60% مع @Alilo07BOT.
+تلقى فيه ثاني شرح الشراء بـ BaridiMob (Bybit و RedotPay) وبوت تخفيض العملات @Alilo07BOT.
 
-📲 <i>الموقع خفيف جداً ويدعم التثبيت على شاشة هاتفك (PWA)!</i>
-
-🔗 <b>تصفح الموقع الآن ⤵️</b>
 https://dealscoutgreen.vercel.app/
-━━━━━━━━━━━━━━━━━
-📢 <b>قناة الصفقات:</b> @DzAliexpress0"""
+@DzAliexpress0"""
 
 BUTTONS_DZ = [
     [{"text": "🌐 تصفح موقع الصفقات الآن", "url": "https://dealscoutgreen.vercel.app/"}],
