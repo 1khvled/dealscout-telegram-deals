@@ -2406,7 +2406,7 @@
     "COUPONBULLETIN_ECKSDEAL_6262": 1797846072.1028764,
     "COUPONS_bb976e3b": 1797846072.1729405,
     "COUPONS_Brand Day": 1797846072.1729405,
-    "1005011787747265": 1797866060.408517,
+    "1005011787747265": 1798021579.2029226,
     "1005013652762410": 1797866234.753157,
     "TAJMI3AT_lodydeals_47332": 1797874695.082299,
     "TAJMI3AT_lodydeals_47335": 1797883150.164307,
@@ -5383,7 +5383,7 @@
     "Realme GT8 12/256": 1795874798.8590598,
     "MAONO T5 Wireless Lavalier Microphone": 1795875530.1454737,
     "MAONO PD200X XLR/USB Dynamic Microphone": 1796641689.635933,
-    "RYZEN 5 5600": 1795876273.4199796,
+    "RYZEN 5 5600": 1798021579.2029226,
     "OnePlus Pad Lite 6/128GB": 1795876817.8212612,
     "BYINTEK Mango 1 Android 14": 1795876836.3616118,
     "Repair Welding Gun": 1795876845.3620453,
@@ -5677,7 +5677,6 @@
     "CUSU RAM DDR4 16GB 3200MZH": 1798018876.1554027
   },
   "published_post_keys": [
-    "lodydeals:47037",
     "lodydeals:47038",
     "lodydeals:47039",
     "lodydeals:47040",
@@ -6676,11 +6675,12 @@
     "aniscoupons:36847",
     "aniscoupons:36848",
     "aniscoupons:36849",
-    "aniscoupons:36850"
+    "aniscoupons:36850",
+    "aniscoupons:36852"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1798021040.8787544,
+  "last_run_time": 1798021579.2029226,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6268,
@@ -6711,8 +6711,8 @@
       "last_check_time": 1797894499.351884
     },
     "aniscoupons": {
-      "last_message_id": 36850,
-      "last_check_time": 1798021043.0448358
+      "last_message_id": 36852,
+      "last_check_time": 1798021581.306373
     },
     "bnddeals": {
       "last_message_id": 51584,
@@ -50479,6 +50479,16 @@
       "price": 76.7,
       "timestamp": 1798021040.8787544,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36852": {
+      "channel_msg_id": 5301,
+      "product_id": "1005011787747265",
+      "title": "RYZEN 5 5600",
+      "channel": "aniscoupons",
+      "source_msg_id": 36852,
+      "price": 87.4,
+      "timestamp": 1798021579.2029226,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50487,17 +50497,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798021044.9419498,
+    "last_deal_post_time": 1798021582.6734493,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798021406.5517278,
+    "last_sweep_time": 1798021591.1445415,
     "last_sweep_times": {
-      "algeria": 1798021398.9301355,
-      "france": 1798021406.5517278
+      "algeria": 1798021582.6178482,
+      "france": 1798021591.1445415
     },
     "last_deal_post_times": {
-      "algeria": 1798021044.9419498
+      "algeria": 1798021582.6734493
     }
   },
   "last_coin_reminder_time": 1797941462.2332582,
@@ -51692,7 +51702,7 @@
     "1005013803615115": "aniscoupons",
     "1005008563854017": "aniscoupons",
     "COUPONBULLETIN_ECKSDEAL_6262": "ecksdeal",
-    "1005011787747265": "lodydeals",
+    "1005011787747265": "aniscoupons",
     "1005013652762410": "lodydeals",
     "TAJMI3AT_lodydeals_47332": "lodydeals",
     "TAJMI3AT_lodydeals_47335": "lodydeals",
@@ -54145,7 +54155,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:36076",
     "lodydeals:47066",
     "aniscoupons:36078",
     "aniscoupons:36077",
@@ -55144,7 +55153,8 @@
     "ecksdeal:6268",
     "bnddeals:51583",
     "aniscoupons:36843",
-    "bnddeals:51584"
+    "bnddeals:51584",
+    "aniscoupons:36851"
   ],
   "last_france_cross_promo_time": 1797990245.5421543,
   "next_france_cross_promo_interval_seconds": 300175,
@@ -55779,6 +55789,11 @@
         "channel": "aniscoupons",
         "ts": 1798020496.5520046,
         "price": 108.6
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798021573.0087218,
+        "price": 108.6
       }
     ],
     "1005013480169843": [
@@ -55786,6 +55801,13 @@
         "channel": "aniscoupons",
         "ts": 1798021035.674398,
         "price": 76.7
+      }
+    ],
+    "1005011787747265": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798021575.6152658,
+        "price": 87.4
       }
     ]
   },
