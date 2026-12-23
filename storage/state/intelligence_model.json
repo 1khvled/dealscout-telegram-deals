@@ -40,8 +40,8 @@
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1488,
-      "published": 1362,
+      "seen": 1489,
+      "published": 1363,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 922,
-      "published": 693,
+      "seen": 923,
+      "published": 694,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -2476,6 +2476,7 @@
       3.5
     ],
     "1005013812933378": [
+      22.6,
       22.6
     ],
     "1005008295718953": [
@@ -2486,23 +2487,15 @@
     ]
   },
   "counters": {
-    "scored": 3129,
-    "verdict_publish": 3028,
+    "scored": 3130,
+    "verdict_publish": 3029,
     "verdict_hold": 100,
     "verdict_skip": 1,
-    "published": 2700,
+    "published": 2701,
     "skipped": 0
   },
-  "score_sum": 231343.16,
+  "score_sum": 231413.71,
   "recent_decisions": [
-    {
-      "ts": 1796891527,
-      "channel": "lodydeals",
-      "category": "pc",
-      "product_id": "1005009319376059",
-      "score": 63.85,
-      "verdict": "publish"
-    },
     {
       "ts": 1796891706,
       "channel": "bnddeals",
@@ -4094,7 +4087,15 @@
       "product_id": "1005013717148086",
       "score": 76.94,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798019769,
+      "channel": "aniscoupons",
+      "category": "phones",
+      "product_id": "1005013812933378",
+      "score": 70.55,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798019235.7283733
+  "updated_at": 1798019773.0060835
 }
