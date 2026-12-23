@@ -2410,7 +2410,7 @@
     "1005013652762410": 1797866234.753157,
     "TAJMI3AT_lodydeals_47332": 1797874695.082299,
     "TAJMI3AT_lodydeals_47335": 1797883150.164307,
-    "1005013717148086": 1797963085.2778807,
+    "1005013717148086": 1798019235.653981,
     "1005012822180880": 1797935740.6499395,
     "1005012161000373": 1797955158.0330446,
     "1005013714874523": 1797955183.3830547,
@@ -5256,7 +5256,7 @@
     "KOOTION SATA 3 SSD": 1795501558.4890077,
     "OPPO A7 Pro Max 8/128": 1795603047.258251,
     "CMF Buds Neo Titanium": 1797070457.0544896,
-    "WALRAM 2.5  sata 512GB": 1797963085.2778807,
+    "WALRAM 2.5  sata 512GB": 1798019235.653981,
     "Zeblaze Btalk 4 Pro": 1796019046.6932592,
     "HONOR Earbuds X10 Play": 1796725930.4655015,
     "OPPO Enco Buds3 Pro True Wireless Earbuds": 1796209868.3835084,
@@ -5677,7 +5677,6 @@
     "CUSU RAM DDR4 16GB 3200MZH": 1798018876.1554027
   },
   "published_post_keys": [
-    "zedstoreonline:40963",
     "zedstoreonline:40964",
     "aniscoupons:35997",
     "aniscoupons:35998",
@@ -6676,11 +6675,12 @@
     "aniscoupons:36840",
     "aniscoupons:36841",
     "aniscoupons:36842",
-    "aniscoupons:36844"
+    "aniscoupons:36844",
+    "aniscoupons:36845"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1798018876.1554027,
+  "last_run_time": 1798019235.653981,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6268,
@@ -6711,8 +6711,8 @@
       "last_check_time": 1797894499.351884
     },
     "aniscoupons": {
-      "last_message_id": 36844,
-      "last_check_time": 1798018878.289064
+      "last_message_id": 36845,
+      "last_check_time": 1798019237.7529962
     },
     "bnddeals": {
       "last_message_id": 51584,
@@ -50419,6 +50419,16 @@
       "price": 82.1,
       "timestamp": 1798018876.1554027,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36845": {
+      "channel_msg_id": 5294,
+      "product_id": "1005013717148086",
+      "title": "WALRAM 2.5  sata 512GB",
+      "channel": "aniscoupons",
+      "source_msg_id": 36845,
+      "price": 30.5,
+      "timestamp": 1798019235.653981,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50427,17 +50437,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798018879.81214,
+    "last_deal_post_time": 1798019238.9857485,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798019059.0672119,
+    "last_sweep_time": 1798019248.025895,
     "last_sweep_times": {
-      "algeria": 1798019053.4160266,
-      "france": 1798019059.0672119
+      "algeria": 1798019238.9407501,
+      "france": 1798019248.025895
     },
     "last_deal_post_times": {
-      "algeria": 1798018879.81214
+      "algeria": 1798019238.9857485
     }
   },
   "last_coin_reminder_time": 1797941462.2332582,
@@ -55688,140 +55698,9 @@
   "competitor_product_sightings": {
     "1005013717148086": [
       {
-        "channel": "lodydeals",
-        "ts": 1797934632.9520571,
-        "price": 30.57
-      },
-      {
         "channel": "aniscoupons",
-        "ts": 1797938235.7522871,
+        "ts": 1798019229.5012527,
         "price": 30.5
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1797963081.6935942,
-        "price": 30.5
-      }
-    ],
-    "1005012726037568": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797935543.9320173,
-        "price": 7.5
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1797970268.291024,
-        "price": 7.5
-      }
-    ],
-    "1005007398627941": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797936070.6914177,
-        "price": 11.1
-      }
-    ],
-    "1005012285327063": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797936435.0270026,
-        "price": 12.1
-      }
-    ],
-    "1005011778621042": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797936794.9603791,
-        "price": 108.6
-      }
-    ],
-    "1005008637113849": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797936975.7240057,
-        "price": 97.9
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1797943104.4495907,
-        "price": 97.9
-      }
-    ],
-    "1005013480169843": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797937516.0152733,
-        "price": 76.7
-      }
-    ],
-    "1005013497504096": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797937689.5909,
-        "price": 2.5
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1797942188.0401254,
-        "price": 2.5
-      }
-    ],
-    "1005005875379717": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797937879.4628797,
-        "price": 25.9
-      }
-    ],
-    "1005003413514494": [
-      {
-        "channel": "lodydeals",
-        "ts": 1797955337.3743443,
-        "price": 20.57
-      }
-    ],
-    "1005012332264869": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797956788.6201334,
-        "price": 87.9
-      },
-      {
-        "channel": "bnddeals",
-        "ts": 1797964519.6701891,
-        "price": 87.5
-      }
-    ],
-    "1005006442452857": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797957320.4386892,
-        "price": 19.7
-      },
-      {
-        "channel": "lodydeals",
-        "ts": 1797958389.4587755,
-        "price": 19.71
-      }
-    ],
-    "1005009390995992": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797958031.4501529,
-        "price": 27.7
-      },
-      {
-        "channel": "lodydeals",
-        "ts": 1797958956.833016,
-        "price": 27.71
-      }
-    ],
-    "1005007060644375": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1797961286.5387318,
-        "price": 3.5
       }
     ]
   },
