@@ -255,7 +255,13 @@ class FranceDealCaptionGenerator:
         # 1.5 Final-day sale countdown banner (when active sale ends within 30h or source flags it)
         try:
             from app.aliexpress.promos import promo_tracker
-            if promo_tracker.is_promo_final_day(raw_text=raw_text):
+            ending_promo = promo_tracker.is_promo_final_day(raw_text=raw_text)
+            if ending_promo and promo_tracker.should_show_final_day_banner(
+                ending_promo,
+                raw_text=raw_text,
+                coupon_code=coupon_code,
+                usd_price=usd_price or eur_price,
+            ):
                 lines.append("<blockquote>⏳ <b>Dernier jour des promos — Fin demain matin 🚨🚨</b></blockquote>")
         except Exception:
             pass

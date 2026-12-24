@@ -8,11 +8,21 @@ from app.utils.logger import logger
 FINAL_DAY_BANNER_AR = "<b>اليـــوم الأخيـــر للتخفيضـــات 🚨🚨</b>"
 
 
-def _get_final_day_banner_ar(raw_text: Optional[str] = None) -> Optional[str]:
-    """Return final-day urgency banner when active promo is in its final hours or source text flags it."""
+def _get_final_day_banner_ar(
+    raw_text: Optional[str] = None,
+    coupon_code: Optional[str] = None,
+    usd_price: Optional[float] = None,
+) -> Optional[str]:
+    """Return final-day urgency banner only when an active promo is ending AND this deal depends on it."""
     try:
         from app.aliexpress.promos import promo_tracker
-        if promo_tracker.is_promo_final_day(raw_text=raw_text):
+        ending_promo = promo_tracker.is_promo_final_day(raw_text=raw_text)
+        if ending_promo and promo_tracker.should_show_final_day_banner(
+            ending_promo,
+            raw_text=raw_text,
+            coupon_code=coupon_code,
+            usd_price=usd_price,
+        ):
             return FINAL_DAY_BANNER_AR
     except Exception:
         pass
@@ -520,7 +530,11 @@ class DealCaptionGenerator:
             lines.append(taskhinat_header)
             lines.append("")
 
-        final_day_banner = _get_final_day_banner_ar(raw_text)
+        final_day_banner = _get_final_day_banner_ar(
+            raw_text,
+            coupon_code=coupon_code,
+            usd_price=usd_price,
+        )
         if final_day_banner:
             lines.append(final_day_banner)
             lines.append("")
@@ -1379,7 +1393,11 @@ def format_competitor_to_lody_1to1(raw_text: str, affiliate_url: str, coupon_cod
     # 6. Coins (Bundle deals do not use coin discount unless explicitly stated)
     has_coins = bool(re.search(r'(?:العملات|عملات|نقاط|coins)', clean_raw, re.I)) if not is_bundle else False
 
-    final_day_banner = _get_final_day_banner_ar(clean_raw)
+    final_day_banner = _get_final_day_banner_ar(
+        clean_raw,
+        coupon_code=code or coupon_code,
+        usd_price=usd_price,
+    )
 
     lines = []
     if final_day_banner and "الأخير" not in hook and "آخر يوم" not in hook:

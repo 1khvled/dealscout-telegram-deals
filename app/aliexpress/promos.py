@@ -1068,7 +1068,7 @@ class PromoTracker:
     def get_ending_promo(
         self,
         now: Optional[datetime] = None,
-        hours: float = 30.0,
+        hours: float = 24.0,
     ) -> Optional[PromoEvent]:
         """Return an active real promo ending within `hours` (ignoring shadowed placeholders)."""
         if now is None:
@@ -1137,15 +1137,54 @@ class PromoTracker:
         self,
         now: Optional[datetime] = None,
         raw_text: Optional[str] = None,
-        hours: float = 30.0,
+        hours: float = 24.0,
     ) -> Optional[PromoEvent]:
-        """Return ending PromoEvent if an active promo is in its final `hours` window, or a synthetic indicator on explicit text signal."""
+        """
+        Smart final-day detector:
+        1. Calendar precision: only fires in the true final `hours` (default 24h) before `end_date`.
+        2. Cross-checked text signal: only trusts a competitor's final-day phrase if the active
+           promo is actually within 36h of ending (blocks stale/early hype on Day 1-2 of a sale).
+        """
+        if now is None:
+            now = datetime.now(timezone.utc)
         ev = self.get_ending_promo(now=now, hours=hours)
         if ev:
             return ev
         if self.has_final_day_text_signal(raw_text):
-            return self.get_active_promo(now=now)
+            active = self.get_active_promo(now=now)
+            if active is not None:
+                rem = active.end_date - now
+                if timedelta(hours=0) < rem <= timedelta(hours=36.0):
+                    return active
         return None
+
+    def should_show_final_day_banner(
+        self,
+        promo: Optional[PromoEvent],
+        raw_text: Optional[str] = None,
+        coupon_code: Optional[str] = None,
+        usd_price: Optional[float] = None,
+    ) -> bool:
+        """
+        Deal-relevance gate for the final-day urgency banner:
+        Prevents stamping 'Last day of sales' on cheap Coins-only deals that don't
+        depend on the ending promo's coupons or sale tiers.
+        """
+        if promo is None:
+            return False
+        if coupon_code and str(coupon_code).strip():
+            return True
+        if self.has_final_day_text_signal(raw_text):
+            return True
+        if raw_text:
+            upper_raw = raw_text.upper()
+            for tier in (promo.coupon_tiers or []) + (promo.coupon_tiers_fr or []):
+                code = str(tier.get("code", "")).strip().upper()
+                if code and len(code) >= 4 and code in upper_raw:
+                    return True
+        if usd_price is not None and usd_price >= 18.0:
+            return True
+        return False
 
     def get_active_promo(self, now: Optional[datetime] = None) -> Optional[PromoEvent]:
         """Returns the currently active official AliExpress promo event for Algeria / Global, if any."""

@@ -103,6 +103,30 @@ async def test_final_day_banner_added_to_dz_and_fr_captions():
         )
         assert "Dernier jour des promos" in cap_fr
 
+        # Cheap Coins-only deal ($12.50, no coupon, no final-day signal) must NOT get final-day spam banner
+        cap_coins_only = format_competitor_to_lody_1to1(
+            raw_text="تخفيض ممتاز لـ Baseus Bass EP10 NC\nالسعر : 12.5$\nرابط https://s.click.aliexpress.com/e/_cOLD\nخصم النقاط",
+            affiliate_url="https://s.click.aliexpress.com/e/_cOUR3",
+            coupon_code=None,
+            extracted_title="Baseus Bass EP10 NC",
+            usd_price=12.5,
+        )
+        assert "اليـــوم الأخيـــر للتخفيضـــات" not in cap_coins_only
+        assert "اليوم الأخير للتخفيضات" not in cap_coins_only
+
+
+def test_smart_final_day_window_and_early_hype_guard():
+    promo = _sample_promo()  # ends 2026-12-04 07:59:59 UTC
+    tracker = PromoTracker()
+    with patch.object(PromoTracker, "get_all_promos", return_value=[promo]):
+        # 28h before end -> NOT final day yet (window is strictly 24h)
+        now_28h_left = datetime(2026, 12, 3, 3, 30, 0, tzinfo=timezone.utc)
+        assert tracker.get_ending_promo(now=now_28h_left) is None
+
+        # Early hype on Day 2 (48h+ remaining) must NOT falsely trigger final-day banner
+        now_day2 = datetime(2026, 12, 2, 10, 0, 0, tzinfo=timezone.utc)
+        assert tracker.is_promo_final_day(now=now_day2, raw_text="آخر يوم للتخفيضات") is None
+
 
 def test_build_promo_ended_caption_replaces_final_day_tag():
     live_tagged = build_final_day_tagged_caption(
