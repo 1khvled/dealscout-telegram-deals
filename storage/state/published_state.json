@@ -1201,7 +1201,8 @@
     "1005012723944533",
     "TAJMI3AT_lodydeals_47361",
     "TAJMI3AT_lodydeals_47364",
-    "1005012158912585"
+    "1005012158912585",
+    "ADHOC_aniscoupons_36858"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2433,7 +2434,8 @@
     "1005012723944533": 1798060267.2194977,
     "TAJMI3AT_lodydeals_47361": 1798060990.2455292,
     "TAJMI3AT_lodydeals_47364": 1798062609.980431,
-    "1005012158912585": 1798063154.1168396
+    "1005012158912585": 1798063154.1168396,
+    "ADHOC_aniscoupons_36858": 1798105816.498409
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -4070,7 +4072,8 @@
     "Toocki 66W USB Type C",
     "بروفيييتي قبل نهاية التخفيضات🕺",
     "Anker 100W Max USB C",
-    "تخفيض لـ WALRAM M.2 NVMe SSD 512GB"
+    "تخفيض لـ WALRAM M.2 NVMe SSD 512GB",
+    "🎟️ كوبون 2/18$ : BDQT02"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5712,10 +5715,10 @@
     "Toocki 66W USB Type C": 1798060267.2194977,
     "بروفيييتي قبل نهاية التخفيضات🕺": 1798060990.2455292,
     "Anker 100W Max USB C": 1798062436.7062519,
-    "تخفيض لـ WALRAM M.2 NVMe SSD 512GB": 1798062609.980431
+    "تخفيض لـ WALRAM M.2 NVMe SSD 512GB": 1798062609.980431,
+    "🎟️ كوبون 2/18$ : BDQT02": 1798105816.498409
   },
   "published_post_keys": [
-    "aniscoupons:36012",
     "zedstoreonline:40976",
     "zedstoreonline:40977",
     "zedstoreonline:40980",
@@ -6714,11 +6717,12 @@
     "lodydeals:47361",
     "lodydeals:47363",
     "lodydeals:47364",
-    "lodydeals:47365"
+    "lodydeals:47365",
+    "aniscoupons:36858"
   ],
   "last_disclaimer_time": 1796945157.48094,
   "last_calendar_time": 1797596954.0840592,
-  "last_run_time": 1798063154.1168396,
+  "last_run_time": 1798105816.498409,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6269,
@@ -6749,8 +6753,8 @@
       "last_check_time": 1798064773.062527
     },
     "aniscoupons": {
-      "last_message_id": 36857,
-      "last_check_time": 1798059202.9009514
+      "last_message_id": 36858,
+      "last_check_time": 1798105816.65999
     },
     "bnddeals": {
       "last_message_id": 51585,
@@ -50722,6 +50726,16 @@
       "price": 20.5,
       "timestamp": 1798063154.1168396,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36858": {
+      "channel_msg_id": 5326,
+      "product_id": "ADHOC_aniscoupons_36858",
+      "title": "🎟️ كوبون 2/18$ : BDQT02",
+      "channel": "aniscoupons",
+      "source_msg_id": 36858,
+      "price": null,
+      "timestamp": 1798105816.498409,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50730,17 +50744,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798063160.0534477,
+    "last_deal_post_time": 1798105817.5545928,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798105654.0550778,
+    "last_sweep_time": 1798105820.7833872,
     "last_sweep_times": {
-      "algeria": 1798105649.0933683,
-      "france": 1798105654.0550778
+      "algeria": 1798105817.5014782,
+      "france": 1798105820.7833872
     },
     "last_deal_post_times": {
-      "algeria": 1798063160.0534477
+      "algeria": 1798105817.5545928
     }
   },
   "last_coin_reminder_time": 1797941462.2332582,
@@ -51955,7 +51969,8 @@
     "1005012723944533": "lodydeals",
     "TAJMI3AT_lodydeals_47361": "lodydeals",
     "TAJMI3AT_lodydeals_47364": "lodydeals",
-    "1005012158912585": "lodydeals"
+    "1005012158912585": "lodydeals",
+    "ADHOC_aniscoupons_36858": "aniscoupons"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -53600,7 +53615,8 @@
     "Toocki 66W USB Type C": "lodydeals",
     "بروفيييتي قبل نهاية التخفيضات🕺": "lodydeals",
     "Anker 100W Max USB C": "lodydeals",
-    "تخفيض لـ WALRAM M.2 NVMe SSD 512GB": "lodydeals"
+    "تخفيض لـ WALRAM M.2 NVMe SSD 512GB": "lodydeals",
+    "🎟️ كوبون 2/18$ : BDQT02": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -54408,7 +54424,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:36091",
     "aniscoupons:36092",
     "zedstoreonline:41047",
     "zedstoreonline:41050",
@@ -55407,7 +55422,8 @@
     "lodydeals:47362",
     "lodydeals:47364",
     "lodydeals:47366",
-    "zedstoreonline:41682"
+    "zedstoreonline:41682",
+    "aniscoupons:36858"
   ],
   "last_france_cross_promo_time": 1797990245.5421543,
   "next_france_cross_promo_interval_seconds": 300175,
@@ -56938,6 +56954,11 @@
       "title": "⭕️ التذكير اليومي بجمع العملات 🔝",
       "timestamp": 1796563021.0004814,
       "body": "⭕️ التذكير اليومي بجمع العملات 🔝\n🪙 رابط جمع العملات  :\nhttps://s.click.aliexpress.com/e/_DleEGMr\n✅خصومات تصل لـ80% على هذه الصفحة :\nhttps://s.click.aliexpress.com/e/_DmLcLKL"
+    },
+    {
+      "title": "🎟️ كوبون 2/18$ : BDQT02",
+      "timestamp": 1798105816.4428089,
+      "body": "🎟️ كوبون 2/18$ : BDQT02\n🎟️ كوبون 4/35$ : BDQT04\n🎟️ كوبون 6/59$ : BDQT06\n🎟️ كوبون 10/99$ : BDQT10\n🎟️ كوبون 15/139$ : BDQT15\n🎟️ كوبون 30/269$ : BDQT30"
     }
   ],
   "last_diastore_promo_time_dz": 1798077901.8772652,
