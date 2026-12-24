@@ -233,8 +233,58 @@ class AdmitadProvider(AffiliateProvider):
             return f"{product_url}{sep}sourceType=561&channel=superdeal"
         return product_url
 
+    @staticmethod
+    def _strip_competitor_tracking(url: str) -> str:
+        from urllib.parse import urlparse, parse_qsl, urlencode, urlunparse
+        try:
+            parsed = urlparse(url)
+            bad_keys = {
+                "aff_fcid", "aff_fsk", "aff_platform", "sk",
+                "aff_trace_key", "terminal_id", "afSmartRedirect",
+            }
+            kept = [(k, v) for k, v in parse_qsl(parsed.query, keep_blank_values=True) if k not in bad_keys]
+            return urlunparse(parsed._replace(query=urlencode(kept)))
+        except Exception:
+            return url.split("&aff_fcid=")[0].split("?aff_fcid=")[0]
+
+    @classmethod
+    async def _resolve_clean_target_url(
+        cls,
+        product_url: str,
+        product_id: Optional[str] = None,
+        deal_type: str = "coin",
+    ) -> tuple[str, Optional[str]]:
+        """
+        Ensures we NEVER wrap a competitor `s.click.aliexpress.com` shortlink inside Admitad's `ulp=`.
+        Resolves shorteners first and strips competitor tracking params.
+        Returns `(clean_target_url, resolved_product_id)`.
+        """
+        pid = product_id
+        url = (product_url or "").strip()
+
+        if not pid and any(d in url.lower() for d in ("s.click.aliexpress.com", "a.aliexpress.com", "star.aliexpress.com")):
+            try:
+                from app.aliexpress.resolver import url_resolver
+                resolved = await url_resolver.resolve(url)
+                url = resolved.final_url or resolved.canonical_url or url
+                if resolved.product_id:
+                    pid = resolved.product_id
+            except Exception as e:
+                logger.warning(f"Failed to resolve shortlink before Admitad deeplink: {e}")
+
+        if not pid:
+            m = re.search(r'/item/(\d+)\.html', url) or re.search(r'productIds?=(\d+)', url)
+            if m:
+                pid = m.group(1)
+
+        if "coin-index" in url and pid and deal_type == "coin":
+            return f"https://m.aliexpress.com/p/coin-index/index.html?_immersiveMode=true&tabname=configTab_1926001&productIds={pid}", pid
+
+        target = cls._build_target_url(url, pid, deal_type=deal_type)
+        return cls._strip_competitor_tracking(target), pid
+
     async def generate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "coin") -> str:
-        target_url = self._build_target_url(product_url, product_id, deal_type=deal_type)
+        target_url, resolved_pid = await self._resolve_clean_target_url(product_url, product_id, deal_type=deal_type)
         if self.client.is_configured:
             try:
                 return await self.client.generate_deeplink(target_url)
@@ -244,10 +294,10 @@ class AdmitadProvider(AffiliateProvider):
                 logger.warning(f"Unexpected Admitad error, falling back to backup provider: {type(e).__name__}")
         if self.backup_provider is not None:
             try:
-                return await self.backup_provider.generate_link(product_url, product_id, deal_type=deal_type)
+                return await self.backup_provider.generate_link(target_url, resolved_pid, deal_type=deal_type)
             except Exception as e:
                 logger.warning(f"Backup affiliate provider failed, falling back to Direct: {type(e).__name__}")
-        return await self.fallback.generate_link(product_url, product_id, deal_type=deal_type)
+        return await self.fallback.generate_link(target_url, resolved_pid, deal_type=deal_type)
 
 
 AdmitadAffiliateProvider = AdmitadProvider
@@ -300,7 +350,9 @@ class AffiliateService:
             and self.provider.client.is_configured
             and self.provider.backup_provider is not None
         ):
-            target_url = self.provider._build_target_url(product_url, product_id, deal_type=deal_type)
+            target_url, resolved_pid = await self.provider._resolve_clean_target_url(
+                product_url, product_id, deal_type=deal_type
+            )
 
             async def _try_admitad() -> Optional[str]:
                 try:
@@ -312,7 +364,7 @@ class AffiliateService:
             async def _try_backup() -> Optional[str]:
                 try:
                     return await self.provider.backup_provider.generate_link(
-                        product_url, product_id, deal_type=deal_type
+                        target_url, resolved_pid, deal_type=deal_type
                     )
                 except Exception as e:
                     logger.warning(f"Backup link failed in pair generation: {type(e).__name__}")

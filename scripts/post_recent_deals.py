@@ -124,12 +124,15 @@ async def publish_incoming_multi_deal_post(raw_text: str, source_channel: str, s
         monitored_set = {c.lower() for c in CHANNELS}
 
         link_mapping = {}
+        backup_link_mapping = {}
         for u in ali_urls:
             clean_u = u.rstrip('.,;)"\'')
             if clean_u not in link_mapping:
                 try:
-                    monetized = await affiliate_service.create_affiliate_link(clean_u)
+                    monetized, backup_u = await affiliate_service.create_affiliate_links_pair(clean_u)
                     link_mapping[clean_u] = ensure_affiliate(monetized)
+                    if backup_u:
+                        backup_link_mapping[clean_u] = ensure_affiliate(backup_u)
                 except Exception as aff_err:
                     logger.warning(f"Failed monetizing link {clean_u}: {aff_err}")
                     link_mapping[clean_u] = clean_u
@@ -154,8 +157,10 @@ async def publish_incoming_multi_deal_post(raw_text: str, source_channel: str, s
                             if is_aliexpress_url(u) or is_potential_shortener(u)
                         ]
                         if ref_ali:
-                            monetized = await affiliate_service.create_affiliate_link(ref_ali[0])
+                            monetized, backup_u = await affiliate_service.create_affiliate_links_pair(ref_ali[0])
                             link_mapping[full_ref] = ensure_affiliate(monetized)
+                            if backup_u:
+                                backup_link_mapping[full_ref] = ensure_affiliate(backup_u)
                 except Exception as ref_err:
                     logger.warning(f"Failed resolving tajmi3a ref {full_ref}: {ref_err}")
 
@@ -174,8 +179,8 @@ async def publish_incoming_multi_deal_post(raw_text: str, source_channel: str, s
             print(f"  [TAJMI3AT DUPLICATE BLOCKED] {source_channel} #{source_msg_id}: {dup_reason}")
             return False
 
-        # Format caption preserving items, structure, and monetizing all links
-        caption = format_multi_deal_tajmi3at_1to1(raw_text, link_mapping)
+        # Format caption preserving items, structure, and monetizing all links (masked Admitad + Portals backup)
+        caption = format_multi_deal_tajmi3at_1to1(raw_text, link_mapping, backup_link_mapping=backup_link_mapping)
 
         # Official branded banner ONLY - NEVER leak competitor mascot/logos
         banner_path = select_tajmi3at_banner_path(raw_text, base_dir=settings.BASE_DIR)
@@ -287,12 +292,15 @@ async def publish_incoming_coupon_claim_post(raw_text: str, source_channel: str,
 
         # Monetize all unique AliExpress URLs 1:1
         link_mapping = {}
+        backup_link_mapping = {}
         for u in ali_urls:
             clean_u = u.rstrip('.,;)"\'')
             if clean_u not in link_mapping:
                 try:
-                    monetized = await affiliate_service.create_affiliate_link(clean_u)
+                    monetized, backup_u = await affiliate_service.create_affiliate_links_pair(clean_u)
                     link_mapping[clean_u] = ensure_affiliate(monetized)
+                    if backup_u:
+                        backup_link_mapping[clean_u] = ensure_affiliate(backup_u)
                 except Exception as aff_err:
                     logger.warning(f"Failed monetizing link {clean_u}: {aff_err}")
                     link_mapping[clean_u] = clean_u

@@ -403,7 +403,7 @@ async def publish_extracted_deal_to_france(
     from app.aliexpress.parser import detect_source_deal_type_from_url
     resolved_src_url = getattr(extracted, 'final_url', None) or extracted.original_url or extracted.canonical_url
     deal_type = detect_source_deal_type_from_url(resolved_src_url, raw_text)
-    aff_link = await affiliate_service.create_affiliate_link(
+    aff_link, backup_aff_link = await affiliate_service.create_affiliate_links_pair(
         product_url=extracted.canonical_url,
         product_id=extracted.product_id if not extracted.is_coupon_list else None,
         deal_type=deal_type
@@ -444,6 +444,7 @@ async def publish_extracted_deal_to_france(
         raw_text=raw_text,
         region=region,
         channel_username=channel_username,
+        backup_affiliate_url=backup_aff_link,
     )
 
     # Image preparation
@@ -1005,7 +1006,7 @@ async def collect_and_post_france_deals(force: bool = False, force_tajmi3at: boo
                 from app.aliexpress.parser import detect_source_deal_type_from_url
                 resolved_src_url = getattr(extracted, 'final_url', None) or extracted.original_url or extracted.canonical_url
                 deal_type = detect_source_deal_type_from_url(resolved_src_url, raw_text)
-                aff_link = await affiliate_service.create_affiliate_link(
+                aff_link, backup_aff_link = await affiliate_service.create_affiliate_links_pair(
                     product_url=extracted.canonical_url,
                     product_id=extracted.product_id if not extracted.is_coupon_list else None,
                     deal_type=deal_type
@@ -1034,7 +1035,7 @@ async def collect_and_post_france_deals(force: bool = False, force_tajmi3at: boo
 
                 if clean_ch == "alifrdrop":
                     from app.ai.generator_fr import format_alifrdrop_caption_1to1
-                    caption = format_alifrdrop_caption_1to1(raw_text, aff_link, extracted.coupon_code)
+                    caption = format_alifrdrop_caption_1to1(raw_text, aff_link, extracted.coupon_code, backup_affiliate_url=backup_aff_link)
                 else:
                     caption = await france_caption_generator.generate(
                         title=effective_title,
@@ -1043,6 +1044,7 @@ async def collect_and_post_france_deals(force: bool = False, force_tajmi3at: boo
                         affiliate_url=aff_link,
                         coupon_code=extracted.coupon_code,
                         seller_coupon=extracted.seller_coupon,
+                        backup_affiliate_url=backup_aff_link,
                         has_points_discount=extracted.has_points_discount,
                         coupon_list=extracted.coupon_list if extracted.is_coupon_list else None,
                         is_price_drop=is_price_drop,

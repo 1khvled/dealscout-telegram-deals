@@ -6,6 +6,22 @@ from app.config.settings import settings
 from app.utils.logger import logger
 
 
+MASKED_ADMITAD_LABEL_FR = "Cliquez ici pour acheter sur AliExpress 🛒"
+
+
+def format_fr_link_block(affiliate_url: str, backup_affiliate_url: Optional[str] = None) -> str:
+    import html as _html
+    from app.aliexpress.admitad import is_admitad_link
+
+    if affiliate_url and is_admitad_link(affiliate_url):
+        safe_href = _html.escape(affiliate_url, quote=True)
+        out = f'<a href="{safe_href}">{MASKED_ADMITAD_LABEL_FR}</a>'
+        if backup_affiliate_url and backup_affiliate_url.strip() and backup_affiliate_url.strip() != affiliate_url.strip():
+            out += f"\n🔗 Lien alternatif : {backup_affiliate_url.strip()}"
+        return out
+    return affiliate_url
+
+
 class FranceDealCaptionGenerator:
     """
     Generates authentic, high-converting French deal and coupon captions
@@ -198,6 +214,7 @@ class FranceDealCaptionGenerator:
         raw_text: Optional[str] = None,
         region: Optional[str] = None,
         channel_username: str = "",
+        backup_affiliate_url: Optional[str] = None,
     ) -> str:
         from app.aliexpress.parser import detect_europe_region, extract_paypal_eur_price
 
@@ -315,7 +332,7 @@ class FranceDealCaptionGenerator:
             lines.append("🛒 <b>Lien de l'offre Bundle ⤵️</b>")
         else:
             lines.append("🛒 <b>Lien du Bon Plan ⤵️</b>")
-        lines.append(f"{affiliate_url}")
+        lines.append(format_fr_link_block(affiliate_url, backup_affiliate_url))
         lines.append("")
         lines.append("🤖 <b>Bot Réduction Pièces (Coins) :</b> @Alilo07BOT")
         lines.append("📢 @francedealsdz")
@@ -339,6 +356,7 @@ class FranceDealCaptionGenerator:
         raw_text: Optional[str] = None,
         region: Optional[str] = None,
         channel_username: str = "",
+        backup_affiliate_url: Optional[str] = None,
     ) -> str:
         if not is_restock and raw_text:
             from app.aliexpress.parser import detect_restock_deal
@@ -380,13 +398,19 @@ class FranceDealCaptionGenerator:
             raw_text=raw_text,
             region=region,
             channel_username=channel_username,
+            backup_affiliate_url=backup_affiliate_url,
         )
 
 
 france_caption_generator = FranceDealCaptionGenerator()
 
 
-def format_alifrdrop_caption_1to1(raw_text: str, affiliate_url: str, coupon_code: Optional[str] = None) -> str:
+def format_alifrdrop_caption_1to1(
+    raw_text: str,
+    affiliate_url: str,
+    coupon_code: Optional[str] = None,
+    backup_affiliate_url: Optional[str] = None,
+) -> str:
     """
     Copies AliFRDrop deal format 1:1, replacing competitor link and bot with ours,
     wrapping promo codes in <code> tags for tap-to-copy, and replacing any Arabic slang with French hook.
@@ -408,7 +432,7 @@ def format_alifrdrop_caption_1to1(raw_text: str, affiliate_url: str, coupon_code
 
         # Replace competitor affiliate link
         if re.search(r"https?://(?:s\.click\.aliexpress\.com|[\w\.]*aliexpress\.com)", l):
-            clean_lines.append(f"🔗Lien : {affiliate_url}")
+            clean_lines.append(f"🔗Lien : {format_fr_link_block(affiliate_url, backup_affiliate_url)}")
             continue
 
         # Replace competitor bot with @Alilo07BOT
@@ -440,8 +464,10 @@ def format_alifrdrop_caption_1to1(raw_text: str, affiliate_url: str, coupon_code
     caption = "\n".join(clean_lines).strip()
 
     # Ensure link is present if not added
-    if affiliate_url not in caption:
-        caption += f"\n\n🔗Lien : {affiliate_url}"
+    import html as _html
+    escaped_aff = _html.escape(affiliate_url, quote=True) if affiliate_url else ""
+    if affiliate_url not in caption and (not escaped_aff or escaped_aff not in caption):
+        caption += f"\n\n🔗Lien : {format_fr_link_block(affiliate_url, backup_affiliate_url)}"
 
     # Ensure bot CTA is present
     if "@Alilo07BOT" not in caption:

@@ -22,6 +22,25 @@ def _get_final_day_banner_ar(raw_text: Optional[str] = None) -> Optional[str]:
 MASKED_ADMITAD_LABEL = "اضغط هنا للشراء من AliExpress 🛒"
 
 
+def format_inline_affiliate_link(affiliate_url: str, backup_affiliate_url: Optional[str] = None) -> str:
+    """
+    Formats an affiliate URL inline (without leading `رابط `):
+    - For Admitad URLs: hides the raw rzekl.com URL behind clickable Arabic text,
+      and appends `رابط بديل <portals_url>` on the next line when available.
+    - For non-Admitad URLs: returns the URL as-is.
+    """
+    import html as _html
+    from app.aliexpress.admitad import is_admitad_link
+
+    if affiliate_url and is_admitad_link(affiliate_url):
+        safe_href = _html.escape(affiliate_url, quote=True)
+        out = f'<a href="{safe_href}">{MASKED_ADMITAD_LABEL}</a>'
+        if backup_affiliate_url and backup_affiliate_url.strip() and backup_affiliate_url.strip() != affiliate_url.strip():
+            out += f"\nرابط بديل {backup_affiliate_url.strip()}"
+        return out
+    return affiliate_url
+
+
 def format_deal_link_line(affiliate_url: str, backup_affiliate_url: Optional[str] = None) -> str:
     """
     Formats the deal link line(s):
@@ -29,16 +48,7 @@ def format_deal_link_line(affiliate_url: str, backup_affiliate_url: Optional[str
       and appends the Portals s.click backup URL right underneath when available.
     - For non-Admitad URLs (Portals / Direct): keeps the clean `رابط <url>` format.
     """
-    import html as _html
-    from app.aliexpress.admitad import is_admitad_link
-
-    if affiliate_url and is_admitad_link(affiliate_url):
-        safe_href = _html.escape(affiliate_url, quote=True)
-        line = f'رابط <a href="{safe_href}">{MASKED_ADMITAD_LABEL}</a>'
-        if backup_affiliate_url and backup_affiliate_url.strip() and backup_affiliate_url.strip() != affiliate_url.strip():
-            line += f"\nرابط بديل {backup_affiliate_url.strip()}"
-        return line
-    return f"رابط {affiliate_url}"
+    return f"رابط {format_inline_affiliate_link(affiliate_url, backup_affiliate_url)}"
 
 
 class DealCaptionGenerator:
@@ -814,7 +824,11 @@ def format_lodydeals_caption_1to1(
     )
 
 
-def format_multi_deal_tajmi3at_1to1(raw_text: str, link_mapping: Dict[str, str]) -> str:
+def format_multi_deal_tajmi3at_1to1(
+    raw_text: str,
+    link_mapping: Dict[str, str],
+    backup_link_mapping: Optional[Dict[str, str]] = None,
+) -> str:
     """
     Polished Multi-Deal / Tajmi3at Formatter:
     - Merges isolated/floating bullet & emotion emojis onto proper text lines.
@@ -831,12 +845,16 @@ def format_multi_deal_tajmi3at_1to1(raw_text: str, link_mapping: Dict[str, str])
     # Build scheme-insensitive lookup so http://, https://, and bare s.click.aliexpress.com/...
     # ALL map cleanly and a competitor URL can NEVER leak alongside our monetized URL.
     norm_link_map = {}
+    norm_backup_map = {}
     mapped_values_bare = set()
     for k, v in (link_mapping or {}).items():
         clean_k = k.rstrip('.,;)"\'')
         bare_k = re.sub(r'^https?://', '', clean_k, flags=re.IGNORECASE).rstrip('/').lower()
         norm_link_map[clean_k.lower()] = v
         norm_link_map[bare_k] = v
+        if backup_link_mapping and k in backup_link_mapping and backup_link_mapping[k]:
+            norm_backup_map[clean_k.lower()] = backup_link_mapping[k]
+            norm_backup_map[bare_k] = backup_link_mapping[k]
         if v:
             mapped_values_bare.add(re.sub(r'^https?://', '', v.rstrip('.,;)"\''), flags=re.IGNORECASE).rstrip('/').lower())
 
@@ -902,7 +920,9 @@ def format_multi_deal_tajmi3at_1to1(raw_text: str, link_mapping: Dict[str, str])
                         skip_dup_line = True
                         break
                     last_mapped_url = bare_u
-                    line = line.replace(u, new_u)
+                    backup_u = norm_backup_map.get(clean_u.lower()) or norm_backup_map.get(bare_u)
+                    formatted_u = format_inline_affiliate_link(new_u, backup_u)
+                    line = line.replace(u, formatted_u)
                 elif bare_u in mapped_values_bare:
                     # Already our own mapped affiliate URL (e.g. substituted from t.me/ post link)
                     if bare_u == last_mapped_url and line.strip() == clean_u:
