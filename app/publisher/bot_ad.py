@@ -45,14 +45,24 @@ POST_PC_GUIDE = """💻 <b>إذا تشري من البيسي (PC) راك تضي�
 بوت التخفيض: @Alilo07BOT
 @DzAliexpress0"""
 
+COINS_CHECKIN_ADMITAD_URL = (
+    "https://rzekl.com/g/1e8d11449476594aab7116525dc3e8/"
+    "?ulp=https%3A%2F%2Fm.aliexpress.com%2Fp%2Fcoin-index%2Findex.html%3F_immersiveMode%3Dtrue"
+)
+COINS_CHECKIN_PORTALS_URL = "https://s.click.aliexpress.com/e/_c3x48G4K"
+
 # --- VARIANT 1: Daily Coins Habit & Future Sales Reservoir ---
-POST_DAILY_COINS = """🪙 <b>ما تنساش تلمّ العملات كل يوم قبل التخفيضات</b>
+POST_DAILY_COINS = f"""🪙 <b>ما تنساش تلمّ العملات كل يوم قبل التخفيضات</b>
 
 بزاف ناس يستناو حتى نهار الـ Choice Day ولا التخفيضات ويلقاو رصيد العملات 0، ويضيع عليهم خصم يوصل حتى 40% - 60%.
 
 افتح تطبيق AliExpress 5 ثواني كل يوم ولمّ عملاتك من خانة <b>Coins</b> — في شهر تلمّ أكثر من 2000 قطعة وتنقص بيهم 15$ حتى 40$ في الشرايات الجايين.
 
 ووقت الشراء ابعث أي رابط لبوت @Alilo07BOT باش يخرجلك أعلى نسبة تخفيض بالعملات.
+
+جمع عملاتك من هنا 👇👇
+<a href="{COINS_CHECKIN_ADMITAD_URL}">اضغط هنا لجمع العملات من AliExpress 🪙</a>
+رابط بديل {COINS_CHECKIN_PORTALS_URL}
 
 @DzAliexpress0"""
 
@@ -69,6 +79,7 @@ REMINDER_VARIANTS: List[Dict[str, Any]] = [
         "id": "daily_coins",
         "caption": POST_DAILY_COINS,
         "buttons": [
+            [{"text": "🪙 ادخل لجمع العملات اليومية", "url": COINS_CHECKIN_ADMITAD_URL}],
             [{"text": "🪙 تخفيض أي رابط بالعملات", "url": "https://t.me/Alilo07BOT"}],
             [{"text": "📢 قناة الصفقات المعتمدة", "url": "https://t.me/DzAliexpress0"}]
         ]
