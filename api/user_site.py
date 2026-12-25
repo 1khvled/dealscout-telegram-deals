@@ -10,23 +10,24 @@ Optimized for mobile ergonomics (iOS Safari & Android Chrome) and rich SEO index
 """
 
 USER_WEBSITE_HTML = """<!DOCTYPE html>
-<html lang="ar" dir="rtl" class="dark">
+<html lang="ar" dir="rtl" class="light">
 <head>
   <script>
     (function() {
       try {
         var t = localStorage.getItem('dealscout_theme');
-        if (t === 'light') {
-          document.documentElement.classList.remove('dark');
-          document.documentElement.classList.add('light');
-        } else {
+        if (t === 'dark') {
           document.documentElement.classList.add('dark');
           document.documentElement.classList.remove('light');
+        } else {
+          document.documentElement.classList.remove('dark');
+          document.documentElement.classList.add('light');
         }
       } catch(e) {}
     })();
   </script>
   <meta charset="UTF-8">
+  <meta name="color-scheme" content="light dark">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
   <meta name="referrer" content="no-referrer">
   <title id="meta-title">DealScout DZ — عروض وتخفيضات علي اكسبراس في الجزائر | AliExpress Deals DZ</title>
@@ -83,10 +84,10 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   <link rel="icon" type="image/png" href="/logo_circular.png">
   <link rel="shortcut icon" href="/logo_circular.png">
   <link rel="apple-touch-icon" href="/logo_circular.png">
-  <meta name="theme-color" content="#09090b" id="meta-theme-color">
+  <meta name="theme-color" content="#F6F2E9" id="meta-theme-color">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="DealScout DZ">
   <meta name="format-detection" content="telephone=no">
 
@@ -95,7 +96,7 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Readex+Pro:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Optional Tailwind JIT CDN with safety guard -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -106,16 +107,16 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
         theme: {
           extend: {
             fontFamily: {
-              sans: ['"IBM Plex Sans Arabic"', '"Inter"', '"Tajawal"', '-apple-system', 'sans-serif'],
-              heading: ['"IBM Plex Sans Arabic"', '"Inter"', 'sans-serif'],
+              sans: ['"IBM Plex Sans Arabic"', '"Inter"', '-apple-system', 'sans-serif'],
+              heading: ['"Readex Pro"', '"IBM Plex Sans Arabic"', '"Inter"', 'sans-serif'],
               mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
-              inter: ['"Inter"', '"IBM Plex Sans Arabic"', 'sans-serif']
+              inter: ['"Inter"', '"Readex Pro"', '"IBM Plex Sans Arabic"', 'sans-serif']
             },
             colors: {
               crimson: {
-                500: '#f43f5e',
-                600: '#e11d48',
-                700: '#be123c'
+                500: '#C43C24',
+                600: '#C43C24',
+                700: '#A62F1A'
               }
             }
           }
@@ -126,42 +127,68 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
 
   <style>
     :root {
+      color-scheme: light;
       --sat: env(safe-area-inset-top, 0px);
       --sab: env(safe-area-inset-bottom, 0px);
       --sal: env(safe-area-inset-left, 0px);
       --sar: env(safe-area-inset-right, 0px);
 
-      /* Clean Crisp Light Theme Tokens */
-      --bg-page: #f8fafc;
-      --bg-card: #ffffff;
-      --bg-card-hover: #ffffff;
-      --bg-elevated: #f1f5f9;
-      --bg-subtle: #e2e8f0;
-      --border-card: #e2e8f0;
-      --border-subtle: #cbd5e1;
-      --text-main: #0f172a;
-      --text-muted: #475569;
-      --text-soft: #64748b;
-      --header-bg: #ffffff;
-      --input-bg: #ffffff;
-      --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.03);
+      /* Warm Editorial Alabaster Paper & Terracotta Ink (Light) */
+      --bg-page: #F6F2E9;
+      --bg-card: #FFFDF8;
+      --bg-card-hover: #FFFFFF;
+      --bg-elevated: #EFE9DC;
+      --bg-subtle: #E4DCCB;
+      --bg-photo: #F2EDE2;
+      --border-card: #E2DACE;
+      --border-subtle: #CFC4B2;
+      --text-main: #1C1814;
+      --text-muted: #5C544B;
+      --text-soft: #7A7166;
+      --header-bg: #FAF7F0;
+      --input-bg: #FFFDF8;
+      --accent: #C43C24;
+      --accent-hover: #A62F1A;
+      --accent-soft: rgba(196, 60, 36, 0.09);
+      --brass: #9A6700;
+      --brass-soft: rgba(154, 103, 0, 0.1);
+      --teal: #0F6A78;
+      --teal-hover: #0B5561;
+      --teal-soft: rgba(15, 106, 120, 0.1);
+      --shadow-card: 0 1px 2px rgba(28, 24, 20, 0.05);
+      --shadow-hover: 0 8px 20px -10px rgba(28, 24, 20, 0.16);
+      accent-color: var(--accent);
+      scrollbar-color: var(--border-subtle) var(--bg-page);
     }
 
     html.dark {
-      /* Solid Disciplined Dark Tokens */
-      --bg-page: #09090b;
-      --bg-card: #121215;
-      --bg-card-hover: #18181c;
-      --bg-elevated: #1a1a20;
-      --bg-subtle: #27272a;
-      --border-card: #27272a;
-      --border-subtle: #3f3f46;
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-      --text-soft: #71717a;
-      --header-bg: #09090b;
-      --input-bg: #121215;
-      --shadow-card: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+      color-scheme: dark;
+      /* Warm Obsidian Espresso & Brass (Dark — zero cold blue-black) */
+      --bg-page: #12100E;
+      --bg-card: #1A1714;
+      --bg-card-hover: #201C18;
+      --bg-elevated: #231F1B;
+      --bg-subtle: #2F2A24;
+      --bg-photo: #161311;
+      --border-card: #2E2923;
+      --border-subtle: #443D34;
+      --text-main: #F3EDE3;
+      --text-muted: #AAA093;
+      --text-soft: #857B6F;
+      --header-bg: #161310;
+      --input-bg: #1A1714;
+      --accent: #DF5238;
+      --accent-hover: #C94229;
+      --accent-soft: rgba(223, 82, 56, 0.14);
+      --brass: #E0A83E;
+      --brass-soft: rgba(224, 168, 62, 0.14);
+      --teal: #349FB0;
+      --teal-hover: #298695;
+      --teal-soft: rgba(52, 159, 176, 0.14);
+      --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --shadow-hover: 0 10px 24px -10px rgba(0, 0, 0, 0.55);
+      accent-color: var(--accent);
+      scrollbar-color: var(--border-subtle) var(--bg-page);
     }
 
     html {
@@ -173,8 +200,8 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
     }
     body {
       background-color: var(--bg-page);
-      /* Clean solid surface */
       color: var(--text-main);
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
       -webkit-tap-highlight-color: transparent;
@@ -186,18 +213,20 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
     }
     html.dark body { background-color: var(--bg-page); }
     html, body, button, input, select, textarea {
-      font-family: 'IBM Plex Sans Arabic', 'Inter', 'Tajawal', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+      font-family: 'IBM Plex Sans Arabic', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
     }
     body[dir="ltr"], html[dir="ltr"] {
       font-family: 'Inter', 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
     }
     body[dir="rtl"], html[dir="rtl"] {
-      font-family: 'IBM Plex Sans Arabic', 'Inter', 'Tajawal', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+      font-family: 'IBM Plex Sans Arabic', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
     }
     h1, h2, h3, h4, h5, h6, .font-heading {
-      font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif !important;
+      font-family: 'Readex Pro', 'IBM Plex Sans Arabic', 'Inter', sans-serif !important;
       letter-spacing: -0.015em;
+      text-wrap: balance;
     }
+    p { text-wrap: pretty; }
     .font-mono, code, .price-num {
       font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
       font-feature-settings: 'tnum' 1;
@@ -207,17 +236,21 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
     img { max-width: 100%; height: auto; }
     a { color: inherit; text-decoration: none; }
     button { font-family: inherit; cursor: pointer; border: none; background: transparent; }
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
 
     /* Bulletproof Brand Logo & Image Constraints */
     header a img, .brand-logo-img {
-      width: 36px !important;
-      height: 36px !important;
-      max-width: 36px !important;
-      max-height: 36px !important;
-      min-width: 36px !important;
-      min-height: 36px !important;
+      width: 34px !important;
+      height: 34px !important;
+      max-width: 34px !important;
+      max-height: 34px !important;
+      min-width: 34px !important;
+      min-height: 34px !important;
       object-fit: contain !important;
-      border-radius: 12px !important;
+      border-radius: 10px !important;
       display: inline-block !important;
     }
     footer img, .footer-logo-img {
@@ -258,17 +291,24 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
     .flex-grow { flex-grow: 1 !important; }
     .flex-1 { flex: 1 1 0% !important; }
     .rounded-lg { border-radius: 0.5rem !important; }
-    .rounded-xl { border-radius: 0.75rem !important; }
-    .rounded-2xl { border-radius: 1rem !important; }
-    .rounded-3xl { border-radius: 1.5rem !important; }
+    .rounded-xl { border-radius: 0.625rem !important; }
+    .rounded-2xl { border-radius: 0.75rem !important; }
+    .rounded-3xl { border-radius: 1rem !important; }
     .rounded-full { border-radius: 9999px !important; }
     .border { border-width: 1px !important; border-style: solid !important; }
     .font-bold { font-weight: 700 !important; }
     .font-semibold { font-weight: 600 !important; }
-    .text-crimson-500, .text-rose-500 { color: #f43f5e !important; }
-    .bg-crimson-600, .bg-rose-600 { background-color: #e11d48 !important; color: #ffffff !important; }
+    .text-crimson-500, .text-rose-500, .text-crimson-600 { color: var(--accent) !important; }
+    .bg-crimson-600, .bg-rose-600 { background-color: var(--accent) !important; color: #FFFDF8 !important; }
+    .hover\\:bg-crimson-700:hover, .hover\\:bg-rose-700:hover { background-color: var(--accent-hover) !important; }
+    .btn-tg-editorial {
+      background-color: var(--teal) !important;
+      color: #FFFDF8 !important;
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+    .btn-tg-editorial:hover { background-color: var(--teal-hover) !important; }
 
-    /* Modal Strict Visibility */
+    /* Modal Strict Visibility & Scroll Containment */
     #deal-modal.hidden, #telegram-modal.hidden, #roulette-modal.hidden, #gamification-modal.hidden {
       display: none !important;
       visibility: hidden !important;
@@ -281,89 +321,77 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
       opacity: 1 !important;
       pointer-events: auto !important;
     }
+    #modal-container, #telegram-popup-container {
+      overscroll-behavior: contain;
+      scrollbar-gutter: stable;
+    }
 
     button, a, input, select, textarea, [role="button"] {
       touch-action: manipulation;
       -webkit-tap-highlight-color: transparent;
     }
+
+    /* Editorial Product Card */
     .deal-card {
       background-color: var(--bg-card);
       border: 1px solid var(--border-card);
-      border-radius: 12px;
+      border-radius: 10px;
       box-shadow: var(--shadow-card);
-      transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+      transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
       position: relative;
-    }
-    html.dark .deal-card {
-      box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.35);
+      content-visibility: auto;
+      contain-intrinsic-size: auto 380px;
     }
     @media (hover: hover) {
       .deal-card:hover {
-        border-color: #e11d48;
-        transform: translateY(-1px);
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-      }
-      html.dark .deal-card:hover {
-        border-color: rgba(225, 29, 72, 0.7);
-        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+        border-color: var(--border-subtle);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-hover);
       }
     }
 
-    /* Anti-Slop: Editorial Promo Showcase Banner (Clean Neutral Surface, Zero Rainbow Mesh) */
+    /* Editorial Event Strip (Restrained Terracotta Margin Rule) */
     #active-event-banner {
       background-color: var(--bg-card) !important;
       border: 1px solid var(--border-card) !important;
-      border-right: 4px solid #e11d48 !important;
-      border-radius: 14px !important;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
-    }
-    [dir="ltr"] #active-event-banner {
-      border-right: 1px solid var(--border-card) !important;
-      border-left: 4px solid #e11d48 !important;
-    }
-    html.dark #active-event-banner {
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+      border-inline-start: 3px solid var(--accent) !important;
+      border-radius: 10px !important;
+      box-shadow: var(--shadow-card) !important;
     }
 
-    /* Anti-Slop: Solid, Confident AliExpress Action CTA (No Glowing Neon Gradients) */
+    /* Solid Tactile Terracotta CTA (Zero Neon Glow) */
     .btn-ali-primary {
-      background-color: #e11d48 !important;
-      color: #ffffff !important;
+      background-color: var(--accent) !important;
+      color: #FFFDF8 !important;
       border: 1px solid transparent;
-      box-shadow: 0 1px 2px rgba(225, 29, 72, 0.2);
-      transition: background-color 0.15s ease, transform 0.15s ease, filter 0.15s ease;
+      transition: background-color 0.15s ease, transform 0.15s ease;
     }
     .btn-ali-primary:hover {
-      background-color: #be123c !important;
-      transform: translateY(-1px);
+      background-color: var(--accent-hover) !important;
     }
     .btn-ali-primary:active {
-      transform: scale(0.98);
-      background-color: #9f1239 !important;
+      transform: scale(0.985);
     }
 
+    /* Tear-off Ticket Coupon Row */
     .coupon-chip {
-      transition: all 0.18s ease;
+      background-color: var(--bg-elevated);
+      border-color: var(--border-subtle);
+      transition: border-color 0.16s ease, background-color 0.16s ease;
     }
     .coupon-chip:hover {
-      border-color: #f43f5e !important;
-      transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(225, 29, 72, 0.2);
+      border-color: var(--accent) !important;
     }
     .coupon-chip:active {
-      transform: scale(0.96);
+      transform: scale(0.985);
     }
 
     .deal-kw-pill {
-      transition: all 0.18s ease;
+      transition: border-color 0.16s ease, background-color 0.16s ease;
     }
     .deal-kw-pill:hover {
-      border-color: #f43f5e !important;
+      border-color: var(--accent) !important;
       background-color: var(--bg-elevated) !important;
-      transform: translateY(-1px);
-    }
-    .deal-kw-pill:active {
-      transform: scale(0.95);
     }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
@@ -378,10 +406,10 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
       scroll-snap-type: x proximity;
     }
     .momentum-scroll > * { scroll-snap-align: start; }
-    ::selection { background: #e11d48; color: #ffffff; }
+    ::selection { background: var(--accent); color: #FFFDF8; }
 
     @keyframes slideUp {
-      from { transform: translateY(100%); opacity: 0; }
+      from { transform: translateY(24px); opacity: 0; }
       to { transform: translateY(0); opacity: 1; }
     }
     @keyframes fadeIn {
@@ -390,13 +418,13 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
     }
     @keyframes heartPop {
       0% { transform: scale(1); }
-      40% { transform: scale(1.35); }
+      40% { transform: scale(1.28); }
       100% { transform: scale(1); }
     }
     @keyframes slotRoll {
-      0% { transform: translateY(0); filter: blur(0); }
-      50% { transform: translateY(-24px); filter: blur(1.5px); }
-      100% { transform: translateY(0); filter: blur(0); }
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-16px); }
+      100% { transform: translateY(0); }
     }
     .animate-slide-up { animation: slideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
     .animate-fade-in { animation: fadeIn 0.2s ease-out forwards; }
@@ -632,48 +660,42 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
 </head>
 <body class="min-h-screen flex flex-col justify-between" dir="rtl">
 
-  <!-- Top Utilities Bar -->
-  <aside class="border-b text-[11px] py-1.5 px-3 sm:px-4 pt-safe transition-colors w-full overflow-hidden" style="background-color: var(--bg-card); border-color: var(--border-card); color: var(--text-muted);" aria-label="شريط المعلومات">
+  <!-- Top Utilities Bar (Quiet Editorial Masthead Strip) -->
+  <aside class="border-b text-[11px] py-1.5 px-3 sm:px-4 pt-safe transition-colors w-full overflow-hidden" style="background-color: var(--bg-elevated); border-color: var(--border-card); color: var(--text-muted);" aria-label="شريط المعلومات">
     <div class="max-w-7xl mx-auto flex items-center justify-between gap-2 sm:gap-3">
-      <div class="flex items-center gap-2 sm:gap-3 min-w-0">
-        <span class="inline-flex items-center gap-1.5 font-medium text-[10px] sm:text-[11px] truncate">
-          <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse flex-shrink-0"></span>
+      <div class="flex items-center gap-2.5 sm:gap-3.5 min-w-0">
+        <span class="inline-flex items-center gap-1.5 font-medium text-[11px] truncate">
+          <span class="w-1.5 h-1.5 rounded-full flex-shrink-0" style="background-color: var(--accent);"></span>
           <span data-i18n="top_live_updates" class="truncate">تحديث فوري من القنوات</span>
         </span>
-        <span class="hidden sm:inline opacity-30">|</span>
-        <a href="https://squarealgerie.com" target="_blank" rel="noopener noreferrer" class="hidden sm:flex items-center gap-1 hover:opacity-80 transition py-0.5">
-          <i class="fa-solid fa-chart-line opacity-60"></i>
-          <span><span data-i18n="top_usdt_rate">سعر صرف السكوار</span>: 1 USDT ≈ <b id="top-usdt-rate" class="font-mono text-amber-500 font-bold">256.9</b> <span data-i18n="currency_dzd">دج</span></span>
+        <span class="hidden sm:inline opacity-25">|</span>
+        <a href="https://squarealgerie.com" target="_blank" rel="noopener noreferrer" class="hidden sm:flex items-center gap-1.5 hover:opacity-80 transition py-0.5">
+          <span><span data-i18n="top_usdt_rate">سعر صرف السكوار</span>: 1 USDT ≈ <b id="top-usdt-rate" class="font-mono font-bold" style="color: var(--text-main);">256.9</b> <span data-i18n="currency_dzd">دج</span></span>
         </a>
       </div>
       
-      <div class="flex items-center gap-1 sm:gap-2.5 flex-shrink-0">
+      <div class="flex items-center gap-1.5 sm:gap-2.5 flex-shrink-0">
         <!-- Tools & Square Calculator Hub Button -->
-        <button onclick="openGamificationHub()" id="streak-header-btn" aria-label="Square Calculator & Tools" class="px-2 py-1 rounded-lg border text-xs flex items-center gap-1.5 transition active:scale-95 touch-manipulation cursor-pointer font-bold" style="border-color: var(--border-card); background-color: var(--bg-elevated); color: var(--text-main);" title="حاسبة السكوار والأدوات">
+        <button onclick="openGamificationHub()" id="streak-header-btn" aria-label="Square Calculator & Tools" class="px-2 py-1 rounded-md border text-xs flex items-center gap-1.5 transition active:scale-95 touch-manipulation cursor-pointer font-semibold" style="border-color: var(--border-card); background-color: var(--bg-card); color: var(--text-main);" title="حاسبة السكوار والأدوات">
           <i class="fa-solid fa-calculator opacity-60 text-[11px]"></i>
           <span id="streak-header-text" class="text-[11px] font-semibold hidden sm:inline" data-i18n="tools_header">حاسبة السكوار</span>
         </button>
 
-        <span class="opacity-30">|</span>
-
         <!-- Theme Toggle Button -->
-        <button onclick="toggleTheme()" id="theme-toggle-btn" aria-label="Toggle Light / Dark theme" class="px-2 py-1 rounded-lg border text-xs flex items-center gap-1.5 transition active:scale-95 touch-manipulation cursor-pointer" style="border-color: var(--border-card); background-color: var(--bg-elevated); color: var(--text-main);">
-          <i id="theme-icon" class="fa-solid fa-sun text-[11px] text-amber-500"></i>
-          <span id="theme-text" class="text-[11px] font-semibold hidden sm:inline">فاتح</span>
+        <button onclick="toggleTheme()" id="theme-toggle-btn" aria-label="Toggle Light / Dark theme" class="px-2 py-1 rounded-md border text-xs flex items-center gap-1.5 transition active:scale-95 touch-manipulation cursor-pointer" style="border-color: var(--border-card); background-color: var(--bg-card); color: var(--text-main);">
+          <i id="theme-icon" class="fa-solid fa-moon text-[11px]" style="color: var(--brass);"></i>
+          <span id="theme-text" class="text-[11px] font-semibold hidden sm:inline">داكن</span>
         </button>
 
-        <span class="opacity-30">|</span>
-
         <!-- Language Switcher Button -->
-        <div class="inline-flex items-center border rounded-lg p-0.5 text-xs" style="border-color: var(--border-card); background-color: var(--bg-elevated);">
-          <button onclick="setLanguage('ar')" id="lang-ar-btn" class="px-1.5 sm:px-2 py-0.5 rounded text-[10px] sm:text-[11px] font-bold bg-crimson-600 text-white transition active:scale-95">العربية</button>
-          <button onclick="setLanguage('fr')" id="lang-fr-btn" class="px-1.5 sm:px-2 py-0.5 rounded text-[10px] sm:text-[11px] font-bold opacity-60 hover:opacity-100 transition active:scale-95">Français</button>
-        <span class="hidden sm:inline opacity-30">|</span>
-        <a id="top-telegram-link" href="https://t.me/DzAliexpress0" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex hover:text-sky-400 text-sky-500 transition font-bold items-center gap-1 py-1 px-1.5 active:scale-95 touch-manipulation text-xs" title="قناة التيليجرام الرسمية">
-          <i class="fa-brands fa-telegram text-sky-500 text-sm"></i>
+        <div class="inline-flex items-center border rounded-md p-0.5 text-xs" style="border-color: var(--border-card); background-color: var(--bg-card);">
+          <button onclick="setLanguage('ar')" id="lang-ar-btn" class="px-2 py-0.5 rounded text-[10px] sm:text-[11px] font-bold bg-crimson-600 text-white transition active:scale-95">العربية</button>
+          <button onclick="setLanguage('fr')" id="lang-fr-btn" class="px-2 py-0.5 rounded text-[10px] sm:text-[11px] font-bold opacity-65 hover:opacity-100 transition active:scale-95">Français</button>
+        </div>
+        <a id="top-telegram-link" href="https://t.me/DzAliexpress0" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex hover:opacity-80 transition font-bold items-center gap-1 py-1 px-1.5 active:scale-95 touch-manipulation text-xs" style="color: var(--teal);" title="قناة التيليجرام الرسمية">
+          <i class="fa-brands fa-telegram text-sm"></i>
           <span class="text-[11px] font-bold">Telegram</span>
         </a>
-        </div>
       </div>
     </div>
   </aside>
@@ -683,45 +705,38 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
     <div class="max-w-7xl mx-auto flex items-center justify-between gap-3 sm:gap-4">
       
       <!-- Brand Logo -->
-      <a href="#deals" onclick="showPage('deals')" class="flex items-center gap-2 sm:gap-2.5 flex-shrink-0 min-h-[44px] touch-manipulation" aria-label="DealScout DZ">
-        <img src="/logo_circular.png" alt="DealScout DZ" width="34" height="34" style="width: 34px; height: 34px; max-width: 34px; max-height: 34px; object-fit: contain;" class="w-8.5 h-8.5 rounded-xl object-contain shadow-sm flex-shrink-0 brand-logo-img" onerror="this.onerror=null; this.src='/logo.png'">
+      <a href="#deals" onclick="showPage('deals')" class="flex items-center gap-2.5 flex-shrink-0 min-h-[44px] touch-manipulation" aria-label="DealScout DZ">
+        <img src="/logo_circular.png" alt="DealScout DZ" width="34" height="34" style="width: 34px; height: 34px; max-width: 34px; max-height: 34px; object-fit: contain;" class="w-8.5 h-8.5 rounded-lg object-contain flex-shrink-0 brand-logo-img" onerror="this.onerror=null; this.src='/logo.png'">
         <div>
-          <div class="flex items-center gap-1.5">
-            <div class="font-bold text-sm sm:text-base tracking-tight font-inter inline-flex items-center gap-1" style="color: var(--text-main);">
-              <span>DealScout<span class="text-crimson-500">DZ</span></span>
-            </div>
+          <div class="font-bold text-base sm:text-lg tracking-tight font-heading inline-flex items-center gap-1" style="color: var(--text-main);">
+            <span>DealScout<span class="text-crimson-500">DZ</span></span>
           </div>
-          <p class="text-[9px] hidden sm:block -mt-0.5 opacity-60" style="color: var(--text-muted);" data-i18n="brand_subtitle">بوابة صفقات وتخفيضات AliExpress 🇩🇿</p>
+          <p class="text-[10px] hidden sm:block -mt-0.5" style="color: var(--text-soft);" data-i18n="brand_subtitle">بوابة صفقات وتخفيضات AliExpress 🇩🇿</p>
         </div>
       </a>
 
-      <!-- Desktop Nav Pages Links (Clean 5-Item Focused Navigation) -->
+      <!-- Desktop Nav Pages Links (Clean 5-Item Editorial Navigation) -->
       <nav class="hidden md:flex items-center gap-1 text-xs font-semibold" style="color: var(--text-muted);">
-        <button onclick="showPage('deals')" id="nav-link-deals" class="nav-page-btn px-2.5 py-1.5 rounded-lg transition flex items-center gap-1.5 font-bold text-xs" style="background-color: var(--bg-elevated); color: var(--text-main);">
-          <i class="fa-solid fa-fire text-crimson-600 text-xs"></i>
+        <button onclick="showPage('deals')" id="nav-link-deals" class="nav-page-btn px-3 py-1.5 rounded-md transition flex items-center gap-1.5 font-bold text-xs" style="background-color: var(--bg-elevated); color: var(--text-main);">
           <span data-i18n="nav_deals">الصفقات</span>
         </button>
-        <button onclick="showPage('tracking')" id="nav-link-tracking" class="nav-page-btn px-2.5 py-1.5 rounded-lg hover:opacity-100 transition flex items-center gap-1.5 text-xs">
-          <i class="fa-solid fa-truck-fast opacity-60 text-xs"></i>
+        <button onclick="showPage('tracking')" id="nav-link-tracking" class="nav-page-btn px-3 py-1.5 rounded-md hover:opacity-100 transition flex items-center gap-1.5 text-xs">
           <span data-i18n="nav_tracking">تتبع الطرود</span>
         </button>
-        <button onclick="showPage('coins')" id="nav-link-coins" class="nav-page-btn px-2.5 py-1.5 rounded-lg hover:opacity-100 transition flex items-center gap-1.5 text-xs">
-          <i class="fa-solid fa-coins opacity-60 text-xs"></i>
+        <button onclick="showPage('coins')" id="nav-link-coins" class="nav-page-btn px-3 py-1.5 rounded-md hover:opacity-100 transition flex items-center gap-1.5 text-xs">
           <span data-i18n="nav_coins">بوت العملات</span>
         </button>
-        <button onclick="showPage('cards')" id="nav-link-cards" class="nav-page-btn px-2.5 py-1.5 rounded-lg hover:opacity-100 transition flex items-center gap-1.5 text-xs">
-          <i class="fa-solid fa-credit-card opacity-60 text-xs"></i>
+        <button onclick="showPage('cards')" id="nav-link-cards" class="nav-page-btn px-3 py-1.5 rounded-md hover:opacity-100 transition flex items-center gap-1.5 text-xs">
           <span data-i18n="nav_cards">بطاقات الشراء</span>
         </button>
-        <a href="/blog/aliexpress-algeria-guide-dz" class="nav-page-btn px-2.5 py-1.5 rounded-lg hover:opacity-100 transition flex items-center gap-1.5 text-xs font-bold" title="دليل الشراء من AliExpress في الجزائر 2026" style="color: var(--text-main);">
-          <i class="fa-solid fa-book-open opacity-60 text-xs"></i>
+        <a href="/blog/aliexpress-algeria-guide-dz" class="nav-page-btn px-3 py-1.5 rounded-md hover:opacity-100 transition flex items-center gap-1.5 text-xs font-semibold" title="دليل الشراء من AliExpress في الجزائر 2026" style="color: var(--text-muted);">
           <span>دليل 2026</span>
         </a>
       </nav>
 
-      <!-- Search Bar Desktop (Visible on Large Screens) -->
+      <!-- Search Bar Desktop -->
       <div class="hidden lg:flex items-center relative flex-1 max-w-xs xl:max-w-sm">
-        <i class="fa-solid fa-magnifying-glass absolute right-3.5 top-1/2 -translate-y-1/2 text-xs pointer-events-none opacity-50"></i>
+        <i class="fa-solid fa-magnifying-glass absolute right-3.5 top-1/2 -translate-y-1/2 text-xs pointer-events-none opacity-45"></i>
         <input 
           type="search" 
           id="desktop-search" 
@@ -729,34 +744,34 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
           oninput="handleSearchInput(this.value)"
           placeholder="ابحث عن هاتف، شاحن، كود خصم..." 
           data-i18n-placeholder="search_placeholder"
-          class="w-full border rounded-xl pr-9 pl-14 py-2 text-xs focus:outline-none focus:border-rose-500 transition min-h-[40px]"
+          class="w-full border rounded-lg pr-9 pl-14 py-2 text-xs focus:outline-none transition min-h-[38px]"
           style="background-color: var(--input-bg); border-color: var(--border-card); color: var(--text-main);"
         />
         <div class="absolute left-2.5 top-1/2 -translate-y-1/2 flex items-center gap-1">
           <button id="desktop-search-clear" onclick="resetFilters()" class="hidden text-xs opacity-50 hover:opacity-100 p-1 cursor-pointer" title="مسح">
             <i class="fa-solid fa-xmark"></i>
           </button>
-          <kbd class="pointer-events-none hidden xl:inline-block px-1.5 py-0.5 text-[9px] font-mono border rounded opacity-50" style="background-color: var(--bg-card); border-color: var(--border-card);">Ctrl K</kbd>
+          <kbd class="pointer-events-none hidden xl:inline-block px-1.5 py-0.5 text-[9px] font-mono border rounded opacity-45" style="background-color: var(--bg-elevated); border-color: var(--border-card);">Ctrl K</kbd>
         </div>
       </div>
 
       <!-- Action Buttons -->
-      <div class="flex items-center gap-1 sm:gap-2 flex-shrink-0">
+      <div class="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
         <!-- Currency Selector -->
-        <div class="flex items-center border rounded-xl p-0.5 text-xs font-semibold" style="border-color: var(--border-card); background-color: var(--bg-card);" aria-label="Currency" role="group">
-          <button onclick="setCurrency('DZD')" id="curr-dzd" class="min-w-[26px] sm:min-w-[34px] h-8 sm:h-9 px-1.5 sm:px-2 py-1 rounded-lg bg-crimson-600 text-white font-mono transition flex items-center justify-center active:scale-95 touch-manipulation text-[11px] sm:text-xs">دج</button>
-          <button onclick="setCurrency('USD')" id="curr-usd" class="min-w-[24px] sm:min-w-[30px] h-8 sm:h-9 px-1 sm:px-2 py-1 rounded-lg opacity-70 hover:opacity-100 font-mono transition flex items-center justify-center active:scale-95 touch-manipulation text-[11px] sm:text-xs">$</button>
-          <button onclick="setCurrency('EUR')" id="curr-eur" class="min-w-[24px] sm:min-w-[30px] h-8 sm:h-9 px-1 sm:px-2 py-1 rounded-lg opacity-70 hover:opacity-100 font-mono transition flex items-center justify-center active:scale-95 touch-manipulation text-[11px] sm:text-xs">€</button>
+        <div class="flex items-center border rounded-lg p-0.5 text-xs font-semibold" style="border-color: var(--border-card); background-color: var(--bg-card);" aria-label="Currency" role="group">
+          <button onclick="setCurrency('DZD')" id="curr-dzd" class="min-w-[28px] sm:min-w-[34px] h-8 px-1.5 sm:px-2 py-1 rounded-md bg-crimson-600 text-white font-mono transition flex items-center justify-center active:scale-95 touch-manipulation text-[11px] sm:text-xs">دج</button>
+          <button onclick="setCurrency('USD')" id="curr-usd" class="min-w-[24px] sm:min-w-[30px] h-8 px-1 sm:px-2 py-1 rounded-md opacity-70 hover:opacity-100 font-mono transition flex items-center justify-center active:scale-95 touch-manipulation text-[11px] sm:text-xs">$</button>
+          <button onclick="setCurrency('EUR')" id="curr-eur" class="min-w-[24px] sm:min-w-[30px] h-8 px-1 sm:px-2 py-1 rounded-md opacity-70 hover:opacity-100 font-mono transition flex items-center justify-center active:scale-95 touch-manipulation text-[11px] sm:text-xs">€</button>
         </div>
 
         <!-- Join Telegram Button -->
-        <a id="btn-telegram-join" href="https://t.me/DzAliexpress0" target="_blank" rel="noopener noreferrer" class="bg-[#229ED9] hover:bg-[#1e8ec3] text-white text-xs h-8 sm:h-9 px-2.5 sm:px-3 rounded-xl font-bold flex items-center justify-center gap-1.5 transition active:scale-95 shadow-sm touch-manipulation" aria-label="قناة التيليجرام">
+        <a id="btn-telegram-join" href="https://t.me/DzAliexpress0" target="_blank" rel="noopener noreferrer" class="btn-tg-editorial text-xs h-8 sm:h-9 px-2.5 sm:px-3.5 rounded-lg font-bold flex items-center justify-center gap-1.5 transition active:scale-95 touch-manipulation" aria-label="قناة التيليجرام">
           <i class="fa-brands fa-telegram text-sm" aria-hidden="true"></i>
           <span class="text-[11px] font-bold hidden lg:inline" data-i18n="btn_join_channel">تيليجرام</span>
         </a>
 
         <!-- Refresh Data Button -->
-        <button onclick="fetchDeals(true, true)" title="تحديث البيانات" class="w-8 sm:w-9 h-8 sm:h-9 rounded-xl border text-xs flex items-center justify-center transition active:scale-95 touch-manipulation cursor-pointer hover:border-rose-500 flex-shrink-0" style="background-color: var(--bg-elevated); border-color: var(--border-card); color: var(--text-main);">
+        <button onclick="fetchDeals(true, true)" title="تحديث البيانات" class="w-8 sm:w-9 h-8 sm:h-9 rounded-lg border text-xs flex items-center justify-center transition active:scale-95 touch-manipulation cursor-pointer flex-shrink-0" style="background-color: var(--bg-card); border-color: var(--border-card); color: var(--text-muted);">
           <i class="fa-solid fa-rotate-right" id="refresh-icon" aria-hidden="true"></i>
         </button>
       </div>
@@ -767,69 +782,60 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   <!-- ========================================== -->
   <!-- MAIN ROUTER PAGES CONTAINER -->
   <!-- ========================================== -->
-  <main class="max-w-7xl mx-auto px-3 sm:px-4 md:px-6 py-3.5 sm:py-5 space-y-4 sm:space-y-6 pb-safe w-full flex-grow">
+  <main class="max-w-7xl mx-auto px-3 sm:px-4 md:px-6 py-3 sm:py-4 space-y-3 sm:space-y-4 pb-safe w-full flex-grow">
 
     <!-- ───────────────────────────────────────────────────────── -->
-    <!-- PAGE 1: DEALS BROWSER (DEFAULT)                           -->
+    <!-- PAGE 1: DEALS BROWSER (DEFAULT — DEALS ABOVE THE FOLD)    -->
     <!-- ───────────────────────────────────────────────────────── -->
-    <div id="page-deals" class="page-view space-y-4 sm:space-y-6">
+    <div id="page-deals" class="page-view space-y-3 sm:space-y-4">
 
-      <!-- Channel Switcher (Algeria vs France) — Compact Mobile Ergonomics -->
-      <div class="flex flex-row items-center justify-between gap-2 border p-1 sm:p-2 rounded-xl transition-colors" style="background-color: var(--bg-card); border-color: var(--border-card);">
-        <div class="flex items-center gap-1 p-0.5 rounded-lg border text-xs font-bold flex-1 sm:flex-none" style="background-color: var(--bg-page); border-color: var(--border-card);" role="tablist">
-          <button onclick="switchChannel('@DzAliexpress0')" id="tab-dz" role="tab" aria-selected="true" class="flex-1 sm:flex-none h-8 sm:h-9 px-2.5 sm:px-3.5 py-1 rounded-md bg-crimson-600 text-white transition flex items-center justify-center gap-1.5 active:scale-95 shadow-sm text-xs font-semibold">
+      <!-- Compact Editorial Control Row: Channel Switcher + Slim Telegram Strip + View Toggle -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b" style="border-color: var(--border-card);">
+        <!-- Channel Switcher -->
+        <div class="flex items-center gap-1 p-0.5 rounded-lg border text-xs font-bold flex-1 sm:flex-none" style="background-color: var(--bg-card); border-color: var(--border-card);" role="tablist">
+          <button onclick="switchChannel('@DzAliexpress0')" id="tab-dz" role="tab" aria-selected="true" class="flex-1 sm:flex-none h-8 px-3 py-1 rounded-md bg-crimson-600 text-white transition flex items-center justify-center gap-1.5 active:scale-95 text-xs font-semibold">
             <span>🇩🇿</span>
             <span data-i18n="tab_algeria_deals">الجزائر</span>
           </button>
-          <button onclick="switchChannel('@francedealsdz')" id="tab-fr" role="tab" aria-selected="false" class="flex-1 sm:flex-none h-8 sm:h-9 px-2.5 sm:px-3.5 py-1 rounded-md opacity-70 hover:opacity-100 transition flex items-center justify-center gap-1.5 active:scale-95 text-xs font-semibold" style="color: var(--text-muted);">
+          <button onclick="switchChannel('@francedealsdz')" id="tab-fr" role="tab" aria-selected="false" class="flex-1 sm:flex-none h-8 px-3 py-1 rounded-md opacity-70 hover:opacity-100 transition flex items-center justify-center gap-1.5 active:scale-95 text-xs font-semibold" style="color: var(--text-muted);">
             <span>🇫🇷</span>
             <span data-i18n="tab_france_deals">فرنسا</span>
           </button>
         </div>
 
-        <!-- View Switcher (Grid vs Telegram Stream) -->
-        <div class="flex items-center gap-0.5 border rounded-lg p-0.5 text-xs font-semibold" style="background-color: var(--bg-page); border-color: var(--border-card);">
-          <button onclick="setViewMode('grid')" id="view-mode-grid" class="h-8 px-2 sm:px-3 py-1 rounded-md transition flex items-center gap-1 active:scale-95" style="background-color: var(--bg-elevated); color: var(--text-main);">
+        <!-- Compact Editorial Telegram Notice Strip (Replaces Giant Padded SaaS Banner) -->
+        <aside id="channel-telegram-banner" class="hidden md:flex items-center justify-between gap-3 px-3 py-1.5 rounded-lg border flex-1 min-w-0 max-w-2xl" style="background-color: var(--bg-card); border-color: var(--border-card);" aria-label="رابط القناة الرسمي">
+          <div class="flex items-center gap-2 min-w-0">
+            <i class="fa-brands fa-telegram text-base flex-shrink-0" style="color: var(--teal);"></i>
+            <span id="channel-banner-name" class="font-bold text-xs flex-shrink-0" style="color: var(--text-main);">@DzAliexpress0</span>
+            <span class="opacity-30">·</span>
+            <p id="channel-banner-desc" class="text-[11px] truncate" style="color: var(--text-muted);" data-i18n="channel_banner_desc">
+              كوبونات حصرية، صفقات الكوينز وتنبيهات فورية قبل نفاذ الكمية.
+            </p>
+          </div>
+          <a id="channel-banner-btn" href="https://t.me/DzAliexpress0" target="_blank" rel="noopener noreferrer" class="text-[11px] font-bold px-2.5 py-1 rounded-md btn-tg-editorial flex items-center gap-1 flex-shrink-0 transition active:scale-95 touch-manipulation">
+            <span id="channel-banner-btn-text" data-i18n="channel_banner_btn">انضم مجاناً</span>
+            <i class="fa-solid fa-arrow-left text-[9px] rtl:inline ltr:hidden"></i>
+            <i class="fa-solid fa-arrow-right text-[9px] ltr:inline rtl:hidden"></i>
+          </a>
+        </aside>
+
+        <!-- View Switcher (Grid vs Stream) -->
+        <div class="flex items-center gap-0.5 border rounded-lg p-0.5 text-xs font-semibold" style="background-color: var(--bg-card); border-color: var(--border-card);">
+          <button onclick="setViewMode('grid')" id="view-mode-grid" class="h-8 px-2.5 py-1 rounded-md transition flex items-center gap-1.5 active:scale-95" style="background-color: var(--bg-elevated); color: var(--text-main);">
             <i class="fa-solid fa-grip text-xs"></i>
             <span data-i18n="view_grid" class="hidden sm:inline">بطاقات</span>
           </button>
-          <button onclick="setViewMode('feed')" id="view-mode-feed" class="h-8 px-2 sm:px-3 py-1 rounded-md opacity-60 hover:opacity-100 transition flex items-center gap-1 active:scale-95" style="color: var(--text-muted);">
+          <button onclick="setViewMode('feed')" id="view-mode-feed" class="h-8 px-2.5 py-1 rounded-md opacity-60 hover:opacity-100 transition flex items-center gap-1.5 active:scale-95" style="color: var(--text-muted);">
             <i class="fa-brands fa-telegram text-xs"></i>
             <span data-i18n="view_stream" class="hidden sm:inline">منشورات</span>
           </button>
         </div>
       </div>
 
-      <!-- Direct Official Telegram Channel Access Banner -->
-      <aside id="channel-telegram-banner" class="flex border rounded-2xl p-3 sm:p-3.5 items-center justify-between gap-3 transition-all shadow-sm" style="background-color: var(--bg-card); border-color: var(--border-card);" aria-label="رابط القناة الرسمي">
-        <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
-          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-[#0088cc] text-white flex items-center justify-center text-lg sm:text-xl shadow-sm flex-shrink-0">
-            <i class="fa-brands fa-telegram"></i>
-          </div>
-          <div class="min-w-0">
-            <div class="flex items-center gap-2 flex-wrap">
-              <h2 id="channel-banner-name" class="font-bold text-xs sm:text-sm truncate" style="color: var(--text-main);">قناة التيليجرام الرسمية (@DzAliexpress0)</h2>
-              <span class="inline-flex items-center gap-1 text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-amber-500/10 text-amber-500 border border-amber-500/25">
-                <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
-                <span data-i18n="channel_banner_live">تحديثات فورية 24/7</span>
-              </span>
-            </div>
-            <p id="channel-banner-desc" class="text-[10px] sm:text-xs truncate opacity-80" style="color: var(--text-muted);" data-i18n="channel_banner_desc">
-              كوبونات حصرية، صفقات الكوينز الخارقة، وتنبيهات فورية قبل نفاذ الكمية في الجزائر.
-            </p>
-          </div>
-        </div>
-        <a id="channel-banner-btn" href="https://t.me/DzAliexpress0" target="_blank" rel="noopener noreferrer" class="bg-[#229ED9] hover:bg-[#1e8ec3] text-white text-xs sm:text-sm font-bold h-8 sm:h-9 px-3 sm:px-3.5 rounded-lg flex items-center justify-center gap-1.5 shadow-sm transition active:scale-95 touch-manipulation flex-shrink-0">
-          <i class="fa-brands fa-telegram text-sm"></i>
-          <span id="channel-banner-btn-text" class="text-[11px] sm:text-xs" data-i18n="channel_banner_btn">انضم للقناة الآن (مجاناً)</span>
-          <i class="fa-solid fa-arrow-left text-[9px] rtl:inline ltr:hidden"></i>
-          <i class="fa-solid fa-arrow-right text-[9px] ltr:inline rtl:hidden"></i>
-        </a>
-      </aside>
-
       <!-- Mobile & Tablet Search Bar -->
       <div class="lg:hidden relative">
-        <i class="fa-solid fa-magnifying-glass absolute right-3.5 top-1/2 -translate-y-1/2 text-sm pointer-events-none opacity-50"></i>
+        <i class="fa-solid fa-magnifying-glass absolute right-3.5 top-1/2 -translate-y-1/2 text-xs pointer-events-none opacity-45"></i>
         <input 
           type="search" 
           id="mobile-search" 
@@ -837,7 +843,7 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
           oninput="handleSearchInput(this.value)"
           placeholder="ابحث عن هاتف، شاحن، كود خصم، ساعة..." 
           data-i18n-placeholder="search_placeholder"
-          class="w-full border rounded-xl pr-10 pl-9 py-2.5 text-xs focus:outline-none focus:border-rose-500 transition min-h-[42px]"
+          class="w-full border rounded-lg pr-9 pl-9 py-2 text-xs focus:outline-none transition min-h-[40px]"
           style="background-color: var(--input-bg); border-color: var(--border-card); color: var(--text-main);"
         />
         <button id="mobile-search-clear" onclick="resetFilters()" class="hidden absolute left-3 top-1/2 -translate-y-1/2 text-xs opacity-50 hover:opacity-100 p-1 cursor-pointer" title="مسح">
@@ -845,24 +851,23 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
         </button>
       </div>
 
-      <!-- Active Promo Event Showcase Banner (Streamlined Minimal Strip) -->
-      <section id="active-event-banner" class="p-3 sm:p-3.5 rounded-2xl relative transition-all border flex flex-col md:flex-row md:items-center justify-between gap-3" aria-label="الحدث الترويجي الفعال" style="background-color: var(--bg-card); border-color: var(--border-card);">
+      <!-- Active Promo Event Strip (Ultra-clean 1-line Editorial Gazette Strip) -->
+      <section id="active-event-banner" class="px-3.5 py-2.5 rounded-lg relative transition-all border flex flex-col md:flex-row md:items-center justify-between gap-2.5" aria-label="الحدث الترويجي الفعال">
         <div class="flex items-center gap-2.5 min-w-0 flex-wrap">
-          <div id="active-event-badge-wrap" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold bg-rose-500/10 text-rose-500 flex-shrink-0">
-            <span id="active-event-dot" class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span>
+          <span id="active-event-badge-wrap" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[11px] font-bold flex-shrink-0" style="background-color: var(--accent-soft); color: var(--accent);">
+            <span id="active-event-dot" class="w-1.5 h-1.5 rounded-full" style="background-color: var(--accent);"></span>
             <span id="active-event-badge" data-i18n="active_event_badge">حدث رسمي</span>
-          </div>
+          </span>
 
-          <!-- Live Event Countdown Timer (Prominent & High-Visibility) -->
-          <div id="event-timer-wrap" class="inline-flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-xl text-xs sm:text-sm font-black bg-amber-500/15 text-amber-600 dark:text-amber-400 border-2 border-amber-500/40 shadow-sm">
-            <i id="event-timer-icon" class="fa-solid fa-stopwatch text-sm sm:text-base animate-pulse text-amber-500"></i>
-            <span id="event-timer-label" class="font-sans font-bold text-xs sm:text-sm text-amber-700 dark:text-amber-300" data-i18n="event_timer_label">ينتهي خلال:</span>
-            <span id="event-timer-val" class="font-mono font-black text-xs sm:text-base tracking-wide text-amber-800 dark:text-amber-200">...</span>
-          </div>
-
-          <h3 id="active-event-title" class="text-xs sm:text-sm font-bold tracking-tight truncate" style="color: var(--text-main);" data-i18n="active_event_title">
-            تخفيضات 11.11 الكبرى Global Shopping Festival 2026
+          <h3 id="active-event-title" class="text-xs sm:text-sm font-bold tracking-tight truncate font-heading" style="color: var(--text-main);" data-i18n="active_event_title">
+            عروض وتخفيضات AliExpress الرسمية
           </h3>
+
+          <div id="event-timer-wrap" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold border" style="background-color: var(--bg-elevated); border-color: var(--border-card); color: var(--text-main);">
+            <i id="event-timer-icon" class="fa-regular fa-clock text-xs" style="color: var(--brass);"></i>
+            <span id="event-timer-label" class="text-[11px] font-medium" style="color: var(--text-muted);" data-i18n="event_timer_label">ينتهي خلال:</span>
+            <span id="event-timer-val" class="font-mono font-bold text-xs tracking-wide" style="color: var(--text-main);">...</span>
+          </div>
           <p id="active-event-desc" class="hidden">عروض وتخفيضات رسمية نشطة حالياً مع أكواد حصرية مخصصة للجزائر وفرنسا — الأسعار بالدينار الجزائري وفق سعر السكوار الحقيقي.</p>
         </div>
 
@@ -880,9 +885,9 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
       </section>
 
       <!-- ========================================== -->
-      <!-- 11.11 GLOBAL SHOPPING FESTIVAL SPECIAL HUB -->
+      <!-- 11.11 GLOBAL SHOPPING FESTIVAL SPECIAL HUB (Hidden when 11.11 is not active so deals stay above the fold) -->
       <!-- ========================================== -->
-      <section id="section-11-11-hub" class="border rounded-2xl p-3.5 sm:p-5 transition-all shadow-sm space-y-3.5 sm:space-y-4" style="background-color: var(--bg-card); border-color: var(--border-card);" aria-label="11.11 Global Shopping Festival Hub">
+      <section id="section-11-11-hub" class="hidden border rounded-xl p-3.5 sm:p-5 transition-all space-y-3.5 sm:space-y-4" style="background-color: var(--bg-card); border-color: var(--border-card);" aria-label="11.11 Global Shopping Festival Hub">
         <!-- Header Strip -->
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 pb-2.5 border-b" style="border-color: rgba(225, 29, 72, 0.15);">
           <div class="flex items-center gap-2.5 min-w-0">
@@ -1116,25 +1121,23 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
       </section>
 
       <!-- Section Title, Live Count & Sorting UX -->
-      <div class="flex flex-wrap items-center justify-between gap-2 border-b pb-2.5 pt-1" style="border-color: var(--border-card);">
-        <div class="flex items-center gap-2">
-          <h1 class="text-xs sm:text-sm font-bold flex items-center gap-1.5 font-heading" style="color: var(--text-main);">
-            <i class="fa-solid fa-fire text-rose-500" aria-hidden="true"></i>
-            <span data-i18n="deals_section_heading">أحدث صفقات وتخفيضات AliExpress بالدينار الجزائري</span>
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-1.5 pt-0.5">
+        <div class="flex items-baseline gap-2.5 flex-wrap">
+          <h1 class="text-base sm:text-lg font-bold tracking-tight font-heading" style="color: var(--text-main);" data-i18n="deals_section_heading">
+            أحدث صفقات وتخفيضات AliExpress بالدينار الجزائري
           </h1>
-          <span class="text-[11px] text-amber-500 flex items-center gap-1.5 font-bold">
-            <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
-            <span id="live-deals-counter" class="font-sans font-bold">...</span>
+          <span class="text-xs font-medium" style="color: var(--text-soft);">
+            <span id="live-deals-counter" class="font-sans">...</span>
           </span>
         </div>
 
         <!-- Sort Selector -->
         <div class="flex items-center gap-1.5 text-xs">
           <label for="deal-sort-select" class="text-[11px] font-medium" style="color: var(--text-muted);" data-i18n="sort_label">ترتيب:</label>
-          <select id="deal-sort-select" onchange="setDealSort(this.value)" class="text-xs font-semibold rounded-lg px-2 py-1 border outline-none cursor-pointer transition" style="background-color: var(--bg-card); border-color: var(--border-card); color: var(--text-main);">
-            <option value="newest" data-i18n="sort_newest">الأحدث أولاً 🕒</option>
-            <option value="price_asc" data-i18n="sort_price_asc">الأقل سعراً 📉</option>
-            <option value="price_desc" data-i18n="sort_price_desc">الأعلى سعراً 📈</option>
+          <select id="deal-sort-select" onchange="setDealSort(this.value)" class="text-xs font-semibold rounded-md px-2.5 py-1.5 border outline-none cursor-pointer transition" style="background-color: var(--bg-card); border-color: var(--border-card); color: var(--text-main);">
+            <option value="newest" data-i18n="sort_newest">الأحدث أولاً</option>
+            <option value="price_asc" data-i18n="sort_price_asc">الأقل سعراً</option>
+            <option value="price_desc" data-i18n="sort_price_desc">الأعلى سعراً</option>
           </select>
         </div>
       </div>
@@ -1184,20 +1187,20 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
       <!-- ========================================== -->
       
       <!-- Daily Curated Tajmi3at & Category Bulletins (Updates Everyday) -->
-        <section id="section-daily-tajmi3at" class="border rounded-2xl p-4 sm:p-5 space-y-3.5 transition-colors mt-6" style="background-color: var(--bg-card); border-color: var(--border-card);">
+        <section id="section-daily-tajmi3at" class="border rounded-xl p-4 sm:p-5 space-y-3.5 transition-colors mt-6" style="background-color: var(--bg-card); border-color: var(--border-card);">
           <div class="flex items-center justify-between gap-2 flex-wrap">
             <div class="flex items-center gap-2.5">
-              <span class="w-8 h-8 rounded-lg bg-rose-600 text-white flex items-center justify-center text-sm shadow-sm flex-shrink-0">
+              <span class="w-8 h-8 rounded-lg text-white flex items-center justify-center text-sm flex-shrink-0" style="background-color: var(--accent);">
                 <i class="fa-solid fa-layer-group"></i>
               </span>
               <div>
                 <div class="flex items-center gap-2 flex-wrap">
-                  <h3 class="font-black text-xs sm:text-sm text-rose-500 dark:text-rose-400 font-heading">
-                    تجميعات وفهارس الصفقات اليومية 📦🔥
+                  <h3 class="font-bold text-sm font-heading" style="color: var(--text-main);">
+                    تجميعات وفهارس الصفقات اليومية
                   </h3>
-                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-500 border border-amber-500/25 flex items-center gap-1">
-                    <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
-                    <span>محدث يومياً 🔄</span>
+                  <span class="text-[10px] font-bold px-2 py-0.5 rounded border" style="background-color: var(--bg-elevated); border-color: var(--border-card); color: var(--text-muted);">
+                    محدث يومياً
+                  </span>
                   </span>
                 </div>
                 <p class="text-[10px] sm:text-[11px] opacity-75" style="color: var(--text-muted);">
@@ -3083,7 +3086,7 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
 
       <!-- Top Bar: Badge & Close Button -->
       <div class="flex items-center justify-between">
-        <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-[#229ED9]/15 text-[#229ED9] border border-[#229ED9]/30">
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-bold border" style="background-color: var(--teal-soft); color: var(--teal); border-color: var(--border-card);">
           <i class="fa-brands fa-telegram text-sm"></i>
           <span data-i18n="tg_popup_badge">قناة تيليجرام الرسمية 🇩🇿</span>
         </div>
@@ -3094,10 +3097,10 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
 
       <!-- Icon & Headline -->
       <div class="text-center pt-1 pb-1 space-y-2">
-        <div class="w-14 h-14 mx-auto rounded-xl bg-[#0088cc] flex items-center justify-center shadow-sm text-white text-2xl">
+        <div class="w-12 h-12 mx-auto rounded-xl flex items-center justify-center text-white text-xl" style="background-color: var(--teal);">
           <i class="fa-brands fa-telegram"></i>
         </div>
-        <h3 id="tg-popup-title" class="text-lg sm:text-xl font-black leading-tight" style="color: var(--text-main);" data-i18n="tg_popup_title">
+        <h3 id="tg-popup-title" class="text-lg sm:text-xl font-bold leading-snug font-heading" style="color: var(--text-main);" data-i18n="tg_popup_title">
           لا تفوّت صفقات وتخفيضات علي اكسبراس في الجزائر!
         </h3>
         <p class="text-xs sm:text-sm leading-relaxed" style="color: var(--text-muted);" data-i18n="tg_popup_desc">
@@ -3107,41 +3110,41 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
 
       <!-- Value Proposition Highlights -->
       <div class="space-y-2 pt-1 text-xs" style="color: var(--text-main);">
-        <div class="flex items-center gap-2.5 p-2.5 rounded-xl border" style="background-color: var(--bg-elevated); border-color: var(--border-card);">
-          <div class="w-7 h-7 rounded-lg bg-crimson-500/15 text-crimson-500 flex items-center justify-center text-xs font-bold flex-shrink-0">
+        <div class="flex items-center gap-2.5 p-2.5 rounded-lg border" style="background-color: var(--bg-elevated); border-color: var(--border-card);">
+          <div class="w-7 h-7 rounded-md flex items-center justify-center text-xs font-bold flex-shrink-0" style="background-color: var(--accent-soft); color: var(--accent);">
             <i class="fa-solid fa-bolt"></i>
           </div>
           <div class="flex-1 min-w-0">
             <span class="font-bold block text-xs" data-i18n="tg_popup_feat1_title">عروض سريعة وكوبونات فورية</span>
-            <span class="text-[11px] opacity-75 block leading-tight mt-0.5" data-i18n="tg_popup_feat1_desc">نشر فوري للصفقات الخاطفة قبل نفاذ الكمية في الجزائر</span>
+            <span class="text-[11px] block leading-tight mt-0.5" style="color: var(--text-muted);" data-i18n="tg_popup_feat1_desc">نشر فوري للصفقات الخاطفة قبل نفاذ الكمية في الجزائر</span>
           </div>
         </div>
 
-        <div class="flex items-center gap-2.5 p-2.5 rounded-xl border" style="background-color: var(--bg-elevated); border-color: var(--border-card);">
-          <div class="w-7 h-7 rounded-lg bg-amber-500/15 text-amber-500 flex items-center justify-center text-xs font-bold flex-shrink-0">
+        <div class="flex items-center gap-2.5 p-2.5 rounded-lg border" style="background-color: var(--bg-elevated); border-color: var(--border-card);">
+          <div class="w-7 h-7 rounded-md flex items-center justify-center text-xs font-bold flex-shrink-0" style="background-color: var(--brass-soft); color: var(--brass);">
             <i class="fa-solid fa-coins"></i>
           </div>
           <div class="flex-1 min-w-0">
             <span class="font-bold block text-xs" data-i18n="tg_popup_feat2_title">روابط خصم العملات الأقصى (Coins)</span>
-            <span class="text-[11px] opacity-75 block leading-tight mt-0.5" data-i18n="tg_popup_feat2_desc">تخفيضات حقيقية تصل إلى 70% عبر روابط العملات الحصرية</span>
+            <span class="text-[11px] block leading-tight mt-0.5" style="color: var(--text-muted);" data-i18n="tg_popup_feat2_desc">تخفيضات حقيقية تصل إلى 70% عبر روابط العملات الحصرية</span>
           </div>
         </div>
 
-        <div class="flex items-center gap-2.5 p-2.5 rounded-xl border" style="background-color: var(--bg-elevated); border-color: var(--border-card);">
-          <div class="w-7 h-7 rounded-lg bg-amber-500/15 text-amber-500 flex items-center justify-center text-xs font-bold flex-shrink-0">
+        <div class="flex items-center gap-2.5 p-2.5 rounded-lg border" style="background-color: var(--bg-elevated); border-color: var(--border-card);">
+          <div class="w-7 h-7 rounded-md flex items-center justify-center text-xs font-bold flex-shrink-0" style="background-color: var(--teal-soft); color: var(--teal);">
             <i class="fa-solid fa-money-bill-wave"></i>
           </div>
           <div class="flex-1 min-w-0">
             <span class="font-bold block text-xs" data-i18n="tg_popup_feat3_title">أسعار حقيقية بالدينار الجزائري (DZD)</span>
-            <span class="text-[11px] opacity-75 block leading-tight mt-0.5" data-i18n="tg_popup_feat3_desc">حساب السعر بسعر السكوار لحظياً دون رسوم مخفية</span>
+            <span class="text-[11px] block leading-tight mt-0.5" style="color: var(--text-muted);" data-i18n="tg_popup_feat3_desc">حساب السعر بسعر السكوار لحظياً دون رسوم مخفية</span>
           </div>
         </div>
       </div>
 
       <!-- Action Buttons -->
       <div class="pt-2 space-y-2">
-        <a id="tg-popup-join-btn" href="https://t.me/DzAliexpress0" target="_blank" rel="noopener noreferrer" onclick="onTelegramPopupJoinClick()" class="w-full min-h-[48px] bg-[#229ED9] hover:bg-[#1c8cc1] active:scale-[0.98] text-white font-extrabold text-sm py-3 px-4 rounded-xl text-center flex items-center justify-center gap-2 shadow-lg shadow-[#229ED9]/25 transition touch-manipulation cursor-pointer">
-          <i class="fa-brands fa-telegram text-lg"></i>
+        <a id="tg-popup-join-btn" href="https://t.me/DzAliexpress0" target="_blank" rel="noopener noreferrer" onclick="onTelegramPopupJoinClick()" class="w-full min-h-[46px] btn-tg-editorial active:scale-[0.985] text-white font-bold text-sm py-3 px-4 rounded-lg text-center flex items-center justify-center gap-2 transition touch-manipulation cursor-pointer">
+          <i class="fa-brands fa-telegram text-base"></i>
           <span data-i18n="tg_popup_join_cta">انضم إلى قناة التيليجرام الآن مجاناً</span>
           <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-75"></i>
         </a>
@@ -3169,13 +3172,14 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
     <span id="toast-msg">تم نسخ كود الخصم!</span>
   </div>
 
-  <!-- Persistent Floating Telegram Community Pill Button (Clean Solid) -->
+  <!-- Floating Telegram Community Pill (Ultra-wide screens only — never overlaps content container) -->
   <a id="floating-tg-pill" href="https://t.me/DzAliexpress0" target="_blank" rel="noopener noreferrer" 
      aria-label="انضم لقناة تيليجرام"
-     class="fixed bottom-20 sm:bottom-6 left-3.5 z-40 bg-[#0088cc] hover:bg-[#0077b5] text-white px-3.5 py-2 rounded-lg shadow-md flex items-center gap-2 text-xs sm:text-sm font-semibold active:scale-95 transition-colors border border-sky-600 touch-manipulation">
-    <i class="fa-brands fa-telegram text-base"></i>
+     class="hidden 2xl:inline-flex fixed bottom-6 left-6 z-40 px-3.5 py-2 rounded-lg border items-center gap-2 text-xs font-semibold active:scale-95 transition touch-manipulation"
+     style="background-color: var(--bg-card); border-color: var(--border-subtle); color: var(--text-main); box-shadow: var(--shadow-hover);">
+    <i class="fa-brands fa-telegram text-sm" style="color: var(--teal);"></i>
     <span class="font-heading" id="floating-tg-text">قناة الصفقات 🇩🇿</span>
-    <span class="text-[10px] bg-white/20 px-1.5 py-0.5 rounded font-mono font-bold">15k+</span>
+    <span class="text-[10px] px-1.5 py-0.5 rounded font-mono font-bold" style="background-color: var(--teal-soft); color: var(--teal);">15k+</span>
   </a>
 
   <!-- ========================================== -->
@@ -3196,8 +3200,8 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
           <p class="text-xs leading-relaxed" style="color: var(--text-muted);" data-i18n="footer_brand_desc">
             المنصة الجزائرية المستقلة الأولى لرصد صفقات AliExpress لحظياً، مع حساب حقيقي للأسعار بالدينار الجزائري وفق أسعار السكوار اليومية.
           </p>
-          <div class="inline-flex items-center gap-1.5 border rounded-lg px-2.5 py-1 text-[11px] text-zinc-300 font-mono" style="background-color: var(--bg-elevated); border-color: var(--border-card);">
-            <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+          <div class="inline-flex items-center gap-1.5 border rounded-md px-2.5 py-1 text-[11px] font-mono" style="background-color: var(--bg-elevated); border-color: var(--border-card); color: var(--text-main);">
+            <span class="w-1.5 h-1.5 rounded-full" style="background-color: var(--brass);"></span>
             <span>1 USDT ≈ <b id="footer-usdt-rate">256.9</b> <span data-i18n="currency_dzd">دج</span></span>
           </div>
         </div>
@@ -3323,8 +3327,8 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
         theme_light: "فاتح",
         theme_dark: "داكن",
         search_placeholder: "ابحث عن هاتف، شاحن، كود خصم، سماعات...",
-        tab_algeria_deals: "عروض الجزائر (@DzAliexpress0)",
-        tab_france_deals: "عروض فرنسا (@francedealsdz)",
+        tab_algeria_deals: "عروض الجزائر",
+        tab_france_deals: "عروض فرنسا",
         view_grid: "بطاقات",
         view_stream: "منشورات القناة",
         cat_all: "الكل",
@@ -3495,7 +3499,7 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
         event_ended_badge: "انتهى الحدث",
         event_ended_coupons_expired: "انتهى الحدث — الأكواد غير فعالة",
         event_ended_warning: "⚠️ انتهى هذا الحدث الترويجي وأكواد الخصم التابعة له. العروض المعروضة أدناه هي عروض اعتيادية.",
-        active_event_title: "مهرجان 11.11 الأكبر عالمياً 🛍️ | أقوى تخفيضات السنة",
+        active_event_title: "عروض وتخفيضات AliExpress الرسمية",
         active_event_desc: "عروض وتخفيضات رسمية نشطة حالياً مع أكواد حصرية مخصصة للجزائر وفرنسا — الأسعار بالدينار الجزائري وفق سعر السكوار الحقيقي.",
         active_deals_kw_label: "أهم صفقات الحدث الفعال:",
         roulette_fab: "اقتراح صفقة",
@@ -3906,7 +3910,7 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
     }
 
     // ── Global State ────────────────────────────────────────────────
-    var currentTheme = (getStoredItem('dealscout_theme') === 'light') ? 'light' : 'dark';
+    var currentTheme = (getStoredItem('dealscout_theme') === 'dark') ? 'dark' : 'light';
     var currentLang = (getStoredItem('dealscout_lang') === 'fr') ? 'fr' : 'ar';
     var currentPageId = 'deals';
     var allDeals = [];
@@ -3973,14 +3977,15 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
       }
 
       const metaTheme = document.getElementById('meta-theme-color');
-      if (metaTheme) metaTheme.content = isDark ? '#09090b' : '#f4f4f5';
+      if (metaTheme) metaTheme.content = isDark ? '#12100E' : '#F6F2E9';
 
       const icon = document.getElementById('theme-icon');
       const text = document.getElementById('theme-text');
       const toggleBtn = document.getElementById('theme-toggle-btn');
       
       if (icon) {
-        icon.className = isDark ? 'fa-solid fa-sun text-[11px] text-amber-500' : 'fa-solid fa-moon text-[11px] text-zinc-400';
+        icon.className = isDark ? 'fa-solid fa-sun text-[11px]' : 'fa-solid fa-moon text-[11px]';
+        icon.style.color = 'var(--brass)';
       }
       if (text) {
         text.textContent = isDark 
@@ -4347,9 +4352,11 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
       const icon = document.getElementById('fav-icon-' + dealId);
       if (icon) {
         if (isAdding) {
-          icon.className = 'fa-solid fa-heart text-rose-500 text-xs animate-heart-pop';
+          icon.className = 'fa-solid fa-heart text-xs animate-heart-pop';
+          icon.style.color = 'var(--accent)';
         } else {
-          icon.className = 'fa-regular fa-heart text-white/90 text-xs animate-heart-pop';
+          icon.className = 'fa-regular fa-heart text-xs animate-heart-pop';
+          icon.style.color = 'var(--text-muted)';
         }
       }
 
@@ -4736,9 +4743,10 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
       });
       const active = document.getElementById('cat-' + cat);
       if (active) {
-        active.className = 'cat-pill h-8 sm:h-9 px-3 py-1 rounded-lg text-xs bg-crimson-600 text-white whitespace-nowrap transition flex items-center gap-1.5 flex-shrink-0 active:scale-95 touch-manipulation shadow-sm';
-        active.style.backgroundColor = '#e11d48';
-        active.style.color = '#ffffff';
+        active.className = 'cat-pill h-8 sm:h-9 px-3 py-1 rounded-lg text-xs bg-crimson-600 text-white whitespace-nowrap transition flex items-center gap-1.5 flex-shrink-0 active:scale-95 touch-manipulation';
+        active.style.backgroundColor = 'var(--accent)';
+        active.style.borderColor = 'var(--accent)';
+        active.style.color = '#FFFDF8';
       }
       filterDeals();
     }
@@ -5455,29 +5463,57 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
       if (isUpcoming) {
         window.isPromoEventEnded = false;
         if (timerWrap) {
-          timerWrap.className = 'inline-flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-xl text-xs sm:text-sm font-black bg-amber-500/15 text-amber-600 dark:text-amber-400 border-2 border-amber-500/40 shadow-sm';
+          timerWrap.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold border';
+          timerWrap.style.backgroundColor = 'var(--bg-elevated)';
+          timerWrap.style.borderColor = 'var(--border-card)';
+          timerWrap.style.color = 'var(--text-main)';
         }
-        if (timerIcon) timerIcon.className = 'fa-solid fa-clock text-sm sm:text-base animate-pulse text-amber-500';
+        if (timerIcon) {
+          timerIcon.className = 'fa-regular fa-clock text-xs';
+          timerIcon.style.color = 'var(--brass)';
+        }
         if (timerLabel) {
-          timerLabel.className = 'font-sans font-bold text-xs sm:text-sm text-amber-700 dark:text-amber-300';
+          timerLabel.className = 'font-sans text-[11px] font-medium';
+          timerLabel.style.color = 'var(--text-muted)';
           timerLabel.textContent = isFr ? 'Démarre dans :' : 'ينطلق خلال:';
         }
-        if (badgeWrap) badgeWrap.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-500/10 text-amber-500 flex-shrink-0';
-        if (badgeDot) badgeDot.className = 'w-2 h-2 rounded-full bg-amber-500 animate-pulse';
-        if (badgeText) badgeText.textContent = isFr ? 'Bientôt ⏳' : 'الحدث القادم ⏳';
+        if (badgeWrap) {
+          badgeWrap.className = 'inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[11px] font-bold flex-shrink-0';
+          badgeWrap.style.backgroundColor = 'var(--brass-soft)';
+          badgeWrap.style.color = 'var(--brass)';
+        }
+        if (badgeDot) {
+          badgeDot.className = 'w-1.5 h-1.5 rounded-full';
+          badgeDot.style.backgroundColor = 'var(--brass)';
+        }
+        if (badgeText) badgeText.textContent = isFr ? 'Prochain événement' : 'الحدث القادم';
       } else {
         window.isPromoEventEnded = false;
         if (timerWrap) {
-          timerWrap.className = 'inline-flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-xl text-xs sm:text-sm font-black bg-rose-500/15 text-rose-600 dark:text-rose-400 border-2 border-rose-500/40 shadow-sm';
+          timerWrap.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold border';
+          timerWrap.style.backgroundColor = 'var(--accent-soft)';
+          timerWrap.style.borderColor = 'var(--border-card)';
+          timerWrap.style.color = 'var(--text-main)';
         }
-        if (timerIcon) timerIcon.className = 'fa-solid fa-stopwatch text-sm sm:text-base animate-pulse text-rose-500';
+        if (timerIcon) {
+          timerIcon.className = 'fa-regular fa-clock text-xs';
+          timerIcon.style.color = 'var(--accent)';
+        }
         if (timerLabel) {
-          timerLabel.className = 'font-sans font-bold text-xs sm:text-sm text-rose-700 dark:text-rose-300';
+          timerLabel.className = 'font-sans text-[11px] font-medium';
+          timerLabel.style.color = 'var(--text-muted)';
           timerLabel.textContent = isFr ? 'Fin dans :' : 'ينتهي خلال:';
         }
-        if (badgeWrap) badgeWrap.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold bg-rose-500/10 text-rose-500 flex-shrink-0';
-        if (badgeDot) badgeDot.className = 'w-2 h-2 rounded-full bg-rose-500 animate-pulse';
-        if (badgeText) badgeText.textContent = isFr ? 'En cours 🔥' : 'جاري الآن 🔥';
+        if (badgeWrap) {
+          badgeWrap.className = 'inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[11px] font-bold flex-shrink-0';
+          badgeWrap.style.backgroundColor = 'var(--accent-soft)';
+          badgeWrap.style.color = 'var(--accent)';
+        }
+        if (badgeDot) {
+          badgeDot.className = 'w-1.5 h-1.5 rounded-full';
+          badgeDot.style.backgroundColor = 'var(--accent)';
+        }
+        if (badgeText) badgeText.textContent = isFr ? 'En cours' : 'جاري الآن';
       }
 
       function applyEndedState() {
@@ -5754,18 +5790,18 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
       const isAr = currentLang === 'ar';
       if (currentCurrency === 'DZD') {
         if (deal.price_dzd) {
-          return `<span class="text-base sm:text-lg font-black font-mono tracking-tight whitespace-nowrap inline-flex items-baseline gap-1 price-num" style="color: var(--text-main);">${deal.price_dzd.toLocaleString()} <span class="text-xs text-rose-500 font-bold font-heading px-1 py-0.5 rounded bg-rose-500/10">${isAr ? 'دج' : 'DZD'}</span></span>`;
+          return `<span class="text-lg sm:text-xl font-bold font-mono tracking-tight whitespace-nowrap inline-flex items-baseline gap-1 price-num" style="color: var(--text-main);">${deal.price_dzd.toLocaleString()} <span class="text-xs font-semibold font-heading" style="color: var(--accent);">${isAr ? 'دج' : 'DZD'}</span></span>`;
         }
       } else if (currentCurrency === 'EUR') {
         if (deal.price_eur) {
-          return `<span class="text-base sm:text-lg font-black font-mono tracking-tight whitespace-nowrap inline-flex items-baseline gap-1 price-num" style="color: var(--text-main);">${deal.price_eur.toFixed(2)} <span class="text-xs text-rose-500 font-bold font-heading px-1 py-0.5 rounded bg-rose-500/10">€</span></span>`;
+          return `<span class="text-lg sm:text-xl font-bold font-mono tracking-tight whitespace-nowrap inline-flex items-baseline gap-0.5 price-num" style="color: var(--text-main);">${deal.price_eur.toFixed(2)}<span class="text-sm font-semibold" style="color: var(--accent);">€</span></span>`;
         }
       } else if (currentCurrency === 'USD') {
         if (deal.price_usd) {
-          return `<span class="text-base sm:text-lg font-black font-mono tracking-tight whitespace-nowrap inline-flex items-baseline gap-1 price-num" style="color: var(--text-main);">${deal.price_usd.toFixed(2)} <span class="text-xs text-rose-500 font-bold font-heading px-1 py-0.5 rounded bg-rose-500/10">$</span></span>`;
+          return `<span class="text-lg sm:text-xl font-bold font-mono tracking-tight whitespace-nowrap inline-flex items-baseline gap-0.5 price-num" style="color: var(--text-main);">$${deal.price_usd.toFixed(2)}</span>`;
         }
       }
-      return `<span class="text-sm font-bold text-rose-500 font-heading">${isAr ? 'تخفيض خاص' : 'Prix Promo'}</span>`;
+      return `<span class="text-sm font-bold font-heading" style="color: var(--accent);">${isAr ? 'تخفيض خاص' : 'Prix Promo'}</span>`;
     }
 
     function formatRelativeTime(dateStr) {
@@ -5861,60 +5897,51 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
 
         const isFav = isFavorite(deal.id);
         const favBtnHtml = `
-          <button type="button" onclick="toggleFavorite('${deal.id}', event)" aria-label="${isFav ? 'إزالة من المفضلة' : 'حفظ في المفضلة'}" class="absolute top-2 right-2 w-7 h-7 rounded border flex items-center justify-center transition active:scale-125 touch-manipulation z-20 cursor-pointer shadow-sm hover:border-rose-500" style="background-color: rgba(18, 18, 21, 0.85); border-color: rgba(255, 255, 255, 0.2);">
-            <i class="${isFav ? 'fa-solid text-rose-500' : 'fa-regular text-white/90'} fa-heart text-xs" id="fav-icon-${deal.id}"></i>
+          <button type="button" onclick="toggleFavorite('${deal.id}', event)" aria-label="${isFav ? 'إزالة من المفضلة' : 'حفظ في المفضلة'}" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full border flex items-center justify-center transition active:scale-110 touch-manipulation z-20 cursor-pointer" style="background-color: var(--bg-card); border-color: var(--border-card); color: ${isFav ? 'var(--accent)' : 'var(--text-muted)'};">
+            <i class="${isFav ? 'fa-solid' : 'fa-regular'} fa-heart text-xs" id="fav-icon-${deal.id}"></i>
           </button>
         `;
 
         const photoHtml = deal.photo_url ? `
-          <div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden mb-2.5 cursor-pointer group flex items-center justify-center border" style="background-color: var(--bg-page); border-color: var(--border-card);" onclick="openDealModal('${deal.id}')">
-            <img src="${deal.photo_url}" alt="${safeTitle}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="handleImgError(this, '${escapeHtml(deal.photo_url)}')" class="w-full h-full object-contain group-hover:scale-102 transition-transform duration-200">
+          <div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden mb-3 cursor-pointer group flex items-center justify-center border" style="background-color: var(--bg-photo); border-color: var(--border-card);" onclick="openDealModal('${deal.id}')">
+            <img src="${deal.photo_url}" alt="${safeTitle}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="handleImgError(this, '${escapeHtml(deal.photo_url)}')" class="w-full h-full object-contain p-1 group-hover:scale-[1.02] transition-transform duration-200">
             ${favBtnHtml}
-            <div class="absolute top-2 left-2 flex flex-col items-start gap-1 z-10 pointer-events-none">
-              ${deal.country ? `<span class="text-[10px] sm:text-[11px] font-black px-2 py-0.5 rounded shadow border flex items-center gap-1 " style="background-color: #e11d48; border-color: #f43f5e; color: #ffffff;"><i class="fa-solid fa-location-dot text-[9px]"></i> <span>خلي البلد: ${escapeHtml(deal.country)}</span></span>` : ''}
-              ${deal.has_coins ? `<span class="bg-amber-500 text-zinc-950 text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm flex items-center gap-1 tracking-tight"><i class="fa-solid fa-coins text-[9px]"></i> Coins</span>` : ''}
-            </div>
+            ${deal.has_coins ? `<span class="absolute top-2.5 left-2.5 text-[10px] font-bold px-2 py-0.5 rounded-md border flex items-center gap-1 pointer-events-none" style="background-color: var(--bg-card); border-color: var(--border-subtle); color: var(--brass);"><i class="fa-solid fa-coins text-[9px]"></i> Coins</span>` : ''}
           </div>
         ` : `
-          <div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden mb-2.5 cursor-pointer group flex items-center justify-center border" style="background-color: var(--bg-page); border-color: var(--border-card);" onclick="openDealModal('${deal.id}')">
-            <div class="flex flex-col items-center justify-center gap-1.5 opacity-50 p-4 text-center">
-              <i class="fa-solid fa-bag-shopping text-xl text-rose-500"></i>
-              <span class="text-[11px] font-semibold" style="color: var(--text-muted);">${safeTitle.slice(0, 30)}...</span>
+          <div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden mb-3 cursor-pointer group flex items-center justify-center border" style="background-color: var(--bg-photo); border-color: var(--border-card);" onclick="openDealModal('${deal.id}')">
+            <div class="flex flex-col items-center justify-center gap-1.5 opacity-55 p-4 text-center">
+              <i class="fa-solid fa-bag-shopping text-xl" style="color: var(--accent);"></i>
+              <span class="text-xs font-semibold" style="color: var(--text-muted);">${safeTitle.slice(0, 32)}...</span>
             </div>
             ${favBtnHtml}
-            <div class="absolute top-2 left-2 flex flex-col items-start gap-1 z-10 pointer-events-none">
-              ${deal.country ? `<span class="text-[10px] sm:text-[11px] font-black px-2 py-0.5 rounded shadow border flex items-center gap-1 " style="background-color: #e11d48; border-color: #f43f5e; color: #ffffff;"><i class="fa-solid fa-location-dot text-[9px]"></i> <span>خلي البلد: ${escapeHtml(deal.country)}</span></span>` : ''}
-              ${deal.has_coins ? `<span class="bg-amber-500 text-zinc-950 text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm flex items-center gap-1 tracking-tight"><i class="fa-solid fa-coins text-[9px]"></i> Coins</span>` : ''}
-            </div>
+            ${deal.has_coins ? `<span class="absolute top-2.5 left-2.5 text-[10px] font-bold px-2 py-0.5 rounded-md border flex items-center gap-1 pointer-events-none" style="background-color: var(--bg-card); border-color: var(--border-subtle); color: var(--brass);"><i class="fa-solid fa-coins text-[9px]"></i> Coins</span>` : ''}
           </div>
         `;
 
         const couponHtml = deal.coupon ? (isExpired ? `
-          <div class="border border-dashed rounded-lg px-2.5 py-1.5 flex items-center justify-between gap-1.5 mb-2.5 transition coupon-chip bg-amber-500/5 border-amber-500/25">
-            <div class="flex items-center gap-1.5 min-w-0">
-              <i class="fa-solid fa-hourglass-end text-xs flex-shrink-0 text-amber-500"></i>
+          <div class="border border-dashed rounded-lg px-2.5 py-1.5 flex items-center justify-between gap-2 mb-3 coupon-chip opacity-70">
+            <div class="flex items-center gap-2 min-w-0">
+              <i class="fa-solid fa-hourglass-end text-xs flex-shrink-0" style="color: var(--text-soft);"></i>
               <div class="min-w-0">
-                <span class="text-[9px] uppercase tracking-wider block font-bold text-amber-600 dark:text-amber-400 font-heading">
-                  <i class="fa-solid fa-triangle-exclamation text-[8px] mr-0.5"></i> ${currentLang === 'fr' ? "Code Expiré (Fin d'événement)" : "كود منتهي (انتهى الحدث)"}
-                </span>
-                <span class="font-mono text-xs font-bold truncate block line-through opacity-60 text-zinc-400 tracking-wide">${escapeHtml(deal.coupon)}</span>
+                <span class="text-[10px] block font-semibold" style="color: var(--text-soft);">${currentLang === 'fr' ? 'Code expiré' : 'كود منتهي'}</span>
+                <span class="font-mono text-xs font-bold truncate block line-through tracking-wide" style="color: var(--text-muted);">${escapeHtml(deal.coupon)}</span>
               </div>
             </div>
-            <button onclick="handleExpiredCouponClick('${escapeHtml(deal.coupon)}', event)" aria-label="Expired coupon" class="min-h-[32px] border text-[11px] font-bold px-2 py-0.5 rounded transition flex items-center justify-center gap-1 flex-shrink-0 touch-manipulation active:scale-95 shadow-sm bg-zinc-500/10 border-zinc-500/30 text-zinc-400 hover:text-amber-500 cursor-pointer" title="${currentLang === 'fr' ? 'Code expiré — Rejoindre Telegram pour les nouveaux codes' : 'الكود منتهي — انضم للتيليجرام للأكواد الجديدة'}">
-              <i class="fa-solid fa-ban text-[10px]"></i>
+            <button onclick="handleExpiredCouponClick('${escapeHtml(deal.coupon)}', event)" aria-label="Expired coupon" class="min-h-[30px] border text-[11px] font-semibold px-2 py-0.5 rounded-md transition flex items-center justify-center gap-1 flex-shrink-0 touch-manipulation cursor-pointer" style="background-color: var(--bg-card); border-color: var(--border-card); color: var(--text-muted);">
               <span class="copy-text">${currentLang === 'fr' ? 'Expiré' : 'منتهي'}</span>
             </button>
           </div>
         ` : `
-          <div class="border border-dashed rounded-lg px-2.5 py-1.5 flex items-center justify-between gap-1.5 mb-2.5 transition coupon-chip">
-            <div class="flex items-center gap-1.5 min-w-0">
-              <i class="fa-solid fa-ticket text-xs flex-shrink-0 text-crimson-600"></i>
+          <div class="border border-dashed rounded-lg px-2.5 py-1.5 flex items-center justify-between gap-2 mb-3 coupon-chip">
+            <div class="flex items-center gap-2 min-w-0">
+              <i class="fa-solid fa-ticket text-xs flex-shrink-0" style="color: var(--accent);"></i>
               <div class="min-w-0">
-                <span class="text-[9px] uppercase tracking-wider block font-bold opacity-60 font-heading">${currentLang === 'fr' ? 'Code Promo' : 'كود الخصم'}</span>
-                <span class="font-mono text-xs font-bold truncate select-all block text-rose-600 dark:text-rose-400 tracking-wide">${escapeHtml(deal.coupon)}</span>
+                <span class="text-[10px] block font-medium" style="color: var(--text-soft);">${currentLang === 'fr' ? 'Code promo' : 'كود الخصم'}</span>
+                <span class="font-mono text-xs font-bold truncate select-all block tracking-wide" style="color: var(--accent);">${escapeHtml(deal.coupon)}</span>
               </div>
             </div>
-            <button onclick="copyCoupon('${deal.coupon}', this)" aria-label="Copy coupon" class="min-h-[32px] min-w-[62px] border text-[11px] font-bold px-2 py-0.5 rounded transition flex items-center justify-center gap-1 flex-shrink-0 touch-manipulation active:scale-95 shadow-sm hover:border-zinc-400 dark:hover:border-zinc-500 cursor-pointer" style="background-color: var(--bg-card); border-color: var(--border-card); color: var(--text-main);">
+            <button onclick="copyCoupon('${deal.coupon}', this)" aria-label="Copy coupon" class="min-h-[32px] min-w-[60px] border text-[11px] font-bold px-2.5 py-1 rounded-md transition flex items-center justify-center gap-1 flex-shrink-0 touch-manipulation active:scale-95 cursor-pointer" style="background-color: var(--bg-card); border-color: var(--border-subtle); color: var(--text-main);">
               <i class="fa-regular fa-copy text-[11px]"></i>
               <span class="copy-text">${I18N[currentLang].btn_copy}</span>
             </button>
@@ -5922,118 +5949,100 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
         `) : '';
 
         const secondaryPrice = (currentCurrency === 'DZD' && deal.price_usd)
-          ? `<span class="text-[11px] font-mono whitespace-nowrap opacity-60">($${deal.price_usd.toFixed(2)})</span>`
-          : (deal.price_dzd && currentCurrency !== 'DZD' ? `<span class="text-[11px] font-mono whitespace-nowrap opacity-60">(${deal.price_dzd.toLocaleString()} ${I18N[currentLang].currency_dzd})</span>` : '');
+          ? `<span class="text-xs font-mono whitespace-nowrap" style="color: var(--text-soft);">$${deal.price_usd.toFixed(2)}</span>`
+          : (deal.price_dzd && currentCurrency !== 'DZD' ? `<span class="text-xs font-mono whitespace-nowrap" style="color: var(--text-soft);">${deal.price_dzd.toLocaleString()} ${I18N[currentLang].currency_dzd}</span>` : '');
 
         card.innerHTML = `
           <div>
             ${photoHtml}
-            <div class="flex items-center justify-between gap-1.5 mb-1 flex-wrap">
-              <div class="flex items-center gap-1 flex-wrap">
-                <span class="text-[10px] font-bold px-2 py-0.5 rounded border font-heading" style="background-color: var(--bg-elevated); border-color: var(--border-card); color: var(--text-muted);">
+            <div class="flex items-center justify-between gap-2 mb-2 text-[11px]" style="color: var(--text-soft);">
+              <div class="flex items-center gap-1.5 min-w-0 flex-wrap">
+                <span class="font-semibold truncate" style="color: var(--text-muted);">
                   ${deal.category_label || I18N[currentLang].deal_category_fallback}
                 </span>
+                ${deal.country ? `
+                  <span class="px-1.5 py-0.5 rounded text-[10px] font-bold border inline-flex items-center gap-1" style="background-color: var(--accent-soft); border-color: transparent; color: var(--accent);">
+                    <span>${escapeHtml(deal.country)}</span>
+                  </span>
+                ` : ''}
                 ${isExpired ? `
-                  <span class="text-[10px] font-bold px-1.5 py-0.5 rounded border font-heading bg-amber-500/10 border-amber-500/30 text-amber-600 dark:text-amber-400 flex items-center gap-1">
-                    <i class="fa-solid fa-hourglass-end text-[8px]"></i>
-                    <span>${currentLang === 'fr' ? 'Événement terminé' : 'انتهى الحدث'}</span>
+                  <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold" style="background-color: var(--bg-elevated); color: var(--text-soft);">
+                    ${currentLang === 'fr' ? 'Terminé' : 'منتهي'}
                   </span>
                 ` : ''}
               </div>
-              <span class="text-[10px] font-mono opacity-80 flex items-center gap-1 font-semibold" style="color: var(--text-muted);" title="${escapeHtml(deal.date || '')}">
-                <i class="fa-regular fa-clock text-[9px] opacity-60"></i>
-                <span>${formatRelativeTime(deal.date)}</span>
+              <span class="text-[11px] font-mono flex-shrink-0" title="${escapeHtml(deal.date || '')}">
+                ${formatRelativeTime(deal.date)}
               </span>
             </div>
-            ${deal.country ? `
-              <div class="mb-2 px-2 py-0.5 rounded text-[11px] font-bold flex items-center gap-1.5 border border-rose-500/25 bg-rose-500/10 text-rose-600 dark:text-rose-400">
-                <i class="fa-solid fa-location-dot text-[10px] flex-shrink-0"></i>
-                <span class="truncate">${currentLang === 'fr' ? 'Régler pays:' : 'شرط السعر: خلي البلد'} <strong>${escapeHtml(deal.country)}</strong></span>
-              </div>
-            ` : ''}
-            <h3 class="font-bold text-xs sm:text-sm line-clamp-2 mb-2 hover:text-rose-500 transition cursor-pointer leading-snug break-words font-heading" style="color: var(--text-main);" onclick="openDealModal('${deal.id}')">
+            <h3 class="font-bold text-[14px] sm:text-[15px] line-clamp-2 mb-3 hover:opacity-80 transition cursor-pointer leading-snug break-words font-heading" style="color: var(--text-main);" onclick="openDealModal('${deal.id}')">
               ${safeTitle}
             </h3>
             ${couponHtml}
           </div>
 
-          <div class="pt-2 border-t space-y-2" style="border-color: var(--border-card);">
+          <div class="pt-2.5 border-t space-y-2.5" style="border-color: var(--border-card);">
             <div class="flex items-baseline justify-between gap-2">
-              <div class="flex items-baseline flex-wrap gap-1.5 min-w-0">
+              <div class="flex items-baseline flex-wrap gap-2 min-w-0">
                 ${formatPrice(deal)}
                 ${secondaryPrice}
               </div>
               ${deal.telegram_url ? `
-                <a href="${deal.telegram_url}" target="_blank" rel="noopener noreferrer" title="Telegram" class="w-7 h-7 rounded border flex items-center justify-center active:scale-95 transition touch-manipulation flex-shrink-0 text-sky-500 hover:border-sky-500" style="background-color: var(--bg-elevated); border-color: var(--border-card);">
+                <a href="${deal.telegram_url}" target="_blank" rel="noopener noreferrer" title="Telegram" class="w-8 h-8 rounded-md border flex items-center justify-center active:scale-95 transition touch-manipulation flex-shrink-0" style="background-color: var(--bg-elevated); border-color: var(--border-card); color: var(--teal);">
                   <i class="fa-brands fa-telegram text-xs"></i>
                 </a>
               ` : ''}
             </div>
 
-            <!-- Primary Buy Button with Coupon Status -->
-            <a href="${deal.affiliate_url}" target="_blank" rel="noopener noreferrer" onclick="handleBuyClick('${deal.coupon || ''}', ${isExpired})" class="w-full ${deal.category === 'tajmi3at' ? 'bg-[#229ED9] hover:bg-[#1e8bc0]' : 'btn-ali-primary'} active:scale-[0.98] text-white font-bold text-xs sm:text-sm py-2 px-3 rounded-lg text-center flex items-center justify-center gap-1.5 transition shadow-sm touch-manipulation min-h-[40px] font-heading cursor-pointer">
-              <i class="${deal.category === 'tajmi3at' ? 'fa-brands fa-telegram' : 'fa-solid fa-cart-shopping'} text-xs"></i>
-              <span>${deal.category === 'tajmi3at' ? (currentLang === 'fr' ? 'Consulter le Pack sur Telegram 📢' : 'تصفح الفهرس على تيليجرام 📢') : I18N[currentLang].btn_buy}</span>
-              ${deal.coupon ? (isExpired ? `
-                <span class="bg-black/35 text-[9px] font-mono px-1.5 py-0.5 rounded text-zinc-300 line-through opacity-80 mr-1 inline-flex items-center gap-1">
-                  <i class="fa-solid fa-hourglass-end text-[8px] text-amber-400"></i> ${escapeHtml(deal.coupon)} (${currentLang === 'fr' ? 'expiré' : 'منتهي'})
-                </span>
-              ` : `
-                <span class="bg-black/25 text-[10px] font-mono px-1.5 py-0.5 rounded text-white mr-1 inline-flex items-center gap-1 font-bold">
-                  <i class="fa-solid fa-ticket text-[9px]"></i> ${escapeHtml(deal.coupon)}
-                </span>
-              `) : ''}
+            <!-- Primary Buy Button -->
+            <a href="${deal.affiliate_url}" target="_blank" rel="noopener noreferrer" onclick="handleBuyClick('${deal.coupon || ''}', ${isExpired})" class="w-full ${deal.category === 'tajmi3at' ? 'btn-tg-editorial' : 'btn-ali-primary'} active:scale-[0.985] text-white font-bold text-xs sm:text-[13px] py-2.5 px-3.5 rounded-lg text-center flex items-center justify-center gap-2 transition touch-manipulation min-h-[42px] font-heading cursor-pointer">
+              <span>${deal.category === 'tajmi3at' ? (currentLang === 'fr' ? 'Voir le pack sur Telegram' : 'تصفح الفهرس على تيليجرام') : I18N[currentLang].btn_buy}</span>
+              <i class="fa-solid fa-arrow-left text-[10px] rtl:inline ltr:hidden opacity-85"></i>
+              <i class="fa-solid fa-arrow-right text-[10px] ltr:inline rtl:hidden opacity-85"></i>
             </a>
           </div>
         `;
 
         grid.appendChild(card);
 
-        // In-grid Telegram Channel Hook Card (shown after 3rd deal to convert organic traffic)
+        // Editorial In-Grid Telegram Community Card (Theme-aware Light & Dark, Zero Neon Glow)
         if (idx === 2) {
           const tgCard = document.createElement('article');
-          tgCard.className = 'deal-card p-4 sm:p-5 flex flex-col justify-between border-2 rounded-2xl relative overflow-hidden shadow-lg col-span-1';
+          tgCard.className = 'deal-card p-5 flex flex-col justify-between relative overflow-hidden col-span-1';
           tgCard.style.backgroundColor = 'var(--bg-elevated)';
-          tgCard.style.borderColor = 'rgba(0, 136, 204, 0.4)';
+          tgCard.style.borderColor = 'var(--border-subtle)';
+          tgCard.style.borderTop = '3px solid var(--teal)';
           const tgTarget = currentChannel === '@francedealsdz' ? 'https://t.me/francedealsdz' : 'https://t.me/DzAliexpress0';
           const tgName = currentChannel === '@francedealsdz' ? '@francedealsdz' : '@DzAliexpress0';
           const isFr = currentLang === 'fr';
 
           tgCard.innerHTML = `
-            <div class="space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-[#229ED9]/20 text-[#229ED9] border border-[#229ED9]/35">
+            <div class="space-y-3.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 text-[11px] font-bold" style="color: var(--teal);">
                   <i class="fa-brands fa-telegram text-sm"></i>
                   <span>${isFr ? 'Canal Officiel' : 'القناة الرسمية 🇩🇿'}</span>
                 </span>
-                <span class="flex items-center gap-1 text-[10px] text-amber-400 font-bold bg-amber-500/15 px-2 py-0.5 rounded-full border border-amber-500/30">
-                  <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
-                  <span>15k+ عضو</span>
-                </span>
+                <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded" style="background-color: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border-card);">15k+</span>
               </div>
-              <div class="text-center py-1 space-y-1.5">
-                <div class="w-12 h-12 mx-auto rounded-lg bg-[#0088cc] flex items-center justify-center text-white text-xl shadow-sm">
-                  <i class="fa-brands fa-telegram"></i>
-                </div>
-                <h3 class="font-black text-sm sm:text-base text-white leading-tight font-heading">
-                  ${isFr ? 'Ne manquez plus les meilleures offres AliExpress !' : 'لا تفوّت الصفقات الخاطفة والكوبونات السرية!'}
+              <div class="space-y-2 pt-1">
+                <h3 class="font-bold text-base leading-snug font-heading" style="color: var(--text-main);">
+                  ${isFr ? 'Les meilleures offres partent en quelques minutes.' : 'أقوى الصفقات تخلص في دقائق — تابعها مباشرة في القناة.'}
                 </h3>
-                <p class="text-[11px] text-zinc-300 leading-relaxed opacity-90">
-                  ${isFr ? 'Les réductions pièces Coins et codes exclusifs expirent en quelques minutes. Rejoignez-nous pour être notifié en direct.' : 'أكثر من 80% من صفقات الـ Coins والأكواد المحدودة تنفد في دقائق وتُنشر حصرياً داخل القناة أولاً.'}
+                <p class="text-xs leading-relaxed" style="color: var(--text-muted);">
+                  ${isFr ? "Codes promos vérifiés et liens Coins jusqu'à -70%, publiés en direct sur Telegram avant tout le monde." : 'كوبونات مجربة وروابط تخفيض العملات تنزل في تيليجرام فور صدورها قبل نفاذ الكمية.'}
                 </p>
               </div>
-              <div class="space-y-1.5 text-[11px] text-zinc-200 pt-1">
-                <div class="flex items-center gap-2"><i class="fa-solid fa-bolt text-amber-400 text-xs"></i> <span>${isFr ? 'Alertes instantanées 24/7' : 'تنبيهات فورية للصفقات النادرة'}</span></div>
-                <div class="flex items-center gap-2"><i class="fa-solid fa-coins text-amber-400 text-xs"></i> <span>${isFr ? "Liens Coins jusqu'à -70%" : "روابط تخفيض عملات Coins حصرية"}</span></div>
-                <div class="flex items-center gap-2"><i class="fa-solid fa-ticket text-rose-400 text-xs"></i> <span>${isFr ? 'Codes promo testés et actifs' : 'أكواد خصم مجربة ومضمونة'}</span></div>
-              </div>
+              <ul class="space-y-1.5 text-xs pt-1" style="color: var(--text-main);">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full flex-shrink-0" style="background-color: var(--accent);"></span><span>${isFr ? 'Alertes instantanées 24/7' : 'تنبيهات فورية للصفقات القوية'}</span></li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full flex-shrink-0" style="background-color: var(--brass);"></span><span>${isFr ? "Liens Coins jusqu'à -70%" : 'روابط تخفيض العملات حتى 70%'}</span></li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full flex-shrink-0" style="background-color: var(--teal);"></span><span>${isFr ? 'Codes vérifiés et actifs' : 'أكواد خصم مجربة ومحدثة'}</span></li>
+              </ul>
             </div>
-            <div class="pt-3">
-              <a href="${tgTarget}" target="_blank" rel="noopener noreferrer" class="w-full bg-[#229ED9] hover:bg-[#1e8ec3] text-white font-extrabold text-xs sm:text-sm py-2.5 px-3 rounded-xl text-center flex items-center justify-center gap-2 shadow-md shadow-[#229ED9]/30 active:scale-95 transition touch-manipulation">
-                <i class="fa-brands fa-telegram text-base"></i>
-                <span>${isFr ? 'Rejoindre ' + tgName : 'انضم إلى ' + tgName + ' مجاناً'}</span>
-                <i class="fa-solid fa-arrow-left text-xs rtl:inline ltr:hidden"></i>
-                <i class="fa-solid fa-arrow-right text-xs ltr:inline rtl:hidden"></i>
+            <div class="pt-4">
+              <a href="${tgTarget}" target="_blank" rel="noopener noreferrer" class="w-full btn-tg-editorial text-white font-bold text-xs sm:text-[13px] py-2.5 px-3.5 rounded-lg text-center flex items-center justify-center gap-2 active:scale-95 transition touch-manipulation min-h-[42px] font-heading">
+                <i class="fa-brands fa-telegram text-sm"></i>
+                <span>${isFr ? 'Rejoindre ' + tgName : 'انضم إلى ' + tgName}</span>
               </a>
             </div>
           `;
