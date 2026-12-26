@@ -27,6 +27,7 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
     })();
   </script>
   <meta charset="UTF-8">
+  <meta name="mitgo-verification" content="8a1a3a20-79d2-4458-8d0e-d150c9e6e5b1" />
   <meta name="color-scheme" content="light dark">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
   <meta name="referrer" content="no-referrer">
