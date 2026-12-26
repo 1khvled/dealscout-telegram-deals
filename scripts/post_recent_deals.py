@@ -821,6 +821,8 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
         is_post_handled,
         record_post_published,
         record_post_handled,
+        compute_post_text_hash,
+        did_handled_post_text_change,
         record_competitor_sighting,
         is_hot_deal_repost_eligible,
         record_hot_deal_repost,
@@ -926,13 +928,20 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
 
                 current_max_id = max(b_id for b_id, _ in block_items)
 
-                # Process posts starting from 8:00 AM kickoff, filtering out already published/handled
-                new_blocks = [
-                    (b_id, b) for b_id, b in block_items
-                    if b_id >= start_target_id
-                    and not is_post_already_published(ch, b_id)
-                    and (not is_post_handled(ch, b_id) or f"{clean_ch}:{b_id}" in needs_repost_keys)
-                ]
+                # Process posts starting from 8:00 AM kickoff, filtering out already published/handled.
+                # Also automatically re-evaluate skipped posts if the source channel later edited them.
+                new_blocks = []
+                for b_id, b in block_items:
+                    if b_id < start_target_id or is_post_already_published(ch, b_id):
+                        continue
+                    if not is_post_handled(ch, b_id) or f"{clean_ch}:{b_id}" in needs_repost_keys:
+                        new_blocks.append((b_id, b))
+                    else:
+                        td_chk = find_message_text_div(b)
+                        raw_chk = extract_telegram_html_text(td_chk) if td_chk else ""
+                        if did_handled_post_text_change(ch, b_id, raw_chk):
+                            print(f"  [EDITED POST RECHECK] @{ch} #{b_id} text changed since last skip — re-evaluating.")
+                            new_blocks.append((b_id, b))
 
                 # Pre-filter for message freshness (< 18h) and auto-mark ancient stale posts as handled
                 fresh_blocks = []
@@ -977,9 +986,23 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                         break
 
                     text_div = find_message_text_div(block)
+                    time_el_early = block.find("time")
+                    msg_dt_early = None
+                    if time_el_early and time_el_early.get("datetime"):
+                        try:
+                            msg_dt_early = datetime.fromisoformat(time_el_early["datetime"].replace("Z", "+00:00"))
+                        except Exception:
+                            pass
                     if not text_div:
+                        is_very_fresh_draft = (
+                            msg_dt_early is not None
+                            and (datetime.now(timezone.utc) - msg_dt_early).total_seconds() < 300
+                        )
+                        if is_very_fresh_draft:
+                            print(f"  [DRAFT GRACE] @{ch} #{msg_id} has no caption yet (<5m old) — deferring to next cycle.")
+                            continue
                         max_processed_id = max(max_processed_id, msg_id)
-                        record_post_handled(ch, msg_id)
+                        record_post_handled(ch, msg_id, text_hash=compute_post_text_hash(""))
                         continue
 
                     # Extract source post photo if present (competitor's coupon banner)
@@ -1018,10 +1041,20 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                         continue
 
                     # 3. Smart spam filtering
+                    raw_text_hash = compute_post_text_hash(raw_text)
                     is_spam, spam_reason = is_spam_or_non_deal(raw_text)
                     if is_spam:
+                        is_short_draft = (
+                            "too short or empty" in (spam_reason or "").lower()
+                            and msg_dt is not None
+                            and (datetime.now(timezone.utc) - msg_dt).total_seconds() < 300
+                        )
+                        if is_short_draft:
+                            print(f"  [DRAFT GRACE] @{ch} #{msg_id} text too short (<5m old) — deferring to next cycle.")
+                            continue
+                        print(f"  [SPAM/NON-DEAL SKIPPED] @{ch} #{msg_id}: {spam_reason}")
                         max_processed_id = max(max_processed_id, msg_id)
-                        record_post_handled(ch, msg_id)
+                        record_post_handled(ch, msg_id, text_hash=raw_text_hash)
                         continue
 
                     # 3.5. One dynamic coupon mechanism for all monitored channels:
@@ -1127,7 +1160,7 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                             print(f"  [TRANSIENT EXTRACTION FAILURE] Post #{msg_id} has AliExpress link but extraction was incomplete. Leaving for retry.")
                             continue
                         max_processed_id = max(max_processed_id, msg_id)
-                        record_post_handled(ch, msg_id)
+                        record_post_handled(ch, msg_id, text_hash=raw_text_hash)
                         continue
 
                     # 4.5. Detect rare France drops on Arabic channels (e.g. they type "عروض ففرنسا", "خاص بفرنسا", etc.)

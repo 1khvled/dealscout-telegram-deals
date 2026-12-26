@@ -1071,8 +1071,32 @@ def is_affiliate_exclusive_deal(text: str, title: Optional[str] = None) -> Tuple
     has_coupon_mention = any(ind in lower_text for ind in coupon_indicators)
 
     if has_coupon_mention:
-        # Find all alphanumeric tokens in the message that could be competitor codes
-        tokens = re.findall(r'[A-Za-z0-9_-]{4,25}', norm)
+        # Strip Telegram/web URLs, @handles, and channel/bot signature lines before
+        # scanning for competitor-branded coupon codes so footer links like
+        # https://t.me/ECKSDEAL or https://t.me/ECKSdealsbot are never mistaken for
+        # exclusive promo codes on posts that only mention a clickable store voucher.
+        cleaned_lines = []
+        footer_markers = (
+            "قناة التيليغرام",
+            "قناة التلغرام",
+            "قناة التليجرام",
+            "بوت لتخفيض",
+            "البوت لتخفيض",
+            "بوت النقاط",
+            "بوت العملات",
+            "للمزيد من العروض",
+        )
+        for line in norm.splitlines():
+            if any(marker in line for marker in footer_markers):
+                continue
+            cleaned_lines.append(line)
+        scan_text = "\n".join(cleaned_lines)
+        scan_text = re.sub(r'https?://\S+', ' ', scan_text, flags=re.IGNORECASE)
+        scan_text = re.sub(r'\b(?:t\.me|telegram\.me)/\S+', ' ', scan_text, flags=re.IGNORECASE)
+        scan_text = re.sub(r'@[A-Za-z0-9_]{3,}', ' ', scan_text)
+
+        # Find all alphanumeric tokens in the message body that could be competitor codes
+        tokens = re.findall(r'[A-Za-z0-9_-]{4,25}', scan_text)
         competitor_codes = [t for t in tokens if is_competitor_branded_code(t)]
 
         if competitor_codes:

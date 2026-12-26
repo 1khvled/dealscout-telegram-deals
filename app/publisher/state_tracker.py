@@ -10,6 +10,7 @@ import os
 import json
 import time
 import re
+import hashlib
 from datetime import datetime, timezone, timedelta
 from typing import Set, List, Dict, Tuple, Optional, Any
 import httpx
@@ -82,25 +83,58 @@ def is_post_already_published(channel_username: str, message_id: int) -> bool:
     seen_posts = state.get("published_post_keys", [])
     return post_key in seen_posts
 
+def compute_post_text_hash(raw_text: str) -> str:
+    """Stable short hash of normalized post text to detect subsequent Telegram edits."""
+    normalized = re.sub(r"\s+", " ", (raw_text or "").strip())
+    return hashlib.md5(normalized.encode("utf-8", errors="ignore")).hexdigest()[:12]
+
 def is_post_handled(channel_username: str, message_id: int) -> bool:
     """Checks whether a source post was marked as handled/skipped."""
     state = load_persistent_state()
     post_key = get_post_key(channel_username, message_id)
     return post_key in state.get("handled_post_keys", [])
 
-def record_post_handled(channel_username: str, message_id: int):
+def did_handled_post_text_change(channel_username: str, message_id: int, raw_text: str) -> bool:
     """
-    Marks a source post ID as handled (e.g. skipped due to duplicate, spam, or category filter)
-    so it won't be re-processed every cycle, without recording it as published on @DzAliexpress0.
+    Returns True if a previously handled (unpublished) post has a recorded text hash
+    that differs from its current text (i.e. the source channel edited the post).
+    Posts handled before hash tracking existed return False to avoid re-scanning old history.
     """
     state = load_persistent_state()
     post_key = get_post_key(channel_username, message_id)
+    if post_key in state.get("published_post_keys", []):
+        return False
+    hashes = state.get("handled_post_hashes", {})
+    if post_key not in hashes:
+        return False
+    return hashes[post_key] != compute_post_text_hash(raw_text)
+
+def record_post_handled(channel_username: str, message_id: int, text_hash: Optional[str] = None):
+    """
+    Marks a source post ID as handled (e.g. skipped due to duplicate, spam, or category filter)
+    so it won't be re-processed every cycle, without recording it as published on @DzAliexpress0.
+    Optionally stores a text hash so later Telegram edits to the skipped post trigger one re-evaluation.
+    """
+    state = load_persistent_state()
+    post_key = get_post_key(channel_username, message_id)
+    changed = False
     if "handled_post_keys" not in state:
         state["handled_post_keys"] = []
     if post_key not in state["handled_post_keys"]:
         state["handled_post_keys"].append(post_key)
         if len(state["handled_post_keys"]) > 1000:
             state["handled_post_keys"] = state["handled_post_keys"][-1000:]
+        changed = True
+    if text_hash is not None:
+        hashes = state.setdefault("handled_post_hashes", {})
+        if hashes.get(post_key) != text_hash:
+            hashes[post_key] = text_hash
+            # Keep hash table aligned with tracked handled keys
+            active_keys = set(state["handled_post_keys"])
+            if len(hashes) > 1200:
+                state["handled_post_hashes"] = {k: v for k, v in hashes.items() if k in active_keys}
+            changed = True
+    if changed:
         save_persistent_state(state)
 
 def record_post_published(

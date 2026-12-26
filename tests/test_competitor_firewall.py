@@ -129,3 +129,66 @@ HAYLOU Faro
     is_spam, _ = is_spam_or_non_deal(public_post)
     assert is_spam is False
 
+
+def test_ecksdeal_footer_links_do_not_trigger_competitor_coupon_rejection():
+    """Footer channel/bot URLs like t.me/ECKSDEAL or t.me/ECKSdealsbot must NEVER be
+    mistaken for competitor affiliate coupon codes on deals with clickable store vouchers."""
+    from app.aliexpress.parser import is_affiliate_exclusive_deal, is_spam_or_non_deal
+
+    ecks_store_voucher_post = """❗️لا تنسى تحويل دولة التطبيق الى كندا 🇨🇦
+
+تخفيض لـــ  : رام Adata XPG GAMMIX D35 2x8GB 3200MHZ CL16
+
+السعــــر💲 : $ 77.79 تحتاج الى عملات
+
+🎟 كوبون: قسيمة المتجر 1$
+
+الرابـــــط 🔗: https://s.click.aliexpress.com/e/_c4MAAzzR
+رابط آخر : https://s.click.aliexpress.com/e/_c3bwlhov
+
+البوت لتخفيض الاسعار 🤖 : https://t.me/ECKSdealsbot
+
+قناة التيليغرام للمزيد من العروض :  https://t.me/ECKSDEAL
+"""
+    is_aff, reason = is_affiliate_exclusive_deal(ecks_store_voucher_post)
+    assert is_aff is False, f"Unexpectedly flagged footer links as competitor coupon: {reason}"
+
+    is_spam, spam_reason = is_spam_or_non_deal(ecks_store_voucher_post)
+    assert is_spam is False, f"Unexpectedly flagged as spam: {spam_reason}"
+
+    # Real competitor-branded coupon in the body (e.g. 'كوبون 5%- : ECKS') MUST still be rejected
+    real_ecks_exclusive = """🔥 عرض محدود من ATK Gear!
+🔗 رابط الموقع : https://www.atk.store/?ref=ECKS
+🎟 كوبون 5%- على كل المنتجات : ECKS
+قناة التيليغرام : https://t.me/ECKSDEAL
+"""
+    is_aff_real, _ = is_affiliate_exclusive_deal(real_ecks_exclusive)
+    assert is_aff_real is True
+
+
+def test_edited_post_text_change_recheck(tmp_path, monkeypatch):
+    """When a previously skipped (unpublished) post is edited by the source channel,
+    did_handled_post_text_change returns True so the next cycle re-evaluates it."""
+    from app.publisher import state_tracker
+
+    fake_state = tmp_path / "published_state.json"
+    monkeypatch.setattr(state_tracker, "STATE_FILE_PATH", str(fake_state))
+
+    # 1. Mark skipped with initial text hash
+    h1 = state_tracker.compute_post_text_hash("draft text without code")
+    state_tracker.record_post_handled("ECKSDEAL", 6281, text_hash=h1)
+    assert state_tracker.is_post_handled("ECKSDEAL", 6281) is True
+    assert state_tracker.did_handled_post_text_change("ECKSDEAL", 6281, "draft text without code") is False
+
+    # 2. Source channel edits the post -> hash changes -> re-evaluate!
+    assert state_tracker.did_handled_post_text_change("ECKSDEAL", 6281, "updated deal with LPZH0P6KCEF9") is True
+
+    # 3. Legacy handled post (without hash) must NOT trigger spurious re-checks
+    state_tracker.record_post_handled("ECKSDEAL", 6000)
+    assert state_tracker.did_handled_post_text_change("ECKSDEAL", 6000, "old post") is False
+
+    # 4. Once published, edits must NOT re-trigger publishing
+    state_tracker.record_post_published("ECKSDEAL", 6281, product_id="1005013574390301", title="ADATA RAM")
+    assert state_tracker.did_handled_post_text_change("ECKSDEAL", 6281, "edited again") is False
+
+
