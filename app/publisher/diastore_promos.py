@@ -3,7 +3,7 @@ DiaStore (@DiaSTORE1BOT) Periodic Channel Marketing Module
 Automatically rotates clean, high-converting Algerian Arabic promo posts for
 DiaStore (220+ instant-delivery digital subscriptions: MS Office 365, LinkedIn Career,
 Duolingo, Surfshark/ExpressVPN/Proton VPN, Notion Plus, ChatGPT, Canva, Spotify, etc.)
-with BaridiMob, Edahabia/CIB, and USDT payment support.
+with BaridiMob and USDT payment support.
 
 Runs gently "from time to time" (default: once every 36 hours, plus live-feed anti-spam guard).
 """
@@ -57,7 +57,7 @@ DIASTORE_VARIANTS = [
 - Surfshark / Proton / ExpressVPN — ابتداءً من 1.94$
 - Notion Plus (سنة) — 2.93$ و +220 اشتراك آخر
 
-الدفع بـ BaridiMob، الذهبية/CIB ولا USDT والتسليم فوري 24/7.
+الدفع بـ BaridiMob ولا USDT والتسليم فوري 24/7.
 
 البوت: @DiaSTORE1BOT""",
     },
@@ -71,7 +71,7 @@ DIASTORE_VARIANTS = [
 في بوت <b>DiaStore</b> تلقى كلش جاهز وبتسليم فوري:
 Office 365 سنة كاملة، Google Gemini، LinkedIn Career، Notion Plus، Duolingo، Canva وCapCut.
 
-تشحن بـ BaridiMob ولا الذهبية (CIB) ولا USDT وتستلم طلبك في ثواني.
+تشحن بـ BaridiMob ولا USDT وتستلم طلبك في ثواني.
 
 البوت: @DiaSTORE1BOT""",
     },
@@ -86,7 +86,7 @@ Office 365 سنة كاملة، Google Gemini، LinkedIn Career، Notion Plus، D
 - ExpressVPN — 2.03$
 - Proton VPN Plus (10 أجهزة) — 2.25$
 
-تسليم فوري بعد الدفع مباشرة عبر BaridiMob أو الذهبية أو USDT.
+تسليم فوري بعد الدفع مباشرة عبر BaridiMob أو USDT.
 
 البوت: @DiaSTORE1BOT""",
     },
@@ -99,7 +99,7 @@ Office 365 سنة كاملة، Google Gemini، LinkedIn Career، Notion Plus، D
 
 Google Gemini، ChatGPT، Office 365، LinkedIn، Notion، Spotify، Duolingo وVPNs بأسعار الجملة داخل بوت واحد.
 
-الدفع بـ BaridiMob، الذهبية/CIB ولا USDT.
+الدفع بـ BaridiMob ولا USDT.
 
 افتح البوت: @DiaSTORE1BOT""",
     },

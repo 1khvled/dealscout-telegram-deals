@@ -292,7 +292,6 @@ def build_html(logo_b64: str) -> str:
       <div class="pay-row">
         <span class="pay-pill live">تسليم فوري 24/7</span>
         <span class="pay-pill">BaridiMob</span>
-        <span class="pay-pill">الذهبية / CIB</span>
         <span class="pay-pill">USDT</span>
       </div>
 
