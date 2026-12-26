@@ -2320,7 +2320,7 @@
     "1005007543694300": 1796319136.7725945,
     "1005013293717224": 1796320207.9623303,
     "1005012913883306": 1796320594.7987163,
-    "1005013574390301": 1798248125.3623548,
+    "1005013574390301": 1798283834.4440415,
     "TAJMI3AT_lodydeals_47150": 1796322905.8620884,
     "TAJMI3AT_aniscoupons_36401": 1796323656.8462315,
     "TAJMI3AT_lodydeals_47161": 1796326691.1521914,
@@ -4076,7 +4076,8 @@
     "Anker 100W Max USB C",
     "تخفيض لـ WALRAM M.2 NVMe SSD 512GB",
     "🎟️ كوبون 2/18$ : BDQT02",
-    "Outdoor Inflatable Mat"
+    "Outdoor Inflatable Mat",
+    "ADATA XPG 8GB×2 3200MHZ"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5720,10 +5721,10 @@
     "Anker 100W Max USB C": 1798062436.7062519,
     "تخفيض لـ WALRAM M.2 NVMe SSD 512GB": 1798062609.980431,
     "🎟️ كوبون 2/18$ : BDQT02": 1798105816.498409,
-    "Outdoor Inflatable Mat": 1798116976.374588
+    "Outdoor Inflatable Mat": 1798116976.374588,
+    "ADATA XPG 8GB×2 3200MHZ": 1798283834.4440415
   },
   "published_post_keys": [
-    "aniscoupons:36020",
     "zedstoreonline:40985",
     "aniscoupons:36021",
     "zedstoreonline:40986",
@@ -6722,11 +6723,12 @@
     "lodydeals:47369",
     "zedstoreonline:41683",
     "aniscoupons:36863",
-    "ecksdeal:6281"
+    "ecksdeal:6281",
+    "aniscoupons:36864"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798248125.3623548,
+  "last_run_time": 1798283834.4440415,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6281,
@@ -6757,8 +6759,8 @@
       "last_check_time": 1798200844.6498702
     },
     "aniscoupons": {
-      "last_message_id": 36863,
-      "last_check_time": 1798247287.9058695
+      "last_message_id": 36864,
+      "last_check_time": 1798283836.6021335
     },
     "bnddeals": {
       "last_message_id": 51585,
@@ -7705,7 +7707,7 @@
     "1005007543694300": 51.2,
     "1005013293717224": 16.54,
     "1005012913883306": 31.7,
-    "1005013574390301": 77.79,
+    "1005013574390301": 77.7,
     "1005013523117156": 491.0,
     "1005013648832571": 57.16,
     "1005013410659120": 23.54,
@@ -50822,6 +50824,16 @@
       "price": 77.79,
       "timestamp": 1798248125.3623548,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36864": {
+      "channel_msg_id": 5342,
+      "product_id": "1005013574390301",
+      "title": "ADATA XPG 8GB×2 3200MHZ",
+      "channel": "aniscoupons",
+      "source_msg_id": 36864,
+      "price": 77.7,
+      "timestamp": 1798283834.4440415,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50830,17 +50842,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798247289.0614898,
+    "last_deal_post_time": 1798283838.266153,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798283656.772709,
+    "last_sweep_time": 1798283842.603911,
     "last_sweep_times": {
-      "algeria": 1798283651.3666198,
-      "france": 1798283656.772709
+      "algeria": 1798283838.1910071,
+      "france": 1798283842.603911
     },
     "last_deal_post_times": {
-      "algeria": 1798247289.0614898
+      "algeria": 1798283838.266153
     }
   },
   "last_coin_reminder_time": 1798127588.109219,
@@ -51950,7 +51962,7 @@
     "1005007543694300": "ecksdeal",
     "1005013293717224": "ecksdeal",
     "1005012913883306": "aniscoupons",
-    "1005013574390301": "ecksdeal",
+    "1005013574390301": "aniscoupons",
     "TAJMI3AT_lodydeals_47150": "lodydeals",
     "TAJMI3AT_aniscoupons_36401": "aniscoupons",
     "TAJMI3AT_lodydeals_47161": "lodydeals",
@@ -53704,7 +53716,8 @@
     "Anker 100W Max USB C": "lodydeals",
     "تخفيض لـ WALRAM M.2 NVMe SSD 512GB": "lodydeals",
     "🎟️ كوبون 2/18$ : BDQT02": "aniscoupons",
-    "Outdoor Inflatable Mat": "lodydeals"
+    "Outdoor Inflatable Mat": "lodydeals",
+    "ADATA XPG 8GB×2 3200MHZ": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -56120,6 +56133,13 @@
         "channel": "aniscoupons",
         "ts": 1798247281.6596067,
         "price": 2.2
+      }
+    ],
+    "1005013574390301": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798283830.3016393,
+        "price": 77.7
       }
     ]
   },
