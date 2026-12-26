@@ -319,6 +319,162 @@ const sendPhoto = (env, chatId, photo, caption, markup, deadline, replyTo) =>
     deadline
   );
 
+const ADMITAD_API = "https://api.admitad.com";
+const ADMITAD_SCOPES =
+  "websites advcampaigns advcampaigns_for_website deeplink_generator private_data_balance";
+const SHEIN_DOMAIN_SUFFIXES = [
+  "shein.com",
+  "shein.fr",
+  "shein.eu",
+  "shein.es",
+  "shein.de",
+  "shein.it",
+  "shein.co.uk",
+  "shein.sa",
+  "shein.com.mx",
+  "shein.com.au",
+  "shein.se",
+  "shein.pl",
+  "shein.nl",
+  "shein.com.br",
+  "shein.tw",
+  "sheingsp.com",
+  "shein.top",
+];
+
+let admitadTokenCache = { token: null, expMs: 0 };
+
+function isSheinUrl(raw) {
+  if (!raw) return false;
+  try {
+    const s = String(raw).trim();
+    const u = new URL(/^https?:\/\//i.test(s) ? s : `https://${s}`);
+    const host = u.hostname.toLowerCase().replace(/\.$/, "");
+    return SHEIN_DOMAIN_SUFFIXES.some((d) => host === d || host.endsWith(`.${d}`));
+  } catch (_) {
+    return false;
+  }
+}
+
+function cleanSheinUrl(raw) {
+  try {
+    const s = String(raw).trim();
+    const u = new URL(/^https?:\/\//i.test(s) ? s : `https://${s}`);
+    const keep = new Set(["goods_id", "sku", "id", "src_identifier"]);
+    const kept = new URLSearchParams();
+    for (const [k, v] of u.searchParams.entries()) {
+      if (keep.has(k.toLowerCase()) && v) kept.set(k, v);
+    }
+    const qs = kept.toString();
+    return `${u.protocol}//${u.host}${u.pathname}${qs ? `?${qs}` : ""}`;
+  } catch (_) {
+    return String(raw).split("#")[0];
+  }
+}
+
+async function resolveSheinUrl(text, deadline) {
+  const urls = extractUrls(text);
+  const candidate = urls.find((u) => isSheinUrl(u));
+  if (!candidate) return null;
+
+  const lower = candidate.toLowerCase();
+  if (/onelink|api-shein|shein\.top|sheingsp/.test(lower)) {
+    let cur = candidate;
+    for (let hop = 0; hop < 4; hop++) {
+      if (Date.now() > deadline) break;
+      try {
+        const res = await fetch(cur, {
+          redirect: "manual",
+          headers: { "user-agent": UA },
+          signal: AbortSignal.timeout(Math.min(4000, remaining(deadline))),
+        });
+        const loc = res.headers.get("location");
+        if (!loc) break;
+        const next = new URL(loc, cur).toString();
+        cur = next;
+        if (isSheinUrl(next) && !/onelink|api-shein|shein\.top|sheingsp/.test(next.toLowerCase())) {
+          return cleanSheinUrl(next);
+        }
+      } catch (_) {
+        break;
+      }
+    }
+    if (isSheinUrl(cur)) return cleanSheinUrl(cur);
+  }
+  return cleanSheinUrl(candidate);
+}
+
+async function getAdmitadToken(env, deadline) {
+  if (admitadTokenCache.token && Date.now() < admitadTokenCache.expMs - 60000) {
+    return admitadTokenCache.token;
+  }
+  const cid = env.ADMITAD_CLIENT_ID;
+  const csec = env.ADMITAD_CLIENT_SECRET;
+  if (!cid || !csec) return null;
+
+  const basic = btoa(`${cid}:${csec}`);
+  const body = new URLSearchParams({
+    grant_type: "client_credentials",
+    client_id: cid,
+    scope: ADMITAD_SCOPES,
+  });
+  const res = await fetch(`${ADMITAD_API}/token/`, {
+    method: "POST",
+    headers: {
+      Authorization: `Basic ${basic}`,
+      "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+    },
+    body: body.toString(),
+    signal: AbortSignal.timeout(Math.min(6000, remaining(deadline))),
+  });
+  if (!res.ok) return null;
+  const data = await res.json();
+  if (!data || !data.access_token) return null;
+  const ttlSec = Math.max(60, parseInt(data.expires_in || 3600, 10));
+  admitadTokenCache = {
+    token: data.access_token,
+    expMs: Date.now() + ttlSec * 1000,
+  };
+  return data.access_token;
+}
+
+async function generateSheinAdmitadLink(sheinUrl, env, deadline) {
+  const token = await getAdmitadToken(env, deadline);
+  if (!token) return { ok: false, reason: "no_credentials" };
+
+  const wId = String(env.ADMITAD_WEBSITE_ID || "3024533");
+  const campRes = await fetch(
+    `${ADMITAD_API}/advcampaigns/website/${wId}/?connection_status=active&limit=200`,
+    {
+      headers: { Authorization: `Bearer ${token}` },
+      signal: AbortSignal.timeout(Math.min(6000, remaining(deadline))),
+    }
+  );
+  if (!campRes.ok) return { ok: false, reason: `camp_http_${campRes.status}` };
+  const campJson = await campRes.json();
+  const list = Array.isArray(campJson && campJson.results) ? campJson.results : [];
+  const sheinCamp = list.find(
+    (c) =>
+      String(c.name || "").toLowerCase().includes("shein") ||
+      String(c.site_url || "").toLowerCase().includes("shein")
+  );
+  if (!sheinCamp || !sheinCamp.id) return { ok: false, reason: "not_connected" };
+
+  const dlUrl =
+    `${ADMITAD_API}/deeplink/${wId}/advcampaign/${sheinCamp.id}/` +
+    `?ulp=${encodeURIComponent(sheinUrl)}&subid=alilo07bot_shein`;
+  const dlRes = await fetch(dlUrl, {
+    headers: { Authorization: `Bearer ${token}` },
+    signal: AbortSignal.timeout(Math.min(6000, remaining(deadline))),
+  });
+  if (!dlRes.ok) return { ok: false, reason: `dl_http_${dlRes.status}` };
+  const dlJson = await dlRes.json();
+  const first = Array.isArray(dlJson) ? dlJson[0] : dlJson && dlJson.link;
+  const link = typeof first === "string" ? first : first && first.link;
+  if (!link) return { ok: false, reason: "empty_link" };
+  return { ok: true, link };
+}
+
 /* ------------------------------------------------------------------ */
 /* Link parsing                                                        */
 /* ------------------------------------------------------------------ */
@@ -1379,6 +1535,76 @@ async function handleMessage(message, env, deadline) {
       deadline
     );
     return { handled: "post", pid, ok: pub.ok };
+  }
+
+  /* ---------------- private: SHEIN link flow ---------------- */
+
+  const sheinUrl = await resolveSheinUrl(text, deadline);
+  if (sheinUrl) {
+    const limit = checkRateLimit(userId, env);
+    if (limit.limited) {
+      const waitMin = Math.floor(limit.waitMs / 60000) + 1;
+      await sendMsg(
+        env,
+        chatId,
+        `⏳ <b>وصلت للحد الأقصى للطلبات (20 رابط في الساعة).</b> استنى حوالي <b>${waitMin} دقيقة</b> وجرّب مرة أخرى.`,
+        null,
+        deadline
+      );
+      return { handled: "shein_rate_limited" };
+    }
+
+    await tg(env, "sendChatAction", { chat_id: chatId, action: "typing" }, deadline);
+    const out = await generateSheinAdmitadLink(sheinUrl, env, deadline);
+
+    if (!out.ok) {
+      const notConnected =
+        out.reason === "not_connected" || out.reason === "no_credentials";
+      let msg;
+      if (isAdmin(userId, env) && notConnected) {
+        msg =
+          `⏳ <b>روابط SHEIN مازال ما تفعلتش في حساب Admitad.</b>\n\n` +
+          `باش تتفعل أوتوماتيكياً، ادخل لحسابك في Admitad وربط مساحة الإعلانات بحملة ` +
+          `<b>SHEIN Many GEOs</b> (ID: <code>15855</code>).`;
+      } else if (lang === "fr") {
+        msg =
+          `⏳ <b>Les liens SHEIN sont en cours d'activation sur le bot.</b>\n\n` +
+          `En attendant, envoyez n'importe quel lien AliExpress pour obtenir vos réductions Coins !`;
+      } else {
+        msg =
+          `⏳ <b>روابط SHEIN راهي قيد التفعيل حالياً في البوت.</b>\n\n` +
+          `في هاد الوقت، تقدر تبعث أي رابط من AliExpress باش تخرجلك أقصى نسبة تخفيض بالعملات!`;
+      }
+      await sendMsg(env, chatId, msg, null, deadline);
+      return { handled: "shein_pending", reason: out.reason };
+    }
+
+    const msg =
+      lang === "fr"
+        ? `🛍️ <b>Votre lien SHEIN est prêt !</b>\n\n` +
+          `🔗 <a href="${out.link}">Ouvrir le produit sur SHEIN</a>\n\n` +
+          `📢 Rejoignez @francedealsdz pour plus de bons plans !`
+        : `🛍️ <b>رابط الشراء من SHEIN جاهز!</b>\n\n` +
+          `🔗 <a href="${out.link}">اضغط هنا للشراء من SHEIN</a>\n\n` +
+          `📢 للمزيد من العروض اليومية: @DzAliexpress0`;
+
+    const markup =
+      lang === "fr"
+        ? {
+            inline_keyboard: [
+              [{ text: "🛍️ Ouvrir sur SHEIN", url: out.link }],
+              [{ text: "🇫🇷 Bons Plans France", url: CH_FR }],
+            ],
+          }
+        : {
+            inline_keyboard: [
+              [{ text: "🛍️ افتح المنتج في SHEIN", url: out.link }],
+              [{ text: "📢 قناة العروض @DzAliexpress0", url: CH_DZ }],
+            ],
+          };
+
+    await sendMsg(env, chatId, msg, markup, deadline);
+    return { handled: "shein_deal", ok: true };
   }
 
   /* ---------------- private: the link flow ---------------- */
