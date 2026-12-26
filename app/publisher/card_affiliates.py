@@ -35,6 +35,12 @@ REDOTPAY_IMG = ASSETS_DIR / "redotpay-card-promo.jpg"
 BINANCE_IMG = ASSETS_DIR / "binance-p2p-promo.jpg"
 OKX_IMG = ASSETS_DIR / "okx-card-promo.jpg"
 
+# Dedicated French editorial banners for @francedealsdz
+BYBIT_IMG_FR = ASSETS_DIR / "bybit-card-promo-fr.jpg"
+REDOTPAY_IMG_FR = ASSETS_DIR / "redotpay-card-promo-fr.jpg"
+BINANCE_IMG_FR = ASSETS_DIR / "binance-p2p-promo-fr.jpg"
+OKX_IMG_FR = ASSETS_DIR / "okx-card-promo-fr.jpg"
+
 # Partner Referral URLs & Codes
 BYBIT_CODE = "L9LLRP5"
 BYBIT_URL = f"https://www.bybit.com/invite?ref={BYBIT_CODE}&medium=referral&utm_campaign=evergreen&share_to=Telegram"
@@ -141,7 +147,7 @@ FR_VARIANTS = [
     {
         "id": "fr_bybit_card_cashback",
         "title": "Carte Bybit Cashback & 0€ Frais (France)",
-        "image_path": str(BYBIT_IMG) if BYBIT_IMG.exists() else None,
+        "image_path": str(BYBIT_IMG_FR) if BYBIT_IMG_FR.exists() else None,
         "cta_text": "💳 Commander ma carte Bybit gratuite",
         "cta_url": BYBIT_URL,
         "caption": """💳 <b>Carte Bybit 100% Gratuite — 0€ de frais & Cashback sur AliExpress 🇪🇺</b>
@@ -157,7 +163,7 @@ Code parrainage : <code>L9LLRP5</code>
     {
         "id": "fr_redotpay_visa",
         "title": "Carte Visa RedotPay 5$ Offerts (France)",
-        "image_path": str(REDOTPAY_IMG) if REDOTPAY_IMG.exists() else None,
+        "image_path": str(REDOTPAY_IMG_FR) if REDOTPAY_IMG_FR.exists() else None,
         "cta_text": "🎁 Activer ma carte (+5$ offerts)",
         "cta_url": REDOTPAY_URL,
         "caption": """💳 <b>Carte Visa RedotPay — 5$ offerts à l'ouverture</b>
@@ -173,7 +179,7 @@ Inscrivez-vous avec le code <code>djbt3</code> pour recevoir les 5$ de bienvenue
     {
         "id": "fr_binance_invest_crypto_stocks",
         "title": "Binance Invest Crypto, Stocks & P2P (France)",
-        "image_path": str(BINANCE_IMG) if BINANCE_IMG.exists() else None,
+        "image_path": str(BINANCE_IMG_FR) if BINANCE_IMG_FR.exists() else None,
         "cta_text": "🔗 Créer un compte Binance",
         "cta_url": BINANCE_URL,
         "caption": """🚀 <b>Binance Europe — Dépôts SEPA 0€ & P2P 🇪🇺</b>
@@ -189,7 +195,7 @@ Code parrainage : <code>GRO_28502_3WGQR</code>
     {
         "id": "fr_okx_card",
         "title": "Carte OKX Mastercard Europe (0€ frais & Cashback)",
-        "image_path": str(OKX_IMG) if OKX_IMG.exists() else None,
+        "image_path": str(OKX_IMG_FR) if OKX_IMG_FR.exists() else None,
         "cta_text": "💳 Ouvrir OKX Card",
         "cta_url": OKX_URL,
         "caption": """💳 <b>Carte OKX Mastercard — 0€ de frais & jusqu'à 10% de Cashback 🇪🇺</b>
