@@ -76,6 +76,7 @@ class Settings(BaseSettings):
     ADMITAD_CLIENT_SECRET: Optional[str] = None
     ADMITAD_WEBSITE_ID: Optional[int] = None
     ADMITAD_CAMPAIGN_ID: Optional[int] = None
+    ADMITAD_SHEIN_CAMPAIGN_ID: Optional[int] = 15855
     ADMITAD_SCOPES: str = "websites advcampaigns advcampaigns_for_website deeplink_generator private_data_balance"
 
     # AI Provider
@@ -97,6 +98,7 @@ class Settings(BaseSettings):
         "ADMIN_USER_ID",
         "ADMITAD_WEBSITE_ID",
         "ADMITAD_CAMPAIGN_ID",
+        "ADMITAD_SHEIN_CAMPAIGN_ID",
         mode="before"
     )
     @classmethod

@@ -566,6 +566,91 @@ async def resolve_any_ali_link(text: str) -> Optional[str]:
 
     return _extract_id(text)
 
+
+async def resolve_shein_url(text: str) -> Optional[str]:
+    """Extracts and resolves any SHEIN product/share URL (including onelink/shortlinks)."""
+    from app.aliexpress.admitad import is_shein_url, clean_shein_url
+
+    urls = extract_urls(text)
+    shein_candidates = [u for u in urls if is_shein_url(u)]
+    if not shein_candidates:
+        return None
+
+    raw_url = shein_candidates[0]
+    lower = raw_url.lower()
+    if any(tok in lower for tok in ("onelink", "api-shein", "shein.top", "sheingsp")):
+        headers = {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+        }
+        try:
+            async with httpx.AsyncClient(timeout=6.0, follow_redirects=True) as client:
+                resp = await client.get(raw_url, headers=headers)
+                final_url = str(resp.url)
+                if is_shein_url(final_url):
+                    return clean_shein_url(final_url)
+        except Exception:
+            pass
+    return clean_shein_url(raw_url)
+
+
+async def generate_shein_affiliate_response(
+    shein_url: str,
+    lang: str = "ar",
+    is_user_admin: bool = False,
+) -> Dict[str, Any]:
+    """Builds a Telegram reply for a SHEIN link using Admitad deeplink generation."""
+    from app.aliexpress.admitad import AdmitadError, generate_admitad_shein_deeplink
+
+    try:
+        aff_link = await generate_admitad_shein_deeplink(shein_url, subid="coinbot_shein")
+    except AdmitadError as exc:
+        err_low = str(exc).lower()
+        not_connected = "not connected" in err_low or "not found" in err_low or "credentials" in err_low
+        if is_user_admin and not_connected:
+            msg = (
+                "⏳ <b>روابط SHEIN مازال ما تفعلتش في حساب Admitad.</b>\n\n"
+                "باش تتفعل أوتوماتيكياً، ادخل لحسابك في Admitad وربط مساحة الإعلانات بحملة "
+                "<b>SHEIN Many GEOs</b> (ID: <code>15855</code>)."
+            )
+        elif lang == "fr":
+            msg = (
+                "⏳ <b>Les liens SHEIN sont en cours d'activation sur le bot.</b>\n\n"
+                "En attendant, envoyez n'importe quel lien AliExpress pour obtenir vos réductions Coins !"
+            )
+        else:
+            msg = (
+                "⏳ <b>روابط SHEIN راهي قيد التفعيل حالياً في البوت.</b>\n\n"
+                "في هاد الوقت، تقدر تبعث أي رابط من AliExpress باش تخرجلك أقصى نسبة تخفيض بالعملات!"
+            )
+        return {"text": msg, "reply_markup": None}
+
+    if lang == "fr":
+        msg = (
+            "🛍️ <b>Votre lien SHEIN est prêt !</b>\n\n"
+            f'🔗 <a href="{aff_link}">Ouvrir le produit sur SHEIN</a>\n\n'
+            "📢 Rejoignez @francedealsdz pour plus de bons plans !"
+        )
+        kb = {
+            "inline_keyboard": [
+                [{"text": "🛍️ Ouvrir sur SHEIN", "url": aff_link}],
+                [{"text": "🇫🇷 Bons Plans France", "url": "https://t.me/francedealsdz"}],
+            ]
+        }
+    else:
+        msg = (
+            "🛍️ <b>رابط الشراء من SHEIN جاهز!</b>\n\n"
+            f'🔗 <a href="{aff_link}">اضغط هنا للشراء من SHEIN</a>\n\n'
+            "📢 للمزيد من العروض اليومية: @DzAliexpress0"
+        )
+        kb = {
+            "inline_keyboard": [
+                [{"text": "🛍️ افتح المنتج في SHEIN", "url": aff_link}],
+                [{"text": "📢 قناة العروض @DzAliexpress0", "url": "https://t.me/DzAliexpress0"}],
+            ]
+        }
+    return {"text": msg, "reply_markup": kb}
+
+
 async def generate_coin_discount_response(product_id: str, raw_user_text: str = "", lang: str = "ar") -> Dict[str, Any]:
     """
     Guaranteed Zero-Failure generator with generous timeout for AliExpress API
@@ -1311,6 +1396,26 @@ async def handle_update(update: Dict[str, Any]) -> bool:
             await send_msg(chat_id, confirm_text)
         else:
             await send_msg(chat_id, f"❌ فشل نشر العرض في القناة: {err}")
+        return True
+
+    # 2.5. Detect & convert SHEIN product/share links via Admitad (when connected)
+    shein_url = await resolve_shein_url(text)
+    if shein_url:
+        is_limited, req_count, wait_sec = check_and_record_rate_limit(user_id)
+        if is_limited:
+            wait_min = int(wait_sec // 60) + 1
+            await send_msg(
+                chat_id,
+                f"⏳ <b>وصلت للحد الأقصى للطلبات (20 رابط في الساعة).</b> استنى حوالي <b>{wait_min} دقيقة</b> وجرّب مرة أخرى."
+            )
+            return True
+        user_lang = get_user_lang(user_id, from_user)
+        shein_res = await generate_shein_affiliate_response(
+            shein_url,
+            lang=user_lang,
+            is_user_admin=is_admin(user_id),
+        )
+        await send_msg(chat_id, shein_res["text"], shein_res.get("reply_markup"))
         return True
 
     # 3. Resolve Product ID from ANY AliExpress Link or Text

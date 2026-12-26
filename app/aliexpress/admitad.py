@@ -33,6 +33,57 @@ def is_admitad_link(url: Optional[str]) -> bool:
     return any(domain in low for domain in ADMITAD_LINK_DOMAINS)
 
 
+SHEIN_DOMAIN_SUFFIXES = (
+    "shein.com",
+    "shein.fr",
+    "shein.eu",
+    "shein.es",
+    "shein.de",
+    "shein.it",
+    "shein.co.uk",
+    "shein.sa",
+    "shein.com.mx",
+    "shein.com.au",
+    "shein.se",
+    "shein.pl",
+    "shein.nl",
+    "shein.com.br",
+    "shein.tw",
+    "sheingsp.com",
+    "shein.top",
+)
+
+
+def is_shein_url(url: Optional[str]) -> bool:
+    """Returns True if `url` belongs to an official SHEIN web or share domain."""
+    if not url:
+        return False
+    from urllib.parse import urlparse
+    raw = url.strip()
+    if not raw.lower().startswith(("http://", "https://")):
+        raw = f"https://{raw}"
+    try:
+        host = (urlparse(raw).hostname or "").lower().rstrip(".")
+    except Exception:
+        return False
+    return any(host == d or host.endswith(f".{d}") for d in SHEIN_DOMAIN_SUFFIXES)
+
+
+def clean_shein_url(url: str) -> str:
+    """Strips noisy share/tracking query params while keeping essential SHEIN product path."""
+    from urllib.parse import urlparse, parse_qsl, urlencode, urlunparse
+    raw = url.strip()
+    if not raw.lower().startswith(("http://", "https://")):
+        raw = f"https://{raw}"
+    try:
+        parsed = urlparse(raw)
+        keep_keys = {"goods_id", "sku", "id", "src_identifier"}
+        kept = [(k, v) for k, v in parse_qsl(parsed.query, keep_blank_values=False) if k.lower() in keep_keys]
+        return urlunparse((parsed.scheme or "https", parsed.netloc, parsed.path, "", urlencode(kept), ""))
+    except Exception:
+        return raw.split("#")[0]
+
+
 class AdmitadError(Exception):
     """Base exception for Admitad API failures (never contains raw credentials or tokens)."""
 
@@ -91,6 +142,7 @@ class AdmitadClient:
         # In-memory discovery cache
         self._cached_website_id: Optional[int] = self.website_id
         self._cached_campaign_id: Optional[int] = self.campaign_id
+        self._cached_shein_campaign_id: Optional[int] = getattr(settings, "ADMITAD_SHEIN_CAMPAIGN_ID", 15855)
 
     @property
     def is_configured(self) -> bool:
@@ -347,6 +399,75 @@ class AdmitadClient:
         self._cached_campaign_id = int(best["id"])
         return int(resolved_w_id), best
 
+    async def find_shein_campaign(
+        self,
+        website_id: Optional[int] = None,
+    ) -> tuple[int, dict[str, Any]]:
+        """
+        Finds the connected SHEIN campaign for an active Admitad ad space.
+        Returns `(website_id, campaign_dict)`. Raises `AdmitadError` if not yet connected.
+        """
+        resolved_w_id = website_id or self._cached_website_id
+        if not resolved_w_id:
+            websites = await self.list_websites(active_only=True)
+            if not websites:
+                raise AdmitadError("No active Admitad ad spaces (websites) found.")
+            resolved_w_id = int(websites[0]["id"])
+            self._cached_website_id = resolved_w_id
+
+        campaigns = await self.list_campaigns(resolved_w_id, connection_status="active")
+        shein_matches = [
+            c for c in campaigns
+            if "shein" in str(c.get("name", "")).lower()
+            or "shein" in str(c.get("site_url", "")).lower()
+        ]
+        if not shein_matches:
+            raise AdmitadError(
+                f"SHEIN campaign is not connected to Admitad ad space {resolved_w_id} yet."
+            )
+
+        best = max(
+            shein_matches,
+            key=lambda c: (
+                1 if str(c.get("connection_status", "")).lower() == "active" else 0,
+                1 if c.get("allow_deeplink") else 0,
+                1 if c.get("gotolink") else 0,
+            ),
+        )
+        self._cached_website_id = int(resolved_w_id)
+        self._cached_shein_campaign_id = int(best["id"])
+        return int(resolved_w_id), best
+
+    async def generate_shein_deeplink(
+        self,
+        product_url: str,
+        website_id: Optional[int] = None,
+        campaign_id: Optional[int] = None,
+        subid: Optional[str] = None,
+    ) -> str:
+        """
+        Generates an Admitad affiliate deeplink for a SHEIN product or page URL.
+        Always verifies active campaign connection via `find_shein_campaign` when
+        no explicit `campaign_id` override is passed.
+        """
+        if not product_url or not is_shein_url(product_url):
+            raise AdmitadError("product_url must be a valid SHEIN URL.")
+
+        target_url = clean_shein_url(product_url)
+        w_id = website_id or self._cached_website_id
+        c_id = campaign_id
+        if not c_id or not w_id:
+            discovered_w_id, campaign = await self.find_shein_campaign(website_id=w_id)
+            w_id = w_id or discovered_w_id
+            c_id = c_id or int(campaign["id"])
+
+        return await self.generate_deeplink(
+            product_url=target_url,
+            website_id=w_id,
+            campaign_id=c_id,
+            subid=subid,
+        )
+
     async def generate_deeplinks(
         self,
         product_urls: list[str],
@@ -483,3 +604,29 @@ async def get_admitad_balance(
 ) -> list[dict[str, Any]]:
     """Helper to fetch Admitad account balance/stats (`/me/balance/`)."""
     return await (client or get_default_admitad_client()).get_balance(extended=extended)
+
+
+async def find_admitad_shein_campaign(
+    website_id: Optional[int] = None,
+    client: Optional[AdmitadClient] = None,
+) -> tuple[int, dict[str, Any]]:
+    """Helper to find the connected SHEIN campaign for an active Admitad ad space."""
+    return await (client or get_default_admitad_client()).find_shein_campaign(
+        website_id=website_id
+    )
+
+
+async def generate_admitad_shein_deeplink(
+    product_url: str,
+    website_id: Optional[int] = None,
+    campaign_id: Optional[int] = None,
+    subid: Optional[str] = None,
+    client: Optional[AdmitadClient] = None,
+) -> str:
+    """Helper to generate an Admitad affiliate deeplink for a SHEIN URL."""
+    return await (client or get_default_admitad_client()).generate_shein_deeplink(
+        product_url=product_url,
+        website_id=website_id,
+        campaign_id=campaign_id,
+        subid=subid,
+    )

@@ -461,3 +461,86 @@ def test_affiliate_service_provider_selection_preserves_existing_providers(monke
     monkeypatch.setattr(settings, "ALIEXPRESS_CUSTOM_AFFILIATE_PREFIX", None)
     svc_direct = AffiliateService()
     assert isinstance(svc_direct.provider, DirectAffiliateProvider)
+
+
+@pytest.mark.asyncio
+async def test_shein_url_detection_and_admitad_deeplink():
+    from app.aliexpress.admitad import is_shein_url, clean_shein_url
+
+    assert is_shein_url("https://www.shein.com/Dress-p-12345.html?utm_source=test")
+    assert is_shein_url("https://fr.shein.com/Item-p-999.html")
+    assert is_shein_url("https://onelink.shein.com/3/abcd1234")
+    assert not is_shein_url("https://www.aliexpress.com/item/12345.html")
+    assert not is_shein_url("https://fakeshein.com/item")
+
+    cleaned = clean_shein_url("https://www.shein.com/Dress-p-12345.html?utm_source=x&goods_id=12345#top")
+    assert "utm_source" not in cleaned
+    assert "goods_id=12345" in cleaned
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/token/":
+            return httpx.Response(200, json={"access_token": "tok_s", "expires_in": 3600})
+        if request.url.path == "/advcampaigns/website/3024533/":
+            return httpx.Response(
+                200,
+                json={
+                    "results": [
+                        {
+                            "id": 15855,
+                            "name": "SHEIN Many GEOs",
+                            "site_url": "https://www.shein.com/",
+                            "connection_status": "active",
+                            "allow_deeplink": True,
+                            "gotolink": "https://rzekl.com/g/shein_base/",
+                        }
+                    ]
+                },
+            )
+        if request.url.path == "/deeplink/3024533/advcampaign/15855/":
+            assert request.url.params.get("ulp") == "https://www.shein.com/Dress-p-12345.html?goods_id=12345"
+            assert request.url.params.get("subid") == "coinbot_shein"
+            return httpx.Response(200, json=["https://rzekl.com/g/shein_base/?ulp=encoded"])
+        return httpx.Response(404)
+
+    client = AdmitadClient(
+        client_id="cid",
+        client_secret="csec",
+        website_id=3024533,
+        transport=httpx.MockTransport(handler),
+    )
+    link = await client.generate_shein_deeplink(
+        "https://www.shein.com/Dress-p-12345.html?utm_source=x&goods_id=12345",
+        subid="coinbot_shein",
+    )
+    assert link == "https://rzekl.com/g/shein_base/?ulp=encoded"
+
+
+@pytest.mark.asyncio
+async def test_coin_bot_shein_response_connected_and_pending(monkeypatch):
+    from api import coin_bot
+    from app.aliexpress import admitad
+
+    async def fake_ok(url, subid=None, **kwargs):
+        return "https://rzekl.com/g/shein_ok/?ulp=123"
+
+    monkeypatch.setattr(admitad, "generate_admitad_shein_deeplink", fake_ok)
+    res_ar = await coin_bot.generate_shein_affiliate_response("https://www.shein.com/p-1.html", lang="ar")
+    assert "https://rzekl.com/g/shein_ok/?ulp=123" in res_ar["text"]
+    assert res_ar["reply_markup"]["inline_keyboard"][0][0]["url"] == "https://rzekl.com/g/shein_ok/?ulp=123"
+
+    async def fake_not_connected(url, subid=None, **kwargs):
+        raise AdmitadError("SHEIN campaign is not connected to Admitad ad space 3024533 yet.")
+
+    monkeypatch.setattr(admitad, "generate_admitad_shein_deeplink", fake_not_connected)
+    res_admin = await coin_bot.generate_shein_affiliate_response(
+        "https://www.shein.com/p-1.html", lang="ar", is_user_admin=True
+    )
+    assert "15855" in res_admin["text"]
+    assert "Admitad" in res_admin["text"]
+
+    res_user = await coin_bot.generate_shein_affiliate_response(
+        "https://www.shein.com/p-1.html", lang="fr", is_user_admin=False
+    )
+    assert "15855" not in res_user["text"]
+    assert "activation" in res_user["text"].lower()
+
