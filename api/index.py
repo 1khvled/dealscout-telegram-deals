@@ -74,7 +74,7 @@ MANIFEST_JSON = """{
 
 # ── Service Worker ──────────────────────────────────────────────
 SW_JS = """// DealScout PWA Service Worker
-const CACHE_NAME = 'dealscout-v2';
+const CACHE_NAME = 'dealscout-v3';
 const STATIC_ASSETS = [
   '/',
   '/manifest.json',
@@ -268,7 +268,7 @@ async def user_website():
     """Serves the modern user-facing AliExpress deals website with live Telegram feed and dynamic active event SEO."""
     return HTMLResponse(
         content=get_active_event_seo_html(),
-        headers={"Cache-Control": "public, max-age=60, s-maxage=300, stale-while-revalidate=600"}
+        headers={"Cache-Control": "public, max-age=0, s-maxage=120, must-revalidate"}
     )
 
 
@@ -280,7 +280,7 @@ async def blog_guide_page():
     return HTMLResponse(
         content=get_blog_guide_html(),
         status_code=200,
-        headers={"Cache-Control": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400"}
+        headers={"Cache-Control": "public, max-age=0, s-maxage=300, must-revalidate"}
     )
 
 
@@ -1016,7 +1016,7 @@ async def service_worker():
     return Response(
         content=SW_JS,
         media_type="application/javascript",
-        headers={"Cache-Control": "public, max-age=3600, s-maxage=3600"}
+        headers={"Cache-Control": "public, max-age=0, must-revalidate"}
     )
 
 
