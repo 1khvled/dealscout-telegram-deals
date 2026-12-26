@@ -1,9 +1,10 @@
 """
-Renders a razor-sharp, retina-quality DiaStore (@DiaSTORE1BOT) promo banner
-using HTML/CSS + Playwright Chromium with REAL brand logos (DiaStore, Google Gemini,
-LinkedIn, Microsoft 365, Duolingo, Surfshark, Proton VPN, Notion).
+Renders the editorial DiaStore (@DiaSTORE1BOT) promo banner matching our
+warm alabaster-paper & ink design system (#F6F2E9, #FFFDF8, #1C1814) with
+REAL brand logos (DiaStore, Google Gemini, LinkedIn, Microsoft 365, Duolingo,
+Surfshark, Proton VPN, Notion) — pure code + SVG, zero diffusion models.
 
-Output: assets/diastore-promo.jpg
+Output: assets/diastore-promo.jpg (1280x720, 2x retina rasterized)
 """
 import base64
 from pathlib import Path
@@ -13,7 +14,6 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 LOGO_PATH = ROOT_DIR / "assets" / "diastore-logo.jpg"
 OUT_PATH = ROOT_DIR / "assets" / "diastore-promo.jpg"
 
-# Crisp inline SVG brand logos (real brand marks & official colors)
 SVG_GEMINI = """<svg viewBox="0 0 24 24" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="gemGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -63,394 +63,263 @@ SVG_PROTON = """<svg viewBox="0 0 24 24" width="22" height="22" xmlns="http://ww
 </svg>"""
 
 SVG_NOTION = """<svg viewBox="0 0 24 24" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
-  <rect x="2.5" y="2.5" width="19" height="19" rx="4" fill="#FFFFFF"/>
-  <path fill="#111827" d="M7.6 17.2V6.8H9.8L14.3 13.6V6.8H16.4V17.2H14.3L9.7 10.3V17.2H7.6Z"/>
+  <rect x="2.5" y="2.5" width="19" height="19" rx="4" fill="#1C1814"/>
+  <path fill="#FFFDF8" d="M7.6 17.2V6.8H9.8L14.3 13.6V6.8H16.4V17.2H14.3L9.7 10.3V17.2H7.6Z"/>
+</svg>"""
+
+SVG_CHECK = """<svg viewBox="0 0 20 20" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="10" cy="10" r="10" fill="#0E7A56" fill-opacity="0.14"/>
+  <path d="M6 10.4L8.6 13L14.2 7.4" fill="none" stroke="#0E7A56" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>"""
+
+SVG_ARROW_LEFT = """<svg viewBox="0 0 24 24" width="18" height="18" xmlns="http://www.w3.org/2000/svg">
+  <path d="M19 12H5M11 6L5 12L11 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>"""
+
+SVG_TELEGRAM = """<svg viewBox="0 0 24 24" width="18" height="18" xmlns="http://www.w3.org/2000/svg">
+  <path fill="#FFFDF8" d="M21.9 4.3L18.6 19.8C18.35 20.9 17.7 21.17 16.77 20.65L11.75 16.95L9.33 19.28C9.06 19.55 8.83 19.78 8.31 19.78L8.67 14.66L17.99 6.24C18.39 5.88 17.9 5.68 17.37 6.04L5.85 13.29L0.89 11.74C-0.19 11.4 -0.21 10.66 1.12 10.14L20.5 2.67C21.4 2.34 22.19 2.89 21.9 4.3Z"/>
 </svg>"""
 
 
 def build_html(logo_b64: str) -> str:
+    rows = [
+        (SVG_GEMINI, "Google Gemini AI Pro", "Instant", True),
+        (SVG_LINKEDIN, "LinkedIn Career · 3M", "0.95 USDT", False),
+        (SVG_MICROSOFT, "MS Office 365 Plus · 12M", "1.20 USDT", False),
+        (SVG_DUOLINGO, "Duolingo Super · 1M", "1.49 USDT", False),
+        (SVG_SURFSHARK, "Surfshark VPN · 1M", "1.94 USDT", False),
+        (SVG_PROTON, "Proton VPN Plus · 1M", "2.25 USDT", False),
+        (SVG_NOTION, "Notion Plus · 12M", "2.93 USDT", False),
+    ]
+    rows_html = "\n".join(
+        f"""
+        <div class="item-row">
+          <div class="item-left">
+            <div class="item-icon">{icon}</div>
+            <span class="item-name">{name}</span>
+          </div>
+          <span class="item-price {'instant' if is_instant else ''}">{price}</span>
+        </div>"""
+        for icon, name, price, is_instant in rows
+    )
+
     return f"""<!DOCTYPE html>
 <html lang="ar" dir="ltr">
 <head>
 <meta charset="UTF-8" />
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Inter:wght@600;700;800&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@500;600;700;800;900&family=Readex+Pro:wght@600;700&family=JetBrains+Mono:wght@500;600;700&display=swap');
 
-  * {{
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }}
-
+  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
   html, body {{
-    width: 1280px;
-    height: 720px;
-    overflow: hidden;
-    background: #080B10;
-    color: #F8FAFC;
-    font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+    width: 1280px; height: 720px; overflow: hidden;
+    background: #F6F2E9; color: #1C1814;
+    font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif;
     position: relative;
   }}
-
-  .bg-grid {{
-    position: absolute;
-    inset: 0;
-    background-image:
-      linear-gradient(rgba(255,255,255,0.028) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255,255,255,0.028) 1px, transparent 1px);
-    background-size: 48px 48px;
-    mask-image: radial-gradient(ellipse 85% 85% at 50% 50%, black 45%, transparent 100%);
+  .paper-dots {{
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(28, 24, 20, 0.055) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }}
+  .top-rule {{
+    position: absolute; top: 0; left: 0; right: 0; height: 7px;
+    background: linear-gradient(90deg, #0E7A56 0%, #0E7A56 42%, #1C1814 42%, #1C1814 76%, #0F6A78 76%, #0F6A78 100%);
+  }}
+  .frame {{
+    position: absolute; inset: 22px;
+    border: 1.5px solid #DDD4C6; border-radius: 22px;
+  }}
+  .layout {{
+    position: relative; z-index: 2;
+    width: 1280px; height: 720px;
+    padding: 46px 60px;
+    display: flex; flex-direction: row-reverse;
+    align-items: center; justify-content: space-between;
+    gap: 50px;
   }}
 
-  .glow-1 {{
-    position: absolute;
-    width: 640px;
-    height: 640px;
-    top: -180px;
-    right: -120px;
-    background: radial-gradient(circle, rgba(16, 185, 129, 0.22) 0%, rgba(16, 185, 129, 0) 70%);
-    filter: blur(20px);
+  /* RIGHT: Editorial Brand & Headline */
+  .copy-col {{
+    flex: 1.02; direction: rtl; text-align: right;
+    display: flex; flex-direction: column; gap: 20px;
   }}
-
-  .glow-2 {{
-    position: absolute;
-    width: 560px;
-    height: 560px;
-    bottom: -200px;
-    left: -80px;
-    background: radial-gradient(circle, rgba(66, 133, 244, 0.14) 0%, rgba(16, 185, 129, 0) 70%);
-    filter: blur(24px);
-  }}
-
-  .container {{
-    position: relative;
-    z-index: 2;
-    width: 1280px;
-    height: 720px;
-    padding: 46px 56px;
-    display: flex;
-    flex-direction: row-reverse;
-    align-items: center;
-    justify-content: space-between;
-    gap: 48px;
-  }}
-
-  /* Right side = Brand & Value Prop */
-  .brand-col {{
-    flex: 1.03;
-    min-width: 0;
-    direction: rtl;
-    text-align: right;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 22px;
-  }}
-
   .brand-header {{
-    display: flex;
-    align-items: center;
-    gap: 20px;
+    display: flex; align-items: center; gap: 16px;
   }}
-
   .logo-box {{
-    width: 96px;
-    height: 96px;
-    border-radius: 24px;
-    overflow: hidden;
-    border: 2px solid rgba(16, 185, 129, 0.6);
-    box-shadow: 0 0 40px rgba(16, 185, 129, 0.3), 0 12px 28px rgba(0,0,0,0.65);
-    flex-shrink: 0;
+    width: 72px; height: 72px; border-radius: 18px;
+    overflow: hidden; border: 2px solid #1C1814;
+    background: #0F1412; flex-shrink: 0;
+    box-shadow: 5px 5px 0 #0E7A56;
   }}
-
-  .logo-box img {{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }}
-
-  .brand-meta {{
-    display: flex;
-    flex-direction: column;
-    gap: 7px;
-  }}
-
+  .logo-box img {{ width: 100%; height: 100%; object-fit: cover; display: block; }}
+  .brand-meta {{ display: flex; flex-direction: column; gap: 4px; }}
   .brand-name {{
-    font-family: 'Inter', 'Segoe UI', sans-serif;
-    font-size: 42px;
-    font-weight: 800;
-    letter-spacing: -0.03em;
-    color: #FFFFFF;
-    line-height: 1;
-    direction: ltr;
-    text-align: right;
+    font-family: 'Inter', sans-serif; font-size: 32px; font-weight: 900;
+    color: #14110F; letter-spacing: -0.02em; direction: ltr; text-align: right;
   }}
-
   .brand-handle {{
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    width: fit-content;
-    padding: 4px 14px;
-    border-radius: 999px;
-    background: rgba(16, 185, 129, 0.14);
-    border: 1px solid rgba(16, 185, 129, 0.38);
-    color: #34D399;
-    font-family: 'Inter', sans-serif;
-    font-size: 16px;
-    font-weight: 700;
-    direction: ltr;
+    display: inline-flex; width: fit-content;
+    font-family: 'JetBrains Mono', monospace; font-size: 13.5px; font-weight: 700;
+    color: #0E7A56; background: #E3F3EC; border: 1px solid #B0DACA;
+    padding: 2px 10px; border-radius: 999px; direction: ltr;
   }}
-
   .headline {{
-    font-size: 44px;
-    font-weight: 900;
-    line-height: 1.24;
-    color: #FFFFFF;
-    letter-spacing: -0.01em;
+    font-family: 'Readex Pro', 'IBM Plex Sans Arabic', sans-serif;
+    font-size: 46px; font-weight: 700; line-height: 1.28;
+    letter-spacing: -0.015em; color: #14110F;
+  }}
+  .pill-word {{
+    display: inline-flex; align-items: center;
+    background: #0E7A56; color: #FFFDF8;
+    padding: 2px 16px 6px; border-radius: 12px;
+    box-shadow: 4px 4px 0 #1C1814;
+  }}
+  .subcopy {{
+    font-size: 19px; line-height: 1.62; color: #4A4036; font-weight: 500;
+    max-width: 540px;
+  }}
+  .pay-row {{
+    display: flex; align-items: center; flex-wrap: wrap; gap: 10px;
+  }}
+  .pay-pill {{
+    background: #FFFDF8; border: 1.5px solid #D9CFC0; border-radius: 11px;
+    padding: 7px 14px; font-size: 13.5px; font-weight: 700; color: #2E2720;
+  }}
+  .pay-pill.live {{
+    background: #E3F3EC; border-color: #9DD1BD; color: #095C41;
+  }}
+  .features-row {{ display: flex; flex-wrap: wrap; gap: 16px; }}
+  .feat {{
+    display: inline-flex; align-items: center; gap: 7px;
+    font-size: 14.5px; font-weight: 600; color: #2E2720;
+  }}
+  .cta-row {{ display: flex; align-items: center; gap: 12px; margin-top: 2px; }}
+  .cta-btn {{
+    display: inline-flex; align-items: center; gap: 9px;
+    background: #0E7A56; color: #FFFDF8; padding: 12px 22px; border-radius: 14px;
+    font-size: 17px; font-weight: 700; box-shadow: 0 4px 0 #084F37;
+  }}
+  .cta-handle {{
+    font-family: 'JetBrains Mono', monospace; font-size: 14.5px; font-weight: 700;
+    color: #14110F; background: #FFFDF8; border: 1.5px solid #D9CFC0;
+    padding: 11px 16px; border-radius: 14px; direction: ltr;
   }}
 
-  .headline span {{
-    color: #10B981;
+  /* LEFT: Tactile Price Sheet Card */
+  .sheet-col {{ width: 518px; flex-shrink: 0; position: relative; }}
+  .stamp-badge {{
+    position: absolute; top: -18px; right: -14px; z-index: 6;
+    background: #0E7A56; color: #FFFDF8; border: 2.5px solid #FFFDF8;
+    border-radius: 999px; padding: 6px 15px;
+    font-family: 'Readex Pro', 'IBM Plex Sans Arabic', sans-serif;
+    font-size: 13px; font-weight: 700; transform: rotate(5deg);
+    box-shadow: 0 6px 14px rgba(28, 24, 20, 0.22); direction: rtl;
   }}
-
-  .subheadline {{
-    font-size: 20px;
-    font-weight: 600;
-    color: #94A3B8;
-    line-height: 1.6;
+  .price-card {{
+    background: #FFFDF8; border: 2px solid #1C1814; border-radius: 24px;
+    overflow: hidden; box-shadow: 10px 10px 0 #DDD3C3;
   }}
-
-  .features-row {{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: nowrap;
-    margin-top: 6px;
+  .card-head {{
+    background: #1C1814; color: #FFFDF8; padding: 20px 22px 16px;
+    display: flex; align-items: center; justify-content: space-between; direction: rtl;
   }}
-
-  .pill {{
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    padding: 9px 14px;
-    border-radius: 12px;
-    background: rgba(255, 255, 255, 0.045);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    font-size: 15px;
-    font-weight: 700;
-    color: #E2E8F0;
-    white-space: nowrap;
-  }}
-
-  .pill.accent {{
-    background: rgba(16, 185, 129, 0.13);
-    border-color: rgba(16, 185, 129, 0.4);
-    color: #6EE7B7;
-  }}
-
-  .dot {{
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: #10B981;
-    box-shadow: 0 0 10px #10B981;
-  }}
-
-  /* Left side = Product Showcase Card */
-  .card-col {{
-    flex: 0.97;
-    background: linear-gradient(160deg, rgba(22, 28, 38, 0.92), rgba(12, 16, 23, 0.96));
-    border: 1px solid rgba(255, 255, 255, 0.09);
-    border-radius: 28px;
-    padding: 24px 28px;
-    box-shadow: 0 28px 64px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255,255,255,0.06);
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }}
-
-  .card-top {{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    direction: rtl;
-    padding-bottom: 10px;
-    border-bottom: 1px solid rgba(255,255,255,0.07);
-  }}
-
   .card-title {{
-    font-size: 20px;
-    font-weight: 800;
-    color: #F1F5F9;
+    font-family: 'Readex Pro', 'IBM Plex Sans Arabic', sans-serif;
+    font-size: 17px; font-weight: 700;
   }}
-
-  .live-badge {{
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    padding: 5px 12px;
-    border-radius: 999px;
-    background: rgba(16, 185, 129, 0.15);
-    color: #34D399;
-    font-size: 14px;
-    font-weight: 800;
+  .card-live {{
+    font-size: 12px; font-weight: 700; color: #D7F5E8;
+    background: #0E7A56; padding: 4px 11px; border-radius: 999px;
   }}
-
-  .items {{
-    display: flex;
-    flex-direction: column;
-    gap: 9px;
+  .card-body {{
+    padding: 14px 16px; background: #F8F4EC;
+    display: flex; flex-direction: column; gap: 9px; direction: ltr;
   }}
-
   .item-row {{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 10px 16px;
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.032);
-    border: 1px solid rgba(255, 255, 255, 0.06);
-    direction: ltr;
+    display: flex; align-items: center; justify-content: space-between;
+    background: #FFFDF8; border: 1.5px solid #E2D9C9; border-radius: 13px;
+    padding: 10px 14px;
   }}
-
-  .item-row.featured {{
-    background: linear-gradient(90deg, rgba(66, 133, 244, 0.12), rgba(155, 114, 203, 0.10), rgba(16, 185, 129, 0.08));
-    border-color: rgba(155, 114, 203, 0.35);
+  .item-left {{ display: flex; align-items: center; gap: 12px; }}
+  .item-icon {{
+    width: 30px; height: 30px; border-radius: 8px; background: #F4EFE6;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
   }}
-
-  .item-left {{
-    display: flex;
-    align-items: center;
-    gap: 13px;
-  }}
-
-  .brand-icon {{
-    width: 34px;
-    height: 34px;
-    border-radius: 10px;
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }}
-
   .item-name {{
-    font-family: 'Inter', 'Segoe UI', sans-serif;
-    font-size: 17px;
-    font-weight: 700;
-    color: #F8FAFC;
+    font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 700; color: #14110F;
   }}
-
   .item-price {{
-    font-family: 'Inter', 'Segoe UI', sans-serif;
-    font-size: 16px;
-    font-weight: 800;
-    color: #10B981;
-    background: rgba(16, 185, 129, 0.12);
-    border: 1px solid rgba(16, 185, 129, 0.28);
-    padding: 4px 12px;
-    border-radius: 10px;
-    white-space: nowrap;
+    font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700;
+    color: #095C41; background: #E3F3EC; border: 1px solid #B5DFCF;
+    padding: 4px 11px; border-radius: 9px;
   }}
-
-  .item-price.gemini {{
-    color: #C4B5FD;
-    background: rgba(139, 92, 246, 0.16);
-    border-color: rgba(167, 139, 250, 0.38);
+  .item-price.instant {{
+    color: #4C3385; background: #EFEAFD; border-color: #CFC2F4;
   }}
-
-  .card-footer {{
-    margin-top: 2px;
-    direction: rtl;
-    text-align: center;
-    font-size: 15px;
-    font-weight: 700;
-    color: #94A3B8;
+  .card-foot {{
+    background: #FFFDF8; border-top: 1px dashed #D3C8B5;
+    padding: 11px 18px; text-align: center;
+    font-size: 13px; font-weight: 700; color: #5B5044; direction: rtl;
   }}
-
-  .card-footer strong {{
-    color: #34D399;
-  }}
+  .card-foot span {{ color: #0E7A56; }}
 </style>
 </head>
 <body>
-  <div class="bg-grid"></div>
-  <div class="glow-1"></div>
-  <div class="glow-2"></div>
-
-  <div class="container">
-    <div class="brand-col">
+  <div class="paper-dots"></div>
+  <div class="top-rule"></div>
+  <div class="frame"></div>
+  <div class="layout">
+    <div class="copy-col">
       <div class="brand-header">
-        <div class="logo-box">
-          <img src="data:image/jpeg;base64,{logo_b64}" alt="DiaStore Logo" />
-        </div>
+        <div class="logo-box"><img src="data:image/jpeg;base64,{logo_b64}" alt="DiaStore" /></div>
         <div class="brand-meta">
           <div class="brand-name">DiaStore</div>
           <div class="brand-handle">@DiaSTORE1BOT</div>
         </div>
       </div>
 
-      <div class="headline">
-        اشتراكات رقمية أصلية<br />
-        <span>بأسعار الجملة</span> في الجزائر
-      </div>
+      <h1 class="headline">
+        اشتراكات رقمية أصلية<br/>
+        <span class="pill-word">بأسعار الجملة</span> في الجزائر
+      </h1>
 
-      <div class="subheadline">
-        أكثر من 220 اشتراك رسمي بتسليم أوتوماتيكي فوري 24/7<br />
-        مباشرة داخل بوت التيليجرام بدون انتظار.
+      <p class="subcopy">
+        أكثر من 220 اشتراك رسمي بتسليم أوتوماتيكي فوري 24/7 مباشرة داخل بوت التيليغرام بدون انتظار.
+      </p>
+
+      <div class="pay-row">
+        <span class="pay-pill live">تسليم فوري 24/7</span>
+        <span class="pay-pill">BaridiMob</span>
+        <span class="pay-pill">الذهبية / CIB</span>
+        <span class="pay-pill">USDT</span>
       </div>
 
       <div class="features-row">
-        <div class="pill accent"><span class="dot"></span> تسليم فوري 24/7</div>
-        <div class="pill">BaridiMob</div>
-        <div class="pill">الذهبية / CIB</div>
-        <div class="pill">USDT</div>
+        <div class="feat">{SVG_CHECK}<span>تفعيل سريع ومضمون</span></div>
+        <div class="feat">{SVG_CHECK}<span>دفع بالدينار والكريبتو</span></div>
+      </div>
+
+      <div class="cta-row">
+        <div class="cta-btn">{SVG_TELEGRAM}<span>افتح البوت الآن</span>{SVG_ARROW_LEFT}</div>
+        <div class="cta-handle">@DiaSTORE1BOT</div>
       </div>
     </div>
 
-    <div class="card-col">
-      <div class="card-top">
-        <div class="card-title">أبرز الاشتراكات المتوفرة</div>
-        <div class="live-badge"><span class="dot"></span> متوفر الآن</div>
-      </div>
-
-      <div class="items">
-        <div class="item-row featured">
-          <div class="item-left"><div class="brand-icon">{SVG_GEMINI}</div><div class="item-name">Google Gemini AI Pro</div></div>
-          <div class="item-price gemini">Instant ⚡</div>
+    <div class="sheet-col">
+      <div class="stamp-badge">متوفر الآن</div>
+      <div class="price-card">
+        <div class="card-head">
+          <span class="card-title">أبرز الاشتراكات المتوفرة</span>
+          <span class="card-live">220+ منتج</span>
         </div>
-        <div class="item-row">
-          <div class="item-left"><div class="brand-icon">{SVG_LINKEDIN}</div><div class="item-name">LinkedIn Career · 3M</div></div>
-          <div class="item-price">0.95 USDT</div>
+        <div class="card-body">
+          {rows_html}
         </div>
-        <div class="item-row">
-          <div class="item-left"><div class="brand-icon">{SVG_MICROSOFT}</div><div class="item-name">MS Office 365 Plus · 12M</div></div>
-          <div class="item-price">1.20 USDT</div>
+        <div class="card-foot">
+          <span>+220 اشتراك آخر</span> · <span dir="ltr" style="color:#5B5044;display:inline-block;">ChatGPT · Canva · Spotify · ExpressVPN</span>
         </div>
-        <div class="item-row">
-          <div class="item-left"><div class="brand-icon">{SVG_DUOLINGO}</div><div class="item-name">Duolingo Super · 1M</div></div>
-          <div class="item-price">1.49 USDT</div>
-        </div>
-        <div class="item-row">
-          <div class="item-left"><div class="brand-icon">{SVG_SURFSHARK}</div><div class="item-name">Surfshark VPN · 1M</div></div>
-          <div class="item-price">1.94 USDT</div>
-        </div>
-        <div class="item-row">
-          <div class="item-left"><div class="brand-icon">{SVG_PROTON}</div><div class="item-name">Proton VPN Plus · 1M</div></div>
-          <div class="item-price">2.25 USDT</div>
-        </div>
-        <div class="item-row">
-          <div class="item-left"><div class="brand-icon">{SVG_NOTION}</div><div class="item-name">Notion Plus · 12M</div></div>
-          <div class="item-price">2.93 USDT</div>
-        </div>
-      </div>
-
-      <div class="card-footer">
-        و <strong>+220 اشتراك آخر</strong> (ChatGPT · Canva · Spotify · ExpressVPN...)
       </div>
     </div>
   </div>
@@ -459,30 +328,24 @@ def build_html(logo_b64: str) -> str:
 """
 
 
-def render() -> Path:
+def main():
+    if not LOGO_PATH.exists():
+        raise FileNotFoundError(f"Logo not found: {LOGO_PATH}")
     logo_b64 = base64.b64encode(LOGO_PATH.read_bytes()).decode("ascii")
-    html_content = build_html(logo_b64)
-    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-
+    html = build_html(logo_b64)
     with sync_playwright() as p:
-        browser = None
-        for ch in ("chrome", "msedge", None):
-            try:
-                browser = p.chromium.launch(channel=ch) if ch else p.chromium.launch()
-                break
-            except Exception:
-                continue
-        if browser is None:
-            raise RuntimeError("No Chromium/Chrome/Edge browser available for Playwright.")
+        try:
+            browser = p.chromium.launch(headless=True)
+        except Exception:
+            browser = p.chromium.launch(channel="chrome", headless=True)
         page = browser.new_page(viewport={"width": 1280, "height": 720}, device_scale_factor=2)
-        page.set_content(html_content, wait_until="networkidle")
-        page.wait_for_timeout(400)
+        page.set_content(html, wait_until="networkidle")
+        page.evaluate("() => document.fonts.ready")
+        page.wait_for_timeout(350)
         page.screenshot(path=str(OUT_PATH), type="jpeg", quality=94)
         browser.close()
-
-    print(f"Rendered DiaStore banner with real logos + Gemini -> {OUT_PATH} ({OUT_PATH.stat().st_size:,} bytes)")
-    return OUT_PATH
+    print(f"Rendered {OUT_PATH} ({OUT_PATH.stat().st_size:,} bytes)")
 
 
 if __name__ == "__main__":
-    render()
+    main()
