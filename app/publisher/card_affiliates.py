@@ -33,6 +33,7 @@ ASSETS_DIR = Path(settings.BASE_DIR) / "assets"
 BYBIT_IMG = ASSETS_DIR / "bybit-card-promo.jpg"
 REDOTPAY_IMG = ASSETS_DIR / "redotpay-card-promo.jpg"
 BINANCE_IMG = ASSETS_DIR / "binance-p2p-promo.jpg"
+OKX_IMG = ASSETS_DIR / "okx-card-promo.jpg"
 
 # Partner Referral URLs & Codes
 BYBIT_CODE = "L9LLRP5"
@@ -43,6 +44,9 @@ REDOTPAY_URL = f"https://url.hk/i/en/{REDOTPAY_CODE}"
 
 BINANCE_CODE = "GRO_28502_3WGQR"
 BINANCE_URL = f"https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en&ref={BINANCE_CODE}&utm_source=referral_entrance"
+
+OKX_CODE = "62BH7F6C"
+OKX_URL = f"https://okx.com/join/{OKX_CODE}"
 
 STATE_FILE_DZ = Path(settings.BASE_DIR) / "storage" / "state" / "published_state.json"
 STATE_FILE_FR = Path(settings.BASE_DIR) / "storage" / "state" / "france_published_state.json"
@@ -105,6 +109,26 @@ DZ_VARIANTS = [
 
 @DzAliexpress0 · @Alilo07BOT""",
     },
+
+    # Variant 3: OKX Card (Mastercard Debit, 0€ fees, Apple/Google Pay, 2%-10% cashback in USDG - EEA)
+    {
+        "id": "dz_okx_card",
+        "title": "OKX Card Mastercard (EEA / Crypto)",
+        "image_path": str(OKX_IMG) if OKX_IMG.exists() else None,
+        "cta_text": "💳 افتح حساب OKX",
+        "cta_url": OKX_URL,
+        "caption": """💳 <b>بطاقة OKX Mastercard — 0€ مصاريف وكاشباك حتى 10%</b>
+
+إذا عندك حساب أوروبي (EEA)، بطاقة OKX الافتراضية مربوطة مباشرة بمحفظة OKX Pay:
+• 0€ إصدار و0€ اشتراك شهري
+• تدعم Apple Pay وGoogle Pay
+• 0% رسوم تحويل من OKX (فقط ~0.1% spread)
+• كاشباك 2% على USDG (ويوصل حتى 10% للـ VIP)
+
+كود الدعوة: <code>62BH7F6C</code>
+
+@DzAliexpress0 · @Alilo07BOT""",
+    },
 ]
 
 
@@ -160,6 +184,26 @@ Code parrainage : <code>GRO_28502_3WGQR</code>
 
 @francedealsdz""",
     },
+
+    # Variant 3: OKX Card Europe (Mastercard, 0€ fees, Apple/Google Pay, 2%-10% USDG cashback)
+    {
+        "id": "fr_okx_card",
+        "title": "Carte OKX Mastercard Europe (0€ frais & Cashback)",
+        "image_path": str(OKX_IMG) if OKX_IMG.exists() else None,
+        "cta_text": "💳 Ouvrir OKX Card",
+        "cta_url": OKX_URL,
+        "caption": """💳 <b>Carte OKX Mastercard — 0€ de frais & jusqu'à 10% de Cashback 🇪🇺</b>
+
+Carte de débit virtuelle liée à OKX Pay (disponible en Europe / EEA) :
+• 0€ d'émission et 0€ de frais mensuels
+• Apple Pay & Google Pay prêts immédiatement
+• 0% de frais de change OKX (~0,1% spread)
+• 2% de cashback en USDG (jusqu'à 10% VIP)
+
+Code parrainage : <code>62BH7F6C</code>
+
+@francedealsdz""",
+    },
 ]
 
 
@@ -186,7 +230,7 @@ async def has_recent_card_post_in_channel(channel_username: str, max_check: int 
                     text_el = m.find("div", class_="tgme_widget_message_text")
                     if text_el:
                         t = text_el.get_text()
-                        if any(k in t for k in [BYBIT_CODE, REDOTPAY_CODE, BINANCE_CODE, "Bybit", "RedotPay"]):
+                        if any(k in t for k in [BYBIT_CODE, REDOTPAY_CODE, BINANCE_CODE, OKX_CODE, "Bybit", "RedotPay", "OKX"]):
                             return True
     except Exception as e:
         logger.warning(f"Live channel preview check failed for @{clean_ch}: {e}")
