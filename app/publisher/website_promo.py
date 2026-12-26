@@ -1,6 +1,6 @@
 """
 Website Marketing & Launch Announcement Module
-Publishes promotional, high-converting announcements for https://dealscoutgreen.vercel.app/
+Publishes promotional, high-converting announcements for https://dealscoutdz.vercel.app/
 to Telegram channels (@DzAliexpress0 and @francedealsdz).
 """
 import os
@@ -15,21 +15,21 @@ from app.config.settings import settings
 from app.utils.logger import logger, record_system_log
 from app.utils.network import enforce_ipv4
 
-WEBSITE_URL = "https://dealscoutgreen.vercel.app/"
+WEBSITE_URL = "https://dealscoutdz.vercel.app/"
 
 # --- ARABIC CAMPAIGN: For @DzAliexpress0 (Algeria Audience) ---
 POST_WEBSITE_PROMO_DZ = """🌐 <b>موقع DealScout DZ لصفقات AliExpress بالدينار 🇩🇿</b>
 
-تقدر تتصفح الصفقات مرتبة بالأقسام (هواتف، قيمنق، سماعات، شواحن) مع السعر بالدينار حسب السكوار، ونسخ كوبونات عروض الشتاء (<code>WOAE06</code> / <code>WOAE12</code> / <code>WOAE23</code> / <code>WOAE35</code>) بضغطة وحدة.
+تقدر تتصفح الصفقات مرتبة بالأقسام (هواتف، قيمنق، سماعات، شواحن) مع السعر بالدينار حسب السكوار، ونسخ الكوبونات الشغّالة بضغطة وحدة.
 
 تلقى فيه ثاني شرح الشراء بـ BaridiMob (Bybit و RedotPay) وبوت تخفيض العملات @Alilo07BOT.
 
-https://dealscoutgreen.vercel.app/
+https://dealscoutdz.vercel.app/
 @DzAliexpress0"""
 
 BUTTONS_DZ = [
-    [{"text": "🌐 تصفح موقع الصفقات الآن", "url": "https://dealscoutgreen.vercel.app/"}],
-    [{"text": "💳 دليل بطاقات الشراء وبريدي موب", "url": "https://dealscoutgreen.vercel.app/cards"}],
+    [{"text": "🌐 تصفح موقع الصفقات الآن", "url": "https://dealscoutdz.vercel.app/"}],
+    [{"text": "💳 دليل بطاقات الشراء وبريدي موب", "url": "https://dealscoutdz.vercel.app/cards"}],
     [{"text": "🪙 بوت تخفيض العملات (@Alilo07BOT)", "url": "https://t.me/Alilo07BOT"}]
 ]
 
@@ -40,19 +40,19 @@ Retrouvez tous les meilleurs bons plans et codes promos AliExpress (France & Eur
 
 ✨ <b>Fonctionnalités clés :</b>
 ▫️ 💶 <b>Double devise :</b> Prix en Euros (€) et Dinars (DZD).
-▫️ 🎟️ <b>Codes Promo Officiels :</b> Tous les coupons Winter Offers (<code>FRWO06</code>, <code>FRWO12</code>, <code>FRWO23</code>, <code>FRWO35</code>) en 1 clic.
+▫️ 🎟️ <b>Codes Promo Officiels :</b> Tous les coupons en 1 clic.
 ▫️ 📦 <b>Rayons thématiques :</b> Smartphones, PC Gaming, Audio et High-Tech.
 ▫️ 💳 <b>Guide Cartes Bybit :</b> 0€ frais, 0 abonnement et cashback.
 ▫️ 🪙 <b>Remise Pièces :</b> Liens optimisés avec le bot @Alilo07BOT.
 
 🔗 <b>Accédez au site dès maintenant ⤵️</b>
-https://dealscoutgreen.vercel.app/
+https://dealscoutdz.vercel.app/
 ━━━━━━━━━━━━━━━━━
 📢 <b>Canal France & Europe :</b> @francedealsdz"""
 
 BUTTONS_FR = [
-    [{"text": "🌐 Découvrir le site DealScout DZ", "url": "https://dealscoutgreen.vercel.app/"}],
-    [{"text": "💳 Guide Cartes & Recharges", "url": "https://dealscoutgreen.vercel.app/cards"}]
+    [{"text": "🌐 Découvrir le site DealScout DZ", "url": "https://dealscoutdz.vercel.app/"}],
+    [{"text": "💳 Guide Cartes & Recharges", "url": "https://dealscoutdz.vercel.app/cards"}]
 ]
 
 
@@ -73,7 +73,9 @@ async def publish_website_promo(channel: str = "both") -> Dict[str, Any]:
         return {"error": "TELEGRAM_BOT_TOKEN is not configured"}
 
     api_url = f"https://api.telegram.org/bot{bot_token}"
-    logo_path = settings.BASE_DIR / "assets" / "logo.png"
+    logo_path = settings.BASE_DIR / "assets" / "website-promo.jpg"
+    if not logo_path.exists():
+        logo_path = settings.BASE_DIR / "assets" / "logo.png"
 
     async with httpx.AsyncClient(timeout=30.0) as client:
         # 1. Publish to Algerian Channel (@DzAliexpress0)

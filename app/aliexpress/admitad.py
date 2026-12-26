@@ -404,39 +404,56 @@ class AdmitadClient:
         website_id: Optional[int] = None,
     ) -> tuple[int, dict[str, Any]]:
         """
-        Finds the connected SHEIN campaign for an active Admitad ad space.
-        Returns `(website_id, campaign_dict)`. Raises `AdmitadError` if not yet connected.
+        Finds the connected SHEIN campaign across active Admitad ad spaces
+        (prioritizing `website_id` / `ADMITAD_SHEIN_WEBSITE_ID`, then scanning all
+        other active ad spaces automatically). Returns `(website_id, campaign_dict)`.
         """
-        resolved_w_id = website_id or self._cached_website_id
-        if not resolved_w_id:
-            websites = await self.list_websites(active_only=True)
-            if not websites:
-                raise AdmitadError("No active Admitad ad spaces (websites) found.")
-            resolved_w_id = int(websites[0]["id"])
-            self._cached_website_id = resolved_w_id
+        candidate_ids: list[int] = []
+        shein_pref = getattr(settings, "ADMITAD_SHEIN_WEBSITE_ID", None)
+        for wid in (website_id, shein_pref, self._cached_website_id):
+            if wid and int(wid) not in candidate_ids:
+                candidate_ids.append(int(wid))
 
-        campaigns = await self.list_campaigns(resolved_w_id, connection_status="active")
-        shein_matches = [
-            c for c in campaigns
-            if "shein" in str(c.get("name", "")).lower()
-            or "shein" in str(c.get("site_url", "")).lower()
-        ]
-        if not shein_matches:
-            raise AdmitadError(
-                f"SHEIN campaign is not connected to Admitad ad space {resolved_w_id} yet."
-            )
+        if not website_id:
+            try:
+                websites = await self.list_websites(active_only=True)
+                for w in websites:
+                    wid = int(w["id"])
+                    if wid not in candidate_ids:
+                        candidate_ids.append(wid)
+            except AdmitadError:
+                pass
 
-        best = max(
-            shein_matches,
-            key=lambda c: (
-                1 if str(c.get("connection_status", "")).lower() == "active" else 0,
-                1 if c.get("allow_deeplink") else 0,
-                1 if c.get("gotolink") else 0,
-            ),
+        if not candidate_ids:
+            raise AdmitadError("No active Admitad ad spaces (websites) found.")
+
+        for wid in candidate_ids:
+            try:
+                campaigns = await self.list_campaigns(wid, connection_status="active")
+            except AdmitadError:
+                continue
+            shein_matches = [
+                c for c in campaigns
+                if str(c.get("connection_status", "")).lower() == "active"
+                and (
+                    "shein" in str(c.get("name", "")).lower()
+                    or "shein" in str(c.get("site_url", "")).lower()
+                )
+            ]
+            if shein_matches:
+                best = max(
+                    shein_matches,
+                    key=lambda c: (
+                        1 if c.get("allow_deeplink") else 0,
+                        1 if c.get("gotolink") else 0,
+                    ),
+                )
+                self._cached_shein_campaign_id = int(best["id"])
+                return int(wid), best
+
+        raise AdmitadError(
+            f"SHEIN campaign is not connected/active on any Admitad ad space yet (checked {candidate_ids})."
         )
-        self._cached_website_id = int(resolved_w_id)
-        self._cached_shein_campaign_id = int(best["id"])
-        return int(resolved_w_id), best
 
     async def generate_shein_deeplink(
         self,

@@ -28,10 +28,11 @@ from app.utils.network import enforce_ipv4
 
 enforce_ipv4()
 
-# Partner Assets
-AFFILIATES_DIR = Path(r"C:\Users\Abdelli\Desktop\square-rates-affiliates")
-REDOTPAY_IMG = AFFILIATES_DIR / "partner-redotpay.jpg"
-BINANCE_IMG = AFFILIATES_DIR / "partner-binance.jpg"
+# Partner Assets (editorial repo-bundled banners — works everywhere including CI)
+ASSETS_DIR = Path(settings.BASE_DIR) / "assets"
+BYBIT_IMG = ASSETS_DIR / "bybit-card-promo.jpg"
+REDOTPAY_IMG = ASSETS_DIR / "redotpay-card-promo.jpg"
+BINANCE_IMG = ASSETS_DIR / "binance-p2p-promo.jpg"
 
 # Partner Referral URLs & Codes
 BYBIT_CODE = "L9LLRP5"
@@ -57,7 +58,7 @@ DZ_VARIANTS = [
     {
         "id": "dz_bybit_card_free",
         "title": "Bybit Free Card (Algeria)",
-        "image_path": None,
+        "image_path": str(BYBIT_IMG) if BYBIT_IMG.exists() else None,
         "cta_text": "💳 افتح بطاقة Bybit المجانية",
         "cta_url": BYBIT_URL,
         "caption": """💳 <b>بطاقة Bybit للشراء من AliExpress — مجانية 100% 🇩🇿</b>
@@ -116,7 +117,7 @@ FR_VARIANTS = [
     {
         "id": "fr_bybit_card_cashback",
         "title": "Carte Bybit Cashback & 0€ Frais (France)",
-        "image_path": None,
+        "image_path": str(BYBIT_IMG) if BYBIT_IMG.exists() else None,
         "cta_text": "💳 Commander ma carte Bybit gratuite",
         "cta_url": BYBIT_URL,
         "caption": """💳 <b>Carte Bybit 100% Gratuite — 0€ de frais & Cashback sur AliExpress 🇪🇺</b>

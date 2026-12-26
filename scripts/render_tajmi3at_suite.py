@@ -398,7 +398,7 @@ def build_website_real_html(logo_uri: str, site_uri: str) -> str:
         <div class="dealscout-logo"><img src="{logo_uri}" alt="DealScout" /></div>
         <div class="eyebrow-meta">
           <div class="eyebrow-tag">{SVG_SPARK}<span>موقع الصفقات المباشر</span></div>
-          <div class="eyebrow-sub">dealscoutgreen.vercel.app</div>
+          <div class="eyebrow-sub">dealscoutdz.vercel.app</div>
         </div>
       </div>
 
@@ -419,7 +419,7 @@ def build_website_real_html(logo_uri: str, site_uri: str) -> str:
 
       <div class="cta-row">
         <div class="cta-btn">{SVG_GLOBE}<span>تصفّح الموقع الآن</span>{SVG_ARROW_LEFT}</div>
-        <div class="code-pill">dealscoutgreen.vercel.app</div>
+        <div class="code-pill">dealscoutdz.vercel.app</div>
       </div>
     </div>
 
@@ -428,7 +428,7 @@ def build_website_real_html(logo_uri: str, site_uri: str) -> str:
       <div class="browser">
         <div class="b-chrome">
           <div class="b-dots"><span></span><span></span><span></span></div>
-          <div class="b-url">https://dealscoutgreen.vercel.app</div>
+          <div class="b-url">https://dealscoutdz.vercel.app</div>
         </div>
         <div class="b-screen">
           <img src="{site_uri}" alt="DealScout DZ live website" />

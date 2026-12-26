@@ -38,7 +38,7 @@ class Settings(BaseSettings):
     LOG_LEVEL: str = "INFO"
     PUBLISH_MODE: Literal["auto", "approval", "dry_run"] = "approval"
     POLL_INTERVAL_SECONDS: int = 180
-    PUBLIC_BASE_URL: str = "https://dealscoutgreen.vercel.app"
+    PUBLIC_BASE_URL: str = "https://dealscoutdz.vercel.app"
     HOST: str = "0.0.0.0"
     PORT: int = 8000
 
@@ -76,6 +76,7 @@ class Settings(BaseSettings):
     ADMITAD_CLIENT_SECRET: Optional[str] = None
     ADMITAD_WEBSITE_ID: Optional[int] = None
     ADMITAD_CAMPAIGN_ID: Optional[int] = None
+    ADMITAD_SHEIN_WEBSITE_ID: Optional[int] = 3043531
     ADMITAD_SHEIN_CAMPAIGN_ID: Optional[int] = 15855
     ADMITAD_SCOPES: str = "websites advcampaigns advcampaigns_for_website deeplink_generator private_data_balance"
 
@@ -98,6 +99,7 @@ class Settings(BaseSettings):
         "ADMIN_USER_ID",
         "ADMITAD_WEBSITE_ID",
         "ADMITAD_CAMPAIGN_ID",
+        "ADMITAD_SHEIN_WEBSITE_ID",
         "ADMITAD_SHEIN_CAMPAIGN_ID",
         mode="before"
     )

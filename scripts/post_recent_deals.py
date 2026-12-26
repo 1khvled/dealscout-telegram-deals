@@ -59,22 +59,30 @@ def get_bot_token() -> str:
 
 def select_tajmi3at_banner_path(raw_text: str, base_dir: Optional[Path] = None) -> Path:
     """
-    Selects category-specific Tajmi3a banners (SSD, iPhones, or generic phones),
-    falling back to tajmi3at_banner.png for other categories or mixed accessories.
+    Selects category-specific editorial Tajmi3a banners (SSD/PC, gaming, audio,
+    iPhones, or phones), falling back to tajmi3at_banner.png for mixed deals.
     """
     root = Path(base_dir) if base_dir is not None else Path(settings.BASE_DIR)
     ssd_banner = root / "assets" / "tajmi3at_ssd_banner.jpg"
+    gaming_banner = root / "assets" / "tajmi3at_gaming_banner.jpg"
+    audio_banner = root / "assets" / "tajmi3at_audio_banner.jpg"
     iphones_banner = root / "assets" / "tajmi3at_iphones_banner.jpg"
     phones_banner = root / "assets" / "tajmi3at_phones_banner.jpg"
     default_banner = root / "assets" / "tajmi3at_banner.png"
 
     norm = re.sub(r"[\u0640]", "", raw_text or "")
-    has_ssd = bool(re.search(r"(?:\bSSD\b|\bNVMe\b|\bM\.2\b|وحدات\s*التخزين|عروض\s*التخزين|قرص\s*صلب)", norm, re.IGNORECASE))
+    has_ssd = bool(re.search(r"(?:\bSSD\b|\bNVMe\b|\bM\.2\b|\bRAM\b|\bDDR[45]\b|RYZEN|معالج|كارت\s*مير|لوحة\s*أم|وحدات\s*التخزين|عروض\s*التخزين|قرص\s*صلب)", norm, re.IGNORECASE))
     has_phone_header = bool(re.search(r"(?:هواتف|الهواتف|جوالات|تلفونات|smartphones?|phones?)", norm, re.IGNORECASE))
+    has_gaming_header = bool(re.search(r"(?:يد\s*تحكم|كنترولر|gamepad|controller|ماوس|كيبورد|keyboard|mouse|قيمنق|gaming|Hall\s*Effect)", norm, re.IGNORECASE))
+    has_audio_header = bool(re.search(r"(?:سماعة|سماعات|earbuds|headset|headphone|ساعة|ساعات|smart\s*watch|buds|audio|صوتيات)", norm, re.IGNORECASE))
     has_accessory_header = bool(re.search(r"(?:كابل|شاحن|سماعات?|ساعات?|أغطية|كفرات|إكسسوارات)", norm, re.IGNORECASE))
 
     if has_ssd and not has_phone_header and ssd_banner.exists():
         return ssd_banner
+    if has_gaming_header and not has_phone_header and gaming_banner.exists():
+        return gaming_banner
+    if has_audio_header and not has_phone_header and audio_banner.exists():
+        return audio_banner
 
     android_hits = len(set(re.findall(
         r"\b(?:iQOO|OnePlus|Realme|HONOR|Xiaomi|Redmi|POCO|Samsung|OPPO|Vivo|Motorola|Nothing)\b",
@@ -182,8 +190,50 @@ async def publish_incoming_multi_deal_post(raw_text: str, source_channel: str, s
         # Format caption preserving items, structure, and monetizing all links (masked Admitad + Portals backup)
         caption = format_multi_deal_tajmi3at_1to1(raw_text, link_mapping, backup_link_mapping=backup_link_mapping)
 
-        # Official branded banner ONLY - NEVER leak competitor mascot/logos
+        # Dynamic editorial Tajmi3at template populated with REAL product photos from the post;
+        # falls back cleanly to pre-rendered category banner if <2 product photos are available.
         banner_path = select_tajmi3at_banner_path(raw_text, base_dir=settings.BASE_DIR)
+        try:
+            from app.media.tajmi3at_renderer import render_dynamic_tajmi3at_banner
+            from app.aliexpress.urls import extract_product_id_from_url
+
+            dynamic_items = []
+            seen_dyn_pids = set()
+            for u_cand in list(link_mapping.keys())[:8]:
+                if len(dynamic_items) >= 4:
+                    break
+                pid = extract_product_id_from_url(u_cand)
+                if not pid:
+                    try:
+                        pid_res = await product_extractor.extract_from_message(u_cand)
+                        if pid_res and pid_res.product_id:
+                            pid = pid_res.product_id
+                            if pid not in seen_dyn_pids and pid_res.image_url and not any(d in pid_res.image_url for d in ("telesco.pe", "telegram")):
+                                seen_dyn_pids.add(pid)
+                                dynamic_items.append({
+                                    "image": pid_res.image_url,
+                                    "label": (pid_res.title or "")[:22],
+                                    "badge": f"${pid_res.current_price:.0f}" if pid_res.current_price else "",
+                                })
+                                continue
+                    except Exception:
+                        pass
+                if pid and pid not in seen_dyn_pids:
+                    clean_img = await product_extractor._fetch_clean_aliexpress_image(pid)
+                    if clean_img:
+                        seen_dyn_pids.add(pid)
+                        dynamic_items.append({"image": clean_img, "label": "", "badge": ""})
+
+            if len(dynamic_items) >= 2:
+                dyn_path = render_dynamic_tajmi3at_banner(
+                    dynamic_items,
+                    raw_text=raw_text,
+                    output_path=Path(settings.GENERATED_DIR) / f"tajmi3at_{source_channel}_{source_msg_id}.jpg",
+                )
+                if dyn_path and dyn_path.exists():
+                    banner_path = dyn_path
+        except Exception as dyn_err:
+            logger.debug(f"Dynamic tajmi3at banner skipped (using static fallback): {dyn_err}")
         banner_mime = "image/jpeg" if banner_path.suffix.lower() in (".jpg", ".jpeg") else "image/png"
 
         bot_token = get_bot_token()

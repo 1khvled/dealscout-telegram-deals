@@ -442,26 +442,60 @@ async function generateSheinAdmitadLink(sheinUrl, env, deadline) {
   const token = await getAdmitadToken(env, deadline);
   if (!token) return { ok: false, reason: "no_credentials" };
 
-  const wId = String(env.ADMITAD_WEBSITE_ID || "3024533");
-  const campRes = await fetch(
-    `${ADMITAD_API}/advcampaigns/website/${wId}/?connection_status=active&limit=200`,
-    {
+  // Check dedicated SHEIN website ad space first (dealscoutdz.vercel.app), then any other active space.
+  const candidateIds = [];
+  for (const id of [env.ADMITAD_SHEIN_WEBSITE_ID, "3043531", env.ADMITAD_WEBSITE_ID]) {
+    const s = id ? String(id).trim() : "";
+    if (s && !candidateIds.includes(s)) candidateIds.push(s);
+  }
+  try {
+    const wsRes = await fetch(`${ADMITAD_API}/websites/?limit=50`, {
       headers: { Authorization: `Bearer ${token}` },
-      signal: AbortSignal.timeout(Math.min(6000, remaining(deadline))),
+      signal: AbortSignal.timeout(Math.min(5000, remaining(deadline))),
+    });
+    if (wsRes.ok) {
+      const wsJson = await wsRes.json();
+      for (const w of (wsJson && wsJson.results) || []) {
+        const wid = w && w.id ? String(w.id) : "";
+        if (wid && String(w.status || "").toLowerCase() === "active" && !candidateIds.includes(wid)) {
+          candidateIds.push(wid);
+        }
+      }
     }
-  );
-  if (!campRes.ok) return { ok: false, reason: `camp_http_${campRes.status}` };
-  const campJson = await campRes.json();
-  const list = Array.isArray(campJson && campJson.results) ? campJson.results : [];
-  const sheinCamp = list.find(
-    (c) =>
-      String(c.name || "").toLowerCase().includes("shein") ||
-      String(c.site_url || "").toLowerCase().includes("shein")
-  );
-  if (!sheinCamp || !sheinCamp.id) return { ok: false, reason: "not_connected" };
+  } catch (_) {}
+
+  let matchedWId = null;
+  let sheinCamp = null;
+  for (const wId of candidateIds) {
+    const campRes = await fetch(
+      `${ADMITAD_API}/advcampaigns/website/${wId}/?connection_status=active&limit=200`,
+      {
+        headers: { Authorization: `Bearer ${token}` },
+        signal: AbortSignal.timeout(Math.min(6000, remaining(deadline))),
+      }
+    );
+    if (!campRes.ok) continue;
+    const campJson = await campRes.json();
+    const list = Array.isArray(campJson && campJson.results) ? campJson.results : [];
+    const found = list.find(
+      (c) =>
+        String(c.connection_status || "").toLowerCase() === "active" &&
+        (String(c.name || "").toLowerCase().includes("shein") ||
+          String(c.site_url || "").toLowerCase().includes("shein"))
+    );
+    if (found && found.id) {
+      matchedWId = wId;
+      sheinCamp = found;
+      break;
+    }
+  }
+
+  if (!matchedWId || !sheinCamp || !sheinCamp.id) {
+    return { ok: false, reason: "not_connected" };
+  }
 
   const dlUrl =
-    `${ADMITAD_API}/deeplink/${wId}/advcampaign/${sheinCamp.id}/` +
+    `${ADMITAD_API}/deeplink/${matchedWId}/advcampaign/${sheinCamp.id}/` +
     `?ulp=${encodeURIComponent(sheinUrl)}&subid=alilo07bot_shein`;
   const dlRes = await fetch(dlUrl, {
     headers: { Authorization: `Bearer ${token}` },
