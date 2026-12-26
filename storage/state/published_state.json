@@ -2085,7 +2085,7 @@
     "1005012274502051": 1796131392.1160257,
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1796217065.1704047,
-    "1005013497504096": 1798293553.676034,
+    "1005013497504096": 1798313719.2352452,
     "1005013482874428": 1797548005.0284913,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
@@ -5324,7 +5324,7 @@
     "TCL Alcatel 1023": 1797082526.9887123,
     "ULTRALIGHT TRAVEL HAMMOCK": 1795540462.4924362,
     "OPPO Enco Buds3 True Wireless Earbuds": 1795954249.963055,
-    "Digital weight scale": 1798134977.6672854,
+    "Digital weight scale": 1798313719.2352452,
     "Lefon F35 Wireless Mouse Vertical": 1795547454.3449724,
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
     "Velec Tv Box 4/32GB": 1797151822.63263,
@@ -5729,7 +5729,6 @@
     "ADATA XPG 8Gx2 3200Mhz DDR4": 1798293184.3229504
   },
   "published_post_keys": [
-    "aniscoupons:36022",
     "zedstoreonline:40987",
     "zedstoreonline:40989",
     "aniscoupons:36025",
@@ -6728,11 +6727,12 @@
     "aniscoupons:36864",
     "lodydeals:47371",
     "lodydeals:47372",
-    "aniscoupons:36865"
+    "aniscoupons:36865",
+    "zedstoreonline:41685"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798293553.676034,
+  "last_run_time": 1798313719.2352452,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6282,
@@ -6759,8 +6759,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41684,
-      "last_check_time": 1798200844.6498702
+      "last_message_id": 41685,
+      "last_check_time": 1798313721.4087136
     },
     "aniscoupons": {
       "last_message_id": 36865,
@@ -50868,6 +50868,16 @@
       "price": 2.2,
       "timestamp": 1798293553.676034,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41685": {
+      "channel_msg_id": 5349,
+      "product_id": "1005013497504096",
+      "title": "Digital weight scale",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41685,
+      "price": 2.2,
+      "timestamp": 1798313719.2352452,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50876,17 +50886,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798293557.3595264,
+    "last_deal_post_time": 1798313724.6626666,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798313543.9447446,
+    "last_sweep_time": 1798313730.404388,
     "last_sweep_times": {
-      "algeria": 1798313539.4746225,
-      "france": 1798313543.9447446
+      "algeria": 1798313724.5830724,
+      "france": 1798313730.404388
     },
     "last_deal_post_times": {
-      "algeria": 1798293557.3595264
+      "algeria": 1798313724.6626666
     }
   },
   "last_coin_reminder_time": 1798127588.109219,
@@ -51765,7 +51775,7 @@
     "1005012274502051": "aniscoupons",
     "1005013603023857": "lodydeals",
     "1005009693337727": "aniscoupons",
-    "1005013497504096": "aniscoupons",
+    "1005013497504096": "zedstoreonline",
     "1005013482874428": "bnddeals",
     "1005013354356242": "zedstoreonline",
     "1005013117620640": "ecksdeal",
@@ -56202,6 +56212,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1798293549.8411598,
+        "price": 2.2
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1798313714.9335144,
         "price": 2.2
       }
     ]
