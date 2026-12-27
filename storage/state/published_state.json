@@ -2086,7 +2086,7 @@
     "1005012274502051": 1796131392.1160257,
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1796217065.1704047,
-    "1005013497504096": 1798313719.2352452,
+    "1005013497504096": 1798374205.1221879,
     "1005013482874428": 1797548005.0284913,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
@@ -5661,7 +5661,7 @@
     "معالج Ryzen 5 5600": 1797847174.1516511,
     "AMD RYZEN 5 5600": 1797866060.408517,
     "WALRAM 2.5  sata 1TB": 1796997196.6663215,
-    "Digital weight scale high-precision bathroom scale digital display": 1798293553.676034,
+    "Digital weight scale high-precision bathroom scale digital display": 1798374205.1221879,
     "Ajazz NJ08 PAW3311 DPI12800": 1797359720.218413,
     "WALRAM SSD SATA 1TB": 1797014836.8252912,
     "ADATA XPG  8GB×2 3200MHZ": 1797015380.1840813,
@@ -5731,7 +5731,6 @@
     "ADATA XPG 8Gx2 3200Mhz DDR4": 1798293184.3229504
   },
   "published_post_keys": [
-    "aniscoupons:36027",
     "zedstoreonline:40993",
     "aniscoupons:36028",
     "aniscoupons:36029",
@@ -6730,11 +6729,12 @@
     "aniscoupons:36866",
     "aniscoupons:36867",
     "aniscoupons:36868",
-    "aniscoupons:36869"
+    "aniscoupons:36869",
+    "aniscoupons:36870"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798373309.690802,
+  "last_run_time": 1798374205.1221879,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6283,
@@ -6765,8 +6765,8 @@
       "last_check_time": 1798313721.4087136
     },
     "aniscoupons": {
-      "last_message_id": 36869,
-      "last_check_time": 1798373311.8421972
+      "last_message_id": 36870,
+      "last_check_time": 1798374207.2957647
     },
     "bnddeals": {
       "last_message_id": 51586,
@@ -50921,6 +50921,16 @@
       "price": 22.9,
       "timestamp": 1798373309.690802,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36870": {
+      "channel_msg_id": 5355,
+      "product_id": "1005013497504096",
+      "title": "Digital weight scale high-precision bathroom scale digital display",
+      "channel": "aniscoupons",
+      "source_msg_id": 36870,
+      "price": 2.2,
+      "timestamp": 1798374205.1221879,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50929,17 +50939,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798373313.2596583,
+    "last_deal_post_time": 1798374209.3849978,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798374013.2368445,
+    "last_sweep_time": 1798374215.7277806,
     "last_sweep_times": {
-      "algeria": 1798374008.6642334,
-      "france": 1798374013.2368445
+      "algeria": 1798374209.3050652,
+      "france": 1798374215.7277806
     },
     "last_deal_post_times": {
-      "algeria": 1798373313.2596583
+      "algeria": 1798374209.3849978
     }
   },
   "last_coin_reminder_time": 1798127588.109219,
@@ -51818,7 +51828,7 @@
     "1005012274502051": "aniscoupons",
     "1005013603023857": "lodydeals",
     "1005009693337727": "aniscoupons",
-    "1005013497504096": "zedstoreonline",
+    "1005013497504096": "aniscoupons",
     "1005013482874428": "bnddeals",
     "1005013354356242": "zedstoreonline",
     "1005013117620640": "ecksdeal",
@@ -56237,6 +56247,13 @@
         "channel": "aniscoupons",
         "ts": 1798373300.3389912,
         "price": 22.9
+      }
+    ],
+    "1005013497504096": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798374199.917079,
+        "price": 2.2
       }
     ]
   },
