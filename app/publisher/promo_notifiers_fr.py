@@ -306,7 +306,9 @@ async def check_and_auto_post_france_promo_notifiers(now: Optional[datetime] = N
     # 1. Weekly Sunday Flash Alert check (Super Sunday / Offres du Dimanche)
     active_fr_promo = getattr(promo_tracker, "get_active_france_promo", promo_tracker.get_active_promo)(now)
     if active_fr_promo and getattr(active_fr_promo, "is_sunday_flash", False):
-        sunday_key = f"FR_SUNDAY_ALERT_{now.strftime('%Y%m%d')}"
+        paris_now = now + timedelta(hours=1)
+        sunday_key = f"FR_SUNDAY_ALERT_{paris_now.strftime('%Y%m%d')}"
+        promo_key = f"FR_SUNDAY_{paris_now.strftime('%Y%m%d')}"
         if not is_france_notifier_already_sent(sunday_key):
             logger.info("Triggering France Promo Sunday Flash Alert (@francedealsdz)")
             text, markup = build_france_sunday_alert(active_fr_promo)
@@ -319,7 +321,6 @@ async def check_and_auto_post_france_promo_notifiers(now: Optional[datetime] = N
             if success:
                 record_france_notifier_sent(sunday_key)
                 if msg_id:
-                    promo_key = f"FR_{active_fr_promo.name}_{active_fr_promo.start_date.strftime('%Y%m%d')}"
                     state = load_france_state()
                     if "pinned_promo_events" not in state:
                         state["pinned_promo_events"] = {}
