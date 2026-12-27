@@ -275,7 +275,7 @@ class DealCaptionGenerator:
                 f"{affiliate_url}",
                 "",
                 "🪙 <b>بوت مضاعفة تخفيض العملات:</b> @Alilo07BOT",
-                "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutgreen.vercel.app/",
+                "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutdz.vercel.app/",
                 "━━━━━━━━━━━━━━━━━",
                 "📢 <b>قناة الصفقات الرسمية:</b> @DzAliexpress0"
             ])
@@ -288,7 +288,7 @@ class DealCaptionGenerator:
                 "",
                 "😊 <b>بوت مطور للشراء بأفضل سعر وتخفيض العملات:</b>",
                 "👉 t.me/Alilo07BOT",
-                "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutgreen.vercel.app/",
+                "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutdz.vercel.app/",
                 "📢 <b>قناة الصفقات الرسمية:</b> @DzAliexpress0"
             ])
         else:
@@ -308,7 +308,7 @@ class DealCaptionGenerator:
                 "",
                 "😊 <b>بوت مطور للشراء بأفضل سعر وتخفيض العملات:</b>",
                 "👉 t.me/Alilo07BOT",
-                "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutgreen.vercel.app/",
+                "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutdz.vercel.app/",
                 "📢 <b>قناة الصفقات الرسمية:</b> @DzAliexpress0"
             ])
 
@@ -347,7 +347,7 @@ class DealCaptionGenerator:
             "",
             "😊 <b>بوت مطور للشراء بأفضل سعر وتخفيض العملات :</b>",
             "👉 t.me/Alilo07BOT",
-            "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutgreen.vercel.app/",
+            "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutdz.vercel.app/",
             "📢 <b>قناة الصفقات الرسمية:</b> @DzAliexpress0"
         ]
         caption = "\n".join(lines)

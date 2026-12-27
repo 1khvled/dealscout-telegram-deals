@@ -300,7 +300,7 @@ def build_promo_starting_alert(
                 "",
                 "🪙 <b>بوت مضاعفة تخفيض العملات:</b> @Alilo07BOT",
                 "━━━━━━━━━━━━━━━━━",
-                "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutgreen.vercel.app/",
+                "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutdz.vercel.app/",
                 "📢 <b>قناة الصفقات الرسمية:</b> @DzAliexpress0",
                 "🔍 <i>#عروض_علي_اكسبرس #كوبونات_علي_اكسبرس #Brand_Day</i>"
             ]
@@ -333,7 +333,7 @@ def build_promo_starting_alert(
             "لا تنسى استخدام البوت للشراء بأقل الأسعار ومضاعفة خصم العملات :",
             "👉 t.me/Alilo07BOT",
             "━━━━━━━━━━━━━━━━━",
-            "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutgreen.vercel.app/",
+            "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutdz.vercel.app/",
             "📢 <b>قناة الصفقات الرسمية:</b> @DzAliexpress0",
             "🔍 <i>#عروض_علي_اكسبرس #كوبونات_علي_اكسبرس</i>"
         ]
@@ -352,7 +352,7 @@ def build_promo_starting_alert(
             "لا تنسى استخدام البوت للشراء بأقل الأسعار ومضاعفة الخصم :",
             "👉 t.me/Alilo07BOT",
             "━━━━━━━━━━━━━━━━━",
-            "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutgreen.vercel.app/",
+            "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutdz.vercel.app/",
             "📢 <b>قناة الصفقات الرسمية:</b> @DzAliexpress0"
         ]
 
@@ -386,7 +386,7 @@ def build_promo_launch_alert(promo: PromoEvent, start_hour_str: str = "08:00") -
                 "",
                 "🪙 <b>بوت مضاعفة تخفيض العملات:</b> @Alilo07BOT",
                 "━━━━━━━━━━━━━━━━━",
-                "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutgreen.vercel.app/",
+                "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutdz.vercel.app/",
                 "📢 <b>قناة الصفقات الرسمية:</b> @DzAliexpress0",
                 "🔍 <i>#عروض_علي_اكسبرس #كوبونات_علي_اكسبرس #Brand_Day</i>"
             ]
@@ -419,7 +419,7 @@ def build_promo_launch_alert(promo: PromoEvent, start_hour_str: str = "08:00") -
             "لا تنسى استخدام البوت للشراء بأقل الأسعار :",
             "https://t.me/Alilo07BOT",
             "━━━━━━━━━━━━━━━━━",
-            "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutgreen.vercel.app/",
+            "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutdz.vercel.app/",
             "📢 <b>قناة الصفقات الرسمية:</b> @DzAliexpress0"
         ]
         reply_markup = {}
@@ -436,7 +436,7 @@ def build_promo_launch_alert(promo: PromoEvent, start_hour_str: str = "08:00") -
             "لا تنسى استخدام البوت للشراء بأقل الأسعار :",
             "https://t.me/Alilo07BOT",
             "━━━━━━━━━━━━━━━━━",
-            "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutgreen.vercel.app/",
+            "🌐 <b>موقع الصفقات والكوبونات:</b> https://dealscoutdz.vercel.app/",
             "📢 <b>قناة الصفقات الرسمية:</b> @DzAliexpress0"
         ]
     return "\n".join(lines), {}

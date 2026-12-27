@@ -224,35 +224,29 @@ class FranceDealCaptionGenerator:
             coupon_code=coupon_code or "",
             country_info=country_info,
         )
-        lines = []
 
-        # 1. Smart French Hook in blockquote
+        region_flag = {
+            "france": "🇫🇷",
+            "spain": "🇪🇸",
+            "italy": "🇮🇹",
+            "europe": "🇪🇺",
+        }.get(resolved_region, "🇫🇷")
+
+        region_delivery_label = {
+            "france": "France métropolitaine 🇫🇷",
+            "spain": "Espagne 🇪🇸 (Europe)",
+            "italy": "Italie 🇮🇹 (Europe)",
+            "europe": "France & Europe 🇫🇷🇪🇸🇮🇹",
+        }.get(resolved_region, "France & Europe 🇫🇷🇪🇸🇮🇹")
+
+        # Optional concise status badge (only when relevant — no fake hype)
+        status_tags: List[str] = []
+        if is_restock:
+            status_tags.append("🔄 Alerte Restock — De retour en stock")
+        elif is_price_drop:
+            status_tags.append("📉 Baisse de Prix — Nouveau prix réduit")
         if deal_type == "bundle":
-            h = int(hashlib.md5(title.encode()).hexdigest(), 16)
-            if is_restock:
-                hook = "🚨 <b>Alerte Restock : De retour en offre Choice Bundle ! 🔥📦</b>"
-            else:
-                bundle_hooks = [
-                    "📦 <b>Offre Choice Bundle : 3 articles à prix cassé ! 🔥</b>",
-                    "🛍️ <b>Super deal Choice Bundle à ne pas manquer ! 🔥⚡</b>",
-                    "⚡ <b>Sélection Choice Bundle 3 articles au meilleur prix 🔥</b>",
-                    "🔥 <b>Bon Plan Choice Bundle exceptionnel dès 3 articles ! 🔥</b>"
-                ]
-                hook = bundle_hooks[h % len(bundle_hooks)]
-        else:
-            hook = self._select_smart_hook(
-                title=title,
-                eur_price=eur_price,
-                has_points_discount=has_points_discount,
-                has_coupon=bool(coupon_code or seller_coupon),
-                is_price_drop=is_price_drop,
-                is_restock=is_restock,
-                region=resolved_region,
-            )
-        clean_hook = re.sub(r'</?b>', '', hook).strip()
-        lines.append(f"<blockquote>🔥 <b>{clean_hook}</b></blockquote>")
-
-        # 1.5 Final-day sale countdown banner (when active sale ends within 30h or source flags it)
+            status_tags.append("📦 Choice Bundle (3 articles)")
         try:
             from app.aliexpress.promos import promo_tracker
             ending_promo = promo_tracker.is_promo_final_day(raw_text=raw_text)
@@ -262,86 +256,61 @@ class FranceDealCaptionGenerator:
                 coupon_code=coupon_code,
                 usd_price=usd_price or eur_price,
             ):
-                lines.append("<blockquote>⏳ <b>Dernier jour des promos — Fin demain matin 🚨🚨</b></blockquote>")
+                status_tags.append("⏳ Dernier jour des promos")
         except Exception:
             pass
 
-        # 2. Choice Bundle Alert in blockquote
-        if deal_type == "bundle":
-            lines.append("<blockquote>📦 <b>Alerte Choice Bundle :</b> Ajoutez 3 articles au panier pour profiter de ce prix et de la livraison gratuite ! 🛍️</blockquote>")
+        safe_title = html.escape(title)
+        lines: List[str] = [f"{region_flag} <b>{safe_title}</b>"]
+        if status_tags:
+            lines.append(f"<i>{' · '.join(status_tags)}</i>")
+        lines.append("")
 
-        # 2.5 Restock / Price drop note in blockquote
-        if is_restock:
-            lines.append("<blockquote>⚡ <b>Alerte Restock :</b> De retour en stock en quantité très limitée.. Faites vite ! 🏃‍♂️💨</blockquote>")
-        elif is_price_drop:
-            lines.append("<blockquote>📉 <b>Baisse de Prix :</b> Nouveau prix réduit, encore moins cher qu'auparavant ! 🔥</blockquote>")
+        # Single unified structured specs/price card in ONE blockquote
+        card_lines: List[str] = []
+        paypal_eur, is_paypal_only = extract_paypal_eur_price(raw_text or "") if raw_text else (None, False)
+        if eur_price and eur_price > 0:
+            usd_str = f" (${usd_price:.2f})" if usd_price and usd_price > 0 else ""
+            if is_paypal_only:
+                card_lines.append(f"💰 <b>Prix (via PayPal) :</b> <b>{eur_price:.2f}€</b>{usd_str}")
+            else:
+                card_lines.append(f"💰 <b>Prix :</b> <b>{eur_price:.2f}€</b>{usd_str}")
+                if paypal_eur and paypal_eur < eur_price:
+                    card_lines.append(f"💳 <b>Prix avec PayPal :</b> <b>{paypal_eur:.2f}€</b>")
+        elif usd_price and usd_price > 0:
+            approx_eur = usd_price * (settings.EUR_USD_RATE or 0.92)
+            card_lines.append(f"💰 <b>Prix :</b> <b>{approx_eur:.2f}€</b> (${usd_price:.2f})")
+        else:
+            card_lines.append("💰 <b>Prix :</b> <b>Voir le prix réduit sur AliExpress</b>")
 
-        # 3. Shipping / Region note in blockquote
-        region_delivery = {
-            "france": "<blockquote>🚚 <b>Livraison :</b> France métropolitaine 🇫🇷</blockquote>",
-            "spain": "<blockquote>🚚 <b>Région / Livraison :</b> Espagne 🇪🇸 (Europe)</blockquote>",
-            "italy": "<blockquote>🚚 <b>Région / Livraison :</b> Italie 🇮🇹 (Europe)</blockquote>",
-            "europe": "<blockquote>🚚 <b>Livraison :</b> France & Europe 🇫🇷🇪🇸🇮🇹</blockquote>",
-        }
-        lines.append(region_delivery.get(resolved_region, region_delivery["europe"]))
-
-        # 3.5 French retail comparison quote if mentioned in source
         if raw_text:
             p_fr_quote = re.search(
                 r'(?:prix\s*(?:constaté\s*(?:ailleurs)?|normal|habituel|conseillé|en\s*france|magasin|ailleurs)|au\s*lieu\s*de|vendu\s*à|vendu|valeur)\s*[:：\-]?\s*([0-9\s\.,]+[€$]|(?:plus\s*de\s*)?[0-9\s\.,]+[€$])',
                 raw_text, re.IGNORECASE
             )
             if p_fr_quote:
-                matched_q = p_fr_quote.group(0).strip()
-                lines.append(f"<blockquote>🏷️ <b>Prix constaté :</b> {html.escape(matched_q)} 🛒</blockquote>")
-
-        lines.append("")
-
-        safe_title = html.escape(title)
-        lines.append(f"✅ <b>{safe_title}</b>")
-        lines.append("")
-
-        # Price (preserving optional PayPal promo tier when quoted)
-        paypal_eur, is_paypal_only = extract_paypal_eur_price(raw_text or "") if raw_text else (None, False)
-        if eur_price and eur_price > 0:
-            usd_str = f" (${usd_price:.2f})" if usd_price and usd_price > 0 else ""
-            if is_paypal_only:
-                lines.append(f"💰 <b>Prix (via PayPal) :</b> <b>{eur_price:.2f}€</b>{usd_str} 🔥")
-            else:
-                lines.append(f"💰 <b>Prix :</b> <b>{eur_price:.2f}€</b>{usd_str} 🔥")
-                if paypal_eur and paypal_eur < eur_price:
-                    lines.append(f"💳 <b>Prix avec PayPal :</b> <b>{paypal_eur:.2f}€</b> ⚡")
-        elif usd_price and usd_price > 0:
-            approx_eur = usd_price * (settings.EUR_USD_RATE or 0.92)
-            lines.append(f"💰 <b>Prix :</b> <b>{approx_eur:.2f}€</b> (${usd_price:.2f}) 🔥")
-        else:
-            lines.append("💰 <b>Prix :</b> <b>Prix réduit exceptionnel</b> 🔥")
+                card_lines.append(f"🏷️ <b>Prix constaté :</b> {html.escape(p_fr_quote.group(0).strip())}")
 
         if seller_coupon and str(seller_coupon).strip() not in {"0", "0$", "$0", "0€", "None", ""}:
-            s_clean = str(seller_coupon).strip()
-            # In France & Europe, convert dollar coupon markers to EUR
-            s_clean = re.sub(r'[\$USDusd€EUR\s]', '', s_clean)
+            s_clean = re.sub(r'[\$USDusd€EUR\s]', '', str(seller_coupon).strip())
             if s_clean:
-                s_clean = f"{s_clean}€"
-                lines.append(f"🌷 <b>Coupon vendeur :</b> <code>{html.escape(s_clean)}</code>")
+                card_lines.append(f"🎁 <b>Coupon vendeur :</b> <code>{html.escape(s_clean)}€</code>")
 
         if coupon_code:
-            lines.append(f"🏷️ <b>Code promo :</b> <code>{html.escape(coupon_code)}</code>")
+            card_lines.append(f"🏷️ <b>Code promo :</b> <code>{html.escape(coupon_code)}</code>")
 
         if deal_type == "bundle":
-            lines.append("📦 <b>Offre Choice Bundle — 3 articles minimum</b>")
+            card_lines.append("📦 <b>Bundle :</b> Ajoutez 3 articles au panier (livraison offerte)")
         elif has_points_discount:
-            lines.append("🪙 <b>Réduction pièces (Coins) appliquée via le lien</b>")
+            card_lines.append("🪙 <b>Pièces (Coins) :</b> Réduction appliquée via le lien")
 
+        card_lines.append(f"🚚 <b>Livraison :</b> {region_delivery_label}")
+
+        lines.append("<blockquote>" + "\n".join(card_lines) + "</blockquote>")
         lines.append("")
-        if deal_type == "bundle":
-            lines.append("🛒 <b>Lien de l'offre Bundle ⤵️</b>")
-        else:
-            lines.append("🛒 <b>Lien du Bon Plan ⤵️</b>")
-        lines.append(format_fr_link_block(affiliate_url, backup_affiliate_url))
+        lines.append(f"🛒 {format_fr_link_block(affiliate_url, backup_affiliate_url)}")
         lines.append("")
-        lines.append("🤖 <b>Bot Réduction Pièces (Coins) :</b> @Alilo07BOT")
-        lines.append("📢 @francedealsdz")
+        lines.append("🪙 Bot Coins : @Alilo07BOT  ·  📢 @francedealsdz")
 
         return "\n".join(lines)
 

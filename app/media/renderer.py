@@ -339,7 +339,7 @@ class MediaRenderer:
 
                 # Brand footer
                 sdraw.text((cw // 2, ch - 42),
-                           f"{channel_handle}   •   @Alilo07BOT   •   dealscoutgreen.vercel.app",
+                           f"{channel_handle}   •   @Alilo07BOT   •   dealscoutdz.vercel.app",
                            fill=(71, 85, 105), font=f_foot, anchor="mm")
 
                 h_sig = hashlib.sha256(f"{tier_raw}:{code_raw}:{is_french}".encode()).hexdigest()[:8]
@@ -434,26 +434,60 @@ class MediaRenderer:
             except Exception as te:
                 logger.warning(f"7-coupon template rendering failed: {te}")
 
-        # Clean white + AliExpress blush-pink multi-coupon ticket card (2..7 coupons)
-        w, h = 1080, 1080
-        card = Image.new("RGB", (w, h), (255, 255, 255))
+        # Warm Editorial Paper & Ink multi-coupon card (auto-sized height, zero tofu emojis)
+        import re as _re
+
+        def _strip_unsupported_glyphs(s: str) -> str:
+            # Strip emoji & non-BMP symbols that cause tofu boxes in Pillow system fonts
+            cleaned = _re.sub(r"[\U00010000-\U0010FFFF\u2600-\u27BF\uFE0F]", "", str(s or ""))
+            return _re.sub(r"\s{2,}", " ", cleaned).strip()
+
+        num_coupons = max(1, min(len(coupon_list), 8))
+        w = 1080
+        header_h = 210
+        footer_h = 84
+        pad_x = 56
+        card_w = w - pad_x * 2
+
+        if num_coupons <= 3:
+            row_h, gap = 128, 20
+        elif num_coupons <= 5:
+            row_h, gap = 112, 16
+        else:
+            row_h, gap = 96, 14
+
+        body_pad_top = 34
+        body_pad_bottom = 34
+        coupons_block_h = num_coupons * row_h + max(0, num_coupons - 1) * gap
+        h = max(620, header_h + body_pad_top + coupons_block_h + body_pad_bottom + footer_h)
+
+        # Warm Alabaster Paper background (#F6F2E9)
+        card = Image.new("RGB", (w, h), (246, 242, 233))
         draw = ImageDraw.Draw(card)
 
-        # Top header band (soft blush with crimson accent)
-        header_h = 200
-        draw.rectangle((0, 0, w, header_h), fill=(255, 241, 242))
-        draw.line([(0, header_h), (w, header_h)], fill=(254, 205, 211), width=2)
+        # Subtle dot-paper texture
+        for dy in range(24, h - 16, 26):
+            for dx in range(24, w - 16, 26):
+                draw.point((dx, dy), fill=(224, 217, 205))
 
-        font_title = _get_system_font(["arialbd.ttf", "segoeuib.ttf", "DejaVuSans-Bold.ttf"], 44)
-        font_sub = _get_system_font(["arial.ttf", "segoeui.ttf", "DejaVuSans.ttf"], 22)
-        font_badge = _get_system_font(["arialbd.ttf", "segoeuib.ttf", "DejaVuSans-Bold.ttf"], 17)
-        font_amount = _get_system_font(["arialbd.ttf", "segoeuib.ttf", "DejaVuSans-Bold.ttf"], 36)
-        font_cond = _get_system_font(["arial.ttf", "segoeui.ttf", "DejaVuSans.ttf"], 20)
-        font_btn = _get_system_font(["arialbd.ttf", "segoeuib.ttf", "DejaVuSans-Bold.ttf"], 20)
-        font_code = _get_system_font(["consolab.ttf", "arialbd.ttf", "DejaVuSansMono-Bold.ttf"], 30)
-        font_footer = _get_system_font(["arialbd.ttf", "segoeuib.ttf", "DejaVuSans-Bold.ttf"], 21)
+        # Editorial 3-band top rule (Terracotta, Ink, Teal)
+        draw.rectangle((0, 0, int(w * 0.44), 9), fill=(196, 60, 36))
+        draw.rectangle((int(w * 0.44), 0, int(w * 0.76), 9), fill=(28, 24, 20))
+        draw.rectangle((int(w * 0.76), 0, w, 9), fill=(15, 106, 120))
 
-        # Header campaign badge
+        # Outer editorial border frame
+        draw.rounded_rectangle((22, 22, w - 22, h - 22), radius=24, outline=(218, 208, 194), width=2)
+
+        font_title = _get_system_font(["arialbd.ttf", "segoeuib.ttf", "DejaVuSans-Bold.ttf"], 42)
+        font_sub = _get_system_font(["arial.ttf", "segoeui.ttf", "DejaVuSans.ttf"], 21)
+        font_badge = _get_system_font(["arialbd.ttf", "segoeuib.ttf", "DejaVuSans-Bold.ttf"], 16)
+        font_amount = _get_system_font(["arialbd.ttf", "segoeuib.ttf", "DejaVuSans-Bold.ttf"], 38)
+        font_cond = _get_system_font(["arial.ttf", "segoeui.ttf", "DejaVuSans.ttf"], 21)
+        font_lbl = _get_system_font(["arialbd.ttf", "segoeuib.ttf", "DejaVuSans-Bold.ttf"], 14)
+        font_code = _get_system_font(["consolab.ttf", "arialbd.ttf", "DejaVuSansMono-Bold.ttf"], 31)
+        font_footer = _get_system_font(["arialbd.ttf", "segoeuib.ttf", "DejaVuSans-Bold.ttf"], 20)
+
+        # Resolve campaign badge text cleanly
         if not date_range_str:
             try:
                 from app.aliexpress.promos import promo_tracker
@@ -463,127 +497,150 @@ class MediaRenderer:
                     p = next_p[0] if next_p else None
                 if p:
                     if getattr(p, "is_sunday_flash", False):
-                        date_range_str = "SUPER SUNDAY • FLASH 24H DIMANCHE"
+                        date_range_str = "SUPER SUNDAY  •  FLASH 24H DIMANCHE"
                     else:
                         month = p.end_date.strftime("%b").upper()
                         prefix = "DU" if is_french else "FROM"
-                        date_range_str = f"{p.name.upper()} • {prefix} {p.start_date.day:02d} - {p.end_date.day:02d} {month}"
+                        date_range_str = f"{_strip_unsupported_glyphs(p.name).upper()}  •  {prefix} {p.start_date.day:02d} - {p.end_date.day:02d} {month}"
             except Exception:
                 pass
 
-        badge_text = date_range_str or ("CODES PROMO OFFICIELS" if is_french else "OFFICIAL PROMO CODES")
-        full_badge = f"•  {badge_text.upper()}  •"
-        badge_bbox = font_badge.getbbox(full_badge)
-        badge_text_w = badge_bbox[2] - badge_bbox[0]
-        badge_w = max(380, badge_text_w + 44)
-        badge_x1 = (w - badge_w) // 2
-        draw.rounded_rectangle((badge_x1, 22, badge_x1 + badge_w, 56), radius=17, fill=(225, 29, 72))
-        draw.text((w // 2, 39), full_badge, fill=(255, 255, 255), font=font_badge, anchor="mm")
+        badge_text = _strip_unsupported_glyphs(date_range_str or ("CODES PROMO OFFICIELS" if is_french else "OFFICIAL PROMO CODES")).upper()
 
-        # Main Title
+        # Real circular DealScout logo in top-left header
+        logo_x = pad_x
+        logo_y = 48
+        logo_size = 74
+        logo_path = Path(settings.BASE_DIR) / "assets" / "logo_circular.png"
+        if logo_path.exists():
+            try:
+                logo_img = Image.open(logo_path).convert("RGBA").resize((logo_size, logo_size), Image.LANCZOS)
+                mask = Image.new("L", (logo_size, logo_size), 0)
+                ImageDraw.Draw(mask).ellipse((0, 0, logo_size, logo_size), fill=255)
+                draw.ellipse((logo_x - 3, logo_y - 3, logo_x + logo_size + 3, logo_y + logo_size + 3), fill=(28, 24, 20))
+                card.paste(logo_img, (logo_x, logo_y), mask)
+            except Exception:
+                pass
+
+        text_left = logo_x + logo_size + 22
+
+        # Pill badge above title
+        badge_bbox = font_badge.getbbox(badge_text)
+        badge_w = (badge_bbox[2] - badge_bbox[0]) + 32
+        draw.rounded_rectangle((text_left, 44, text_left + badge_w, 74), radius=15, fill=(251, 234, 229), outline=(235, 194, 183), width=1)
+        draw.text((text_left + 16, 59), badge_text, fill=(150, 44, 26), font=font_badge, anchor="lm")
+
+        # Main Title (clean, zero emojis)
+        clean_promo_title = _strip_unsupported_glyphs(promo_title) or ("Offres AliExpress" if is_french else "AliExpress Promo")
         title_text = (
-            f"ALIEXPRESS {promo_title.upper()} (FR)" if is_french else f"ALIEXPRESS {promo_title.upper()}"
+            f"{clean_promo_title} — France & Europe" if is_french else f"AliExpress {clean_promo_title}"
         )
+        max_title_w = w - text_left - pad_x
         t_font = font_title
         bbox = t_font.getbbox(title_text)
-        if (bbox[2] - bbox[0]) > w - 100:
-            for sz in [38, 34, 30, 26]:
+        if (bbox[2] - bbox[0]) > max_title_w:
+            for sz in [36, 32, 28, 24]:
                 cand = _get_system_font(["arialbd.ttf", "segoeuib.ttf", "DejaVuSans-Bold.ttf"], sz)
                 b = cand.getbbox(title_text)
-                if (b[2] - b[0]) <= w - 100 or sz == 26:
+                if (b[2] - b[0]) <= max_title_w or sz == 24:
                     t_font = cand
                     break
-        draw.text((w // 2, 102), title_text, fill=(225, 29, 72), font=t_font, anchor="mm")
+        draw.text((text_left, 110), title_text, fill=(20, 17, 15), font=t_font, anchor="lm")
 
         notice_text = (
-            "Codes promo AliExpress • Actifs dès 09h00 (Paris)"
-            if is_french else "AliExpress coupon codes • Limited quantities"
+            "Codes promo officiels AliExpress  •  Actifs jusqu'à 23h59 (Paris)"
+            if is_french else "Official AliExpress coupon codes  •  Limited quantities"
         )
-        draw.text((w // 2, 156), notice_text, fill=(100, 116, 139), font=font_sub, anchor="mm")
+        draw.text((text_left, 152), notice_text, fill=(107, 95, 82), font=font_sub, anchor="lm")
 
-        # Ticket rows
-        num_coupons = min(len(coupon_list), 7)
-        card_w = 1000
-        card_x = (w - card_w) // 2
-        footer_y = h - 72
-        avail_area_y = header_h + 18
-        avail_area_h = footer_y - avail_area_y - 14
+        # Divider line under header
+        draw.line([(pad_x, header_h - 14), (w - pad_x, header_h - 14)], fill=(221, 211, 195), width=2)
 
-        if num_coupons <= 4:
-            row_h, gap = 136, 22
-        elif num_coupons == 5:
-            row_h, gap = 126, 18
-        elif num_coupons == 6:
-            row_h, gap = 108, 14
-        else:
-            row_h, gap = 94, 12
-
-        total_coupons_h = (num_coupons * row_h) + max(0, (num_coupons - 1) * gap)
-        start_y = avail_area_y + max(8, (avail_area_h - total_coupons_h) // 2)
-
+        # Tactile coupon ticket rows
+        start_y = header_h + body_pad_top
         for i, c in enumerate(coupon_list[:num_coupons]):
-            tier_raw = str(c.get("tier", "")).strip()
-            code_raw = str(c.get("code", "")).strip().upper()
+            tier_raw = _strip_unsupported_glyphs(str(c.get("tier", "")).strip())
+            code_raw = _strip_unsupported_glyphs(str(c.get("code", "")).strip().upper())
 
             if is_french:
-                if "dès" in tier_raw.lower():
-                    parts = tier_raw.split("dès")
-                    amt = parts[0].strip().lstrip("-")
-                    headline = f"{amt}€ off" if "€" not in amt else f"{amt} off"
-                    cond_str = f"Dès {parts[1].strip()}"
+                if "dès" in tier_raw.lower() or "des" in tier_raw.lower():
+                    parts = _re.split(r"d[eè]s", tier_raw, flags=_re.IGNORECASE)
+                    amt = parts[0].strip().lstrip("-").replace("€", "").strip()
+                    headline = f"-{amt}€" if amt else "Code Promo"
+                    cond_str = f"Dès {parts[1].strip()}" if len(parts) > 1 else "Articles sélectionnés"
                 elif "/" in tier_raw:
-                    parts = tier_raw.replace("€", "").split("/")
-                    headline = f"{parts[0].strip()}€ off"
-                    cond_str = f"dès {parts[1].strip()}€ d'achat"
+                    parts = tier_raw.replace("€", "").replace("$", "").split("/")
+                    headline = f"-{parts[0].strip()}€"
+                    cond_str = f"Dès {parts[1].strip()}€ d'achat"
                 else:
-                    amt = tier_raw.replace("€", "").strip()
-                    headline = f"{amt}€ off" if amt else "Code Promo"
+                    amt = tier_raw.replace("€", "").replace("$", "").lstrip("-").strip()
+                    headline = f"-{amt}€" if amt else "Code Promo"
                     cond_str = "Articles sélectionnés"
             else:
                 if "/" in tier_raw:
                     parts = tier_raw.replace("$", "").split("/")
-                    headline = f"US ${parts[0].strip()} off"
-                    cond_str = f"orders US ${parts[1].strip()}+ (Select items only)"
+                    headline = f"-${parts[0].strip()}"
+                    cond_str = f"Orders ${parts[1].strip()}+ (Select items)"
                 else:
-                    amt = tier_raw.replace("$", "").strip()
-                    headline = f"US ${amt} off" if amt else "Promo Coupon"
-                    cond_str = "Select items · Limited quantity"
+                    amt = tier_raw.replace("$", "").lstrip("-").strip()
+                    headline = f"-${amt}" if amt else "Promo Coupon"
+                    cond_str = "Select items  •  Limited quantity"
 
             cy = start_y + i * (row_h + gap)
+            # Hard editorial offset shadow
             draw.rounded_rectangle(
-                (card_x, cy, card_x + card_w, cy + row_h),
-                radius=20,
-                fill=(255, 241, 242),
-                outline=(254, 205, 211),
+                (pad_x + 5, cy + 5, pad_x + card_w + 5, cy + row_h + 5),
+                radius=18,
+                fill=(221, 211, 195),
+            )
+            # Ivory ticket card with crisp dark ink border
+            draw.rounded_rectangle(
+                (pad_x, cy, pad_x + card_w, cy + row_h),
+                radius=18,
+                fill=(255, 253, 248),
+                outline=(28, 24, 20),
                 width=2,
             )
+            # Left terracotta accent pill stripe
+            draw.rounded_rectangle(
+                (pad_x + 14, cy + 16, pad_x + 24, cy + row_h - 16),
+                radius=5,
+                fill=(196, 60, 36),
+            )
 
-            # Left: bold crimson discount + spend condition
-            draw.text((card_x + 36, cy + (row_h // 2) - 16), headline, fill=(225, 29, 72), font=font_amount, anchor="lm")
-            draw.text((card_x + 38, cy + (row_h // 2) + 20), cond_str, fill=(190, 18, 60), font=font_cond, anchor="lm")
+            # Discount headline + spend threshold
+            draw.text((pad_x + 48, cy + (row_h // 2) - 17), headline, fill=(196, 60, 36), font=font_amount, anchor="lm")
+            draw.text((pad_x + 48, cy + (row_h // 2) + 22), cond_str, fill=(74, 64, 54), font=font_cond, anchor="lm")
 
-            # Right: "Shop more" pill + white code box
-            right_w = 240
-            rx1 = card_x + card_w - right_w - 22
-            rx2 = card_x + card_w - 22
-            pill_h = max(32, (row_h - 32) // 2)
-            pill_y1 = cy + 12
-            pill_y2 = pill_y1 + pill_h
-            draw.rounded_rectangle((rx1, pill_y1, rx2, pill_y2), radius=pill_h // 2, fill=(225, 29, 72))
-            draw.text(((rx1 + rx2) // 2, (pill_y1 + pill_y2) // 2),
-                      "Profiter" if is_french else "Shop more", fill=(255, 255, 255), font=font_btn, anchor="mm")
+            # Right dark-ink code pill box
+            code_box_w = 290
+            rx1 = pad_x + card_w - code_box_w - 22
+            rx2 = pad_x + card_w - 22
+            ry1 = cy + 16
+            ry2 = cy + row_h - 16
+            draw.rounded_rectangle((rx1, ry1, rx2, ry2), radius=14, fill=(28, 24, 20))
+            draw.text(
+                ((rx1 + rx2) // 2, ry1 + 20),
+                "CODE PROMO" if is_french else "PROMO CODE",
+                fill=(196, 185, 168),
+                font=font_lbl,
+                anchor="mm",
+            )
+            draw.text(
+                ((rx1 + rx2) // 2, ry2 - 28),
+                code_raw,
+                fill=(255, 253, 248),
+                font=font_code,
+                anchor="mm",
+            )
 
-            code_y1 = pill_y2 + 8
-            code_y2 = cy + row_h - 12
-            draw.rounded_rectangle((rx1, code_y1, rx2, code_y2), radius=12, fill=(255, 255, 255), outline=(254, 205, 211), width=2)
-            draw.text(((rx1 + rx2) // 2, (code_y1 + code_y2) // 2), code_raw, fill=(15, 23, 42), font=font_code, anchor="mm")
-
-        # Clean Footer
-        draw.line([(40, footer_y), (w - 40, footer_y)], fill=(226, 232, 240), width=2)
+        # Clean Editorial Footer
+        footer_y = h - footer_h
+        draw.line([(pad_x, footer_y), (w - pad_x, footer_y)], fill=(221, 211, 195), width=2)
         draw.text(
-            (w // 2, footer_y + 36),
-            f"{channel_handle}   •   @Alilo07BOT   •   dealscoutgreen.vercel.app",
-            fill=(71, 85, 105),
+            (w // 2, footer_y + 34),
+            f"{channel_handle}   •   @Alilo07BOT   •   dealscoutdz.vercel.app",
+            fill=(107, 95, 82),
             font=font_footer,
             anchor="mm",
         )

@@ -63,199 +63,147 @@ def record_france_notifier_sent(notifier_key: str):
     save_france_state(state)
 
 def build_france_promo_starting_alert(promo: PromoEvent, start_hour_paris: str = "09:00") -> Tuple[str, Dict[str, Any]]:
-    """
-    Builds authentic French warm-up / coupon announcement alert for @francedealsdz.
-    Includes booking tutorial with eligible high-value product to bind codes.
-    """
+    """Builds clean, structured French warm-up / coupon announcement for @francedealsdz."""
     coupons = promo.coupon_tiers_fr if promo.coupon_tiers_fr else []
-    coupon_lines = []
-    for c in coupons:
-        t = c.get("tier", "").strip()
-        code = c.get("code", "").strip()
-        if t and code:
-            coupon_lines.append(f"🎟️ <b>Code {t} :</b> <code>{code}</code>")
+    coupon_lines = [
+        f"🎟️ <b>{c['tier'].strip()} :</b> <code>{c['code'].strip()}</code>"
+        for c in coupons
+        if c.get("tier", "").strip() and c.get("code", "").strip()
+    ]
+    event_name = promo.name_fr or promo.name
+    date_span = f"Du {promo.start_date.strftime('%d')} au {promo.end_date.strftime('%d %B %Y')}"
 
     if coupon_lines:
         lines = [
-            f"🚨 <b>CODES PROMO | {promo.name_fr or promo.name} ! 🇫🇷🇪🇸🇮🇹</b>",
-            f"Du <b>{promo.start_date.strftime('%d')} au {promo.end_date.strftime('%d %B %Y')}</b> 🛍️",
-            f"⏰ Actifs dès demain à <b>{start_hour_paris} (Paris/Madrid/Rome) / 08h00 (DZ)</b>",
+            f"🇫🇷 <b>CODES PROMO — {event_name}</b>",
+            f"<i>{date_span} · Actifs dès demain à {start_hour_paris} (Paris)</i>",
             "",
-            *coupon_lines,
+            "<blockquote>" + "\n".join(coupon_lines) + "</blockquote>",
             "",
-            "💳 <b>Astuce PayPal :</b> Jusqu'à <b>-33€ supplémentaires</b> au paiement !",
+            "💳 <b>Astuce PayPal :</b> remise supplémentaire possible au paiement.",
+            "💡 <i>Appliquez d'abord les plus gros codes sur votre compte avant rupture des quotas.</i>",
             "",
-            "⭕️ <b>Tutoriel : Verrouiller tous les codes sur votre compte :</b>",
-            "⚠️ <b>Commencez par les gros codes (-60€, -45€...)</b> puis appliquez les suivants pour les lier à votre compte avant rupture de stock !",
-            "",
-            "🔹 <b>Appliquez tous les codes sur ce produit (tous les seuils passent) ⤵️</b>",
-            "https://s.click.aliexpress.com/e/_c2QPADRL",
-            "",
-            "🪙 Bot réduction pièces : @Alilo07BOT",
-            "━━━━━━━━━━━━━━━━━",
-            "📢 <b>Canal France & Europe :</b> @francedealsdz"
+            "🛒 <a href=\"https://s.click.aliexpress.com/e/_c2QPADRL\">Accéder aux offres AliExpress France</a>",
+            "🪙 Bot Coins : @Alilo07BOT  ·  📢 @francedealsdz",
         ]
     else:
         lines = [
-            f"🚨 <b>PROCHAINEMENT | {promo.name_fr or promo.name} ! 🇫🇷🇪🇸🇮🇹</b>",
-            f"Du <b>{promo.start_date.strftime('%d')} au {promo.end_date.strftime('%d %B %Y')}</b> 🛍️",
-            f"⏰ Lancement prévu dès demain à <b>{start_hour_paris} (Paris/Madrid/Rome) / 08h00 (DZ)</b>",
+            f"🇫🇷 <b>PROCHAINEMENT — {event_name}</b>",
+            f"<i>{date_span} · Lancement demain à {start_hour_paris} (Paris)</i>",
             "",
-            "💡 <b>Offres & Réductions :</b>",
-            "Remises immédiates avec pièces AliExpress 🪙 et coupons vendeurs dédiés !",
-            "Activez vos pièces et préparez vos paniers dès aujourd'hui.",
+            "<blockquote>🪙 Préparez vos paniers et vos pièces AliExpress pour profiter des remises dès l'ouverture.</blockquote>",
             "",
-            "🪙 Bot réduction pièces : @Alilo07BOT",
-            "━━━━━━━━━━━━━━━━━",
-            "📢 <b>Canal France & Europe :</b> @francedealsdz"
-        ]
-
-    text = "\n".join(lines)
-    reply_markup = {}
-    return text, reply_markup
-
-def build_france_promo_launch_alert(promo: PromoEvent, start_hour_paris: str = "09:00") -> Tuple[str, Dict[str, Any]]:
-    """Builds the launch alert when promo officially starts for France shoppers."""
-    coupons = promo.coupon_tiers_fr if promo.coupon_tiers_fr else []
-    coupon_lines = []
-    for c in coupons:
-        t = c.get("tier", "").strip()
-        code = c.get("code", "").strip()
-        if t and code:
-            coupon_lines.append(f"🎟️ <b>Code {t} :</b> <code>{code}</code>")
-
-    if coupon_lines:
-        lines = [
-            f"🚀 <b>C'EST PARTI ! Lancement officiel : {promo.name_fr or promo.name} ! 🇫🇷🇪🇸🇮🇹🛍️</b>",
-            f"⏰ <b>Les codes promo viennent d'être activés dès maintenant ({start_hour_paris}) :</b>",
-            "Appliquez-les immédiatement sur vos commandes avant épuisement des quotas !",
-            "",
-            *coupon_lines,
-            "",
-            "💳 <b>Rappel PayPal :</b> Réduction immédiate supplémentaire possible au paiement !",
-            "",
-            "🔹 <b>Lien rapide vers l'événement ⤵️</b>",
-            "https://s.click.aliexpress.com/e/_c2QPADRL",
-            "",
-            "🪙 Bot réduction pièces : @Alilo07BOT",
-            "━━━━━━━━━━━━━━━━━",
-            "📢 <b>Canal France & Europe :</b> @francedealsdz"
-        ]
-    else:
-        lines = [
-            f"🚀 <b>C'EST PARTI ! Lancement officiel : {promo.name_fr or promo.name} ! 🇫🇷🇪🇸🇮🇹🛍️</b>",
-            f"⏰ <b>Les offres sont actives dès maintenant ({start_hour_paris}) :</b>",
-            "Profitez des remises pièces et des coupons vendeurs disponibles sur les sélections !",
-            "",
-            "🔹 <b>Lien rapide vers l'événement ⤵️</b>",
-            "https://s.click.aliexpress.com/e/_c2QPADRL",
-            "",
-            "🪙 Bot réduction pièces : @Alilo07BOT",
-            "━━━━━━━━━━━━━━━━━",
-            "📢 <b>Canal France & Europe :</b> @francedealsdz"
+            "🪙 Bot Coins : @Alilo07BOT  ·  📢 @francedealsdz",
         ]
     return "\n".join(lines), {}
 
-def build_france_promo_ending_alert(promo: PromoEvent, end_hour_paris: str = "08:59") -> Tuple[str, Dict[str, Any]]:
-    """
-    Builds the ending notifier post for France & Europe channel.
-    """
-    lines = [
-        f"<blockquote>⚠️ <b>Dernières 24 Heures | Fin des soldes et codes promo demain à {end_hour_paris} ! 🇫🇷🇪🇸🇮🇹</b></blockquote>",
-        "",
-        f"📌 <b>Événement en cours :</b> {promo.name_fr or promo.name}",
-        "",
-        "❌ <b>Dernière chance pour utiliser vos coupons :</b>",
-        "Tous les codes promo cesseront de fonctionner dès la fin de l'événement.",
-        "",
-        "💳 <b>Astuce Pro Réservation de prix :</b>",
-        "Vous pouvez valider votre commande dès maintenant en choisissant un moyen de paiement en attente ou temporairement bloqué pour figer le tarif réduit et finaliser le paiement plus tard !",
-        "━━━━━━━━━━━━━━━━━",
-        "📢 <b>Canal officiel France & Europe :</b> @francedealsdz",
-        "🔍 <i>#AliExpressFrance #AliExpressEurope #CodesPromo #BonsPlans</i>"
-    ]
 
-    text = "\n".join(lines)
+def build_france_promo_launch_alert(promo: PromoEvent, start_hour_paris: str = "09:00") -> Tuple[str, Dict[str, Any]]:
+    """Builds the clean launch alert when promo officially starts for France & Europe."""
+    coupons = promo.coupon_tiers_fr if promo.coupon_tiers_fr else []
+    coupon_lines = [
+        f"🎟️ <b>{c['tier'].strip()} :</b> <code>{c['code'].strip()}</code>"
+        for c in coupons
+        if c.get("tier", "").strip() and c.get("code", "").strip()
+    ]
+    event_name = promo.name_fr or promo.name
+
+    if coupon_lines:
+        lines = [
+            f"🇫🇷 <b>C'EST PARTI — {event_name}</b>",
+            f"<i>Codes promo actifs dès maintenant ({start_hour_paris} Paris)</i>",
+            "",
+            "<blockquote>" + "\n".join(coupon_lines) + "</blockquote>",
+            "",
+            "💳 <b>Rappel PayPal :</b> remise supplémentaire disponible au paiement selon éligibilité.",
+            "",
+            "🛒 <a href=\"https://s.click.aliexpress.com/e/_c2QPADRL\">Accéder à l'événement AliExpress</a>",
+            "🪙 Bot Coins : @Alilo07BOT  ·  📢 @francedealsdz",
+        ]
+    else:
+        lines = [
+            f"🇫🇷 <b>C'EST PARTI — {event_name}</b>",
+            f"<i>Offres actives dès maintenant ({start_hour_paris} Paris)</i>",
+            "",
+            "<blockquote>🪙 Profitez des remises pièces (Coins) et des coupons vendeurs actifs sur les sélections.</blockquote>",
+            "",
+            "🛒 <a href=\"https://s.click.aliexpress.com/e/_c2QPADRL\">Accéder à l'événement AliExpress</a>",
+            "🪙 Bot Coins : @Alilo07BOT  ·  📢 @francedealsdz",
+        ]
+    return "\n".join(lines), {}
+
+
+def build_france_promo_ending_alert(promo: PromoEvent, end_hour_paris: str = "08:59") -> Tuple[str, Dict[str, Any]]:
+    """Builds the clean 24h ending alert for @francedealsdz."""
+    event_name = promo.name_fr or promo.name
+    lines = [
+        f"⏳ <b>DERNIÈRES 24H — Fin de {event_name}</b>",
+        f"<i>Les codes promo expirent demain à {end_hour_paris} (Paris)</i>",
+        "",
+        "<blockquote>❌ Tous les codes de cet événement cesseront de fonctionner dès demain matin.\n"
+        "💳 <b>Astuce réservation :</b> validez votre commande en paiement en attente pour figer le prix réduit avant la fin.</blockquote>",
+        "",
+        "🪙 Bot Coins : @Alilo07BOT  ·  📢 @francedealsdz",
+    ]
     reply_markup = {
         "inline_keyboard": [
-            [
-                {"text": "🛒 Dernières affaires France & Europe", "url": "https://s.click.aliexpress.com/e/_c2QPADRL"}
-            ],
-            [
-                {"text": "📢 Rejoindre @francedealsdz", "url": "https://t.me/francedealsdz"}
-            ]
+            [{"text": "🛒 Dernières offres AliExpress France", "url": "https://s.click.aliexpress.com/e/_c2QPADRL"}],
+            [{"text": "🪙 Bot Coins", "url": "https://t.me/Alilo07BOT"}, {"text": "📢 @francedealsdz", "url": "https://t.me/francedealsdz"}],
         ]
     }
-    return text, reply_markup
+    return "\n".join(lines), reply_markup
+
 
 def build_france_promo_concluded_alert(promo: Optional[PromoEvent] = None) -> Tuple[str, Dict[str, Any]]:
-    """Builds the concluded post when a France & Europe promo event officially ends."""
-    promo_label = f" ({promo.name_fr or promo.name})" if promo else ""
+    """Builds the clean concluded notice when a France & Europe promo event ends."""
+    promo_label = f" — {promo.name_fr or promo.name}" if promo else ""
     lines = [
-        f"<blockquote>🛑 <b>Fin officielle des soldes AliExpress{promo_label} 🇫🇷🇪🇸🇮🇹</b></blockquote>",
+        f"🛑 <b>FIN DES SOLDES ALIEXPRESS{promo_label}</b>",
         "",
-        "❌ <b>Tous les codes promo de cet événement viennent d'expirer.</b>",
+        "<blockquote>❌ Les codes promo de cet événement viennent d'expirer.\n"
+        "💳 Si vous avez réservé une commande en attente de paiement, finalisez-la avant expiration pour conserver le tarif.</blockquote>",
         "",
-        "💳 <b>Rappel réservation :</b> Si vous avez bloqué une commande en attente de paiement pendant la promo, finalisez-la dans le délai imparti pour conserver le tarif réduit.",
-        "━━━━━━━━━━━━━━━━━",
-        "📢 <b>Canal France & Europe :</b> @francedealsdz",
-        "🤖 <b>Bot Pièces :</b> @Alilo07BOT",
+        "🪙 Bot Coins : @Alilo07BOT  ·  📢 @francedealsdz",
     ]
     reply_markup = {
         "inline_keyboard": [
-            [{"text": "📢 Canal France & Europe", "url": "https://t.me/francedealsdz"}],
             [{"text": "🪙 Bot Réduction Pièces", "url": "https://t.me/Alilo07BOT"}],
+            [{"text": "📢 @francedealsdz", "url": "https://t.me/francedealsdz"}],
         ]
     }
     return "\n".join(lines), reply_markup
 
 
 def build_france_sunday_alert(promo: Optional[PromoEvent] = None) -> Tuple[str, Dict[str, Any]]:
-    """
-    Builds the high-converting Sunday Flash promo notification for @francedealsdz:
-    - Announces the 24h flash Sunday event
-    - Lists active SUNFR promo codes
-    - References top verified live deals (Realme GT 7T, Realme 16 5G)
-    - PayPal extra discount reminder
-    - Inline buttons for AliExpress France event page and bot
-    """
+    """Builds the clean, structured Sunday Flash promo bulletin for @francedealsdz."""
     coupons = (promo.coupon_tiers_fr if promo and promo.coupon_tiers_fr else [
         {"tier": "-20€ dès 199€", "code": "SUNFR20"},
-        {"tier": "-30€ dès 280€", "code": "SUNFR30"}
+        {"tier": "-30€ dès 280€", "code": "SUNFR30"},
     ])
-    coupon_lines = []
-    for c in coupons:
-        t = c.get("tier", "").strip()
-        code = c.get("code", "").strip()
-        if t and code:
-            coupon_lines.append(f"🎟️ <b>Code {t} :</b> <code>{code}</code>")
+    coupon_lines = [
+        f"🎟️ <b>{c['tier'].strip()} :</b> <code>{c['code'].strip()}</code>"
+        for c in coupons
+        if c.get("tier", "").strip() and c.get("code", "").strip()
+    ]
 
     lines = [
-        "⚡️ <b>OFFRES DU DIMANCHE | CODES PROMO FLASH 🇫🇷</b>",
-        "Du <b>Dimanche uniquement (jusqu'à 23h59)</b> 🛍️",
+        "🇫🇷 <b>OFFRES DU DIMANCHE — CODES PROMO FLASH</b>",
+        "<i>Valables aujourd'hui uniquement jusqu'à 23h59 (Paris)</i>",
         "",
-        "⏰ <b>Codes promo exclusifs pour la France :</b>",
-        *coupon_lines,
+        "<blockquote>" + "\n".join(coupon_lines) + "</blockquote>",
         "",
-        "📱 <b>Bons plans vérifiés éligibles aujourd'hui :</b>",
-        "• <b>Realme GT 7T (12/256GB)</b> à <b>283,00€</b> (avec <code>SUNFR30</code>) ➡️ <a href=\"https://t.me/francedealsdz/179\">Voir l'offre</a>",
-        "• <b>Realme 16 5G (8/256GB)</b> à <b>258,69€</b> (avec <code>SUNFR20</code>) ➡️ <a href=\"https://t.me/francedealsdz/180\">Voir l'offre</a>",
+        "💳 <b>Astuce PayPal :</b> remise supplémentaire possible au paiement.",
+        "⚠️ <i>Valables sur les articles expédiés vers la France, dans la limite des quotas.</i>",
         "",
-        "💳 <b>Astuce PayPal :</b> Remise supplémentaire possible au paiement !",
-        "⚠️ <i>Codes valables sur les produits expédiés vers la France, dans la limite des quotas.</i>",
-        "━━━━━━━━━━━━━━━━━",
-        "📢 <b>Canal :</b> @francedealsdz",
-        "🔍 <i>#AliExpressFrance #CodesPromo #SuperSunday #BonsPlans</i>"
+        "🪙 Bot Coins : @Alilo07BOT  ·  📢 @francedealsdz",
     ]
     reply_markup = {
         "inline_keyboard": [
-            [
-                {"text": "🛍️ Accéder aux Offres AliExpress France", "url": "https://s.click.aliexpress.com/e/_c2QPADRL"}
-            ],
+            [{"text": "🛍️ Voir les offres AliExpress France", "url": "https://s.click.aliexpress.com/e/_c2QPADRL"}],
             [
                 {"text": "🪙 Bot Réduction Pièces", "url": "https://t.me/Alilo07BOT"},
-                {"text": "📢 Rejoindre @francedealsdz", "url": "https://t.me/francedealsdz"}
-            ]
+                {"text": "📢 @francedealsdz", "url": "https://t.me/francedealsdz"},
+            ],
         ]
     }
     return "\n".join(lines), reply_markup
