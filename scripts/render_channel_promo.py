@@ -282,11 +282,11 @@ def build_html(logo_b64: str, phones: list[tuple[str, str, str]]) -> str:
       </h1>
 
       <p class="subcopy">
-        يومياً ننشرولك أقوى صفقات الهواتف، قطع الـ PC والقيمنق — مع <strong>الكوبونات الشغّالة</strong> وتخفيض <strong>العملات حتى 70%</strong>.
+        كل يوم عروض مختارة للهواتف، قطع الـ PC والقيمنق — مع <strong>الكوبونات الشغّالة</strong> وتخفيض <strong>العملات حتى 70%</strong>.
       </p>
 
       <div class="perks-row">
-        <div class="feat">{SVG_CHECK}<span>تحديث يومي بأقوى صفقات الهواتف والتقنية</span></div>
+        <div class="feat">{SVG_CHECK}<span>تحديث يومي بعروض وأسعار مختارة</span></div>
         <div class="feat">{SVG_CHECK}<span>تخفيض العملات المجاني عبر <span class="ltr-handle">@Alilo07BOT</span></span></div>
         <div class="feat">{SVG_CHECK}<span>كوبونات مجرّبة وروابط مباشرة — مجاناً 100%</span></div>
       </div>
@@ -302,7 +302,7 @@ def build_html(logo_b64: str, phones: list[tuple[str, str, str]]) -> str:
     </div>
 
     <div class="channel-col">
-      <div class="stamp-badge">أقوى صفقات اليوم • DZ</div>
+      <div class="stamp-badge">عروض يومية • DZ</div>
       <div class="channel-card">
         <div class="ch-head">
           <div class="ch-brand">
