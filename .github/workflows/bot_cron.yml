@@ -144,6 +144,21 @@ jobs:
             timeout 300s python scripts/post_france_deals.py 2>&1 | tee "$RUNNER_TEMP/france.log"
           fi
 
+      - name: Check Affiliate Profits & Notify Admins (AliExpress + Admitad)
+        id: profits
+        continue-on-error: true
+        env:
+          ADMIN_BOT_TOKEN: ${{ secrets.ADMIN_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ADMIN_USER_ID: ${{ secrets.ADMIN_USER_ID }}
+          ADMIN_USER_IDS: ${{ secrets.ADMIN_USER_IDS || '5625295907,1759675108' }}
+          ALIEXPRESS_AFFILIATE_APP_KEY: ${{ secrets.ALIEXPRESS_AFFILIATE_APP_KEY }}
+          ALIEXPRESS_AFFILIATE_APP_SECRET: ${{ secrets.ALIEXPRESS_AFFILIATE_APP_SECRET }}
+          ADMITAD_CLIENT_ID: ${{ secrets.ADMITAD_CLIENT_ID }}
+          ADMITAD_CLIENT_SECRET: ${{ secrets.ADMITAD_CLIENT_SECRET }}
+        run: |
+          timeout 60s python scripts/check_affiliate_profits.py || true
+
       - name: Send test admin alert (manual verification)
         # One-click end-to-end proof that admin DMs work. Trigger via
         # Actions -> Run workflow -> test_alert: true. Fails loudly if the

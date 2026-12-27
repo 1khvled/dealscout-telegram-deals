@@ -669,6 +669,46 @@ async def handle_admin_update(update: Dict[str, Any]) -> bool:
                 pass
             return True
 
+        # Callback: Refresh Affiliate Profits / Recent Orders (AliExpress + Admitad)
+        if cb_data in ("profit_refresh", "profit_orders"):
+            try:
+                async with httpx.AsyncClient(timeout=3.0) as client:
+                    await client.post(
+                        f"https://api.telegram.org/bot{ADMIN_BOT_TOKEN}/answerCallbackQuery",
+                        json={"callback_query_id": cb_id, "text": "⏳ Fetching live profits..."}
+                    )
+            except Exception:
+                pass
+            try:
+                from app.aliexpress.profit_tracker import (
+                    collect_profit_summary,
+                    format_profit_report,
+                    format_recent_orders,
+                )
+                summary = await collect_profit_summary(days=30)
+                if cb_data == "profit_orders":
+                    p_text, p_markup = format_recent_orders(summary, limit=10)
+                else:
+                    rate = await get_live_usdt_rate()
+                    p_text, p_markup = format_profit_report(summary, dzd_rate=rate)
+                async with httpx.AsyncClient(timeout=8.0) as client:
+                    resp = await client.post(
+                        f"https://api.telegram.org/bot{ADMIN_BOT_TOKEN}/editMessageText",
+                        json={
+                            "chat_id": chat_id,
+                            "message_id": msg_id,
+                            "text": p_text,
+                            "parse_mode": "HTML",
+                            "disable_web_page_preview": True,
+                            "reply_markup": p_markup,
+                        }
+                    )
+                    if resp.status_code != 200 or not resp.json().get("ok"):
+                        await send_admin_msg(chat_id, p_text, reply_markup=p_markup)
+            except Exception as exc:
+                await send_admin_msg(chat_id, f"❌ Profit fetch error: <code>{html.escape(str(exc))}</code>")
+            return True
+
         # Callback: Publish to channel
         if cb_data.startswith("pub_"):
             parts = cb_data.split("_")
@@ -899,6 +939,9 @@ async def handle_admin_update(update: Dict[str, Any]) -> bool:
             "• <code>/resume</code> - استئناف النشر التلقائي.\n"
             "• <code>/schedule</code> - لوحة التحكم التفاعلية في سرعة النشر والوضع الليلي.\n"
             "• <code>/interval &lt;دقيقة&gt;</code> - ضبط السرعة بالأرقام (مثال: <code>/interval 5</code>).\n\n"
+            "💰 <b>تتبع الأرباح (AliExpress + Admitad):</b>\n"
+            "• <code>/profit</code> - عرض الأرباح الكاملة والرصيد من AliExpress و Admitad.\n"
+            "• <code>/orders</code> - عرض آخر الطلبات والعمولات المسجلة.\n\n"
             "📢 <b>أوامر المنشورات الترويجية والتثقيفية:</b>\n"
             "• <code>/post &lt;نص أو رابط&gt;</code> - للنشر الفوري في القناة دون معاينة.\n"
             "• <code>/notify_end</code> - نشر تنبيه اقتراب نهاية التخفيضات (مع حيلة حجز السعر 20 يوم).\n"
@@ -911,7 +954,42 @@ async def handle_admin_update(update: Dict[str, Any]) -> bool:
             "• <code>/disclaimer</code> - نشر وتثبيت تنبيه تغيير الدولة في القناة.\n"
             "• <code>/rate</code> - لمعرفة سعر الـ USDT الحالي من SquareAlgerie."
         )
-        await send_admin_msg(chat_id, welcome_text)
+        start_markup = {
+            "inline_keyboard": [
+                [
+                    {"text": "💰 الأرباح (AliExpress + Admitad)", "callback_data": "profit_refresh"},
+                    {"text": "🧾 آخر الطلبات", "callback_data": "profit_orders"},
+                ],
+                [
+                    {"text": "⚙️ لوحة الجدولة والسرعة", "callback_data": "sched_refresh"},
+                ],
+            ]
+        }
+        await send_admin_msg(chat_id, welcome_text, reply_markup=start_markup)
+        return True
+
+    # Affiliate Profits Dashboard (AliExpress Portals + Admitad)
+    if any(text.lower().startswith(c) for c in ["/profit", "/profits", "/earnings", "/balance", "/stats", "أرباح", "ارباح", "الأرباح"]):
+        await send_admin_msg(chat_id, "⏳ جاري سحب الأرباح الحية من AliExpress و Admitad...")
+        try:
+            from app.aliexpress.profit_tracker import collect_profit_summary, format_profit_report
+            summary = await collect_profit_summary(days=30)
+            rate = await get_live_usdt_rate()
+            p_text, p_markup = format_profit_report(summary, dzd_rate=rate)
+            await send_admin_msg(chat_id, p_text, reply_markup=p_markup)
+        except Exception as exc:
+            await send_admin_msg(chat_id, f"❌ خطأ أثناء جلب الأرباح: <code>{html.escape(str(exc))}</code>")
+        return True
+
+    if any(text.lower().startswith(c) for c in ["/orders", "/sales", "الطلبات", "المبيعات"]):
+        await send_admin_msg(chat_id, "⏳ جاري سحب آخر الطلبات من AliExpress و Admitad...")
+        try:
+            from app.aliexpress.profit_tracker import collect_profit_summary, format_recent_orders
+            summary = await collect_profit_summary(days=30)
+            o_text, o_markup = format_recent_orders(summary, limit=10)
+            await send_admin_msg(chat_id, o_text, reply_markup=o_markup)
+        except Exception as exc:
+            await send_admin_msg(chat_id, f"❌ خطأ أثناء جلب الطلبات: <code>{html.escape(str(exc))}</code>")
         return True
 
     # Check status

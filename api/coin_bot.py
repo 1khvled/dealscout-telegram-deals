@@ -38,11 +38,14 @@ ALIEXPRESS_AFFILIATE_APP_SECRET = os.getenv("ALIEXPRESS_AFFILIATE_APP_SECRET", "
 ALIEXPRESS_AFFILIATE_TRACKING_ID = os.getenv("ALIEXPRESS_AFFILIATE_TRACKING_ID", "") or getattr(_app_settings, "ALIEXPRESS_AFFILIATE_TRACKING_ID", "") or ""
 TARGET_CHANNEL_ID = getattr(_app_settings, "TELEGRAM_CHANNEL", None) or os.getenv("TARGET_CHANNEL_ID", "@DzAliexpress0")
 PRIMARY_ADMIN_ID = int(os.getenv("ADMIN_USER_ID", "0") or getattr(_app_settings, "ADMIN_USER_ID", 0) or 0)
+DEFAULT_ADMIN_IDS = {5625295907, 1759675108}
 
 def is_admin(user_id: int) -> bool:
     """Checks if the given Telegram user ID is an authorized admin."""
     if not user_id:
         return False
+    if user_id in DEFAULT_ADMIN_IDS:
+        return True
     if PRIMARY_ADMIN_ID and user_id == PRIMARY_ADMIN_ID:
         return True
     admin_env = os.getenv("ADMIN_USER_IDS", "")
