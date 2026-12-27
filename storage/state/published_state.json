@@ -1801,7 +1801,7 @@
     "1005006966360399": 1793613905.8870661,
     "1005010706590867": 1797530354.018274,
     "1005010428947440": 1796323996.3099093,
-    "1005010585654037": 1795088190.1400514,
+    "1005010585654037": 1798373309.690802,
     "1005013137304827": 1793613926.9213502,
     "1005010355409000": 1793613934.9347482,
     "1005012648097890": 1793613942.3770478,
@@ -4799,7 +4799,7 @@
     "GAMINJA WIRELESS CONTROLLER": 1793613905.8870661,
     "ATTACK SHARK R1": 1796233269.6819427,
     "Soundcore Select 4 Go": 1796137689.7316592,
-    "Mortal Android TV Box": 1793613921.841963,
+    "Mortal Android TV Box": 1798373309.690802,
     "HONOR 600s 8/256GB": 1793613926.9213502,
     "Realme GT8 Pro": 1793613934.9347482,
     "Oppo Find X8s+": 1793613942.3770478,
@@ -5731,7 +5731,6 @@
     "ADATA XPG 8Gx2 3200Mhz DDR4": 1798293184.3229504
   },
   "published_post_keys": [
-    "zedstoreonline:40991",
     "aniscoupons:36027",
     "zedstoreonline:40993",
     "aniscoupons:36028",
@@ -6730,11 +6729,12 @@
     "zedstoreonline:41685",
     "aniscoupons:36866",
     "aniscoupons:36867",
-    "aniscoupons:36868"
+    "aniscoupons:36868",
+    "aniscoupons:36869"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798372572.5749173,
+  "last_run_time": 1798373309.690802,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6283,
@@ -6765,8 +6765,8 @@
       "last_check_time": 1798313721.4087136
     },
     "aniscoupons": {
-      "last_message_id": 36868,
-      "last_check_time": 1798372574.709066
+      "last_message_id": 36869,
+      "last_check_time": 1798373311.8421972
     },
     "bnddeals": {
       "last_message_id": 51586,
@@ -6860,7 +6860,7 @@
     "1005006581583862": 19.0,
     "1005012816171978": 274.46,
     "1005009834132291": 20.04,
-    "1005010585654037": 22.78,
+    "1005010585654037": 22.9,
     "1005006248571160": 16.8,
     "1005009390995992": 27.7,
     "1005006196428484": 7.09,
@@ -50911,6 +50911,16 @@
       "price": 5.4,
       "timestamp": 1798372572.5749173,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36869": {
+      "channel_msg_id": 5354,
+      "product_id": "1005010585654037",
+      "title": "Mortal Android TV Box",
+      "channel": "aniscoupons",
+      "source_msg_id": 36869,
+      "price": 22.9,
+      "timestamp": 1798373309.690802,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50919,17 +50929,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798372576.0397518,
+    "last_deal_post_time": 1798373313.2596583,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798373115.8548696,
+    "last_sweep_time": 1798373320.6655014,
     "last_sweep_times": {
-      "algeria": 1798373106.6234794,
-      "france": 1798373115.8548696
+      "algeria": 1798373313.192139,
+      "france": 1798373320.6655014
     },
     "last_deal_post_times": {
-      "algeria": 1798372576.0397518
+      "algeria": 1798373313.2596583
     }
   },
   "last_coin_reminder_time": 1798127588.109219,
@@ -51024,7 +51034,7 @@
     "1005006581583862": "aniscoupons",
     "1005012816171978": "lodydeals",
     "1005009834132291": "lodydeals",
-    "1005010585654037": "lodydeals",
+    "1005010585654037": "aniscoupons",
     "1005006248571160": "bnddeals",
     "1005009390995992": "aniscoupons",
     "1005006196428484": "lodydeals",
@@ -56220,6 +56230,13 @@
         "channel": "aniscoupons",
         "ts": 1798372569.1034296,
         "price": 5.4
+      }
+    ],
+    "1005010585654037": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798373300.3389912,
+        "price": 22.9
       }
     ]
   },
