@@ -689,9 +689,12 @@ async def handle_admin_update(update: Dict[str, Any]) -> bool:
                 if cb_data == "profit_orders":
                     p_text, p_markup = format_recent_orders(summary, limit=10)
                 else:
-                    rate = await get_live_usdt_rate()
+                    try:
+                        rate = await asyncio.wait_for(get_live_usdt_rate(), timeout=4.0)
+                    except Exception:
+                        rate = 265.0
                     p_text, p_markup = format_profit_report(summary, dzd_rate=rate)
-                async with httpx.AsyncClient(timeout=8.0) as client:
+                async with httpx.AsyncClient(timeout=12.0) as client:
                     resp = await client.post(
                         f"https://api.telegram.org/bot{ADMIN_BOT_TOKEN}/editMessageText",
                         json={
@@ -703,10 +706,12 @@ async def handle_admin_update(update: Dict[str, Any]) -> bool:
                             "reply_markup": p_markup,
                         }
                     )
-                    if resp.status_code != 200 or not resp.json().get("ok"):
+                    resp_txt = resp.text.lower()
+                    if resp.status_code != 200 and "message is not modified" not in resp_txt:
                         await send_admin_msg(chat_id, p_text, reply_markup=p_markup)
             except Exception as exc:
-                await send_admin_msg(chat_id, f"❌ Profit fetch error: <code>{html.escape(str(exc))}</code>")
+                err_detail = str(exc).strip() or type(exc).__name__
+                await send_admin_msg(chat_id, f"❌ Profit fetch error: <code>{html.escape(err_detail)}</code>")
             return True
 
         # Callback: Publish to channel

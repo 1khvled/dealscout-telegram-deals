@@ -505,11 +505,38 @@ async def check_and_notify_new_orders(days: int = 30, notify_on_first_run: bool 
     state["last_combined_total_usd"] = summary["combined"]["total_usd"]
     state["last_aliexpress_total_usd"] = summary["aliexpress"]["total_usd"]
     state["last_admitad_total_usd"] = summary["admitad"]["total_usd"]
+
+    # Auto-detect when SHEIN Many GEOs is approved on Admitad and notify admins once
+    shein_approved = False
+    if not state.get("shein_approved_notified"):
+        try:
+            admitad = AdmitadClient()
+            if admitad.is_configured:
+                wid, camp = await admitad.find_shein_campaign()
+                sample = await admitad.generate_shein_deeplink(
+                    "https://www.shein.com/p-123456.html",
+                    website_id=wid,
+                    campaign_id=int(camp["id"]),
+                )
+                if sample:
+                    shein_approved = True
+                    state["shein_approved_notified"] = True
+                    state["shein_approved_at"] = dt.datetime.now(dt.timezone.utc).isoformat()
+                    await send_to_all_admins(
+                        "🎉 <b>SHEIN APPROVED &amp; LIVE!</b>\n\n"
+                        f"<blockquote>✅ Campaign: <b>{html.escape(str(camp.get('name', 'SHEIN Many GEOs')))}</b>\n"
+                        f"🌐 Ad Space ID: <code>{wid}</code>\n"
+                        f"🤖 <b>@Alilo07BOT</b> is now auto-generating SHEIN affiliate links!</blockquote>"
+                    )
+        except Exception:
+            pass
+
     _save_state(state)
 
     return {
         "new_orders": len(new_orders),
         "alerts_sent": alerts_sent,
+        "shein_approved": shein_approved,
         "combined_total_usd": summary["combined"]["total_usd"],
         "aliexpress_total_usd": summary["aliexpress"]["total_usd"],
         "admitad_total_usd": summary["admitad"]["total_usd"],
