@@ -1485,7 +1485,7 @@
     "9998882475": 1793282475.663889,
     "9998882568": 1792162568.078144,
     "1005010369693975": 1797426133.2704682,
-    "1005006442452857": 1797957326.8364604,
+    "1005006442452857": 1798452502.5455477,
     "9998886462": 1792166462.200491,
     "1005009948598802": 1793500786.1935658,
     "1005012751475098": 1792172127.0373228,
@@ -4181,7 +4181,7 @@
     "KUULAA USB C Cable": 1790973051.970508,
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": 1790974856.4783835,
     "HAYLOU Watch Faro": 1797936438.0159478,
-    "HAYLOU S30": 1797957326.8364604,
+    "HAYLOU S30": 1798452502.5455477,
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": 1790976654.120254,
     "VIVO Y600 Pro 8/128GB": 1793656161.7382708,
     "EasySMX X05 Pro Wireless Gamepad Gaming Controller": 1790976959.5801246,
@@ -5731,7 +5731,6 @@
     "ADATA XPG 8Gx2 3200Mhz DDR4": 1798293184.3229504
   },
   "published_post_keys": [
-    "aniscoupons:36028",
     "aniscoupons:36029",
     "aniscoupons:36030",
     "ecksdeal:6177",
@@ -6730,11 +6729,12 @@
     "aniscoupons:36868",
     "aniscoupons:36869",
     "aniscoupons:36870",
-    "aniscoupons:36871"
+    "aniscoupons:36871",
+    "aniscoupons:36872"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798450699.7940636,
+  "last_run_time": 1798452502.5455477,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6283,
@@ -6765,8 +6765,8 @@
       "last_check_time": 1798313721.4087136
     },
     "aniscoupons": {
-      "last_message_id": 36871,
-      "last_check_time": 1798450701.9666917
+      "last_message_id": 36872,
+      "last_check_time": 1798452504.7212944
     },
     "bnddeals": {
       "last_message_id": 51586,
@@ -7003,7 +7003,7 @@
     "1005012331836106": 268.0,
     "1005007760080474": 75.0,
     "1005010369693975": 10.0,
-    "1005006442452857": 19.7,
+    "1005006442452857": 12.14,
     "1005012751475098": 2.28,
     "1005012545304504": 123.1,
     "1005012826843176": 60.1,
@@ -50941,6 +50941,16 @@
       "price": 12.14,
       "timestamp": 1798450699.7940636,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36872": {
+      "channel_msg_id": 5359,
+      "product_id": "1005006442452857",
+      "title": "HAYLOU S30",
+      "channel": "aniscoupons",
+      "source_msg_id": 36872,
+      "price": 12.14,
+      "timestamp": 1798452502.5455477,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -50949,17 +50959,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798450703.730168,
+    "last_deal_post_time": 1798452506.4849083,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798452324.6277568,
+    "last_sweep_time": 1798452510.3264027,
     "last_sweep_times": {
-      "algeria": 1798452319.4454699,
-      "france": 1798452324.6277568
+      "algeria": 1798452506.4014425,
+      "france": 1798452510.3264027
     },
     "last_deal_post_times": {
-      "algeria": 1798450703.730168
+      "algeria": 1798452506.4849083
     }
   },
   "last_coin_reminder_time": 1798375642.1528368,
@@ -56242,6 +56252,13 @@
       {
         "channel": "aniscoupons",
         "ts": 1798450693.1669033,
+        "price": 12.14
+      }
+    ],
+    "1005006442452857": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798452498.918204,
         "price": 12.14
       }
     ]
