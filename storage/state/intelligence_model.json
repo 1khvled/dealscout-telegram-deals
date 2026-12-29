@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 434,
-      "published": 393,
+      "seen": 436,
+      "published": 395,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1254,
-      "published": 1151,
+      "seen": 1255,
+      "published": 1152,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -84,27 +84,13 @@
       "ewma": 0.9994
     },
     "audio": {
-      "seen": 131,
-      "published": 127,
+      "seen": 132,
+      "published": 128,
       "skipped": 0,
       "ewma": 0.9994
     }
   },
   "product_prices": {
-    "1005010218815499": [
-      13.94,
-      13.94,
-      13.94,
-      13.94,
-      12.92,
-      12.94,
-      12.9,
-      12.99,
-      13.0
-    ],
-    "1005011897409757": [
-      7.07
-    ],
     "1005013203288194": [
       348.26,
       346.3,
@@ -2473,34 +2459,24 @@
     ],
     "1005013882974662": [
       7.24
+    ],
+    "1005012258457853": [
+      7.49
+    ],
+    "1005006997352077": [
+      2.26
     ]
   },
   "counters": {
-    "scored": 3178,
-    "verdict_publish": 3076,
+    "scored": 3180,
+    "verdict_publish": 3078,
     "verdict_hold": 101,
     "verdict_skip": 1,
-    "published": 2748,
+    "published": 2750,
     "skipped": 0
   },
-  "score_sum": 235109.99,
+  "score_sum": 235277.91,
   "recent_decisions": [
-    {
-      "ts": 1797013206,
-      "channel": "lodydeals",
-      "category": "other",
-      "product_id": "1005013787076352",
-      "score": 68.25,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797013214,
-      "channel": "lodydeals",
-      "category": "accessories",
-      "product_id": "1005013750348031",
-      "score": 76.95,
-      "verdict": "publish"
-    },
     {
       "ts": 1797013392,
       "channel": "lodydeals",
@@ -4084,7 +4060,23 @@
       "product_id": "1005013882974662",
       "score": 76.83,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798575973,
+      "channel": "lodydeals",
+      "category": "audio",
+      "product_id": "1005012258457853",
+      "score": 85.27,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798575981,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005006997352077",
+      "score": 82.65,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798575804.6261406
+  "updated_at": 1798575984.66507
 }
