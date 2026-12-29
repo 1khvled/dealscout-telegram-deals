@@ -1211,7 +1211,9 @@
     "32994759032",
     "1005013592062972",
     "1005013863180640",
-    "1005011942824596"
+    "1005011942824596",
+    "1005013849166639",
+    "1005013882974662"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2453,7 +2455,9 @@
     "32994759032": 1798491556.2578428,
     "1005013592062972": 1798543037.4218433,
     "1005013863180640": 1798544831.77872,
-    "1005011942824596": 1798575618.8959765
+    "1005011942824596": 1798575618.8959765,
+    "1005013849166639": 1798575795.1722004,
+    "1005013882974662": 1798575804.534068
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -4102,7 +4106,9 @@
     "CURREN 8023 Watch",
     "YASHIDUN Men's Quartz Watch",
     "ONIKUMA X91 Gaming Headset",
-    "Rotation Perpetual Motion"
+    "Rotation Perpetual Motion",
+    "YASHIDUN Men's Wristwatch",
+    "YASHIDUN Luxury Watch"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5756,11 +5762,11 @@
     "CURREN 8023 Watch": 1798491556.2578428,
     "YASHIDUN Men's Quartz Watch": 1798543037.4218433,
     "ONIKUMA X91 Gaming Headset": 1798544831.77872,
-    "Rotation Perpetual Motion": 1798575618.8959765
+    "Rotation Perpetual Motion": 1798575618.8959765,
+    "YASHIDUN Men's Wristwatch": 1798575795.1722004,
+    "YASHIDUN Luxury Watch": 1798575804.534068
   },
   "published_post_keys": [
-    "zedstoreonline:40996",
-    "zedstoreonline:40997",
     "aniscoupons:36033",
     "ecksdeal:6180",
     "ecksdeal:6182",
@@ -6758,19 +6764,21 @@
     "aniscoupons:36876",
     "lodydeals:47382",
     "lodydeals:47384",
-    "lodydeals:47386"
+    "lodydeals:47386",
+    "lodydeals:47387",
+    "lodydeals:47388"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798575618.8959765,
+  "last_run_time": 1798575804.534068,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6286,
       "last_check_time": 1798552215.7315807
     },
     "lodydeals": {
-      "last_message_id": 47386,
-      "last_check_time": 1798575621.0279508
+      "last_message_id": 47388,
+      "last_check_time": 1798575806.6515365
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7826,7 +7834,9 @@
     "32994759032": 9.09,
     "1005013592062972": 2.63,
     "1005013863180640": 17.9,
-    "1005011942824596": 2.83
+    "1005011942824596": 2.83,
+    "1005013849166639": 7.7,
+    "1005013882974662": 7.24
   },
   "channel_published_deals": {
     "aniscoupons:32590": {
@@ -51065,6 +51075,26 @@
       "price": 2.83,
       "timestamp": 1798575618.8959765,
       "status": "ACTIVE"
+    },
+    "lodydeals:47387": {
+      "channel_msg_id": 5372,
+      "product_id": "1005013849166639",
+      "title": "YASHIDUN Men's Wristwatch",
+      "channel": "lodydeals",
+      "source_msg_id": 47387,
+      "price": 7.7,
+      "timestamp": 1798575795.1722004,
+      "status": "ACTIVE"
+    },
+    "lodydeals:47388": {
+      "channel_msg_id": 5373,
+      "product_id": "1005013882974662",
+      "title": "YASHIDUN Luxury Watch",
+      "channel": "lodydeals",
+      "source_msg_id": 47388,
+      "price": 7.24,
+      "timestamp": 1798575804.534068,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51073,17 +51103,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798575626.686545,
+    "last_deal_post_time": 1798575811.753075,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798575631.7124696,
+    "last_sweep_time": 1798575816.5851166,
     "last_sweep_times": {
-      "algeria": 1798575626.6235354,
-      "france": 1798575631.7124696
+      "algeria": 1798575811.697211,
+      "france": 1798575816.5851166
     },
     "last_deal_post_times": {
-      "algeria": 1798575626.686545
+      "algeria": 1798575811.753075
     }
   },
   "last_coin_reminder_time": 1798375642.1528368,
@@ -52308,7 +52338,9 @@
     "32994759032": "lodydeals",
     "1005013592062972": "lodydeals",
     "1005013863180640": "lodydeals",
-    "1005011942824596": "lodydeals"
+    "1005011942824596": "lodydeals",
+    "1005013849166639": "lodydeals",
+    "1005013882974662": "lodydeals"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -53965,7 +53997,9 @@
     "CURREN 8023 Watch": "lodydeals",
     "YASHIDUN Men's Quartz Watch": "lodydeals",
     "ONIKUMA X91 Gaming Headset": "lodydeals",
-    "Rotation Perpetual Motion": "lodydeals"
+    "Rotation Perpetual Motion": "lodydeals",
+    "YASHIDUN Men's Wristwatch": "lodydeals",
+    "YASHIDUN Luxury Watch": "lodydeals"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
