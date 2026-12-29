@@ -2090,7 +2090,7 @@
     "1005012274502051": 1796131392.1160257,
     "1005013603023857": 1795290161.6076646,
     "1005009693337727": 1796217065.1704047,
-    "1005013497504096": 1798374205.1221879,
+    "1005013497504096": 1798542496.4664245,
     "1005013482874428": 1797548005.0284913,
     "1005013354356242": 1795182504.6024845,
     "1005013117620640": 1795183540.495267,
@@ -5673,7 +5673,7 @@
     "معالج Ryzen 5 5600": 1797847174.1516511,
     "AMD RYZEN 5 5600": 1797866060.408517,
     "WALRAM 2.5  sata 1TB": 1796997196.6663215,
-    "Digital weight scale high-precision bathroom scale digital display": 1798374205.1221879,
+    "Digital weight scale high-precision bathroom scale digital display": 1798542496.4664245,
     "Ajazz NJ08 PAW3311 DPI12800": 1797359720.218413,
     "WALRAM SSD SATA 1TB": 1797014836.8252912,
     "ADATA XPG  8GB×2 3200MHZ": 1797015380.1840813,
@@ -5747,7 +5747,6 @@
     "CURREN 8023 Watch": 1798491556.2578428
   },
   "published_post_keys": [
-    "zedstoreonline:40995",
     "lodydeals:47048",
     "aniscoupons:36031",
     "ecksdeal:6179",
@@ -6746,11 +6745,12 @@
     "aniscoupons:36873",
     "lodydeals:47375",
     "aniscoupons:36874",
-    "lodydeals:47379"
+    "lodydeals:47379",
+    "aniscoupons:36876"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798491556.2578428,
+  "last_run_time": 1798542496.4664245,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6285,
@@ -6781,8 +6781,8 @@
       "last_check_time": 1798313721.4087136
     },
     "aniscoupons": {
-      "last_message_id": 36875,
-      "last_check_time": 1798492987.1112108
+      "last_message_id": 36876,
+      "last_check_time": 1798542498.5695746
     },
     "bnddeals": {
       "last_message_id": 51588,
@@ -7546,7 +7546,7 @@
     "1005012274502051": 20.9,
     "1005013603023857": 42.14,
     "1005009693337727": 116.4,
-    "1005013497504096": 2.2,
+    "1005013497504096": 2.5,
     "1005013482874428": 86.5,
     "1005013354356242": 11.8,
     "1005013117620640": 61.51,
@@ -51010,6 +51010,16 @@
       "price": 9.09,
       "timestamp": 1798491556.2578428,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36876": {
+      "channel_msg_id": 5365,
+      "product_id": "1005013497504096",
+      "title": "Digital weight scale high-precision bathroom scale digital display",
+      "channel": "aniscoupons",
+      "source_msg_id": 36876,
+      "price": 2.5,
+      "timestamp": 1798542496.4664245,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51018,17 +51028,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798491564.9214466,
+    "last_deal_post_time": 1798542500.0226107,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798542322.8871467,
+    "last_sweep_time": 1798542504.831409,
     "last_sweep_times": {
-      "algeria": 1798542318.1608906,
-      "france": 1798542322.8871467
+      "algeria": 1798542499.9750428,
+      "france": 1798542504.831409
     },
     "last_deal_post_times": {
-      "algeria": 1798491564.9214466
+      "algeria": 1798542500.0226107
     }
   },
   "last_coin_reminder_time": 1798375642.1528368,
@@ -56315,32 +56325,11 @@
     "restock_alert": "2026-11-11"
   },
   "competitor_product_sightings": {
-    "1005007398627941": [
+    "1005013497504096": [
       {
         "channel": "aniscoupons",
-        "ts": 1798450693.1669033,
-        "price": 12.14
-      }
-    ],
-    "1005006442452857": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1798452498.918204,
-        "price": 12.14
-      }
-    ],
-    "1005006904735110": [
-      {
-        "channel": "lodydeals",
-        "ts": 1798481653.9194927,
-        "price": 2.65
-      }
-    ],
-    "1005013833604555": [
-      {
-        "channel": "lodydeals",
-        "ts": 1798482015.9070313,
-        "price": 3.72
+        "ts": 1798542486.133897,
+        "price": 2.5
       }
     ]
   },
