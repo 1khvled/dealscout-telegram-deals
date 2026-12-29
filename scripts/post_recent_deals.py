@@ -644,11 +644,28 @@ async def publish_adhoc_news_post(raw_text: str, source_channel: str, source_msg
         if not token_ah:
             return False
         target_chat_ah = getattr(settings, "TARGET_CHANNEL_ID", None) or os.getenv("TARGET_CHANNEL_ID", "@DzAliexpress0")
-        async with httpx.AsyncClient(timeout=15.0) as ah_client:
-            r_ah = await ah_client.post(
-                f"https://api.telegram.org/bot{token_ah}/sendMessage",
-                json={"chat_id": target_chat_ah, "text": adhoc_text, "parse_mode": "HTML", "disable_web_page_preview": True},
-            )
+        # Auto-render dynamic editorial calendar photo when the post is a monthly sales schedule
+        cal_photo_path = None
+        try:
+            from app.media.calendar_renderer import render_monthly_calendar_from_text
+            cal_photo_path = render_monthly_calendar_from_text(raw_text) or render_monthly_calendar_from_text(adhoc_text)
+        except Exception as _cal_e:
+            logger.warning(f"Adhoc monthly calendar render failed: {_cal_e}")
+
+        async with httpx.AsyncClient(timeout=20.0) as ah_client:
+            r_ah = None
+            if cal_photo_path and cal_photo_path.exists() and len(adhoc_text) <= 1024:
+                with open(cal_photo_path, "rb") as f_cal:
+                    r_ah = await ah_client.post(
+                        f"https://api.telegram.org/bot{token_ah}/sendPhoto",
+                        data={"chat_id": target_chat_ah, "caption": adhoc_text, "parse_mode": "HTML"},
+                        files={"photo": (cal_photo_path.name, f_cal, "image/jpeg")},
+                    )
+            if not r_ah or r_ah.status_code != 200 or not r_ah.json().get("ok"):
+                r_ah = await ah_client.post(
+                    f"https://api.telegram.org/bot{token_ah}/sendMessage",
+                    json={"chat_id": target_chat_ah, "text": adhoc_text, "parse_mode": "HTML", "disable_web_page_preview": True},
+                )
         if r_ah.status_code == 200 and r_ah.json().get("ok"):
             ah_mid = r_ah.json().get("result", {}).get("message_id")
             record_adhoc_published(first_line, body=body_norm)

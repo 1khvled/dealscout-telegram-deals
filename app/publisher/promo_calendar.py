@@ -229,10 +229,21 @@ async def publish_calendar_to_channel(bot_token: Optional[str] = None, channel_i
 
     caption, markup = build_promo_calendar_post()
 
+    # Auto-render dynamic editorial calendar image for the active/upcoming month
+    dynamic_banner: Optional[str] = None
+    try:
+        from app.media.calendar_renderer import render_calendar_from_promo_events
+        events = _active_and_upcoming_events(datetime.now(timezone.utc))
+        cal_path = render_calendar_from_promo_events(events)
+        if cal_path and cal_path.exists():
+            dynamic_banner = str(cal_path)
+    except Exception as _cal_err:
+        logger.warning(f"Dynamic calendar render failed, using fallback: {_cal_err}")
+
     api_url = f"https://api.telegram.org/bot{token}"
     try:
         async with httpx.AsyncClient(timeout=20.0) as client:
-            banner_img = str(_ASSETS_DIR / "dealscout_event_started.png")
+            banner_img = dynamic_banner or str(_ASSETS_DIR / "dealscout_event_started.png")
             if not os.path.exists(banner_img):
                 banner_img = LOCAL_CALENDAR_PATH
 
