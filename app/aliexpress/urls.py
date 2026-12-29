@@ -213,8 +213,13 @@ def strip_competitor_elements(text: str) -> str:
         cleaned = re.sub(rf't\.me/{ch}\S*', '', cleaned, flags=re.IGNORECASE)
         cleaned = re.sub(rf'@{ch}\b', '', cleaned, flags=re.IGNORECASE)
 
-    # Strip unauthorized bots
-    for b_match in re.finditer(r'@([a-zA-Z0-9_]{3,35}bot)\b', cleaned, re.IGNORECASE):
+    # Strip unauthorized bots (both @handles and bare/full t.me links)
+    for b_match in list(re.finditer(r'(?:https?://)?(?:t\.me|telegram\.me)/([a-zA-Z0-9_]{3,35}bot)\b[^\s]*', cleaned, re.IGNORECASE)):
+        bot_name = b_match.group(1)
+        if bot_name.lower() not in {"alilo07bot", "diastore1bot"}:
+            cleaned = cleaned.replace(b_match.group(0), '')
+
+    for b_match in list(re.finditer(r'@([a-zA-Z0-9_]{3,35}bot)\b', cleaned, re.IGNORECASE)):
         bot_name = b_match.group(1)
         if bot_name.lower() not in {"alilo07bot", "diastore1bot"}:
             cleaned = cleaned.replace(b_match.group(0), '')

@@ -1741,12 +1741,33 @@ def detect_channel_announcement(text: str) -> Tuple[bool, Optional[str], Optiona
     # 2. Algerian Customs / Postal notices
     customs_kws = ["جمارك", "الجمارك", "طرود الجمارك", "مركز الفرز", "بريد الجزائر"]
     if any(k in t for k in customs_kws) and any(w in t for w in ["تنبيه", "تنويه", "إشعار", "توقف", "حجز", "قانون"]):
-        clean = re.sub(r'@[A-Za-z0-9_]+', '', text)
-        clean = re.sub(r'https?://t\.me/[A-Za-z0-9_]+', '', clean).strip()
+        # Replace any competitor bot link/handle (including bare t.me/...Bot) with @Alilo07BOT
+        clean = re.sub(
+            r'(?:https?://)?(?:t\.me|telegram\.me)/[A-Za-z0-9_]+bot\b[^\s]*',
+            '@Alilo07BOT',
+            text,
+            flags=re.IGNORECASE,
+        )
+        clean = re.sub(
+            r'@(?!Alilo07BOT\b|DzAliexpress0\b)[A-Za-z0-9_]+bot\b',
+            '@Alilo07BOT',
+            clean,
+            flags=re.IGNORECASE,
+        )
+        # Strip any other competitor channel handles or bare t.me/telegram.me links
+        clean = re.sub(
+            r'(?:https?://)?(?:t\.me|telegram\.me)/(?!Alilo07BOT\b|DzAliexpress0\b)[A-Za-z0-9_]+[^\s]*',
+            '',
+            clean,
+            flags=re.IGNORECASE,
+        )
+        clean = re.sub(r'@(?!Alilo07BOT\b|DzAliexpress0\b)[A-Za-z0-9_]+', '', clean, flags=re.IGNORECASE)
+        clean = re.sub(r'\n{3,}', '\n\n', clean).strip()
         formatted = (
-            "📢 <b>إشعار هـام لمتابعينا 📦🇩🇿</b>\n\n"
+            "📢 <b>إشعار هام لمتابعينا 📦🇩🇿</b>\n\n"
             f"{clean}\n\n"
-            "📌 <i>نوافيكم دائماً بكل جديد ومستجدات الشحن والتسوق من AliExpress أولاً بأول ✨</i>"
+            "📌 <i>نوافيكم دائماً بكل جديد ومستجدات الشحن والتسوق من AliExpress أولاً بأول ✨</i>\n"
+            "📢 @DzAliexpress0"
         )
         return True, formatted, "customs_postal_notice"
 
