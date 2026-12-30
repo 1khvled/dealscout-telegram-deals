@@ -1215,7 +1215,8 @@
     "1005013849166639",
     "1005013882974662",
     "1005012258457853",
-    "1005006997352077"
+    "1005006997352077",
+    "COUPONBULLETIN_aniscoupons_36881"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2461,7 +2462,10 @@
     "1005013849166639": 1798575795.1722004,
     "1005013882974662": 1798575804.534068,
     "1005012258457853": 1798575978.3387365,
-    "1005006997352077": 1798575984.5681028
+    "1005006997352077": 1798575984.5681028,
+    "COUPONBULLETIN_aniscoupons_36881": 1798619181.5485785,
+    "COUPONS_fd14a962": 1798619181.6275702,
+    "COUPONS_Choice Days": 1798619181.6275702
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -4113,7 +4117,8 @@
     "Rotation Perpetual Motion",
     "YASHIDUN Men's Wristwatch",
     "YASHIDUN Luxury Watch",
-    "Octopus Flexible Tripod Mini"
+    "Octopus Flexible Tripod Mini",
+    "🔥 ظهــور كوبونــات خاصـــة بمناسبــة تخفيضات Choice Days"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5770,10 +5775,10 @@
     "Rotation Perpetual Motion": 1798575618.8959765,
     "YASHIDUN Men's Wristwatch": 1798575795.1722004,
     "YASHIDUN Luxury Watch": 1798575804.534068,
-    "Octopus Flexible Tripod Mini": 1798575984.5681028
+    "Octopus Flexible Tripod Mini": 1798575984.5681028,
+    "🔥 ظهــور كوبونــات خاصـــة بمناسبــة تخفيضات Choice Days": 1798619181.5485785
   },
   "published_post_keys": [
-    "ecksdeal:6182",
     "zedstoreonline:40998",
     "aniscoupons:36035",
     "aniscoupons:36036",
@@ -6772,11 +6777,12 @@
     "lodydeals:47387",
     "lodydeals:47388",
     "lodydeals:47389",
-    "lodydeals:47390"
+    "lodydeals:47390",
+    "aniscoupons:36881"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798575984.5681028,
+  "last_run_time": 1798619181.5485785,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6286,
@@ -6807,8 +6813,8 @@
       "last_check_time": 1798579928.2623117
     },
     "aniscoupons": {
-      "last_message_id": 36880,
-      "last_check_time": 1798576702.1663895
+      "last_message_id": 36882,
+      "last_check_time": 1798619181.9440067
     },
     "bnddeals": {
       "last_message_id": 51588,
@@ -51123,6 +51129,16 @@
       "price": 2.26,
       "timestamp": 1798575984.5681028,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36881": {
+      "channel_msg_id": 5376,
+      "product_id": "COUPONBULLETIN_aniscoupons_36881",
+      "title": "🔥 ظهــور كوبونــات خاصـــة بمناسبــة تخفيضات Choice Days",
+      "channel": "aniscoupons",
+      "source_msg_id": 36881,
+      "price": null,
+      "timestamp": 1798619181.5485785,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51131,17 +51147,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798575990.8146138,
+    "last_deal_post_time": 1798619183.9985163,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798618995.4151988,
+    "last_sweep_time": 1798619188.5979779,
     "last_sweep_times": {
-      "algeria": 1798618991.7371233,
-      "france": 1798618995.4151988
+      "algeria": 1798619183.9195983,
+      "france": 1798619188.5979779
     },
     "last_deal_post_times": {
-      "algeria": 1798575990.8146138
+      "algeria": 1798619183.9985163
     }
   },
   "last_coin_reminder_time": 1798375642.1528368,
@@ -52370,7 +52386,8 @@
     "1005013849166639": "lodydeals",
     "1005013882974662": "lodydeals",
     "1005012258457853": "lodydeals",
-    "1005006997352077": "lodydeals"
+    "1005006997352077": "lodydeals",
+    "COUPONBULLETIN_aniscoupons_36881": "aniscoupons"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -54030,7 +54047,8 @@
     "Rotation Perpetual Motion": "lodydeals",
     "YASHIDUN Men's Wristwatch": "lodydeals",
     "YASHIDUN Luxury Watch": "lodydeals",
-    "Octopus Flexible Tripod Mini": "lodydeals"
+    "Octopus Flexible Tripod Mini": "lodydeals",
+    "🔥 ظهــور كوبونــات خاصـــة بمناسبــة تخفيضات Choice Days": "aniscoupons"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
@@ -54840,8 +54858,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:41120",
-    "aniscoupons:36155",
     "zedstoreonline:41129",
     "lodydeals:47074",
     "aniscoupons:36157",
@@ -55839,23 +55855,14 @@
     "lodydeals:47395",
     "lodydeals:47396",
     "zedstoreonline:41686",
-    "zedstoreonline:41687"
+    "zedstoreonline:41687",
+    "aniscoupons:36881",
+    "aniscoupons:36882"
   ],
   "last_france_cross_promo_time": 1798513343.4230726,
   "next_france_cross_promo_interval_seconds": 194097,
   "france_cross_promo_variant_idx": 2,
   "published_coupon_bulletins": [
-    {
-      "promo": "Test Event 2026",
-      "hash": "d9b8b196",
-      "codes": [
-        "TEST04",
-        "TEST06"
-      ],
-      "channel_msg_id": 9999,
-      "channel": "@DzAliexpress0",
-      "timestamp": 1792183517.5108962
-    },
     {
       "promo": "Test Event 2026",
       "hash": "d9b8b196",
@@ -56424,6 +56431,22 @@
       "channel_msg_id": 5242,
       "channel": "@DzAliexpress0",
       "timestamp": 1797846072.1729405
+    },
+    {
+      "promo": "Choice Days",
+      "hash": "fd14a962",
+      "codes": [
+        "OTNYBD02",
+        "OTNYBD03",
+        "OTNYBD08",
+        "OTNYBD15",
+        "OTNYBD28",
+        "OTNYBD41",
+        "OTNYBD56"
+      ],
+      "channel_msg_id": 5376,
+      "channel": "@DzAliexpress0",
+      "timestamp": 1798619181.6275702
     }
   ],
   "last_pre_11_11_advisory_time": 1794277956.9993703,
@@ -57263,6 +57286,7 @@
     "lodydeals:47394": "d41d8cd98f00",
     "aniscoupons:36880": "0a6b13858f1b",
     "lodydeals:47395": "d41d8cd98f00",
-    "lodydeals:47396": "d41d8cd98f00"
+    "lodydeals:47396": "d41d8cd98f00",
+    "aniscoupons:36882": "243d61c3a412"
   }
 }
