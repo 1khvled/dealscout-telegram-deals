@@ -2329,7 +2329,7 @@
     "1005006995001858": 1796062564.4370735,
     "1005012443132628": 1796064199.4946666,
     "1005011718166414": 1796342527.6634612,
-    "1005011824746294": 1798813205.7688189,
+    "1005011824746294": 1798838232.5401988,
     "TAJMI3AT_zedstoreonline_41136": 1796068830.8283713,
     "ADHOC_aniscoupons_36159": 1796068832.8697164,
     "1005010088952534": 1796202312.1968546,
@@ -2511,7 +2511,7 @@
     "1005011566512526": 1798812304.3239858,
     "1005006660235540": 1798795419.0250115,
     "TAJMI3AT_lodydeals_47416": 1798796293.2635713,
-    "1005012964522343": 1798813579.108606,
+    "1005012964522343": 1798838244.1414766,
     "1005006863838663": 1798798114.241379,
     "1005013791851247": 1798799170.0282493,
     "TAJMI3AT_lodydeals_47428": 1798800423.5734868,
@@ -5499,7 +5499,7 @@
     "SomnAmbulist SSD 120Gb": 1798837537.7712379,
     "سماعات الاذن KZ EDX PRO X": 1795967650.0644734,
     "طابعة XL-P801 الحرارية المتنقلة: طباعة A4 فورية، قابلة لإعادة": 1795535124.479775,
-    "TCL Alcatel 1023": 1797082526.9887123,
+    "TCL Alcatel 1023": 1798838244.1414766,
     "ULTRALIGHT TRAVEL HAMMOCK": 1795540462.4924362,
     "OPPO Enco Buds3 True Wireless Earbuds": 1795954249.963055,
     "Digital weight scale": 1798313719.2352452,
@@ -5957,7 +5957,7 @@
     "CMF by Nothing Buds 2A In-Ear Wireless 12.4mm Driver 42dB ANC 4HD Mics": 1798811943.9907815,
     "EasySMX X05 Pro Wireess": 1798812125.279715,
     "Realme P4 8/256GB": 1798812490.4565156,
-    "SMAILWOLF M3 S205": 1798813205.7688189,
+    "SMAILWOLF M3 S205": 1798838232.5401988,
     "TCL alcatel 1021": 1798813579.108606,
     "HAYLOU Watch 4S GPS": 1798817346.882491,
     "SAMSUNG DDR3 8GB×2 1866MHZ": 1798814502.4424522,
@@ -5984,8 +5984,6 @@
     "Anker Sport X10 Hybrid ANC": 1798838060.1705577
   },
   "published_post_keys": [
-    "zedstoreonline:41135",
-    "zedstoreonline:41136",
     "aniscoupons:36159",
     "zedstoreonline:41140",
     "aniscoupons:36164",
@@ -6983,19 +6981,21 @@
     "lodydeals:47487",
     "aniscoupons:37002",
     "lodydeals:47488",
-    "lodydeals:47489"
+    "lodydeals:47489",
+    "lodydeals:47490",
+    "aniscoupons:37003"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798838060.1705577,
+  "last_run_time": 1798838244.1414766,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6321,
       "last_check_time": 1798828872.5792272
     },
     "lodydeals": {
-      "last_message_id": 47489,
-      "last_check_time": 1798838062.3189125
+      "last_message_id": 47490,
+      "last_check_time": 1798838234.6961467
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7018,8 +7018,8 @@
       "last_check_time": 1798838072.0521514
     },
     "aniscoupons": {
-      "last_message_id": 37002,
-      "last_check_time": 1798837539.947462
+      "last_message_id": 37003,
+      "last_check_time": 1798838246.3280609
     },
     "bnddeals": {
       "last_message_id": 51640,
@@ -8061,7 +8061,7 @@
     "1005013800150572": 3.46,
     "1005011566512526": 287.91,
     "1005006660235540": 69.2,
-    "1005012964522343": 5.8,
+    "1005012964522343": 6.8,
     "1005006863838663": 5.8,
     "1005013791851247": 14.53,
     "1005011587117901": 13.6,
@@ -53231,6 +53231,26 @@
       "price": 39.3,
       "timestamp": 1798838060.1705577,
       "status": "ACTIVE"
+    },
+    "lodydeals:47490": {
+      "channel_msg_id": 5572,
+      "product_id": "1005011824746294",
+      "title": "SMAILWOLF M3 S205",
+      "channel": "lodydeals",
+      "source_msg_id": 47490,
+      "price": 6.85,
+      "timestamp": 1798838232.5401988,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:37003": {
+      "channel_msg_id": 5573,
+      "product_id": "1005012964522343",
+      "title": "TCL Alcatel 1023",
+      "channel": "aniscoupons",
+      "source_msg_id": 37003,
+      "price": 6.8,
+      "timestamp": 1798838244.1414766,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53239,17 +53259,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798838074.8187547,
+    "last_deal_post_time": 1798838247.7908776,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798838081.3561206,
+    "last_sweep_time": 1798838254.1946065,
     "last_sweep_times": {
-      "algeria": 1798838074.7535856,
-      "france": 1798838081.3561206
+      "algeria": 1798838247.7234004,
+      "france": 1798838254.1946065
     },
     "last_deal_post_times": {
-      "algeria": 1798838074.8187547
+      "algeria": 1798838247.7908776
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -54488,7 +54508,7 @@
     "1005011566512526": "lodydeals",
     "1005006660235540": "aniscoupons",
     "TAJMI3AT_lodydeals_47416": "lodydeals",
-    "1005012964522343": "lodydeals",
+    "1005012964522343": "aniscoupons",
     "1005006863838663": "aniscoupons",
     "1005013791851247": "lodydeals",
     "TAJMI3AT_lodydeals_47428": "lodydeals",
@@ -58927,11 +58947,6 @@
     ],
     "1005008708333999": [
       {
-        "channel": "bnddeals",
-        "ts": 1798794889.3184912,
-        "price": 135.7
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1798795409.6999056,
         "price": 135.9
@@ -58979,19 +58994,7 @@
         "price": 190.7
       }
     ],
-    "1005009117917540": [
-      {
-        "channel": "bnddeals",
-        "ts": 1798794879.4893918,
-        "price": 8.6
-      }
-    ],
     "1005009319376059": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1798795036.4275641,
-        "price": 38.4
-      },
       {
         "channel": "aniscoupons",
         "ts": 1798796839.0806904,
@@ -59107,6 +59110,11 @@
         "channel": "lodydeals",
         "ts": 1798813574.3708866,
         "price": 5.8
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798838239.467941,
+        "price": 6.8
       }
     ],
     "1005009834132291": [
@@ -59661,6 +59669,11 @@
         "channel": "zedstoreonline",
         "ts": 1798822385.7486439,
         "price": 6.8
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1798838225.157129,
+        "price": 6.85
       }
     ],
     "1005012322822595": [
