@@ -6916,12 +6916,12 @@
   "last_run_time": 1798813216.6095006,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6304,
-      "last_check_time": 1798813033.5872734
+      "last_message_id": 6305,
+      "last_check_time": 1798813384.40421
     },
     "lodydeals": {
-      "last_message_id": 47452,
-      "last_check_time": 1798813207.8906167
+      "last_message_id": 47453,
+      "last_check_time": 1798813381.779883
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6944,8 +6944,8 @@
       "last_check_time": 1798813218.732768
     },
     "aniscoupons": {
-      "last_message_id": 36961,
-      "last_check_time": 1798813039.7866983
+      "last_message_id": 36962,
+      "last_check_time": 1798813388.0389972
     },
     "bnddeals": {
       "last_message_id": 51629,
@@ -52539,10 +52539,10 @@
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798813226.8528333,
+    "last_sweep_time": 1798813394.2996993,
     "last_sweep_times": {
-      "algeria": 1798813222.0871613,
-      "france": 1798813226.8528333
+      "algeria": 1798813389.5163343,
+      "france": 1798813394.2996993
     },
     "last_deal_post_times": {
       "algeria": 1798813222.1453264
@@ -56311,9 +56311,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "ecksdeal:6201",
-    "zedstoreonline:41256",
-    "zedstoreonline:41258",
     "aniscoupons:36297",
     "aniscoupons:36299",
     "lodydeals:47098",
@@ -57310,7 +57307,10 @@
     "zedstoreonline:41762",
     "zedstoreonline:41764",
     "aniscoupons:36961",
-    "bnddeals:51629"
+    "bnddeals:51629",
+    "lodydeals:47453",
+    "ecksdeal:6305",
+    "aniscoupons:36962"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -58970,6 +58970,11 @@
         "channel": "bnddeals",
         "ts": 1798813221.8239632,
         "price": 279.0
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798813387.6177464,
+        "price": 279.66
       }
     ],
     "1005008060391372": [
@@ -58991,6 +58996,11 @@
         "channel": "lodydeals",
         "ts": 1798813201.4132965,
         "price": 6.85
+      },
+      {
+        "channel": "ecksdeal",
+        "ts": 1798813384.1627545,
+        "price": 13.68
       }
     ],
     "1005012322822595": [
@@ -58998,6 +59008,13 @@
         "channel": "zedstoreonline",
         "ts": 1798813211.18637,
         "price": 269.7
+      }
+    ],
+    "1005012593371547": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798813381.5336342,
+        "price": 26.8
       }
     ]
   },
