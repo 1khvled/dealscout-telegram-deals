@@ -1911,7 +1911,7 @@
     "9998887107": 1793967108.0014687,
     "9998887678": 1793967678.8184059,
     "9998887703": 1793967703.2348685,
-    "1005008708333999": 1798811609.5037153,
+    "1005008708333999": 1798827247.0191476,
     "1005012254132930": 1798815908.705573,
     "1005013028124905": 1796054817.5490806,
     "1005012691642623": 1794074230.5173922,
@@ -5079,7 +5079,7 @@
     "SOUNDPEATS C30 ANC Wireless Earphones": 1795885986.266765,
     "UGREEN 45W GaN Smart Display Charger": 1796222836.8703125,
     "Inphic PG1 PG9 RGB Wired Gaming Mouse": 1795521964.5931118,
-    "realme C100d 4/128GB": 1795961596.6855378,
+    "realme C100d 4/128GB": 1798827247.0191476,
     "Zeblaze GTS 3 Pro AMOLED": 1796242636.7665715,
     "شاحن سيارة ORICO بقوة 45W": 1796810717.7541595,
     "Hollyland LARK M2 DUO 2-Person": 1798799206.9631941,
@@ -5954,7 +5954,6 @@
     "CUSU SSD M2 NVMe": 1798826899.4378252
   },
   "published_post_keys": [
-    "zedstoreonline:41109",
     "zedstoreonline:41114",
     "aniscoupons:36145",
     "zedstoreonline:41116",
@@ -6953,11 +6952,12 @@
     "zedstoreonline:41785",
     "lodydeals:47468",
     "lodydeals:47469",
-    "aniscoupons:36988"
+    "aniscoupons:36988",
+    "zedstoreonline:41789"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798826899.4378252,
+  "last_run_time": 1798827247.0191476,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6318,
@@ -6984,8 +6984,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41788,
-      "last_check_time": 1798826713.0003827
+      "last_message_id": 41789,
+      "last_check_time": 1798827249.1618912
     },
     "aniscoupons": {
       "last_message_id": 36988,
@@ -52898,6 +52898,16 @@
       "price": 25.3,
       "timestamp": 1798826899.4378252,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41789": {
+      "channel_msg_id": 5541,
+      "product_id": "1005008708333999",
+      "title": "realme C100d 4/128GB",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41789,
+      "price": 135.9,
+      "timestamp": 1798827247.0191476,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -52906,17 +52916,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798826903.329907,
+    "last_deal_post_time": 1798827252.4562986,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798827072.6761072,
+    "last_sweep_time": 1798827258.4693177,
     "last_sweep_times": {
-      "algeria": 1798827065.0687852,
-      "france": 1798827072.6761072
+      "algeria": 1798827252.3908896,
+      "france": 1798827258.4693177
     },
     "last_deal_post_times": {
-      "algeria": 1798826903.329907
+      "algeria": 1798827252.4562986
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -53581,7 +53591,7 @@
     "9998887107": "test_channel",
     "9998887678": "test_channel",
     "9998887703": "test_channel",
-    "1005008708333999": "aniscoupons",
+    "1005008708333999": "zedstoreonline",
     "1005012254132930": "zedstoreonline",
     "1005013028124905": "zedstoreonline",
     "1005012691642623": "zedstoreonline",
@@ -58817,6 +58827,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1798817004.3455412,
+        "price": 135.9
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1798827241.0531929,
         "price": 135.9
       }
     ],
