@@ -2083,7 +2083,7 @@
     "1005007173814545": 1794676695.2288063,
     "1005008077424799": 1794748963.317494,
     "1005011551333926": 1794735719.2115917,
-    "1005007336232520": 1796638099.7092748,
+    "1005007336232520": 1798841645.7278597,
     "1005010043969798": 1794679093.780596,
     "1005010376374580": 1796064382.4929078,
     "1005010239860751": 1794689616.7178488,
@@ -5341,7 +5341,7 @@
     "Anker 735 GaN 3 Port 65W": 1795022632.7994065,
     "سماعات الاذن  TANGZU WAN'ER S.G 2 IEM": 1795863778.4593413,
     "Kootion X15 M.2 SSD 256GB": 1796659150.7121665,
-    "Ajazz  AJ179 V2 PAW3311": 1794732848.3286283,
+    "Ajazz  AJ179 V2 PAW3311": 1798841645.7278597,
     "Backpack With Rod Holder": 1794732862.0085351,
     "Basues Encok HZ11": 1794741950.275824,
     "WiFi Extender 2.4G 300Mbps": 1795610626.1677105,
@@ -5984,7 +5984,6 @@
     "Anker Sport X10 Hybrid ANC": 1798838060.1705577
   },
   "published_post_keys": [
-    "zedstoreonline:41141",
     "zedstoreonline:41142",
     "zedstoreonline:41143",
     "zedstoreonline:41144",
@@ -6983,19 +6982,20 @@
     "aniscoupons:37003",
     "aniscoupons:37004",
     "lodydeals:47493",
-    "lodydeals:47494"
+    "lodydeals:47494",
+    "lodydeals:47495"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798841287.5740895,
+  "last_run_time": 1798841645.7278597,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6321,
       "last_check_time": 1798828872.5792272
     },
     "lodydeals": {
-      "last_message_id": 47494,
-      "last_check_time": 1798841289.7533233
+      "last_message_id": 47495,
+      "last_check_time": 1798841647.8403716
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7018,8 +7018,8 @@
       "last_check_time": 1798841109.2298534
     },
     "aniscoupons": {
-      "last_message_id": 37005,
-      "last_check_time": 1798841110.6718767
+      "last_message_id": 37006,
+      "last_check_time": 1798841652.9163709
     },
     "bnddeals": {
       "last_message_id": 51640,
@@ -7735,7 +7735,7 @@
     "1005007173814545": 34.9,
     "1005008077424799": 19.5,
     "1005011551333926": 41.26,
-    "1005007336232520": 17.4,
+    "1005007336232520": 16.94,
     "1005010043969798": 2.4,
     "1005010376374580": 21.1,
     "1005010239860751": 4.8,
@@ -53281,6 +53281,16 @@
       "price": 221.6,
       "timestamp": 1798841287.5740895,
       "status": "ACTIVE"
+    },
+    "lodydeals:47495": {
+      "channel_msg_id": 5578,
+      "product_id": "1005007336232520",
+      "title": "Ajazz  AJ179 V2 PAW3311",
+      "channel": "lodydeals",
+      "source_msg_id": 47495,
+      "price": 16.94,
+      "timestamp": 1798841645.7278597,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53289,17 +53299,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798841296.437049,
+    "last_deal_post_time": 1798841654.229752,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798841475.8180718,
+    "last_sweep_time": 1798841660.8627055,
     "last_sweep_times": {
-      "algeria": 1798841469.3236904,
-      "france": 1798841475.8180718
+      "algeria": 1798841654.1765013,
+      "france": 1798841660.8627055
     },
     "last_deal_post_times": {
-      "algeria": 1798841296.437049
+      "algeria": 1798841654.229752
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -54129,7 +54139,7 @@
     "1005007173814545": "zedstoreonline",
     "1005008077424799": "zedstoreonline",
     "1005011551333926": "aniscoupons",
-    "1005007336232520": "bnddeals",
+    "1005007336232520": "lodydeals",
     "1005010043969798": "zedstoreonline",
     "1005010376374580": "zedstoreonline",
     "1005010239860751": "zedstoreonline",
@@ -57102,7 +57112,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:47141",
     "zedstoreonline:41298",
     "zedstoreonline:41299",
     "aniscoupons:36335",
@@ -58101,7 +58110,8 @@
     "lodydeals:47491",
     "lodydeals:47492",
     "zedstoreonline:41799",
-    "aniscoupons:37005"
+    "aniscoupons:37005",
+    "aniscoupons:37006"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -58766,11 +58776,6 @@
     ],
     "1005012582348584": [
       {
-        "channel": "ecksdeal",
-        "ts": 1798798259.667543,
-        "price": 11.97
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1798799718.8529305,
         "price": 7.5
@@ -59010,11 +59015,6 @@
     ],
     "1005007805497968": [
       {
-        "channel": "bnddeals",
-        "ts": 1798798127.7467558,
-        "price": 18.7
-      },
-      {
         "channel": "lodydeals",
         "ts": 1798811764.7683713,
         "price": 18.76
@@ -59113,24 +59113,7 @@
         "price": 22.5
       }
     ],
-    "1005007010104970": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1798798116.9757721,
-        "price": 7.31
-      }
-    ],
     "1005012374550298": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1798798262.1626728,
-        "price": 14.0
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1798798276.5005221,
-        "price": 14.04
-      },
       {
         "channel": "lodydeals",
         "ts": 1798798980.8450077,
@@ -59931,6 +59914,11 @@
         "channel": "bnddeals",
         "ts": 1798836066.469719,
         "price": 72.4
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798841652.724092,
+        "price": 72.4
       }
     ],
     "1005010472570391": [
@@ -59945,6 +59933,13 @@
         "channel": "lodydeals",
         "ts": 1798838055.832564,
         "price": 39.3
+      }
+    ],
+    "1005007336232520": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798841641.5911257,
+        "price": 16.94
       }
     ]
   },
