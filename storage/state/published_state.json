@@ -1372,7 +1372,7 @@
     "1005010536089199": 1796724672.8271737,
     "1005012385221205": 1791102050.1835058,
     "1005012743092233": 1791104461.903693,
-    "1005007805497968": 1796810000.1785824,
+    "1005007805497968": 1798795748.446295,
     "1005007345108759": 1796690519.4599068,
     "1005007394197021": 1792103174.5720932,
     "1005013290515237": 1791110751.0808105,
@@ -4620,7 +4620,7 @@
     "GIGABYTE B550M AORUS ELITE Motherboard": 1793399464.4760919,
     "Redmi Pad 2  4/64": 1793399472.4016223,
     "MSI MAG X670E TOMAHAWK Motherboard": 1793399494.1323898,
-    "GameSir Nova Lite": 1796810000.1785824,
+    "GameSir Nova Lite": 1798795748.446295,
     "QCY Crossky C50i Open": 1793399525.3383162,
     "Magcubic HY350MAX": 1793399534.209787,
     "BLACKVIEW OSCAL TANK1": 1793399542.6698716,
@@ -5828,7 +5828,6 @@
     "Xiaomi Watch 2 Global Version W5+ Gen 1 Wear Os by Google": 1798795419.0250115
   },
   "published_post_keys": [
-    "zedstoreonline:41021",
     "aniscoupons:36062",
     "lodydeals:47060",
     "zedstoreonline:41023",
@@ -6827,11 +6826,12 @@
     "bnddeals:51606",
     "zedstoreonline:41708",
     "zedstoreonline:41709",
-    "aniscoupons:36913"
+    "aniscoupons:36913",
+    "aniscoupons:36914"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798795419.0250115,
+  "last_run_time": 1798795748.446295,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6293,
@@ -6862,8 +6862,8 @@
       "last_check_time": 1798795569.3436742
     },
     "aniscoupons": {
-      "last_message_id": 36913,
-      "last_check_time": 1798795421.147232
+      "last_message_id": 36914,
+      "last_check_time": 1798795750.784051
     },
     "bnddeals": {
       "last_message_id": 51610,
@@ -7006,7 +7006,7 @@
     "1005012385221205": 13.27,
     "1005013223462188": 13.5,
     "1005012743092233": 24.37,
-    "1005007805497968": 19.6,
+    "1005007805497968": 18.76,
     "1005007345108759": 23.4,
     "1005007394197021": 14.88,
     "1005012571601398": 273.5,
@@ -51593,6 +51593,16 @@
       "price": 69.2,
       "timestamp": 1798795419.0250115,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36914": {
+      "channel_msg_id": 5423,
+      "product_id": "1005007805497968",
+      "title": "GameSir Nova Lite",
+      "channel": "aniscoupons",
+      "source_msg_id": 36914,
+      "price": 18.76,
+      "timestamp": 1798795748.446295,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51601,17 +51611,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798795424.2934043,
+    "last_deal_post_time": 1798795752.4967074,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798795578.9054515,
+    "last_sweep_time": 1798795759.0588212,
     "last_sweep_times": {
-      "algeria": 1798795572.707545,
-      "france": 1798795578.9054515
+      "algeria": 1798795752.443624,
+      "france": 1798795759.0588212
     },
     "last_deal_post_times": {
-      "algeria": 1798795424.2934043
+      "algeria": 1798795752.4967074
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -57349,6 +57359,13 @@
         "channel": "zedstoreonline",
         "ts": 1798795569.032618,
         "price": 287.0
+      }
+    ],
+    "1005007805497968": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798795744.1113877,
+        "price": 18.76
       }
     ]
   },
