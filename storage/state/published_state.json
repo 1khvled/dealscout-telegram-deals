@@ -1666,7 +1666,7 @@
     "1005013224329670": 1797162069.895053,
     "1005010039614599": 1796290869.8648849,
     "1005004828097942": 1793380362.9885337,
-    "1005006495503659": 1798811594.6350555,
+    "1005006495503659": 1798831949.3308263,
     "1005013205488777": 1793380404.996831,
     "1005011961308530": 1793380460.5377874,
     "1005012994490034": 1793441317.3934674,
@@ -4684,7 +4684,7 @@
     "IQOO 15T": 1793380343.534803,
     "Soundcore by Anker Life Q30": 1796290869.8648849,
     "FIFINE AM8 USB/XLR Dynamic Microphone": 1796653756.2593644,
-    "MAONO DGM20 USB Gaming Microphone": 1796061084.2553728,
+    "MAONO DGM20 USB Gaming Microphone": 1798831949.3308263,
     "MAONO PD100W USB Wireless Dynamic Microphone Cardioid Mic 50m Range": 1793380404.996831,
     "CUSU RAM DDR4 RGB 8x2 3200Mhz": 1793380414.784201,
     "جديد ال": 1793380452.8087006,
@@ -5964,7 +5964,6 @@
     "UGREEN 65W GaN Universal Travel Adapter Charger": 1798831581.2269115
   },
   "published_post_keys": [
-    "zedstoreonline:41122",
     "aniscoupons:36151",
     "zedstoreonline:41123",
     "zedstoreonline:41124",
@@ -6963,11 +6962,12 @@
     "lodydeals:47473",
     "aniscoupons:36991",
     "lodydeals:47474",
-    "bnddeals:51639"
+    "bnddeals:51639",
+    "aniscoupons:36992"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798831581.2269115,
+  "last_run_time": 1798831949.3308263,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6321,
@@ -6998,8 +6998,8 @@
       "last_check_time": 1798829596.525755
     },
     "aniscoupons": {
-      "last_message_id": 36991,
-      "last_check_time": 1798831400.9966428
+      "last_message_id": 36992,
+      "last_check_time": 1798831951.465964
     },
     "bnddeals": {
       "last_message_id": 51639,
@@ -7334,7 +7334,7 @@
     "1005013224329670": 20.5,
     "1005010039614599": 43.24,
     "1005004828097942": 58.4,
-    "1005006495503659": 26.43,
+    "1005006495503659": 27.4,
     "1005013205488777": 57.3,
     "1005011961308530": 313.7,
     "1005012994490034": 458.0,
@@ -53029,6 +53029,16 @@
       "price": 15.9,
       "timestamp": 1798831581.2269115,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36992": {
+      "channel_msg_id": 5553,
+      "product_id": "1005006495503659",
+      "title": "MAONO DGM20 USB Gaming Microphone",
+      "channel": "aniscoupons",
+      "source_msg_id": 36992,
+      "price": 27.4,
+      "timestamp": 1798831949.3308263,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53037,17 +53047,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798831583.4355195,
+    "last_deal_post_time": 1798831953.167162,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798831774.62418,
+    "last_sweep_time": 1798831962.8188612,
     "last_sweep_times": {
-      "algeria": 1798831765.056733,
-      "france": 1798831774.62418
+      "algeria": 1798831953.106914,
+      "france": 1798831962.8188612
     },
     "last_deal_post_times": {
-      "algeria": 1798831583.4355195
+      "algeria": 1798831953.167162
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -53476,7 +53486,7 @@
     "1005013224329670": "lodydeals",
     "1005010039614599": "aniscoupons",
     "1005004828097942": "aniscoupons",
-    "1005006495503659": "ecksdeal",
+    "1005006495503659": "aniscoupons",
     "1005013205488777": "aniscoupons",
     "1005011961308530": "megaphonna",
     "1005012994490034": "zedstoreonline",
@@ -59545,6 +59555,11 @@
         "channel": "ecksdeal",
         "ts": 1798811589.1542373,
         "price": 26.43
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798831944.7279365,
+        "price": 27.4
       }
     ],
     "1005007168829266": [
