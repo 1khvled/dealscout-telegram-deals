@@ -40,28 +40,28 @@
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1535,
-      "published": 1409,
+      "seen": 1536,
+      "published": 1410,
       "skipped": 0,
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 126,
-      "published": 123,
+      "seen": 128,
+      "published": 125,
       "skipped": 0,
       "ewma": 0.9994
     }
   },
   "category_stats": {
     "other": {
-      "seen": 1273,
-      "published": 1170,
+      "seen": 1275,
+      "published": 1172,
       "skipped": 0,
       "ewma": 0.9994
     },
     "pc": {
-      "seen": 559,
-      "published": 489,
+      "seen": 560,
+      "published": 490,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,10 +91,6 @@
     }
   },
   "product_prices": {
-    "1005009121981190": [
-      13.1,
-      13.1
-    ],
     "1005007129557126": [
       82.66,
       82.66,
@@ -1940,6 +1936,7 @@
       74.8,
       74.8,
       76.2,
+      76.2,
       76.2
     ],
     "1005013410659120": [
@@ -2282,6 +2279,7 @@
       108.6,
       108.6,
       108.67,
+      103.86,
       103.86
     ],
     "1005013717148086": [
@@ -2431,42 +2429,21 @@
     ],
     "1005012964522343": [
       6.7
+    ],
+    "1005009834132291": [
+      18.47
     ]
   },
   "counters": {
-    "scored": 3227,
-    "verdict_publish": 3124,
+    "scored": 3230,
+    "verdict_publish": 3127,
     "verdict_hold": 102,
     "verdict_skip": 1,
-    "published": 2797,
+    "published": 2800,
     "skipped": 0
   },
-  "score_sum": 239111.27,
+  "score_sum": 239345.61,
   "recent_decisions": [
-    {
-      "ts": 1797153435,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005007398627941",
-      "score": 70.64,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797162066,
-      "channel": "lodydeals",
-      "category": "other",
-      "product_id": "1005013224329670",
-      "score": 82.15,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797162602,
-      "channel": "lodydeals",
-      "category": "pc",
-      "product_id": "1005013125910902",
-      "score": 62.99,
-      "verdict": "publish"
-    },
     {
       "ts": 1797162789,
       "channel": "lodydeals",
@@ -4042,7 +4019,31 @@
       "product_id": "1005012582348584",
       "score": 88.78,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798797550,
+      "channel": "ecksdeal",
+      "category": "other",
+      "product_id": "1005011778621042",
+      "score": 72.87,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798797558,
+      "channel": "ecksdeal",
+      "category": "other",
+      "product_id": "1005009834132291",
+      "score": 87.49,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798797572,
+      "channel": "aniscoupons",
+      "category": "pc",
+      "product_id": "1005008703989845",
+      "score": 73.98,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798797019.649095
+  "updated_at": 1798797578.432375
 }
