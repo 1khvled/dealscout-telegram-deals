@@ -2170,7 +2170,7 @@
     "1005004433755802": 1796802075.9388433,
     "1005013572353302": 1796725930.4655015,
     "1005012172081619": 1796209868.3835084,
-    "1005007869625249": 1795794071.5091987,
+    "1005007869625249": 1798824558.5348535,
     "1005013572273568": 1798796299.430073,
     "COUPONBULLETIN_lodydeals_46823": 1795474088.8029113,
     "1005006444231276": 1795501553.790957,
@@ -4742,7 +4742,7 @@
     "VIVO IQOO 15T (12/256)": 1793448820.6517296,
     "ONEPLUS ACE 6 (12/256)": 1793448870.3873131,
     "Xiaomi Pad 7  8/256": 1793467039.5413008,
-    "CUSU DDR4 Ram 8GBx2 3200MHz": 1794659887.3198001,
+    "CUSU DDR4 Ram 8GBx2 3200MHz": 1798824558.5348535,
     "Xiaomi Pad 8  8/256": 1793467058.6031225,
     "OPPO K15 Pro Plus 12/256": 1793467066.6592104,
     "New HONOR 600 Lite 5G Smartphone 8GB+256GB 6.6'' AMOLED Screen 108MP Main": 1793467113.354114,
@@ -5950,7 +5950,6 @@
     "HONOR CHOICE Watch 2 Pro GPS": 1798821497.690232
   },
   "published_post_keys": [
-    "zedstoreonline:41105",
     "aniscoupons:36142",
     "zedstoreonline:41106",
     "zedstoreonline:41108",
@@ -6949,11 +6948,12 @@
     "zedstoreonline:41776",
     "zedstoreonline:41777",
     "zedstoreonline:41778",
-    "zedstoreonline:41780"
+    "zedstoreonline:41780",
+    "zedstoreonline:41783"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798823658.0907357,
+  "last_run_time": 1798824558.5348535,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6318,
@@ -6980,8 +6980,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41782,
-      "last_check_time": 1798824202.9476337
+      "last_message_id": 41783,
+      "last_check_time": 1798824560.7754476
     },
     "aniscoupons": {
       "last_message_id": 36983,
@@ -7789,7 +7789,7 @@
     "1005004433755802": 32.8,
     "1005013572353302": 12.0,
     "1005012172081619": 22.49,
-    "1005007869625249": 82.7,
+    "1005007869625249": 66.3,
     "1005013572273568": 66.83,
     "1005006444231276": 6.8,
     "1005012841531067": 171.97,
@@ -52843,6 +52843,16 @@
       "price": 4.4,
       "timestamp": 1798823658.0907357,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41783": {
+      "channel_msg_id": 5536,
+      "product_id": "1005007869625249",
+      "title": "CUSU DDR4 Ram 8GBx2 3200MHz",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41783,
+      "price": 66.3,
+      "timestamp": 1798824558.5348535,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -52851,17 +52861,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798823664.2345493,
+    "last_deal_post_time": 1798824564.442017,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798824376.5830488,
+    "last_sweep_time": 1798824570.9299219,
     "last_sweep_times": {
-      "algeria": 1798824370.2252862,
-      "france": 1798824376.5830488
+      "algeria": 1798824564.3657992,
+      "france": 1798824570.9299219
     },
     "last_deal_post_times": {
-      "algeria": 1798823664.2345493
+      "algeria": 1798824564.442017
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -53781,7 +53791,7 @@
     "1005004433755802": "aniscoupons",
     "1005013572353302": "aniscoupons",
     "1005012172081619": "aniscoupons",
-    "1005007869625249": "aniscoupons",
+    "1005007869625249": "zedstoreonline",
     "1005013572273568": "ecksdeal",
     "COUPONBULLETIN_lodydeals_46823": "lodydeals",
     "1005006444231276": "zedstoreonline",
@@ -59610,6 +59620,13 @@
         "channel": "zedstoreonline",
         "ts": 1798823650.5468886,
         "price": 4.4
+      }
+    ],
+    "1005007869625249": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1798824551.7034683,
+        "price": 66.3
       }
     ]
   },
