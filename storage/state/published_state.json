@@ -1233,7 +1233,9 @@
     "1005011587117901",
     "1005011782834397",
     "1005010476844424",
-    "1005006471222041"
+    "1005006471222041",
+    "1005013847103278",
+    "1005012593371547"
   ],
   "published_product_timestamps": {
     "1005012973772517": 1794500732.7845657,
@@ -2501,7 +2503,9 @@
     "1005011587117901": 1798807282.1775153,
     "1005011782834397": 1798807446.3188512,
     "1005010476844424": 1798810148.8091233,
-    "1005006471222041": 1798810332.9992788
+    "1005006471222041": 1798810332.9992788,
+    "1005013847103278": 1798811046.6083255,
+    "1005012593371547": 1798811058.1199389
   },
   "published_titles": [
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router",
@@ -4188,7 +4192,9 @@
     "HUION H420X Portable Graphics Drawing Tablet",
     "X8 Brushless Turbo Jet Fan",
     "SOYO AMD B550M Gaming Motherboard",
-    "Lexar V400 USB3.2 Flash Pen Drive 64GB 64GB"
+    "Lexar V400 USB3.2 Flash Pen Drive 64GB 64GB",
+    "UGREEN 4K Webcam",
+    "KOOTION SSD M2 256GB"
   ],
   "published_title_timestamps": {
     "Xiaomi Redmi Note 17 5G Global Version": 1790857823.0117362,
@@ -5879,11 +5885,11 @@
     "HUION H420X Portable Graphics Drawing Tablet": 1798807282.1775153,
     "X8 Brushless Turbo Jet Fan": 1798807446.3188512,
     "SOYO AMD B550M Gaming Motherboard": 1798807995.8727455,
-    "Lexar V400 USB3.2 Flash Pen Drive 64GB 64GB": 1798810332.9992788
+    "Lexar V400 USB3.2 Flash Pen Drive 64GB 64GB": 1798810332.9992788,
+    "UGREEN 4K Webcam": 1798811046.6083255,
+    "KOOTION SSD M2 256GB": 1798811058.1199389
   },
   "published_post_keys": [
-    "zedstoreonline:41064",
-    "aniscoupons:36105",
     "aniscoupons:36107",
     "zedstoreonline:41067",
     "lodydeals:47067",
@@ -6881,19 +6887,21 @@
     "zedstoreonline:41752",
     "aniscoupons:36951",
     "bnddeals:51627",
-    "aniscoupons:36952"
+    "aniscoupons:36952",
+    "lodydeals:47441",
+    "zedstoreonline:41755"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798810695.8697932,
+  "last_run_time": 1798811058.1199389,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6300,
       "last_check_time": 1798800604.8227892
     },
     "lodydeals": {
-      "last_message_id": 47440,
-      "last_check_time": 1798810320.0934775
+      "last_message_id": 47441,
+      "last_check_time": 1798811048.7499297
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6912,8 +6920,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41754,
-      "last_check_time": 1798810870.4426143
+      "last_message_id": 41755,
+      "last_check_time": 1798811060.2549844
     },
     "aniscoupons": {
       "last_message_id": 36953,
@@ -7965,7 +7973,9 @@
     "1005011587117901": 13.6,
     "1005011782834397": 8.3,
     "1005010476844424": 3.8,
-    "1005006471222041": 4.0
+    "1005006471222041": 4.0,
+    "1005013847103278": 33.45,
+    "1005012593371547": 26.8
   },
   "channel_published_deals": {
     "aniscoupons:32590": {
@@ -52254,6 +52264,26 @@
       "price": 24.1,
       "timestamp": 1798810695.8697932,
       "status": "ACTIVE"
+    },
+    "lodydeals:47441": {
+      "channel_msg_id": 5484,
+      "product_id": "1005013847103278",
+      "title": "UGREEN 4K Webcam",
+      "channel": "lodydeals",
+      "source_msg_id": 47441,
+      "price": 33.45,
+      "timestamp": 1798811046.6083255,
+      "status": "ACTIVE"
+    },
+    "zedstoreonline:41755": {
+      "channel_msg_id": 5485,
+      "product_id": "1005012593371547",
+      "title": "KOOTION SSD M2 256GB",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41755,
+      "price": 26.8,
+      "timestamp": 1798811058.1199389,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -52262,17 +52292,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798810699.766692,
+    "last_deal_post_time": 1798811063.1804912,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798810881.8656309,
+    "last_sweep_time": 1798811068.7201507,
     "last_sweep_times": {
-      "algeria": 1798810875.2026885,
-      "france": 1798810881.8656309
+      "algeria": 1798811063.1103375,
+      "france": 1798811068.7201507
     },
     "last_deal_post_times": {
-      "algeria": 1798810699.766692
+      "algeria": 1798811063.1804912
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -53519,7 +53549,9 @@
     "1005011587117901": "aniscoupons",
     "1005011782834397": "lodydeals",
     "1005010476844424": "zedstoreonline",
-    "1005006471222041": "zedstoreonline"
+    "1005006471222041": "zedstoreonline",
+    "1005013847103278": "lodydeals",
+    "1005012593371547": "zedstoreonline"
   },
   "published_title_channels": {
     "Test Wrench Set": "test_channel",
@@ -55213,7 +55245,9 @@
     "HUION H420X Portable Graphics Drawing Tablet": "aniscoupons",
     "X8 Brushless Turbo Jet Fan": "lodydeals",
     "SOYO AMD B550M Gaming Motherboard": "aniscoupons",
-    "Lexar V400 USB3.2 Flash Pen Drive 64GB 64GB": "zedstoreonline"
+    "Lexar V400 USB3.2 Flash Pen Drive 64GB 64GB": "zedstoreonline",
+    "UGREEN 4K Webcam": "lodydeals",
+    "KOOTION SSD M2 256GB": "zedstoreonline"
   },
   "religious_reminders_history": {
     "mock_rem": "2026-10-02",
