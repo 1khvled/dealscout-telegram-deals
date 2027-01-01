@@ -40,14 +40,14 @@
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1554,
-      "published": 1428,
+      "seen": 1555,
+      "published": 1429,
       "skipped": 0,
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 129,
-      "published": 126,
+      "seen": 130,
+      "published": 127,
       "skipped": 0,
       "ewma": 0.9994
     }
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 939,
-      "published": 709,
+      "seen": 940,
+      "published": 710,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -84,16 +84,13 @@
       "ewma": 0.9994
     },
     "audio": {
-      "seen": 135,
-      "published": 131,
+      "seen": 136,
+      "published": 132,
       "skipped": 0,
       "ewma": 0.9994
     }
   },
   "product_prices": {
-    "1005006727799127": [
-      4.8
-    ],
     "1005006882359473": [
       18.6
     ],
@@ -2335,6 +2332,7 @@
       132.0
     ],
     "1005008708333999": [
+      135.9,
       135.9
     ],
     "1005011566512526": [
@@ -2399,34 +2397,21 @@
     ],
     "1005008604604958": [
       5.05
+    ],
+    "1005006495503659": [
+      26.43
     ]
   },
   "counters": {
-    "scored": 3280,
-    "verdict_publish": 3176,
+    "scored": 3282,
+    "verdict_publish": 3178,
     "verdict_hold": 103,
     "verdict_skip": 1,
-    "published": 2850,
+    "published": 2852,
     "skipped": 0
   },
-  "score_sum": 243270.49,
+  "score_sum": 243424.8,
   "recent_decisions": [
-    {
-      "ts": 1797602353,
-      "channel": "aniscoupons",
-      "category": "home",
-      "product_id": "1005008563854017",
-      "score": 67.13,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797602535,
-      "channel": "aniscoupons",
-      "category": "phones",
-      "product_id": "1005010759680003",
-      "score": 75.7,
-      "verdict": "publish"
-    },
     {
       "ts": 1797717546,
       "channel": "aniscoupons",
@@ -4010,7 +3995,23 @@
       "product_id": "1005010758512904",
       "score": 86.06,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798811589,
+      "channel": "ecksdeal",
+      "category": "audio",
+      "product_id": "1005006495503659",
+      "score": 85.56,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798811605,
+      "channel": "aniscoupons",
+      "category": "phones",
+      "product_id": "1005008708333999",
+      "score": 68.75,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798811411.8265045
+  "updated_at": 1798811609.642215
 }

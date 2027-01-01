@@ -1654,7 +1654,7 @@
     "1005013224329670": 1797162069.895053,
     "1005010039614599": 1796290869.8648849,
     "1005004828097942": 1793380362.9885337,
-    "1005006495503659": 1796315196.9192488,
+    "1005006495503659": 1798811594.6350555,
     "1005013205488777": 1793380404.996831,
     "1005011961308530": 1793380460.5377874,
     "1005012994490034": 1793441317.3934674,
@@ -1901,7 +1901,7 @@
     "9998887107": 1793967108.0014687,
     "9998887678": 1793967678.8184059,
     "9998887703": 1793967703.2348685,
-    "1005008708333999": 1798794484.9492078,
+    "1005008708333999": 1798811609.5037153,
     "1005012254132930": 1798793590.2509882,
     "1005013028124905": 1796054817.5490806,
     "1005012691642623": 1794074230.5173922,
@@ -4771,7 +4771,7 @@
     "يد تحكم لاسلكية  GameSir Nova 2 Lite Hall Effect Ultimate": 1796760852.2875385,
     "مايكروفون  Fifine AM8 Dynamic Mic USB/XLR": 1795182116.060049,
     "ماوس لاسلكي ATK VXE Dragonfly R1 SE Wireless": 1793542566.1256328,
-    "مايكروفون Maono DGM20 Condenser USB Mic": 1796315196.9192488,
+    "مايكروفون Maono DGM20 Condenser USB Mic": 1798811594.6350555,
     "مايكروفون Fifine Ampligame A2 Condenser USB Mic": 1793542577.5838556,
     "مايكروفون لاسلكي Maono T1 Mini Wireless": 1796315203.4281988,
     "مايكروفون ديناميكي لاسلكي Maono PD100W Dynamic Wireless USB Mic": 1796315184.153901,
@@ -5302,7 +5302,7 @@
     "realme P4 Power 8/256GB": 1796051166.5355685,
     "HONGTOP H20PRO TV Box 2/16GB": 1796660604.3406715,
     "Xiaomi Redmi Note 17 5G Global Version 6/256GB": 1794914021.5924346,
-    "Realme C100d": 1798794484.9492078,
+    "Realme C100d": 1798811609.5037153,
     "AMD Ryzen 5 5600X": 1794852895.9711866,
     "FIFINE K688 USB/XLR Dynamic": 1794852901.0609643,
     "NEW AMD R5 9600X CPU RYZNE 5 9600X Desktop Game Processor No Fan": 1794852909.5572178,
@@ -5896,8 +5896,6 @@
     "HONOR Pad X8b Global Version": 1798811411.7023616
   },
   "published_post_keys": [
-    "aniscoupons:36114",
-    "zedstoreonline:41070",
     "zedstoreonline:41071",
     "aniscoupons:36115",
     "zedstoreonline:41072",
@@ -6895,19 +6893,21 @@
     "zedstoreonline:41755",
     "lodydeals:47442",
     "aniscoupons:36954",
-    "aniscoupons:36955"
+    "aniscoupons:36955",
+    "ecksdeal:6301",
+    "aniscoupons:36956"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798811411.7023616,
+  "last_run_time": 1798811609.5037153,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6300,
-      "last_check_time": 1798800604.8227892
+      "last_message_id": 6301,
+      "last_check_time": 1798811596.8176308
     },
     "lodydeals": {
-      "last_message_id": 47443,
-      "last_check_time": 1798811402.252709
+      "last_message_id": 47444,
+      "last_check_time": 1798811586.2149012
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6926,12 +6926,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41756,
-      "last_check_time": 1798811231.0419097
+      "last_message_id": 41757,
+      "last_check_time": 1798811602.7925494
     },
     "aniscoupons": {
-      "last_message_id": 36955,
-      "last_check_time": 1798811413.8616807
+      "last_message_id": 36956,
+      "last_check_time": 1798811611.6812882
     },
     "bnddeals": {
       "last_message_id": 51627,
@@ -7266,7 +7266,7 @@
     "1005013224329670": 20.5,
     "1005010039614599": 43.24,
     "1005004828097942": 58.4,
-    "1005006495503659": 27.41,
+    "1005006495503659": 26.43,
     "1005013205488777": 57.3,
     "1005011961308530": 313.7,
     "1005012994490034": 458.0,
@@ -52321,6 +52321,26 @@
       "price": 153.9,
       "timestamp": 1798811411.7023616,
       "status": "ACTIVE"
+    },
+    "ecksdeal:6301": {
+      "channel_msg_id": 5489,
+      "product_id": "1005006495503659",
+      "title": "مايكروفون Maono DGM20 Condenser USB Mic",
+      "channel": "ecksdeal",
+      "source_msg_id": 6301,
+      "price": 26.43,
+      "timestamp": 1798811594.6350555,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36956": {
+      "channel_msg_id": 5490,
+      "product_id": "1005008708333999",
+      "title": "Realme C100d",
+      "channel": "aniscoupons",
+      "source_msg_id": 36956,
+      "price": 135.9,
+      "timestamp": 1798811609.5037153,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -52329,17 +52349,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798811415.7694528,
+    "last_deal_post_time": 1798811613.8333068,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798811420.8021097,
+    "last_sweep_time": 1798811619.8868604,
     "last_sweep_times": {
-      "algeria": 1798811415.684963,
-      "france": 1798811420.8021097
+      "algeria": 1798811613.7498932,
+      "france": 1798811619.8868604
     },
     "last_deal_post_times": {
-      "algeria": 1798811415.7694528
+      "algeria": 1798811613.8333068
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -56098,8 +56118,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:41246",
-    "zedstoreonline:41247",
     "zedstoreonline:41248",
     "zedstoreonline:41249",
     "zedstoreonline:41250",
@@ -57097,7 +57115,9 @@
     "zedstoreonline:41754",
     "aniscoupons:36953",
     "zedstoreonline:41756",
-    "lodydeals:47443"
+    "lodydeals:47443",
+    "lodydeals:47444",
+    "zedstoreonline:41757"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -58147,6 +58167,11 @@
         "channel": "zedstoreonline",
         "ts": 1798795409.6999056,
         "price": 135.9
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798811605.6582634,
+        "price": 135.9
       }
     ],
     "1005012325373696": [
@@ -58565,6 +58590,11 @@
         "channel": "bnddeals",
         "ts": 1798809247.0470328,
         "price": 18.9
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1798811585.9049163,
+        "price": 18.9
       }
     ],
     "1005009920180201": [
@@ -58631,6 +58661,13 @@
         "channel": "aniscoupons",
         "ts": 1798811407.4744172,
         "price": 153.9
+      }
+    ],
+    "1005006495503659": [
+      {
+        "channel": "ecksdeal",
+        "ts": 1798811589.1542373,
+        "price": 26.43
       }
     ]
   },
