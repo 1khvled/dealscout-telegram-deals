@@ -28,8 +28,8 @@
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 952,
-      "published": 754,
+      "seen": 954,
+      "published": 756,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,14 +54,14 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1292,
-      "published": 1189,
+      "seen": 1293,
+      "published": 1190,
       "skipped": 0,
       "ewma": 0.9994
     },
     "pc": {
-      "seen": 569,
-      "published": 499,
+      "seen": 570,
+      "published": 500,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,17 +91,6 @@
     }
   },
   "product_prices": {
-    "1005010706574985": [
-      11.16,
-      11.12,
-      11.16,
-      9.6,
-      9.68,
-      10.6,
-      9.6,
-      12.5,
-      9.35
-    ],
     "1005006904640542": [
       6.9,
       6.7,
@@ -872,7 +861,6 @@
     ],
     "1005009319376059": [
       23.3,
-      23.3,
       23.34,
       41.8,
       23.34,
@@ -880,6 +868,7 @@
       23.34,
       23.3,
       45.5,
+      38.4,
       38.4
     ],
     "1005011974295002": [
@@ -2412,34 +2401,21 @@
     ],
     "1005007129557126": [
       80.0
+    ],
+    "1005010476844424": [
+      3.8
     ]
   },
   "counters": {
-    "scored": 3269,
-    "verdict_publish": 3166,
-    "verdict_hold": 102,
+    "scored": 3271,
+    "verdict_publish": 3167,
+    "verdict_hold": 103,
     "verdict_skip": 1,
-    "published": 2839,
+    "published": 2841,
     "skipped": 0
   },
-  "score_sum": 242450.1,
+  "score_sum": 242586.47,
   "recent_decisions": [
-    {
-      "ts": 1797526054,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005013482874428",
-      "score": 80.48,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797530347,
-      "channel": "lodydeals",
-      "category": "other",
-      "product_id": "1005010706590867",
-      "score": 79.65,
-      "verdict": "publish"
-    },
     {
       "ts": 1797538813,
       "channel": "aniscoupons",
@@ -4023,7 +3999,23 @@
       "product_id": "1005007027334636",
       "score": 70.39,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798810145,
+      "channel": "zedstoreonline",
+      "category": "other",
+      "product_id": "1005010476844424",
+      "score": 77.24,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798810154,
+      "channel": "zedstoreonline",
+      "category": "pc",
+      "product_id": "1005009319376059",
+      "score": 59.13,
+      "verdict": "hold"
     }
   ],
-  "updated_at": 1798808731.225548
+  "updated_at": 1798810160.8692348
 }
