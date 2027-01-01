@@ -34,8 +34,8 @@
       "ewma": 0.9994
     },
     "bnddeals": {
-      "seen": 188,
-      "published": 126,
+      "seen": 189,
+      "published": 127,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1306,
-      "published": 1203,
+      "seen": 1307,
+      "published": 1204,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,10 +91,6 @@
     }
   },
   "product_prices": {
-    "1005008341428946": [
-      63.47,
-      63.4
-    ],
     "1005007173814545": [
       34.9
     ],
@@ -2397,26 +2393,21 @@
     ],
     "1005010304992987": [
       24.9
+    ],
+    "1005012191191893": [
+      221.5
     ]
   },
   "counters": {
-    "scored": 3302,
-    "verdict_publish": 3198,
+    "scored": 3303,
+    "verdict_publish": 3199,
     "verdict_hold": 103,
     "verdict_skip": 1,
-    "published": 2872,
+    "published": 2873,
     "skipped": 0
   },
-  "score_sum": 244956.75,
+  "score_sum": 245035.97,
   "recent_decisions": [
-    {
-      "ts": 1797887665,
-      "channel": "bnddeals",
-      "category": "other",
-      "product_id": "1005011748466156",
-      "score": 89.38,
-      "verdict": "publish"
-    },
     {
       "ts": 1797890722,
       "channel": "ecksdeal",
@@ -4008,7 +3999,15 @@
       "product_id": "1005009281115306",
       "score": 72.34,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798814114,
+      "channel": "bnddeals",
+      "category": "other",
+      "product_id": "1005012191191893",
+      "score": 79.22,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798813598.546818
+  "updated_at": 1798814118.7420657
 }

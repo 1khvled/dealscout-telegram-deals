@@ -1287,7 +1287,7 @@
     "1005006603602562": 1790941207.5310047,
     "1005010721042860": 1796293572.862658,
     "1005009517247552": 1790941221.8823678,
-    "1005012191191893": 1795866169.1154215,
+    "1005012191191893": 1798814118.5524113,
     "1005012968221708": 1793542591.509991,
     "9998883454": 1790943454.3504107,
     "9998883497": 1790943497.723828,
@@ -4268,7 +4268,7 @@
     "Blackview Zeno 10 5G  8/128": 1790941207.5310047,
     "Honor Power 2  12/256": 1790941214.6756065,
     "Honor X70 5G 8/128": 1796064755.1910355,
-    "Blackview MEGA 5  8/256": 1796032977.9372227,
+    "Blackview MEGA 5  8/256": 1798814118.5524113,
     "سماعات اذن فخمة  Moondrop Chu 3 IEM": 1796320931.428523,
     "4G LTE Wireless USB 150Mbps": 1794057675.8729835,
     "Curren 8455 Men's Quartz": 1790943640.1460688,
@@ -5916,7 +5916,6 @@
     "HAYLOU Watch 4S GPS": 1798813589.6433866
   },
   "published_post_keys": [
-    "lodydeals:47073",
     "zedstoreonline:41084",
     "zedstoreonline:41085",
     "aniscoupons:36127",
@@ -6915,15 +6914,16 @@
     "zedstoreonline:41766",
     "lodydeals:47454",
     "zedstoreonline:41768",
-    "aniscoupons:36963"
+    "aniscoupons:36963",
+    "bnddeals:51630"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798813598.4313776,
+  "last_run_time": 1798814118.5524113,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6305,
-      "last_check_time": 1798813384.40421
+      "last_message_id": 6306,
+      "last_check_time": 1798814107.2919438
     },
     "lodydeals": {
       "last_message_id": 47454,
@@ -6950,12 +6950,12 @@
       "last_check_time": 1798813929.8745136
     },
     "aniscoupons": {
-      "last_message_id": 36963,
-      "last_check_time": 1798813600.578462
+      "last_message_id": 36964,
+      "last_check_time": 1798814111.2832665
     },
     "bnddeals": {
-      "last_message_id": 51629,
-      "last_check_time": 1798813222.028491
+      "last_message_id": 51630,
+      "last_check_time": 1798814120.777111
     }
   },
   "published_product_prices": {
@@ -7005,7 +7005,7 @@
     "1005006603602562": 181.0,
     "1005010721042860": 362.23,
     "1005009517247552": 236.0,
-    "1005012191191893": 230.3,
+    "1005012191191893": 221.5,
     "1005012968221708": 20.2,
     "1005010111014453": 6.09,
     "1005009828161174": 7.62,
@@ -52564,6 +52564,16 @@
       "price": 14.54,
       "timestamp": 1798813598.4313776,
       "status": "ACTIVE"
+    },
+    "bnddeals:51630": {
+      "channel_msg_id": 5512,
+      "product_id": "1005012191191893",
+      "title": "Blackview MEGA 5  8/256",
+      "channel": "bnddeals",
+      "source_msg_id": 51630,
+      "price": 221.5,
+      "timestamp": 1798814118.5524113,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -52572,17 +52582,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798813602.4334395,
+    "last_deal_post_time": 1798814121.1184647,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798813938.2673705,
+    "last_sweep_time": 1798814125.8221693,
     "last_sweep_times": {
-      "algeria": 1798813933.2169533,
-      "france": 1798813938.2673705
+      "algeria": 1798814120.849292,
+      "france": 1798814125.8221693
     },
     "last_deal_post_times": {
-      "algeria": 1798813602.4334395
+      "algeria": 1798814121.1184647
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -52606,7 +52616,7 @@
     "1005006603602562": "zedstoreonline",
     "1005010721042860": "lodydeals",
     "1005009517247552": "zedstoreonline",
-    "1005012191191893": "aniscoupons",
+    "1005012191191893": "bnddeals",
     "1005012968221708": "ecksdeal",
     "9998883454": "test_channel",
     "9998883497": "test_channel",
@@ -53855,7 +53865,7 @@
     "Blackview Zeno 10 5G  8/128": "zedstoreonline",
     "Honor Power 2  12/256": "zedstoreonline",
     "Honor X70 5G 8/128": "zedstoreonline",
-    "Blackview MEGA 5  8/256": "zedstoreonline",
+    "Blackview MEGA 5  8/256": "bnddeals",
     "سماعات اذن فخمة  Moondrop Chu 3 IEM": "ecksdeal",
     "4G LTE Wireless USB 150Mbps": "lodydeals",
     "Curren 8455 Men's Quartz": "lodydeals",
@@ -56351,8 +56361,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:47098",
-    "lodydeals:47100",
     "zedstoreonline:41260",
     "lodydeals:47102",
     "aniscoupons:36303",
@@ -57350,7 +57358,9 @@
     "ecksdeal:6305",
     "aniscoupons:36962",
     "zedstoreonline:41767",
-    "zedstoreonline:41769"
+    "zedstoreonline:41769",
+    "ecksdeal:6306",
+    "aniscoupons:36964"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -59003,6 +59013,11 @@
         "channel": "zedstoreonline",
         "ts": 1798812507.4878147,
         "price": 281.3
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798814111.0343957,
+        "price": 281.3
       }
     ],
     "1005013361453762": [
@@ -59067,6 +59082,13 @@
         "channel": "aniscoupons",
         "ts": 1798813594.3059173,
         "price": 14.54
+      }
+    ],
+    "1005012191191893": [
+      {
+        "channel": "bnddeals",
+        "ts": 1798814114.4318686,
+        "price": 221.5
       }
     ]
   },
