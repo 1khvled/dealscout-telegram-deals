@@ -1681,7 +1681,7 @@
     "1005005373032877": 1796641689.635933,
     "1005007869955343": 1797015012.5577297,
     "1005012644570693": 1793441338.6619778,
-    "1005003949106838": 1798796119.7998228,
+    "1005003949106838": 1798840950.1815095,
     "1005012436082838": 1793733101.535615,
     "1005010716206374": 1798812316.7013018,
     "1005012864273120": 1793399494.1323898,
@@ -5148,7 +5148,7 @@
     "Lenovo LP40 Pro": 1795290134.3000894,
     "Ulanzi ST-06S Smartphone Mount Holder": 1795776544.9214392,
     "WAMRAM SATA SSD 480GB": 1794159522.2930505,
-    "Netac M.2 1TB 7400Mbs Gen 4": 1796301497.646095,
+    "Netac M.2 1TB 7400Mbs Gen 4": 1798840950.1815095,
     "RYZEN 5 5600XT": 1794253893.3396604,
     "OnePlus Turbo 6V": 1795007178.5557232,
     "DJI Mic Mini2  2TX 1RX": 1794216974.0881407,
@@ -5984,7 +5984,6 @@
     "Anker Sport X10 Hybrid ANC": 1798838060.1705577
   },
   "published_post_keys": [
-    "zedstoreonline:41140",
     "aniscoupons:36164",
     "zedstoreonline:41141",
     "zedstoreonline:41142",
@@ -6983,19 +6982,20 @@
     "lodydeals:47489",
     "lodydeals:47490",
     "aniscoupons:37003",
-    "aniscoupons:37004"
+    "aniscoupons:37004",
+    "lodydeals:47493"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798840035.2592793,
+  "last_run_time": 1798840950.1815095,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6321,
       "last_check_time": 1798828872.5792272
     },
     "lodydeals": {
-      "last_message_id": 47492,
-      "last_check_time": 1798840205.8863966
+      "last_message_id": 47493,
+      "last_check_time": 1798840952.3088555
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7366,7 +7366,7 @@
     "1005005373032877": 61.1,
     "1005007869955343": 39.8,
     "1005012644570693": 558.0,
-    "1005003949106838": 116.4,
+    "1005003949106838": 116.51,
     "1005012436082838": 123.6,
     "1005010716206374": 290.6,
     "1005012864273120": 154.0,
@@ -53261,6 +53261,16 @@
       "price": 38.15,
       "timestamp": 1798840035.2592793,
       "status": "ACTIVE"
+    },
+    "lodydeals:47493": {
+      "channel_msg_id": 5576,
+      "product_id": "1005003949106838",
+      "title": "Netac M.2 1TB 7400Mbs Gen 4",
+      "channel": "lodydeals",
+      "source_msg_id": 47493,
+      "price": 116.51,
+      "timestamp": 1798840950.1815095,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53269,17 +53279,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798840039.2751522,
+    "last_deal_post_time": 1798840961.2022262,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798840769.9509,
+    "last_sweep_time": 1798840972.2025497,
     "last_sweep_times": {
-      "algeria": 1798840764.9329991,
-      "france": 1798840769.9509
+      "algeria": 1798840961.146675,
+      "france": 1798840972.2025497
     },
     "last_deal_post_times": {
-      "algeria": 1798840039.2751522
+      "algeria": 1798840961.2022262
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -53721,7 +53731,7 @@
     "1005007869955343": "lodydeals",
     "1005012644570693": "zedstoreonline",
     "1005009118633225": "lodydeals",
-    "1005003949106838": "bnddeals",
+    "1005003949106838": "lodydeals",
     "1005012436082838": "lodydeals",
     "1005010716206374": "zedstoreonline",
     "1005012864273120": "zedstoreonline",
@@ -55437,7 +55447,7 @@
     "Lenovo LP40 Pro": "lodydeals",
     "Ulanzi ST-06S Smartphone Mount Holder": "aniscoupons",
     "WAMRAM SATA SSD 480GB": "zedstoreonline",
-    "Netac M.2 1TB 7400Mbs Gen 4": "aniscoupons",
+    "Netac M.2 1TB 7400Mbs Gen 4": "lodydeals",
     "RYZEN 5 5600XT": "aniscoupons",
     "OnePlus Turbo 6V": "aniscoupons",
     "DJI Mic Mini2  2TX 1RX": "lodydeals",
@@ -58744,24 +58754,7 @@
         "price": 10.2
       }
     ],
-    "1005011778621042": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1798797550.0254889,
-        "price": 103.86
-      }
-    ],
     "1005012582348584": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1798797014.4186113,
-        "price": 11.7
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1798797584.722192,
-        "price": 26.91
-      },
       {
         "channel": "ecksdeal",
         "ts": 1798798259.667543,
@@ -59027,6 +59020,11 @@
         "channel": "lodydeals",
         "ts": 1798803299.8819673,
         "price": 116.51
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1798840945.7129118,
+        "price": 116.51
       }
     ],
     "1005007871648778": [
@@ -59037,11 +59035,6 @@
       }
     ],
     "1005012964522343": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1798797024.4432726,
-        "price": 6.8
-      },
       {
         "channel": "lodydeals",
         "ts": 1798813574.3708866,
@@ -59054,11 +59047,6 @@
       }
     ],
     "1005009834132291": [
-      {
-        "channel": "ecksdeal",
-        "ts": 1798797558.6521795,
-        "price": 18.47
-      },
       {
         "channel": "bnddeals",
         "ts": 1798801500.8169014,
@@ -59077,27 +59065,12 @@
     ],
     "1005008703989845": [
       {
-        "channel": "aniscoupons",
-        "ts": 1798797572.5458398,
-        "price": 76.2
-      },
-      {
-        "channel": "aniscoupons",
-        "ts": 1798797583.2250955,
-        "price": 76.9
-      },
-      {
         "channel": "lodydeals",
         "ts": 1798799164.9307113,
         "price": 76.9
       }
     ],
     "1005008908985423": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1798797724.6076915,
-        "price": 20.7
-      },
       {
         "channel": "aniscoupons",
         "ts": 1798798992.337805,
@@ -59106,22 +59079,12 @@
     ],
     "1005013604778071": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1798797732.23901,
-        "price": 8.5
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1798802770.4855676,
         "price": 8.54
       }
     ],
     "1005013485724377": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1798797740.038781,
-        "price": 7.51
-      },
       {
         "channel": "aniscoupons",
         "ts": 1798830308.7141545,
