@@ -1902,7 +1902,7 @@
     "1005008534907844": 1795950803.8092916,
     "1005009577554629": 1793987289.8200357,
     "1005010656922924": 1795885986.266765,
-    "1005008077441711": 1796725396.2842283,
+    "1005008077441711": 1798796646.148331,
     "1005006411483066": 1796242636.7665715,
     "1005012925301774": 1796810717.7541595,
     "1005012959738411": 1796642049.099968,
@@ -5085,7 +5085,7 @@
     "Fashion Square Watches": 1794741938.4262142,
     "Bicycle Pump 80 PSI": 1794263702.59817,
     "Portable Hair Clipper": 1795364091.7842977,
-    "Inphic PG1 RGB Wired Gaming Mouse": 1796725396.2842283,
+    "Inphic PG1 RGB Wired Gaming Mouse": 1798796646.148331,
     "Anker Q20i Hybrid Active": 1798796469.8902621,
     "CUSU CV3500Q 2TB M.2": 1794305012.9961731,
     "MACHENIKE G5Pro Max SE With Charging Dock": 1794999150.7012253,
@@ -5836,7 +5836,6 @@
     "CUSU RAM DDR4 8GB×2 3200MZH": 1798796325.4261794
   },
   "published_post_keys": [
-    "aniscoupons:36064",
     "lodydeals:47061",
     "aniscoupons:36065",
     "aniscoupons:36068",
@@ -6835,11 +6834,12 @@
     "lodydeals:47416",
     "ecksdeal:6294",
     "aniscoupons:36915",
-    "aniscoupons:36916"
+    "aniscoupons:36916",
+    "aniscoupons:36917"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798796469.8902621,
+  "last_run_time": 1798796646.148331,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6294,
@@ -6870,8 +6870,8 @@
       "last_check_time": 1798796315.6324725
     },
     "aniscoupons": {
-      "last_message_id": 36916,
-      "last_check_time": 1798796472.0448253
+      "last_message_id": 36917,
+      "last_check_time": 1798796648.2957811
     },
     "bnddeals": {
       "last_message_id": 51612,
@@ -7446,7 +7446,7 @@
     "1005008534907844": 48.98,
     "1005009577554629": 10.55,
     "1005010656922924": 23.0,
-    "1005008077441711": 8.0,
+    "1005008077441711": 6.54,
     "1005012925301774": 11.9,
     "1005012959738411": 66.0,
     "1005007162099601": 29.21,
@@ -51661,6 +51661,16 @@
       "price": 34.4,
       "timestamp": 1798796469.8902621,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36917": {
+      "channel_msg_id": 5429,
+      "product_id": "1005008077441711",
+      "title": "Inphic PG1 RGB Wired Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 36917,
+      "price": 6.54,
+      "timestamp": 1798796646.148331,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51669,17 +51679,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798796473.5888445,
+    "last_deal_post_time": 1798796650.0998986,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798796478.925814,
+    "last_sweep_time": 1798796655.6464572,
     "last_sweep_times": {
-      "algeria": 1798796473.51751,
-      "france": 1798796478.925814
+      "algeria": 1798796650.030321,
+      "france": 1798796655.6464572
     },
     "last_deal_post_times": {
-      "algeria": 1798796473.5888445
+      "algeria": 1798796650.0998986
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -57459,6 +57469,13 @@
         "channel": "aniscoupons",
         "ts": 1798796466.4437973,
         "price": 34.4
+      }
+    ],
+    "1005008077441711": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798796641.839344,
+        "price": 6.54
       }
     ]
   },
