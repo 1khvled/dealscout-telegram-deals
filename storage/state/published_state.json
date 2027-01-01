@@ -1370,7 +1370,7 @@
     "1005009497821240": 1791117948.6585228,
     "1005011925142821": 1794563445.89714,
     "9998883864": 1791063864.5866926,
-    "1005010536089199": 1796724672.8271737,
+    "1005010536089199": 1798796469.8902621,
     "1005012385221205": 1791102050.1835058,
     "1005012743092233": 1791104461.903693,
     "1005007805497968": 1798795748.446295,
@@ -5086,7 +5086,7 @@
     "Bicycle Pump 80 PSI": 1794263702.59817,
     "Portable Hair Clipper": 1795364091.7842977,
     "Inphic PG1 RGB Wired Gaming Mouse": 1796725396.2842283,
-    "Anker Q20i Hybrid Active": 1796724672.8271737,
+    "Anker Q20i Hybrid Active": 1798796469.8902621,
     "CUSU CV3500Q 2TB M.2": 1794305012.9961731,
     "MACHENIKE G5Pro Max SE With Charging Dock": 1794999150.7012253,
     "Xiaoxin Pad Pro GT (8/256)": 1795947509.4551575,
@@ -5836,7 +5836,6 @@
     "CUSU RAM DDR4 8GB×2 3200MZH": 1798796325.4261794
   },
   "published_post_keys": [
-    "zedstoreonline:41024",
     "aniscoupons:36064",
     "lodydeals:47061",
     "aniscoupons:36065",
@@ -6835,11 +6834,12 @@
     "bnddeals:51612",
     "lodydeals:47416",
     "ecksdeal:6294",
-    "aniscoupons:36915"
+    "aniscoupons:36915",
+    "aniscoupons:36916"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798796325.4261794,
+  "last_run_time": 1798796469.8902621,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6294,
@@ -6870,8 +6870,8 @@
       "last_check_time": 1798796315.6324725
     },
     "aniscoupons": {
-      "last_message_id": 36915,
-      "last_check_time": 1798796327.5632293
+      "last_message_id": 36916,
+      "last_check_time": 1798796472.0448253
     },
     "bnddeals": {
       "last_message_id": 51612,
@@ -7010,7 +7010,7 @@
     "1005010266413614": 276.0,
     "1005009497821240": 24.73,
     "1005011925142821": 258.5,
-    "1005010536089199": 32.8,
+    "1005010536089199": 34.4,
     "1005012385221205": 13.27,
     "1005013223462188": 13.5,
     "1005012743092233": 24.37,
@@ -51651,6 +51651,16 @@
       "price": 72.4,
       "timestamp": 1798796325.4261794,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36916": {
+      "channel_msg_id": 5428,
+      "product_id": "1005010536089199",
+      "title": "Anker Q20i Hybrid Active",
+      "channel": "aniscoupons",
+      "source_msg_id": 36916,
+      "price": 34.4,
+      "timestamp": 1798796469.8902621,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51659,17 +51669,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798796329.343328,
+    "last_deal_post_time": 1798796473.5888445,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798796335.929429,
+    "last_sweep_time": 1798796478.925814,
     "last_sweep_times": {
-      "algeria": 1798796329.2801561,
-      "france": 1798796335.929429
+      "algeria": 1798796473.51751,
+      "france": 1798796478.925814
     },
     "last_deal_post_times": {
-      "algeria": 1798796329.343328
+      "algeria": 1798796473.5888445
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -57442,6 +57452,13 @@
         "channel": "aniscoupons",
         "ts": 1798796321.311496,
         "price": 72.4
+      }
+    ],
+    "1005010536089199": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798796466.4437973,
+        "price": 34.4
       }
     ]
   },
