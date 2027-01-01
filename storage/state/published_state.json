@@ -1886,7 +1886,7 @@
     "9998887107": 1793967108.0014687,
     "9998887678": 1793967678.8184059,
     "9998887703": 1793967703.2348685,
-    "1005008708333999": 1796326336.595812,
+    "1005008708333999": 1798794484.9492078,
     "1005012254132930": 1798793590.2509882,
     "1005013028124905": 1796054817.5490806,
     "1005012691642623": 1794074230.5173922,
@@ -5248,7 +5248,7 @@
     "realme P4 Power 8/256GB": 1796051166.5355685,
     "HONGTOP H20PRO TV Box 2/16GB": 1796660604.3406715,
     "Xiaomi Redmi Note 17 5G Global Version 6/256GB": 1794914021.5924346,
-    "Realme C100d": 1796326336.595812,
+    "Realme C100d": 1798794484.9492078,
     "AMD Ryzen 5 5600X": 1794852895.9711866,
     "FIFINE K688 USB/XLR Dynamic": 1794852901.0609643,
     "NEW AMD R5 9600X CPU RYZNE 5 9600X Desktop Game Processor No Fan": 1794852909.5572178,
@@ -5818,7 +5818,6 @@
     "realme P4 Lite Smartphone NFC 7000mAh Battery 6.8\" 120Hz LCD Display": 1798794354.5869212
   },
   "published_post_keys": [
-    "zedstoreonline:41015",
     "zedstoreonline:41016",
     "aniscoupons:36059",
     "zedstoreonline:41017",
@@ -6817,11 +6816,12 @@
     "aniscoupons:36907",
     "aniscoupons:36908",
     "zedstoreonline:41705",
-    "aniscoupons:36909"
+    "aniscoupons:36909",
+    "aniscoupons:36910"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798794354.5869212,
+  "last_run_time": 1798794484.9492078,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6293,
@@ -6852,8 +6852,8 @@
       "last_check_time": 1798794348.3771682
     },
     "aniscoupons": {
-      "last_message_id": 36909,
-      "last_check_time": 1798794356.7074966
+      "last_message_id": 36910,
+      "last_check_time": 1798794487.06378
     },
     "bnddeals": {
       "last_message_id": 51603,
@@ -7416,7 +7416,7 @@
     "1005012593794312": 241.5,
     "1005008357913212": 7.7,
     "1005012254132930": 13.0,
-    "1005008708333999": 138.7,
+    "1005008708333999": 135.9,
     "1005013028124905": 445.0,
     "1005012691642623": 37.1,
     "1005010266233059": 17.1,
@@ -51511,6 +51511,16 @@
       "price": 132.0,
       "timestamp": 1798794354.5869212,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36910": {
+      "channel_msg_id": 5416,
+      "product_id": "1005008708333999",
+      "title": "Realme C100d",
+      "channel": "aniscoupons",
+      "source_msg_id": 36910,
+      "price": 135.9,
+      "timestamp": 1798794484.9492078,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51519,17 +51529,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798794359.7872615,
+    "last_deal_post_time": 1798794488.5580509,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798794366.9157932,
+    "last_sweep_time": 1798794493.8510377,
     "last_sweep_times": {
-      "algeria": 1798794359.7309399,
-      "france": 1798794366.9157932
+      "algeria": 1798794488.5133653,
+      "france": 1798794493.8510377
     },
     "last_deal_post_times": {
-      "algeria": 1798794359.7872615
+      "algeria": 1798794488.5580509
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -57170,6 +57180,13 @@
         "channel": "aniscoupons",
         "ts": 1798794350.4164674,
         "price": 132.0
+      }
+    ],
+    "1005008708333999": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798794480.5318556,
+        "price": 135.9
       }
     ]
   },
