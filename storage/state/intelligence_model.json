@@ -34,14 +34,14 @@
       "ewma": 0.9994
     },
     "bnddeals": {
-      "seen": 180,
-      "published": 118,
+      "seen": 181,
+      "published": 119,
       "skipped": 0,
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1529,
-      "published": 1403,
+      "seen": 1530,
+      "published": 1404,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1267,
-      "published": 1164,
+      "seen": 1268,
+      "published": 1165,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 934,
-      "published": 704,
+      "seen": 935,
+      "published": 705,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,18 +91,6 @@
     }
   },
   "product_prices": {
-    "1005011754993234": [
-      79.5,
-      79.5,
-      79.5,
-      82.5,
-      82.5,
-      82.5,
-      82.5,
-      82.5,
-      82.5,
-      85.4
-    ],
     "1005009118633225": [
       12.37,
       12.11
@@ -2167,7 +2155,8 @@
       13.8
     ],
     "1005009117917540": [
-      10.8
+      10.8,
+      8.6
     ],
     "1005009191937554": [
       7.3,
@@ -2443,34 +2432,21 @@
     ],
     "1005008708333999": [
       135.9
+    ],
+    "1005011566512526": [
+      287.9
     ]
   },
   "counters": {
-    "scored": 3213,
-    "verdict_publish": 3110,
+    "scored": 3215,
+    "verdict_publish": 3112,
     "verdict_hold": 102,
     "verdict_skip": 1,
-    "published": 2783,
+    "published": 2785,
     "skipped": 0
   },
-  "score_sum": 237977.16,
+  "score_sum": 238135.15,
   "recent_decisions": [
-    {
-      "ts": 1797088265,
-      "channel": "lodydeals",
-      "category": "other",
-      "product_id": "1005007791079105",
-      "score": 75.55,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797088450,
-      "channel": "lodydeals",
-      "category": "home",
-      "product_id": "1005013727171219",
-      "score": 78.81,
-      "verdict": "publish"
-    },
     {
       "ts": 1797094205,
       "channel": "aniscoupons",
@@ -4054,7 +4030,23 @@
       "product_id": "1005012325373696",
       "score": 83.36,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798794867,
+      "channel": "aniscoupons",
+      "category": "phones",
+      "product_id": "1005011566512526",
+      "score": 75.44,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798794879,
+      "channel": "bnddeals",
+      "category": "other",
+      "product_id": "1005009117917540",
+      "score": 82.55,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798794682.4439232
+  "updated_at": 1798794885.969954
 }
