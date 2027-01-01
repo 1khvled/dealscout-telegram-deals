@@ -191,7 +191,7 @@ def render_stores_showcase_card(output_path: Path) -> Path:
     draw.text((155, footer_y + 45), "DEALSCOUT DZ • OFFICIAL 11.11 HUB", fill=(255, 255, 255), font=font_footer, anchor="lm")
     draw.text((155, footer_y + 80), "@DzAliexpress0 | @francedealsdz", fill=(245, 158, 11), font=font_cat_ar, anchor="lm")
 
-    web_text = "dealscoutgreen.vercel.app"
+    web_text = "dealscoutdz.vercel.app"
     draw.text((w - 60, footer_y + 65), web_text, fill=(56, 189, 248), font=font_footer, anchor="rm")
 
     output_path.parent.mkdir(parents=True, exist_ok=True)

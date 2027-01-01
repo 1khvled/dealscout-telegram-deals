@@ -600,7 +600,7 @@ def build_website(logo_b64: str) -> str:
           <div class="dealscout-logo"><img src="data:image/png;base64,{logo_b64}" alt="DealScout" /></div>
           <div class="eyebrow-meta">
             <div class="eyebrow-tag" style="color:#0F6A78;background:#E2F2F4;border-color:#B2DAE0;">{SVG_SPARK}<span>موقع الصفقات المباشر</span></div>
-            <div class="eyebrow-sub">dealscoutgreen.vercel.app</div>
+            <div class="eyebrow-sub">dealscoutdz.vercel.app</div>
           </div>
         </div>
         <h1 class="headline">
@@ -619,7 +619,7 @@ def build_website(logo_b64: str) -> str:
           <div class="cta-btn" style="background:#0F6A78;color:#FFFDF8;box-shadow:0 4px 0 #0A4A54;">
             {SVG_GLOBE}<span>تصفّح الموقع الآن</span>{SVG_ARROW_LEFT}
           </div>
-          <div class="code-pill"><code>dealscoutgreen.vercel.app</code></div>
+          <div class="code-pill"><code>dealscoutdz.vercel.app</code></div>
         </div>
       </div>
 
@@ -628,7 +628,7 @@ def build_website(logo_b64: str) -> str:
         <div class="browser">
           <div class="b-chrome">
             <div class="b-dots"><span></span><span></span><span></span></div>
-            <div class="b-url">dealscoutgreen.vercel.app</div>
+            <div class="b-url">dealscoutdz.vercel.app</div>
           </div>
           <div class="b-page">
             <div class="b-nav">

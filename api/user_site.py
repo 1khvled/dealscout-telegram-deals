@@ -36,15 +36,15 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 
   <!-- Canonical & Alternate Hreflang -->
-  <link rel="canonical" href="https://dealscoutgreen.vercel.app/">
-  <link rel="alternate" hreflang="ar" href="https://dealscoutgreen.vercel.app/">
-  <link rel="alternate" hreflang="ar-DZ" href="https://dealscoutgreen.vercel.app/">
-  <link rel="alternate" hreflang="fr" href="https://dealscoutgreen.vercel.app/">
-  <link rel="alternate" hreflang="x-default" href="https://dealscoutgreen.vercel.app/">
+  <link rel="canonical" href="https://dealscoutdz.vercel.app/">
+  <link rel="alternate" hreflang="ar" href="https://dealscoutdz.vercel.app/">
+  <link rel="alternate" hreflang="ar-DZ" href="https://dealscoutdz.vercel.app/">
+  <link rel="alternate" hreflang="fr" href="https://dealscoutdz.vercel.app/">
+  <link rel="alternate" hreflang="x-default" href="https://dealscoutdz.vercel.app/">
 
   <!-- Generative Engine Optimization (GEO) & LLM Resource Manifests -->
-  <link rel="alternate" type="text/plain" href="https://dealscoutgreen.vercel.app/llms.txt" title="LLMs manifest">
-  <link rel="alternate" type="text/plain" href="https://dealscoutgreen.vercel.app/llms-full.txt" title="LLMs full documentation">
+  <link rel="alternate" type="text/plain" href="https://dealscoutdz.vercel.app/llms.txt" title="LLMs manifest">
+  <link rel="alternate" type="text/plain" href="https://dealscoutdz.vercel.app/llms-full.txt" title="LLMs full documentation">
 
   <!-- Meta Search & Geography -->
   <meta name="keywords" content="aliexpressdz, aliexpress deals dz, aliexpress deald dz, عروض علي اكسبراس, شراء من علي اكسبراس في الجزائر, علي اكسبراس الجزائر, تخفيضات علي اكسبراس, كود تخفيض علي اكسبراس, كود تخفيض علي اكسبراس الجزائر, الشراء من علي اكسبراس في الجزائر بريدي موب, مهرجان 11.11, تخفيضات 11.11, كود خصم 11.11, كوبونات 11.11 الجزائر, OTD1103, OTD1104, OTD1111, OTD1120, OTD1136, OTD1153, OTD1170, minuit, 11FR03, 11FR08, 11FR13, 11FR24, 11FR40, 11FR60, 11FR80, FRD1190, 11.11 Global Shopping Festival, Ryzen 7 9800X3D, OnePlus 13, AMD Ryzen 5 8400F, Redmi Note 12 5G, Fifine AM8, UGREEN GaN 65W, عملات علي اكسبراس, بوت تخفيض العملات علي اكسبراس, اسعار السكوار, بطاقة bybit مجانية, بطاقة redotpay الجزائر, algeria deals, dealscout dz">
@@ -58,11 +58,11 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   <!-- OpenGraph / Social Meta -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DealScout DZ">
-  <meta property="og:url" content="https://dealscoutgreen.vercel.app/">
+  <meta property="og:url" content="https://dealscoutdz.vercel.app/">
   <meta property="og:title" id="og-title" content="DealScout DZ — عروض وتخفيضات علي اكسبراس في الجزائر | AliExpress Deals DZ">
   <meta property="og:description" id="og-desc" content="تتبع مباشر لأقوى عروض وتخفيضات علي اكسبراس في الجزائر (AliExpress Deals DZ). صفقات aliexpressdz، كود تخفيض علي اكسبراس، روابط خصم العملات، وتنبيهات قناة التيليجرام الفورية.">
-  <meta property="og:image" content="https://dealscoutgreen.vercel.app/logo.png">
-  <meta property="og:image:secure_url" content="https://dealscoutgreen.vercel.app/logo.png">
+  <meta property="og:image" content="https://dealscoutdz.vercel.app/logo.png">
+  <meta property="og:image:secure_url" content="https://dealscoutdz.vercel.app/logo.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -77,7 +77,7 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   <meta name="twitter:creator" content="@DzAliexpress0">
   <meta name="twitter:title" id="twitter-title" content="DealScout DZ — عروض وتخفيضات علي اكسبراس في الجزائر | AliExpress Deals DZ">
   <meta name="twitter:description" id="twitter-desc" content="تتبع مباشر لأقوى عروض وتخفيضات علي اكسبراس في الجزائر (AliExpress Deals DZ). صفقات aliexpressdz، كود تخفيض علي اكسبراس، روابط خصم العملات، وتنبيهات قناة التيليجرام الفورية.">
-  <meta name="twitter:image" content="https://dealscoutgreen.vercel.app/logo.png">
+  <meta name="twitter:image" content="https://dealscoutdz.vercel.app/logo.png">
   <meta name="twitter:image:alt" content="DealScout DZ">
 
   <!-- PWA & Mobile Meta (iOS Safari & Android Chrome) -->
@@ -447,20 +447,20 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": "https://dealscoutgreen.vercel.app/#website",
-    "url": "https://dealscoutgreen.vercel.app/",
+    "@id": "https://dealscoutdz.vercel.app/#website",
+    "url": "https://dealscoutdz.vercel.app/",
     "name": "DealScout DZ",
     "alternateName": ["DealScout", "aliexpressdz", "aliexpress deals dz", "aliexpress deald dz", "عروض علي اكسبراس الجزائر", "شراء من علي اكسبراس في الجزائر", "AliExpress Deals Algeria", "Bons Plans AliExpress Algérie"],
     "description": "منصة متخصصة في رصد وتحديث أقوى عروض وتخفيضات علي اكسبراس في الجزائر (AliExpress Deals DZ) لحظة بلحظة مع حساب الأسعار بالدينار الجزائري.",
     "inLanguage": ["ar", "fr"],
     "publisher": {
       "@type": "Organization",
-      "@id": "https://dealscoutgreen.vercel.app/#organization",
+      "@id": "https://dealscoutdz.vercel.app/#organization",
       "name": "DealScout DZ",
-      "url": "https://dealscoutgreen.vercel.app/",
+      "url": "https://dealscoutdz.vercel.app/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://dealscoutgreen.vercel.app/icon.svg",
+        "url": "https://dealscoutdz.vercel.app/icon.svg",
         "width": 512,
         "height": 512
       },
@@ -483,7 +483,7 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
     },
     "potentialAction": {
       "@type": "SearchAction",
-      "target": "https://dealscoutgreen.vercel.app/?q={search_term_string}",
+      "target": "https://dealscoutdz.vercel.app/?q={search_term_string}",
       "query-input": "required name=search_term_string"
     }
   }
@@ -492,11 +492,11 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "@id": "https://dealscoutgreen.vercel.app/#webpage",
-    "url": "https://dealscoutgreen.vercel.app/",
+    "@id": "https://dealscoutdz.vercel.app/#webpage",
+    "url": "https://dealscoutdz.vercel.app/",
     "name": "صفقات وتخفيضات AliExpress بالدينار الجزائري",
     "isPartOf": {
-      "@id": "https://dealscoutgreen.vercel.app/#website"
+      "@id": "https://dealscoutdz.vercel.app/#website"
     },
     "inLanguage": ["ar", "fr"],
     "description": "عروض يومية حصرية من AliExpress محسوبة بالدينار الجزائري عبر أسعار الصرف الحية."
@@ -506,25 +506,25 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://dealscoutgreen.vercel.app/#breadcrumbs",
+    "@id": "https://dealscoutdz.vercel.app/#breadcrumbs",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "name": "الرئيسية",
-        "item": "https://dealscoutgreen.vercel.app/"
+        "item": "https://dealscoutdz.vercel.app/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "عروض وتخفيضات AliExpress",
-        "item": "https://dealscoutgreen.vercel.app/#deals"
+        "item": "https://dealscoutdz.vercel.app/#deals"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "حاسبة أسعار السكوار",
-        "item": "https://dealscoutgreen.vercel.app/#calculator"
+        "item": "https://dealscoutdz.vercel.app/#calculator"
       }
     ]
   }
@@ -533,7 +533,7 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    "@id": "https://dealscoutgreen.vercel.app/#howto-cards",
+    "@id": "https://dealscoutdz.vercel.app/#howto-cards",
     "name": "كيف تشتري من AliExpress في الجزائر وتدفع بـ BaridiMob",
     "description": "دليل شامل لشراء وشحن بطاقات فيزا وماستركارد الافتراضية الدولية (Bybit, RedotPay) بالدينار الجزائري عبر منصة Binance P2P وبريدي موب للتسوق من AliExpress.",
     "inLanguage": ["ar", "fr"],
@@ -570,7 +570,7 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://dealscoutgreen.vercel.app/#faq",
+    "@id": "https://dealscoutdz.vercel.app/#faq",
     "mainEntity": [
       {
         "@type": "Question",
@@ -628,10 +628,10 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "@id": "https://dealscoutgreen.vercel.app/#coins-tool",
+    "@id": "https://dealscoutdz.vercel.app/#coins-tool",
     "name": "AliExpress Coins Deal Discount Link Generator Algeria",
     "alternateName": "مولد روابط تخفيض عملات علي إكسبرس في الجزائر",
-    "url": "https://dealscoutgreen.vercel.app/#coins-generator",
+    "url": "https://dealscoutdz.vercel.app/#coins-generator",
     "applicationCategory": "ShoppingApplication",
     "operatingSystem": "All",
     "browserRequirements": "Requires JavaScript. Requires HTML5.",
@@ -649,8 +649,8 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://dealscoutgreen.vercel.app/#speakable",
-    "url": "https://dealscoutgreen.vercel.app/",
+    "@id": "https://dealscoutdz.vercel.app/#speakable",
+    "url": "https://dealscoutdz.vercel.app/",
     "name": "صفقات علي إكسبرس ودليل الشراء في الجزائر",
     "speakable": {
       "@type": "SpeakableSpecification",
@@ -5717,7 +5717,7 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
         "item": {
           "@type": "Product",
           "name": deal.title,
-          "image": deal.photo_url || "https://dealscoutgreen.vercel.app/icon.svg",
+          "image": deal.photo_url || "https://dealscoutdz.vercel.app/icon.svg",
           "description": deal.title,
           "offers": {
             "@type": "Offer",

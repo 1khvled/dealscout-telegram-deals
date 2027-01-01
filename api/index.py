@@ -433,7 +433,7 @@ Allow: /
 Allow: /llms.txt
 Allow: /llms-full.txt
 
-Sitemap: https://dealscoutgreen.vercel.app/sitemap.xml
+Sitemap: https://dealscoutdz.vercel.app/sitemap.xml
 """
     return Response(
         content=content,
@@ -517,111 +517,111 @@ async def sitemap_xml():
         xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://dealscoutgreen.vercel.app/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutgreen.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutgreen.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutgreen.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutgreen.vercel.app/"/>
+    <loc>https://dealscoutdz.vercel.app/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutdz.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutdz.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutdz.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutdz.vercel.app/"/>
     <lastmod>{datetime.now(timezone.utc).strftime("%Y-%m-%d")}</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://dealscoutgreen.vercel.app/icon.svg</image:loc>
+      <image:loc>https://dealscoutdz.vercel.app/icon.svg</image:loc>
       <image:title>DealScout DZ — صفقات وتخفيضات AliExpress بالدينار الجزائري</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://dealscoutgreen.vercel.app/deals</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutgreen.vercel.app/deals"/>
-    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutgreen.vercel.app/deals"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutgreen.vercel.app/deals"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutgreen.vercel.app/deals"/>
+    <loc>https://dealscoutdz.vercel.app/deals</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutdz.vercel.app/deals"/>
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutdz.vercel.app/deals"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutdz.vercel.app/deals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutdz.vercel.app/deals"/>
   </url>
   <url>
-    <loc>https://dealscoutgreen.vercel.app/tracking</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutgreen.vercel.app/tracking"/>
-    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutgreen.vercel.app/tracking"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutgreen.vercel.app/tracking"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutgreen.vercel.app/tracking"/>
+    <loc>https://dealscoutdz.vercel.app/tracking</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutdz.vercel.app/tracking"/>
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutdz.vercel.app/tracking"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutdz.vercel.app/tracking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutdz.vercel.app/tracking"/>
     <lastmod>{datetime.now(timezone.utc).strftime("%Y-%m-%d")}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://dealscoutgreen.vercel.app/cards</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutgreen.vercel.app/cards"/>
-    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutgreen.vercel.app/cards"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutgreen.vercel.app/cards"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutgreen.vercel.app/cards"/>
+    <loc>https://dealscoutdz.vercel.app/cards</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutdz.vercel.app/cards"/>
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutdz.vercel.app/cards"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutdz.vercel.app/cards"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutdz.vercel.app/cards"/>
     <lastmod>{datetime.now(timezone.utc).strftime("%Y-%m-%d")}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://dealscoutgreen.vercel.app/logo.png</image:loc>
+      <image:loc>https://dealscoutdz.vercel.app/logo.png</image:loc>
       <image:title>بطاقات الشراء من AliExpress بالدينار الجزائري — Bybit و RedotPay و BaridiMob</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://dealscoutgreen.vercel.app/coins</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutgreen.vercel.app/coins"/>
-    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutgreen.vercel.app/coins"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutgreen.vercel.app/coins"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutgreen.vercel.app/coins"/>
+    <loc>https://dealscoutdz.vercel.app/coins</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutdz.vercel.app/coins"/>
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutdz.vercel.app/coins"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutdz.vercel.app/coins"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutdz.vercel.app/coins"/>
     <lastmod>{datetime.now(timezone.utc).strftime("%Y-%m-%d")}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dealscoutgreen.vercel.app/faq</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutgreen.vercel.app/faq"/>
-    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutgreen.vercel.app/faq"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutgreen.vercel.app/faq"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutgreen.vercel.app/faq"/>
+    <loc>https://dealscoutdz.vercel.app/faq</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutdz.vercel.app/faq"/>
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutdz.vercel.app/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutdz.vercel.app/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutdz.vercel.app/faq"/>
     <lastmod>{datetime.now(timezone.utc).strftime("%Y-%m-%d")}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://dealscoutgreen.vercel.app/about</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutgreen.vercel.app/about"/>
-    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutgreen.vercel.app/about"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutgreen.vercel.app/about"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutgreen.vercel.app/about"/>
+    <loc>https://dealscoutdz.vercel.app/about</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutdz.vercel.app/about"/>
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutdz.vercel.app/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutdz.vercel.app/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutdz.vercel.app/about"/>
     <lastmod>{datetime.now(timezone.utc).strftime("%Y-%m-%d")}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dealscoutgreen.vercel.app/contact</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutgreen.vercel.app/contact"/>
-    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutgreen.vercel.app/contact"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutgreen.vercel.app/contact"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutgreen.vercel.app/contact"/>
+    <loc>https://dealscoutdz.vercel.app/contact</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutdz.vercel.app/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutdz.vercel.app/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dealscoutdz.vercel.app/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutdz.vercel.app/contact"/>
     <lastmod>{datetime.now(timezone.utc).strftime("%Y-%m-%d")}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dealscoutgreen.vercel.app/blog/aliexpress-algeria-guide-dz</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutgreen.vercel.app/blog/aliexpress-algeria-guide-dz"/>
-    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutgreen.vercel.app/blog/aliexpress-algeria-guide-dz"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutgreen.vercel.app/blog/aliexpress-algeria-guide-dz"/>
+    <loc>https://dealscoutdz.vercel.app/blog/aliexpress-algeria-guide-dz</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dealscoutdz.vercel.app/blog/aliexpress-algeria-guide-dz"/>
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://dealscoutdz.vercel.app/blog/aliexpress-algeria-guide-dz"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dealscoutdz.vercel.app/blog/aliexpress-algeria-guide-dz"/>
     <lastmod>{datetime.now(timezone.utc).strftime("%Y-%m-%d")}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://dealscoutgreen.vercel.app/logo.png</image:loc>
+      <image:loc>https://dealscoutdz.vercel.app/logo.png</image:loc>
       <image:title>دليل الشراء من AliExpress في الجزائر 2026: الشحن والجمارك والدفع بالدينار</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://dealscoutgreen.vercel.app/llms.txt</loc>
+    <loc>https://dealscoutdz.vercel.app/llms.txt</loc>
     <lastmod>{datetime.now(timezone.utc).strftime("%Y-%m-%d")}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dealscoutgreen.vercel.app/llms-full.txt</loc>
+    <loc>https://dealscoutdz.vercel.app/llms-full.txt</loc>
     <lastmod>{datetime.now(timezone.utc).strftime("%Y-%m-%d")}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -1619,7 +1619,7 @@ async def api_facebook_test(request: Request):
         return {"ok": False, "error": "فيسبوك غير مهيأ (FACEBOOK_PAGE_ID أو FACEBOOK_PAGE_ACCESS_TOKEN مفقود)"}
     ok, post_id, err = await facebook_publisher.publish_deal(
         caption="🎉 اختبار النشر التلقائي من لوحة تحكم DealScout DZ!\nالصفحة جاهزة لنشر صفقات وتخفيضات AliExpress الحصرية.",
-        deal_link="https://dealscoutgreen.vercel.app"
+        deal_link="https://dealscoutdz.vercel.app"
     )
     return {"ok": ok, "post_id": post_id, "error": err}
 
@@ -2052,7 +2052,7 @@ async def set_telegram_webhook(request: Request):
         if not base_url:
             host = request.headers.get("x-forwarded-host") or request.headers.get("host") or ""
             proto = request.headers.get("x-forwarded-proto") or "https"
-            base_url = f"{proto}://{host}" if host else "https://dealscoutgreen.vercel.app"
+            base_url = f"{proto}://{host}" if host else "https://dealscoutdz.vercel.app"
         webhook_url = f"{base_url}/api/webhook"
         async with httpx.AsyncClient(timeout=10.0) as client:
             resp = await client.post(
@@ -2074,7 +2074,7 @@ async def set_admin_telegram_webhook(request: Request):
         if not base_url:
             host = request.headers.get("x-forwarded-host") or request.headers.get("host") or ""
             proto = request.headers.get("x-forwarded-proto") or "https"
-            base_url = f"{proto}://{host}" if host else "https://dealscoutgreen.vercel.app"
+            base_url = f"{proto}://{host}" if host else "https://dealscoutdz.vercel.app"
         webhook_url = f"{base_url}/api/admin-webhook"
         async with httpx.AsyncClient(timeout=10.0) as client:
             resp = await client.post(

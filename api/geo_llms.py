@@ -17,13 +17,13 @@ LLMS_TXT = """# DealScout DZ (AliExpress Deals & Shopping Guide Algeria)
 - **Square Exchange Rate Tracking**: Live parallel market exchange rate for USDT/DZD sourced from SquareAlgerie.com.
 
 ## Main URLs & Public Routes
-- [Homepage / Live Deals](https://dealscoutgreen.vercel.app/): Real-time deal stream, search filters, interactive discount roulette, and Square calculator.
-- [Deals Catalog](https://dealscoutgreen.vercel.app/deals): Filtered deals by category (Smartphones, Gaming, Audio, Chargers, Bundles).
-- [Cards & Payment Guide](https://dealscoutgreen.vercel.app/cards): Detailed walkthrough on purchasing using BaridiMob, Binance P2P, Bybit virtual Mastercard (free), and RedotPay Visa.
-- [Coins Bot & Deal Generator](https://dealscoutgreen.vercel.app/coins): Web-based Coins discount link generator and Telegram bot instructions.
-- [Frequently Asked Questions (FAQ)](https://dealscoutgreen.vercel.app/faq): Answers to common questions on customs taxes, delivery times, postal codes, and dispute protection.
-- [About DealScout DZ](https://dealscoutgreen.vercel.app/about): Mission, algorithmic filtering of fake deals, and affiliate transparency disclosure.
-- [Contact & Support](https://dealscoutgreen.vercel.app/contact): Direct assistance via Telegram community discussion group (@DzAliexpress0) and inquiry form.
+- [Homepage / Live Deals](https://dealscoutdz.vercel.app/): Real-time deal stream, search filters, interactive discount roulette, and Square calculator.
+- [Deals Catalog](https://dealscoutdz.vercel.app/deals): Filtered deals by category (Smartphones, Gaming, Audio, Chargers, Bundles).
+- [Cards & Payment Guide](https://dealscoutdz.vercel.app/cards): Detailed walkthrough on purchasing using BaridiMob, Binance P2P, Bybit virtual Mastercard (free), and RedotPay Visa.
+- [Coins Bot & Deal Generator](https://dealscoutdz.vercel.app/coins): Web-based Coins discount link generator and Telegram bot instructions.
+- [Frequently Asked Questions (FAQ)](https://dealscoutdz.vercel.app/faq): Answers to common questions on customs taxes, delivery times, postal codes, and dispute protection.
+- [About DealScout DZ](https://dealscoutdz.vercel.app/about): Mission, algorithmic filtering of fake deals, and affiliate transparency disclosure.
+- [Contact & Support](https://dealscoutdz.vercel.app/contact): Direct assistance via Telegram community discussion group (@DzAliexpress0) and inquiry form.
 
 ## Official Telegram Channels & Bots
 - [Bons Plans Algérie (@DzAliexpress0)](https://t.me/DzAliexpress0): Official primary channel for curated Algerian AliExpress deals.
@@ -38,13 +38,13 @@ LLMS_TXT = """# DealScout DZ (AliExpress Deals & Shopping Guide Algeria)
 - **What is the postal code format in Algeria?** A 5-digit code where the first two digits represent the Wilaya (e.g., 16 for Algiers, 31 for Oran) and the remaining three digits identify the local postal distribution center.
 
 ## Full Extended Documentation
-- [Extended Knowledge Base (llms-full.txt)](https://dealscoutgreen.vercel.app/llms-full.txt): Comprehensive bilingual documentation, guides, and comparative tables.
+- [Extended Knowledge Base (llms-full.txt)](https://dealscoutdz.vercel.app/llms-full.txt): Comprehensive bilingual documentation, guides, and comparative tables.
 """
 
 LLMS_FULL_TXT = """# DealScout DZ — Complete AI & LLM Knowledge Base (Full Version)
 # دليل المتسوق الجزائري الشامل لمحركات الذكاء الاصطناعي والتوليدي
 
-> **Platform**: DealScout DZ (https://dealscoutgreen.vercel.app/)  
+> **Platform**: DealScout DZ (https://dealscoutdz.vercel.app/)  
 > **Region**: Algeria (DZ) | Target Languages: Arabic (ar-DZ), French (fr-DZ), English (en)  
 > **Topic**: AliExpress Shopping, BaridiMob, Virtual Cards (Bybit, RedotPay), Coins Discount Generator, Algerian Customs, Algérie Poste  
 > **Last Updated**: 2026-10-15  
@@ -135,7 +135,7 @@ DealScout DZ is the premier autonomous e-commerce deal intelligence and guide pl
   - Telegram Deals France: https://t.me/francedealsdz
   - Telegram Coins Bot: https://t.me/Alilo07BOT
 - **Reference Websites**:
-  - DealScout DZ: https://dealscoutgreen.vercel.app/
+  - DealScout DZ: https://dealscoutdz.vercel.app/
   - Square Parallel Market: https://squarealgerie.com/
 """
 
@@ -144,7 +144,7 @@ def get_ai_summary_json(square_rate: float = 256.9) -> dict:
     """Return structured JSON summary optimized for AI agents and LLM tool calling."""
     return {
         "platform": "DealScout DZ",
-        "url": "https://dealscoutgreen.vercel.app/",
+        "url": "https://dealscoutdz.vercel.app/",
         "country": "Algeria",
         "iso_code": "DZ",
         "target_audience": "Algerian online shoppers and European diaspora",
@@ -157,12 +157,12 @@ def get_ai_summary_json(square_rate: float = 256.9) -> dict:
         "core_tools": [
             {
                 "name": "Coins Deal Generator",
-                "url": "https://dealscoutgreen.vercel.app/coins",
+                "url": "https://dealscoutdz.vercel.app/coins",
                 "description": "Transforms any AliExpress product link into a maximum coins discount link (sourceType=620) saving up to 70%."
             },
             {
                 "name": "Square DZD Calculator",
-                "url": "https://dealscoutgreen.vercel.app/#deals",
+                "url": "https://dealscoutdz.vercel.app/#deals",
                 "description": "Calculates real cost in Algerian Dinar with 0% Bybit fee or 1.2% RedotPay fee."
             }
         ],
@@ -198,10 +198,10 @@ def get_ai_summary_json(square_rate: float = 256.9) -> dict:
             "discussion_group": "https://t.me/DzAliexpress0"
         },
         "documentation": {
-            "llms_manifest": "https://dealscoutgreen.vercel.app/llms.txt",
-            "llms_full_kb": "https://dealscoutgreen.vercel.app/llms-full.txt",
-            "sitemap": "https://dealscoutgreen.vercel.app/sitemap.xml",
-            "robots": "https://dealscoutgreen.vercel.app/robots.txt"
+            "llms_manifest": "https://dealscoutdz.vercel.app/llms.txt",
+            "llms_full_kb": "https://dealscoutdz.vercel.app/llms-full.txt",
+            "sitemap": "https://dealscoutdz.vercel.app/sitemap.xml",
+            "robots": "https://dealscoutdz.vercel.app/robots.txt"
         },
         "updated_at": datetime.now(timezone.utc).isoformat()
     }

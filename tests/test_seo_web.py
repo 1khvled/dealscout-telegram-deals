@@ -16,7 +16,7 @@ client = TestClient(app)
 def test_seo_metadata_in_user_site_html():
     """Verify presence of canonical URL, meta keywords, and geo tags."""
     html = USER_WEBSITE_HTML
-    assert '<link rel="canonical" href="https://dealscoutgreen.vercel.app/">' in html
+    assert '<link rel="canonical" href="https://dealscoutdz.vercel.app/">' in html
     assert '<meta name="robots" content="index, follow">' in html
     assert 'name="keywords"' in html
     assert 'name="geo.region" content="DZ"' in html
@@ -80,7 +80,7 @@ def test_robots_txt_route():
     assert "Allow: /contact" in text
     assert "Disallow: /admin" in text
     assert "Disallow: /api/" in text
-    assert "Sitemap: https://dealscoutgreen.vercel.app/sitemap.xml" in text
+    assert "Sitemap: https://dealscoutdz.vercel.app/sitemap.xml" in text
 
 
 def test_sitemap_xml_route():
@@ -95,13 +95,13 @@ def test_sitemap_xml_route():
     assert "urlset" in root.tag
     
     urls = [elem.text for elem in root.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-    assert "https://dealscoutgreen.vercel.app/" in urls
-    assert "https://dealscoutgreen.vercel.app/deals" in urls
-    assert "https://dealscoutgreen.vercel.app/cards" in urls
-    assert "https://dealscoutgreen.vercel.app/coins" in urls
-    assert "https://dealscoutgreen.vercel.app/faq" in urls
-    assert "https://dealscoutgreen.vercel.app/about" in urls
-    assert "https://dealscoutgreen.vercel.app/contact" in urls
+    assert "https://dealscoutdz.vercel.app/" in urls
+    assert "https://dealscoutdz.vercel.app/deals" in urls
+    assert "https://dealscoutdz.vercel.app/cards" in urls
+    assert "https://dealscoutdz.vercel.app/coins" in urls
+    assert "https://dealscoutdz.vercel.app/faq" in urls
+    assert "https://dealscoutdz.vercel.app/about" in urls
+    assert "https://dealscoutdz.vercel.app/contact" in urls
 
 
 def test_public_web_routes():
@@ -171,7 +171,7 @@ def test_llms_txt_and_full_endpoints():
     assert "Core Features & Capabilities" in text
     assert "BaridiMob & Binance P2P Payment Guide" in text
     assert "AliExpress Coins Discount Generator" in text
-    assert "https://dealscoutgreen.vercel.app/llms-full.txt" in text
+    assert "https://dealscoutdz.vercel.app/llms-full.txt" in text
 
     # 2. Extended llms-full.txt
     resp_full = client.get("/llms-full.txt")
@@ -220,7 +220,7 @@ def test_geo_schema_and_on_page_elements():
     """Verify WebApplication schema, SpeakableSpecification, and AI Overview facts block."""
     html = USER_WEBSITE_HTML
     # Alternate link in head
-    assert '<link rel="alternate" type="text/plain" href="https://dealscoutgreen.vercel.app/llms.txt"' in html
+    assert '<link rel="alternate" type="text/plain" href="https://dealscoutdz.vercel.app/llms.txt"' in html
     # Schema.org WebApplication for Coins tool
     assert '"@type": "WebApplication"' in html
     assert 'AliExpress Coins Deal Discount Link Generator Algeria' in html
@@ -289,7 +289,7 @@ def test_sitemap_and_robots_tracking():
     """Verify sitemap.xml and robots.txt include /tracking."""
     sitemap_resp = client.get("/sitemap.xml")
     assert sitemap_resp.status_code == 200
-    assert "<loc>https://dealscoutgreen.vercel.app/tracking</loc>" in sitemap_resp.text
+    assert "<loc>https://dealscoutdz.vercel.app/tracking</loc>" in sitemap_resp.text
 
     robots_resp = client.get("/robots.txt")
     assert robots_resp.status_code == 200
