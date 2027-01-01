@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 442,
-      "published": 401,
+      "seen": 443,
+      "published": 402,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -34,14 +34,14 @@
       "ewma": 0.9994
     },
     "bnddeals": {
-      "seen": 179,
-      "published": 117,
+      "seen": 180,
+      "published": 118,
       "skipped": 0,
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1522,
-      "published": 1396,
+      "seen": 1524,
+      "published": 1398,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,20 +66,20 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 930,
-      "published": 700,
+      "seen": 931,
+      "published": 701,
       "skipped": 0,
       "ewma": 0.9994
     },
     "home": {
-      "seen": 190,
-      "published": 182,
+      "seen": 192,
+      "published": 184,
       "skipped": 0,
       "ewma": 0.9994
     },
     "accessories": {
-      "seen": 131,
-      "published": 116,
+      "seen": 132,
+      "published": 117,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1811,7 +1811,6 @@
       15.2
     ],
     "1005012285327063": [
-      11.22,
       11.2,
       11.22,
       11.2,
@@ -1820,7 +1819,8 @@
       11.2,
       11.22,
       11.22,
-      12.1
+      12.1,
+      12.8
     ],
     "1005012918178910": [
       17.2
@@ -1891,7 +1891,6 @@
       240.7
     ],
     "1005007916078341": [
-      52.3,
       52.61,
       52.6,
       52.6,
@@ -1900,7 +1899,8 @@
       52.6,
       52.0,
       52.6,
-      54.6
+      54.6,
+      38.15
     ],
     "1005009806332874": [
       10.2,
@@ -2198,7 +2198,8 @@
       6.2
     ],
     "1005013750348031": [
-      17.57
+      17.57,
+      14.38
     ],
     "1005007869955343": [
       39.8
@@ -2285,7 +2286,8 @@
     ],
     "1005013596178806": [
       18.8,
-      21.7
+      21.7,
+      16.8
     ],
     "1005013803615115": [
       9.34
@@ -2443,47 +2445,15 @@
     ]
   },
   "counters": {
-    "scored": 3203,
-    "verdict_publish": 3100,
+    "scored": 3207,
+    "verdict_publish": 3104,
     "verdict_hold": 102,
     "verdict_skip": 1,
-    "published": 2773,
+    "published": 2777,
     "skipped": 0
   },
-  "score_sum": 237161.98,
+  "score_sum": 237494.65,
   "recent_decisions": [
-    {
-      "ts": 1797070267,
-      "channel": "zedstoreonline",
-      "category": "home",
-      "product_id": "1005007916078341",
-      "score": 68.16,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797070453,
-      "channel": "lodydeals",
-      "category": "other",
-      "product_id": "1005013005786079",
-      "score": 74.5,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797070815,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005011778621042",
-      "score": 71.96,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797070987,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005011778329608",
-      "score": 72.01,
-      "verdict": "publish"
-    },
     {
       "ts": 1797078557,
       "channel": "aniscoupons",
@@ -4051,7 +4021,39 @@
       "product_id": "1005009560287420",
       "score": 86.82,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798793764,
+      "channel": "lodydeals",
+      "category": "accessories",
+      "product_id": "1005013750348031",
+      "score": 84.06,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798793776,
+      "channel": "aniscoupons",
+      "category": "home",
+      "product_id": "1005012285327063",
+      "score": 78.87,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798793786,
+      "channel": "aniscoupons",
+      "category": "home",
+      "product_id": "1005007916078341",
+      "score": 87.84,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798793798,
+      "channel": "bnddeals",
+      "category": "phones",
+      "product_id": "1005013596178806",
+      "score": 81.9,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798793606.168604
+  "updated_at": 1798793802.6491358
 }
