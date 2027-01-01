@@ -2263,7 +2263,7 @@
     "1005012370985425": 1795952240.3391898,
     "1005011796602981": 1795892587.348878,
     "TAJMI3AT_aniscoupons_35952": 1795899555.7929502,
-    "1005011824838108": 1797359720.218413,
+    "1005011824838108": 1798798634.0676448,
     "1005013649231202": 1795948749.2091415,
     "1005013511170381": 1795950243.5708447,
     "1005013566265068": 1796071371.9603288,
@@ -5643,7 +5643,7 @@
     "تخزين Kootion X15 Lite 256GB Gen 3": 1796643141.115538,
     "كيبورد ميكانيكي Ajazz NK68 Red Switch": 1796299502.0622551,
     "ماوس لاسلكي مع شاحن Attack Shark V6": 1796299685.7598946,
-    "Ajazz NJ08 Wireless Gaming Mouse": 1796723767.1802573,
+    "Ajazz NJ08 Wireless Gaming Mouse": 1798798634.0676448,
     "✨ تجميعة الصوتيات الأقوى 🛡": 1796318246.2095194,
     "سماعات الاذن Simgot EW300 IEM": 1796319136.7725945,
     "سماعات الاذن 7Hz x Crinacle Zero:3 IEM": 1796320207.9623303,
@@ -5850,7 +5850,6 @@
     "Baseus 20W USB Charger Dual Charging Port": 1798798114.241379
   },
   "published_post_keys": [
-    "zedstoreonline:41035",
     "aniscoupons:36079",
     "zedstoreonline:41036",
     "zedstoreonline:41037",
@@ -6849,11 +6848,12 @@
     "zedstoreonline:41721",
     "aniscoupons:36924",
     "aniscoupons:36925",
-    "zedstoreonline:41722"
+    "zedstoreonline:41722",
+    "aniscoupons:36927"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798798266.0528955,
+  "last_run_time": 1798798634.0676448,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6298,
@@ -6880,12 +6880,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41724,
-      "last_check_time": 1798798451.5097444
+      "last_message_id": 41725,
+      "last_check_time": 1798798628.639022
     },
     "aniscoupons": {
-      "last_message_id": 36926,
-      "last_check_time": 1798798276.7282894
+      "last_message_id": 36927,
+      "last_check_time": 1798798636.2284536
     },
     "bnddeals": {
       "last_message_id": 51614,
@@ -7768,7 +7768,7 @@
     "1005011648649269": 668.0,
     "1005012370985425": 473.0,
     "1005011796602981": 38.3,
-    "1005011824838108": 11.4,
+    "1005011824838108": 8.73,
     "1005013649231202": 1.5,
     "1005013511170381": 549.0,
     "1005013566265068": 2.4,
@@ -51817,6 +51817,16 @@
       "price": 14.0,
       "timestamp": 1798798266.0528955,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36927": {
+      "channel_msg_id": 5443,
+      "product_id": "1005011824838108",
+      "title": "Ajazz NJ08 Wireless Gaming Mouse",
+      "channel": "aniscoupons",
+      "source_msg_id": 36927,
+      "price": 8.73,
+      "timestamp": 1798798634.0676448,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51825,17 +51835,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798798278.2172966,
+    "last_deal_post_time": 1798798637.949614,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798798462.3190715,
+    "last_sweep_time": 1798798643.2845728,
     "last_sweep_times": {
-      "algeria": 1798798454.9364657,
-      "france": 1798798462.3190715
+      "algeria": 1798798637.879444,
+      "france": 1798798643.2845728
     },
     "last_deal_post_times": {
-      "algeria": 1798798278.2172966
+      "algeria": 1798798637.949614
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -52865,7 +52875,7 @@
     "1005012370985425": "zedstoreonline",
     "1005011796602981": "zedstoreonline",
     "TAJMI3AT_aniscoupons_35952": "aniscoupons",
-    "1005011824838108": "lodydeals",
+    "1005011824838108": "aniscoupons",
     "1005013649231202": "zedstoreonline",
     "1005013511170381": "zedstoreonline",
     "1005013566265068": "zedstoreonline",
@@ -55571,7 +55581,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:36211",
     "aniscoupons:36213",
     "bnddeals:51484",
     "bnddeals:51485",
@@ -56570,7 +56579,8 @@
     "ecksdeal:6298",
     "zedstoreonline:41723",
     "aniscoupons:36926",
-    "zedstoreonline:41724"
+    "zedstoreonline:41724",
+    "zedstoreonline:41725"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -57185,11 +57195,6 @@
     "1005013497276463": [
       {
         "channel": "lodydeals",
-        "ts": 1798755249.1957266,
-        "price": 3.2
-      },
-      {
-        "channel": "lodydeals",
         "ts": 1798790698.7760227,
         "price": 3.2
       }
@@ -57683,6 +57688,13 @@
         "channel": "aniscoupons",
         "ts": 1798798276.5005221,
         "price": 14.04
+      }
+    ],
+    "1005011824838108": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798798631.0051265,
+        "price": 8.73
       }
     ]
   },
