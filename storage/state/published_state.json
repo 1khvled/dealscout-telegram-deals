@@ -1770,7 +1770,7 @@
     "1005010114569881": 1793543824.1762173,
     "1005013053122560": 1794946436.9390824,
     "1005012322822595": 1798813216.6095006,
-    "1005009662812027": 1794995842.2213447,
+    "1005009662812027": 1798822210.4015753,
     "1005005975560350": 1796331189.3685615,
     "1005012922578845": 1793544001.8628821,
     "1005011752891197": 1793613465.8475375,
@@ -5398,7 +5398,7 @@
     "ميزان ذكي يعمل بالبلوتوث لقياس الوزن": 1795182504.6024845,
     "TCL 60 NXTPAPER 8/256": 1795182900.2959979,
     "ماوس لاسلكي بألياف الكربون Attack Shark RS6 Ultra 8K Carbon": 1795183540.495267,
-    "بروجكتور Magcubic HY300 max": 1795791500.987218,
+    "بروجكتور Magcubic HY300 max": 1798822210.4015753,
     "ViVO iQOO Z11  8/256": 1796073952.8883085,
     "Redmi Note 17 Pro 5G (6/128GB)": 1795184587.079662,
     "Honor 600 Lite 5G 8/256GB": 1795185596.5947275,
@@ -5950,7 +5950,6 @@
     "HONOR CHOICE Watch 2 Pro GPS": 1798821497.690232
   },
   "published_post_keys": [
-    "aniscoupons:36140",
     "zedstoreonline:41104",
     "zedstoreonline:41105",
     "aniscoupons:36142",
@@ -6949,11 +6948,12 @@
     "lodydeals:47464",
     "zedstoreonline:41775",
     "zedstoreonline:41776",
-    "zedstoreonline:41777"
+    "zedstoreonline:41777",
+    "zedstoreonline:41778"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798822033.020863,
+  "last_run_time": 1798822210.4015753,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6318,
@@ -6980,12 +6980,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41777,
-      "last_check_time": 1798822035.1412182
+      "last_message_id": 41778,
+      "last_check_time": 1798822212.5601234
     },
     "aniscoupons": {
-      "last_message_id": 36979,
-      "last_check_time": 1798820768.87048
+      "last_message_id": 36980,
+      "last_check_time": 1798822218.8333936
     },
     "bnddeals": {
       "last_message_id": 51638,
@@ -7422,7 +7422,7 @@
     "1005013053122560": 53.59,
     "1005012322822595": 269.7,
     "1005012524603100": 271.5,
-    "1005009662812027": 78.4,
+    "1005009662812027": 74.3,
     "1005005975560350": 32.9,
     "1005011752891197": 119.3,
     "1005008689880751": 76.5,
@@ -52823,6 +52823,16 @@
       "price": 12.8,
       "timestamp": 1798822033.020863,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41778": {
+      "channel_msg_id": 5534,
+      "product_id": "1005009662812027",
+      "title": "بروجكتور Magcubic HY300 max",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41778,
+      "price": 74.3,
+      "timestamp": 1798822210.4015753,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -52831,17 +52841,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798822037.9417155,
+    "last_deal_post_time": 1798822220.3588514,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798822043.2440493,
+    "last_sweep_time": 1798822227.1021583,
     "last_sweep_times": {
-      "algeria": 1798822037.8884366,
-      "france": 1798822043.2440493
+      "algeria": 1798822220.3013697,
+      "france": 1798822227.1021583
     },
     "last_deal_post_times": {
-      "algeria": 1798822037.9417155
+      "algeria": 1798822220.3588514
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -53380,7 +53390,7 @@
     "1005013053122560": "ecksdeal",
     "1005012322822595": "zedstoreonline",
     "1005012524603100": "zedstoreonline",
-    "1005009662812027": "aniscoupons",
+    "1005009662812027": "zedstoreonline",
     "1005005975560350": "lodydeals",
     "1005011752891197": "zedstoreonline",
     "1005008689880751": "lodydeals",
@@ -56627,7 +56637,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "lodydeals:47118",
     "lodydeals:47119",
     "zedstoreonline:41279",
     "lodydeals:47120",
@@ -57626,7 +57635,8 @@
     "lodydeals:47464",
     "zedstoreonline:41774",
     "aniscoupons:36979",
-    "lodydeals:47465"
+    "lodydeals:47465",
+    "aniscoupons:36980"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -59544,6 +59554,18 @@
         "channel": "zedstoreonline",
         "ts": 1798821492.6234097,
         "price": 36.4
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798822218.6213524,
+        "price": 36.4
+      }
+    ],
+    "1005009662812027": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1798822202.798682,
+        "price": 74.3
       }
     ]
   },
