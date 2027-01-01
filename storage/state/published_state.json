@@ -1238,7 +1238,7 @@
     "9998887952": 1790887952.6119926,
     "9998887972": 1790887972.157133,
     "100500777666555": 1793956903.3513582,
-    "1005011778621042": 1798032197.8960042,
+    "1005011778621042": 1798791616.49588,
     "9998888080": 1790888080.3099577,
     "1005009234854371": 1793543664.66204,
     "1005006533038973": 1791104468.758226,
@@ -1738,7 +1738,7 @@
     "1005012790288780": 1793656271.0286891,
     "1005012345939726": 1793656202.4239671,
     "1005010722422210": 1795888845.641051,
-    "1005012582348584": 1796199975.500434,
+    "1005012582348584": 1798791635.07842,
     "1005012529582418": 1796320944.0161335,
     "1005008605565544": 1793543812.9442995,
     "1005009508910625": 1793543817.982839,
@@ -4315,7 +4315,7 @@
     "ATTACK SHARK X5": 1791106544.154073,
     "ATTACK SHARK X2 Pro": 1791106853.9447496,
     "ATTACK SHARK L80PRO Ultralight": 1791107750.295487,
-    "AMD Ryzen 7 5700X": 1798032197.8960042,
+    "AMD Ryzen 7 5700X": 1798791616.49588,
     "هاتف ينسيك في شارجور🤣🤣": 1791109857.5190113,
     "CMF Smart Watch 3 pro AMOLED": 1797323530.0879855,
     "ATTACK SHARK V6 Tri-Mode": 1796657022.8780081,
@@ -5082,7 +5082,7 @@
     "KOOTION SATA3 SSD 128GB": 1797880113.425935,
     "Inphic YuanChuang Cyber Gaming Mouse": 1794320674.833981,
     "SIX PCIe 4.0 SSD (1TB) NVMe M2": 1794331533.1223195,
-    "Kootion SSD SATA": 1796199975.500434,
+    "Kootion SSD SATA": 1798791635.07842,
     "KOOTION SATA SSD 128GB": 1796230033.1455755,
     "Kingston DataTraveler 128GB": 1796327595.0519242,
     "CUSU CV3500  M.2 NVMe SSD (1tb)": 1795961603.6431549,
@@ -5805,8 +5805,6 @@
     "SomnAmbulist SSD 128Gb": 1798791439.683529
   },
   "published_post_keys": [
-    "ecksdeal:6183",
-    "ecksdeal:6184",
     "ecksdeal:6185",
     "ecksdeal:6186",
     "ecksdeal:6190",
@@ -6804,19 +6802,21 @@
     "lodydeals:47406",
     "lodydeals:47409",
     "aniscoupons:36889",
-    "aniscoupons:36891"
+    "aniscoupons:36891",
+    "lodydeals:47411",
+    "aniscoupons:36892"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798791439.683529,
+  "last_run_time": 1798791635.07842,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6293,
       "last_check_time": 1798790707.283866
     },
     "lodydeals": {
-      "last_message_id": 47410,
-      "last_check_time": 1798791429.8255765
+      "last_message_id": 47411,
+      "last_check_time": 1798791618.604935
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6835,12 +6835,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41692,
-      "last_check_time": 1798791249.502569
+      "last_message_id": 41693,
+      "last_check_time": 1798791627.90609
     },
     "aniscoupons": {
-      "last_message_id": 36891,
-      "last_check_time": 1798791441.8545854
+      "last_message_id": 36893,
+      "last_check_time": 1798791637.2503421
     },
     "bnddeals": {
       "last_message_id": 51593,
@@ -6861,7 +6861,7 @@
     "1005007279793099": 13.7,
     "1005008829227075": 24.76,
     "100500777666555": 20.0,
-    "1005011778621042": 108.67,
+    "1005011778621042": 103.86,
     "1005012312990781": 92.31,
     "1005009234854371": 13.3,
     "1005006533038973": 21.81,
@@ -7269,7 +7269,7 @@
     "1005012790288780": 26.95,
     "1005012345939726": 18.62,
     "1005010722422210": 415.0,
-    "1005012582348584": 15.5,
+    "1005012582348584": 26.91,
     "1005012529582418": 12.6,
     "1005008605565544": 58.59,
     "1005009508910625": 46.26,
@@ -51288,6 +51288,26 @@
       "price": 10.49,
       "timestamp": 1798791439.683529,
       "status": "ACTIVE"
+    },
+    "lodydeals:47411": {
+      "channel_msg_id": 5395,
+      "product_id": "1005011778621042",
+      "title": "AMD Ryzen 7 5700X",
+      "channel": "lodydeals",
+      "source_msg_id": 47411,
+      "price": 103.86,
+      "timestamp": 1798791616.49588,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36892": {
+      "channel_msg_id": 5396,
+      "product_id": "1005012582348584",
+      "title": "Kootion SSD SATA",
+      "channel": "aniscoupons",
+      "source_msg_id": 36892,
+      "price": 26.91,
+      "timestamp": 1798791635.07842,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51296,17 +51316,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798791443.9678729,
+    "last_deal_post_time": 1798791638.823905,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798791450.1204295,
+    "last_sweep_time": 1798791644.34356,
     "last_sweep_times": {
-      "algeria": 1798791443.8859367,
-      "france": 1798791450.1204295
+      "algeria": 1798791638.7705672,
+      "france": 1798791644.34356
     },
     "last_deal_post_times": {
-      "algeria": 1798791443.9678729
+      "algeria": 1798791638.823905
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -55020,8 +55040,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:41160",
-    "zedstoreonline:41161",
     "zedstoreonline:41162",
     "aniscoupons:36175",
     "aniscoupons:36178",
@@ -56019,7 +56037,9 @@
     "zedstoreonline:41692",
     "aniscoupons:36890",
     "bnddeals:51593",
-    "lodydeals:47410"
+    "lodydeals:47410",
+    "zedstoreonline:41693",
+    "aniscoupons:36893"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -56731,6 +56751,20 @@
         "channel": "aniscoupons",
         "ts": 1798791436.4539216,
         "price": 10.49
+      }
+    ],
+    "1005011778621042": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798791612.4479742,
+        "price": 103.86
+      }
+    ],
+    "1005012582348584": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798791631.9121192,
+        "price": 26.91
       }
     ]
   },
@@ -57554,6 +57588,7 @@
     "lodydeals:47406": "d41d8cd98f00",
     "lodydeals:47407": "d41d8cd98f00",
     "ecksdeal:6290": "c3d667fe32f0",
-    "bnddeals:51592": "63d5bdd2ee28"
+    "bnddeals:51592": "63d5bdd2ee28",
+    "aniscoupons:36893": "5683542be441"
   }
 }
