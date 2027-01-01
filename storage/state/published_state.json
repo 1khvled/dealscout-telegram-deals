@@ -1739,7 +1739,7 @@
     "1005004905380908": 1795863420.683032,
     "1005013081060247": 1794861893.2586784,
     "1005012498496817": 1794662824.2051413,
-    "1005003413514494": 1797955341.4263153,
+    "1005003413514494": 1798800065.340347,
     "1005008741607292": 1794936461.8541727,
     "1005010158587315": 1793543677.5915465,
     "1005012790288780": 1793656271.0286891,
@@ -4943,7 +4943,7 @@
     "CUSU SSD SATA 256GB": 1793728844.5794795,
     "Blackview OSCAL MARINE 2 8/128": 1793728859.1630292,
     "HAYLOU S30 Headphones 43dB": 1794500368.8434355,
-    "UGREEN 65W GaN Charger": 1798793768.6240404,
+    "UGREEN 65W GaN Charger": 1798800065.340347,
     "MAONO Wave T1 Wireless": 1793733452.578614,
     "Huawei Pura 90 Pro Max 12/256GB": 1793735141.9083512,
     "سماعات لاسلكية Mchose V9 Pro 2 7.1 Wireless": 1794935185.3140237,
@@ -5854,7 +5854,6 @@
     "Wireless Car Air Pump Pro": 1798799170.0282493
   },
   "published_post_keys": [
-    "zedstoreonline:41044",
     "zedstoreonline:41045",
     "zedstoreonline:41046",
     "aniscoupons:36093",
@@ -6853,19 +6852,20 @@
     "zedstoreonline:41732",
     "aniscoupons:36930",
     "aniscoupons:36931",
-    "bnddeals:51617"
+    "bnddeals:51617",
+    "lodydeals:47426"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798799909.3032465,
+  "last_run_time": 1798800065.340347,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6299,
       "last_check_time": 1798799190.903044
     },
     "lodydeals": {
-      "last_message_id": 47425,
-      "last_check_time": 1798799881.8523235
+      "last_message_id": 47426,
+      "last_check_time": 1798800067.4810379
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6888,12 +6888,12 @@
       "last_check_time": 1798799890.3306634
     },
     "aniscoupons": {
-      "last_message_id": 36931,
-      "last_check_time": 1798799903.4669974
+      "last_message_id": 36932,
+      "last_check_time": 1798800072.404777
     },
     "bnddeals": {
-      "last_message_id": 51617,
-      "last_check_time": 1798799911.4215817
+      "last_message_id": 51619,
+      "last_check_time": 1798800076.0129895
     }
   },
   "published_product_prices": {
@@ -7312,7 +7312,7 @@
     "1005004905380908": 7.6,
     "1005013081060247": 138.13,
     "1005012498496817": 196.4,
-    "1005003413514494": 20.57,
+    "1005003413514494": 15.92,
     "1005008741607292": 110.85,
     "1005010158587315": 141.02,
     "1005012790288780": 26.95,
@@ -51962,6 +51962,16 @@
       "price": 37.8,
       "timestamp": 1798799909.3032465,
       "status": "ACTIVE"
+    },
+    "lodydeals:47426": {
+      "channel_msg_id": 5457,
+      "product_id": "1005003413514494",
+      "title": "UGREEN 65W GaN Charger",
+      "channel": "lodydeals",
+      "source_msg_id": 47426,
+      "price": 15.92,
+      "timestamp": 1798800065.340347,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51970,17 +51980,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798799911.5287797,
+    "last_deal_post_time": 1798800076.1498227,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798799916.974379,
+    "last_sweep_time": 1798800081.5311193,
     "last_sweep_times": {
-      "algeria": 1798799911.4758704,
-      "france": 1798799916.974379
+      "algeria": 1798800076.081479,
+      "france": 1798800081.5311193
     },
     "last_deal_post_times": {
-      "algeria": 1798799911.5287797
+      "algeria": 1798800076.1498227
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -55718,9 +55728,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:41209",
-    "aniscoupons:36228",
-    "zedstoreonline:41210",
     "zedstoreonline:41211",
     "aniscoupons:36231",
     "zedstoreonline:41212",
@@ -56717,7 +56724,10 @@
     "lodydeals:47424",
     "zedstoreonline:41730",
     "zedstoreonline:41731",
-    "bnddeals:51616"
+    "bnddeals:51616",
+    "aniscoupons:36932",
+    "bnddeals:51618",
+    "bnddeals:51619"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -57579,6 +57589,11 @@
         "channel": "zedstoreonline",
         "ts": 1798793948.4655526,
         "price": 38.0
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1798800075.7644525,
+        "price": 38.0
       }
     ],
     "1005013750348031": [
@@ -57907,6 +57922,11 @@
         "channel": "zedstoreonline",
         "ts": 1798799354.201638,
         "price": 15.4
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798800072.160137,
+        "price": 15.47
       }
     ],
     "1005011729105677": [
@@ -57914,6 +57934,11 @@
         "channel": "lodydeals",
         "ts": 1798799544.530556,
         "price": 12.8
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1798800074.4252088,
+        "price": 10.7
       }
     ],
     "1005011748000554": [
@@ -57956,6 +57981,13 @@
         "channel": "bnddeals",
         "ts": 1798799905.8155625,
         "price": 37.8
+      }
+    ],
+    "1005003413514494": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798800062.1739953,
+        "price": 15.92
       }
     ]
   },
