@@ -579,13 +579,9 @@ def is_recent_cross_channel_duplicate(
             if diff >= 5.0 and pct_drop >= 15.0:
                 return False, f"Price drop exception: was ${prev_price:.2f}, now ${current_price:.2f} (-{pct_drop:.1f}%)", True
 
-        # Same-channel repeat post exception (e.g. source channel repeats after at least 30m)
-        same_channel_min_cooldown = 1800 if active_cooldown_hours <= 3.0 else min(cooldown_seconds, 8 * 3600)
-        if prev_ch and clean_curr_ch and prev_ch == clean_curr_ch and age >= same_channel_min_cooldown:
-            return False, f"Repeat post from same channel @{clean_curr_ch}", False
-
+        # Same-channel repeat post exception disabled inside active cooldown to stop spam
         if age < cooldown_seconds:
-            return True, f"Product ID {p_str} was already posted {age/3600:.1f}h ago from @{prev_ch} (cross-channel duplicate at same time within cooldown)", False
+            return True, f"Product ID {p_str} was already posted {age/3600:.1f}h ago from @{prev_ch} (duplicate within {active_cooldown_hours:.1f}h cooldown)", False
         else:
             return False, f"Renewed deal repost after {age/3600:.1f}h", False
 
