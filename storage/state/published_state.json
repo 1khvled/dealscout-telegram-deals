@@ -1470,7 +1470,7 @@
     "1005011557896041": 1796294490.2892444,
     "1005011754993234": 1796654486.1952128,
     "1005011735727412": 1791943783.9162278,
-    "1005007916078341": 1798811239.6908603,
+    "1005007916078341": 1798840035.2592793,
     "1005006506862816": 1791947519.5815504,
     "1005008072923842": 1791968144.109348,
     "1005013336240375": 1791968149.7952893,
@@ -4517,7 +4517,7 @@
     "Disco Duro SSD CUSU 1TB 512GB 240GB 480GB SATA 2.5'' SATA3 Disco SSD 128GB": 1791943777.8506553,
     "🔝 مانات قووووة ل جماعة mobile gaming 🎮": 1792017738.3981204,
     "Honor Choice Infowear Watch 2i Smartwatch AMOLED": 1791943825.002781,
-    "CMF BY NOTHING Watch 3 Pro": 1798811239.6908603,
+    "CMF BY NOTHING Watch 3 Pro": 1798840035.2592793,
     "Dolewa D3 Portable Printer Thermal Paper": 1791947519.5815504,
     "Upsiren 21W/mk Thermal Pad Phase changing": 1791968144.109348,
     "Adjustable Aluminum Laptop Stand": 1791968149.7952893,
@@ -5984,7 +5984,6 @@
     "Anker Sport X10 Hybrid ANC": 1798838060.1705577
   },
   "published_post_keys": [
-    "aniscoupons:36159",
     "zedstoreonline:41140",
     "aniscoupons:36164",
     "zedstoreonline:41141",
@@ -6983,11 +6982,12 @@
     "lodydeals:47488",
     "lodydeals:47489",
     "lodydeals:47490",
-    "aniscoupons:37003"
+    "aniscoupons:37003",
+    "aniscoupons:37004"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798838244.1414766,
+  "last_run_time": 1798840035.2592793,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6321,
@@ -7018,8 +7018,8 @@
       "last_check_time": 1798838072.0521514
     },
     "aniscoupons": {
-      "last_message_id": 37003,
-      "last_check_time": 1798838246.3280609
+      "last_message_id": 37004,
+      "last_check_time": 1798840037.4299262
     },
     "bnddeals": {
       "last_message_id": 51640,
@@ -53251,6 +53251,16 @@
       "price": 6.8,
       "timestamp": 1798838244.1414766,
       "status": "ACTIVE"
+    },
+    "aniscoupons:37004": {
+      "channel_msg_id": 5574,
+      "product_id": "1005007916078341",
+      "title": "CMF BY NOTHING Watch 3 Pro",
+      "channel": "aniscoupons",
+      "source_msg_id": 37004,
+      "price": 38.15,
+      "timestamp": 1798840035.2592793,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53259,17 +53269,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798838247.7908776,
+    "last_deal_post_time": 1798840039.2751522,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798839858.0015402,
+    "last_sweep_time": 1798840044.8741374,
     "last_sweep_times": {
-      "algeria": 1798839851.4173343,
-      "france": 1798839858.0015402
+      "algeria": 1798840039.2072747,
+      "france": 1798840044.8741374
     },
     "last_deal_post_times": {
-      "algeria": 1798838247.7908776
+      "algeria": 1798840039.2751522
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -58686,11 +58696,6 @@
     "1005013572273568": [
       {
         "channel": "ecksdeal",
-        "ts": 1798796295.756855,
-        "price": 66.83
-      },
-      {
-        "channel": "ecksdeal",
         "ts": 1798827968.4660022,
         "price": 66.83
       },
@@ -58804,11 +58809,6 @@
     ],
     "1005007398627941": [
       {
-        "channel": "bnddeals",
-        "ts": 1798795423.9860969,
-        "price": 8.7
-      },
-      {
         "channel": "lodydeals",
         "ts": 1798799543.7293575,
         "price": 8.7
@@ -58825,11 +58825,6 @@
       }
     ],
     "1005013308447154": [
-      {
-        "channel": "bnddeals",
-        "ts": 1798795927.6809943,
-        "price": 20.7
-      },
       {
         "channel": "aniscoupons",
         "ts": 1798815571.9962354,
@@ -58919,6 +58914,11 @@
         "channel": "aniscoupons",
         "ts": 1798811234.6501234,
         "price": 38.15
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798840030.7682097,
+        "price": 38.15
       }
     ],
     "1005010538481521": [
@@ -58935,22 +58935,12 @@
     ],
     "1005010305059795": [
       {
-        "channel": "bnddeals",
-        "ts": 1798795214.5020072,
-        "price": 24.0
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1798810689.359043,
         "price": 24.1
       }
     ],
     "1005008708333999": [
-      {
-        "channel": "zedstoreonline",
-        "ts": 1798795409.6999056,
-        "price": 135.9
-      },
       {
         "channel": "aniscoupons",
         "ts": 1798811605.6582634,
@@ -59015,16 +59005,6 @@
     ],
     "1005011566512526": [
       {
-        "channel": "bnddeals",
-        "ts": 1798795215.6064458,
-        "price": 287.8
-      },
-      {
-        "channel": "zedstoreonline",
-        "ts": 1798795569.032618,
-        "price": 287.0
-      },
-      {
         "channel": "lodydeals",
         "ts": 1798812299.710731,
         "price": 287.91
@@ -59036,11 +59016,6 @@
       }
     ],
     "1005007805497968": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1798795744.1113877,
-        "price": 18.76
-      },
       {
         "channel": "bnddeals",
         "ts": 1798798127.7467558,
@@ -59054,11 +59029,6 @@
     ],
     "1005003949106838": [
       {
-        "channel": "bnddeals",
-        "ts": 1798796115.9506452,
-        "price": 116.4
-      },
-      {
         "channel": "aniscoupons",
         "ts": 1798800786.8716204,
         "price": 116.5
@@ -59071,28 +59041,9 @@
     ],
     "1005007871648778": [
       {
-        "channel": "aniscoupons",
-        "ts": 1798796321.311496,
-        "price": 72.4
-      },
-      {
         "channel": "zedstoreonline",
         "ts": 1798801339.623411,
         "price": 82.0
-      }
-    ],
-    "1005010536089199": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1798796466.4437973,
-        "price": 34.4
-      }
-    ],
-    "1005008077441711": [
-      {
-        "channel": "aniscoupons",
-        "ts": 1798796641.839344,
-        "price": 6.54
       }
     ],
     "1005012964522343": [
