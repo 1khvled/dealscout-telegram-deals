@@ -6864,8 +6864,8 @@
       "last_check_time": 1798799190.903044
     },
     "lodydeals": {
-      "last_message_id": 47426,
-      "last_check_time": 1798800067.4810379
+      "last_message_id": 47427,
+      "last_check_time": 1798800246.1473203
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6892,8 +6892,8 @@
       "last_check_time": 1798800072.404777
     },
     "bnddeals": {
-      "last_message_id": 51619,
-      "last_check_time": 1798800076.0129895
+      "last_message_id": 51620,
+      "last_check_time": 1798800253.2255316
     }
   },
   "published_product_prices": {
@@ -51984,10 +51984,10 @@
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798800081.5311193,
+    "last_sweep_time": 1798800259.1398222,
     "last_sweep_times": {
-      "algeria": 1798800076.081479,
-      "france": 1798800081.5311193
+      "algeria": 1798800253.3101232,
+      "france": 1798800259.1398222
     },
     "last_deal_post_times": {
       "algeria": 1798800076.1498227
@@ -55728,8 +55728,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:41211",
-    "aniscoupons:36231",
     "zedstoreonline:41212",
     "zedstoreonline:41213",
     "zedstoreonline:41214",
@@ -56727,7 +56725,9 @@
     "bnddeals:51616",
     "aniscoupons:36932",
     "bnddeals:51618",
-    "bnddeals:51619"
+    "bnddeals:51619",
+    "lodydeals:47427",
+    "bnddeals:51620"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -57619,6 +57619,11 @@
       {
         "channel": "lodydeals",
         "ts": 1798798982.2569692,
+        "price": 38.15
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1798800245.824969,
         "price": 38.15
       }
     ],
@@ -58828,6 +58833,7 @@
     "ecksdeal:6290": "c3d667fe32f0",
     "bnddeals:51592": "63d5bdd2ee28",
     "aniscoupons:36893": "5683542be441",
-    "bnddeals:51602": "2a146071d339"
+    "bnddeals:51602": "2a146071d339",
+    "bnddeals:51620": "cb27d2073095"
   }
 }
