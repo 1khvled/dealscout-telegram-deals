@@ -6936,8 +6936,8 @@
   "last_run_time": 1798814874.6652977,
   "monitored_channels": {
     "ecksdeal": {
-      "last_message_id": 6309,
-      "last_check_time": 1798814849.4855406
+      "last_message_id": 6315,
+      "last_check_time": 1798815012.405245
     },
     "lodydeals": {
       "last_message_id": 47458,
@@ -6964,8 +6964,8 @@
       "last_check_time": 1798814310.1985703
     },
     "aniscoupons": {
-      "last_message_id": 36968,
-      "last_check_time": 1798814856.44338
+      "last_message_id": 36969,
+      "last_check_time": 1798815017.3449686
     },
     "bnddeals": {
       "last_message_id": 51634,
@@ -52663,10 +52663,10 @@
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798814882.4145947,
+    "last_sweep_time": 1798815025.014339,
     "last_sweep_times": {
-      "algeria": 1798814876.9283147,
-      "france": 1798814882.4145947
+      "algeria": 1798815019.0646832,
+      "france": 1798815025.014339
     },
     "last_deal_post_times": {
       "algeria": 1798814877.0123205
@@ -56445,8 +56445,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:41266",
-    "zedstoreonline:41267",
     "zedstoreonline:41268",
     "zedstoreonline:41269",
     "zedstoreonline:41270",
@@ -57444,7 +57442,9 @@
     "ecksdeal:6309",
     "aniscoupons:36967",
     "aniscoupons:36968",
-    "bnddeals:51632"
+    "bnddeals:51632",
+    "ecksdeal:6315",
+    "aniscoupons:36969"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -59232,6 +59232,13 @@
         "ts": 1798814871.568978,
         "price": 18.7
       }
+    ],
+    "1005010304992987": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798815017.0426276,
+        "price": 24.9
+      }
     ]
   },
   "hot_repost_timestamps": {
@@ -60103,6 +60110,7 @@
     "zedstoreonline:41738": "02116130f195",
     "lodydeals:47440": "19a451084778",
     "zedstoreonline:41767": "aec87ffac261",
-    "aniscoupons:36967": "d41d8cd98f00"
+    "aniscoupons:36967": "d41d8cd98f00",
+    "ecksdeal:6315": "36d083afd683"
   }
 }
