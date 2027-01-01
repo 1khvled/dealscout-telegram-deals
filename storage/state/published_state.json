@@ -1775,7 +1775,7 @@
     "1005012922578845": 1793544001.8628821,
     "1005011752891197": 1793613465.8475375,
     "1005008689880751": 1793544016.7486506,
-    "1005006861815245": 1795883416.4245892,
+    "1005006861815245": 1798821303.6424198,
     "1005007635109339": 1794852901.0609643,
     "1005006860968233": 1793546761.9902797,
     "1005009912743452": 1793546766.3907888,
@@ -5308,7 +5308,7 @@
     "Tribit PocketGo Portable Bluetooth Speaker": 1796064382.4929078,
     "Delux M400 PAW3311 24000DPI 1Khz": 1794680859.9419408,
     "Blackview WAVE 7C 4/64GB": 1794682395.5974634,
-    "FIFINE Wireless Lavalier Recording Microphone": 1795883416.4245892,
+    "FIFINE Wireless Lavalier Recording Microphone": 1798821303.6424198,
     "MCHOSE A7 V2 Ultra Gaming Mouse": 1794684619.3058665,
     "NETUM XL-P801 Thermal A4 Printer": 1795950954.8752778,
     "Nothing Buds 2 Neo": 1797323179.9172614,
@@ -5948,7 +5948,6 @@
     "الــرامات الأكـــثر طلباً 📢": 1798820762.4841492
   },
   "published_post_keys": [
-    "zedstoreonline:41100",
     "zedstoreonline:41101",
     "zedstoreonline:41102",
     "aniscoupons:36140",
@@ -6947,11 +6946,12 @@
     "lodydeals:47462",
     "aniscoupons:36978",
     "lodydeals:47463",
-    "lodydeals:47464"
+    "lodydeals:47464",
+    "zedstoreonline:41775"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798820762.4841492,
+  "last_run_time": 1798821303.6424198,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6318,
@@ -6978,8 +6978,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41774,
-      "last_check_time": 1798820766.4504254
+      "last_message_id": 41775,
+      "last_check_time": 1798821305.753459
     },
     "aniscoupons": {
       "last_message_id": 36979,
@@ -7424,7 +7424,7 @@
     "1005005975560350": 32.9,
     "1005011752891197": 119.3,
     "1005008689880751": 76.5,
-    "1005006861815245": 11.2,
+    "1005006861815245": 10.6,
     "1005007635109339": 50.42,
     "1005006860968233": 47.75,
     "1005009912743452": 168.18,
@@ -52791,6 +52791,16 @@
       "price": null,
       "timestamp": 1798820762.4841492,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41775": {
+      "channel_msg_id": 5531,
+      "product_id": "1005006861815245",
+      "title": "FIFINE Wireless Lavalier Recording Microphone",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41775,
+      "price": 10.6,
+      "timestamp": 1798821303.6424198,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -52799,17 +52809,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798820770.0604358,
+    "last_deal_post_time": 1798821308.7883341,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798821136.728792,
+    "last_sweep_time": 1798821314.8291984,
     "last_sweep_times": {
-      "algeria": 1798821130.4456904,
-      "france": 1798821136.728792
+      "algeria": 1798821308.7379658,
+      "france": 1798821314.8291984
     },
     "last_deal_post_times": {
-      "algeria": 1798820770.0604358
+      "algeria": 1798821308.7883341
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -53352,7 +53362,7 @@
     "1005005975560350": "lodydeals",
     "1005011752891197": "zedstoreonline",
     "1005008689880751": "lodydeals",
-    "1005006861815245": "aniscoupons",
+    "1005006861815245": "zedstoreonline",
     "1005007635109339": "lodydeals",
     "1005006860968233": "ecksdeal",
     "1005009912743452": "ecksdeal",
@@ -55145,7 +55155,7 @@
     "Tribit PocketGo Portable Bluetooth Speaker": "zedstoreonline",
     "Delux M400 PAW3311 24000DPI 1Khz": "lodydeals",
     "Blackview WAVE 7C 4/64GB": "lodydeals",
-    "FIFINE Wireless Lavalier Recording Microphone": "aniscoupons",
+    "FIFINE Wireless Lavalier Recording Microphone": "zedstoreonline",
     "MCHOSE A7 V2 Ultra Gaming Mouse": "zedstoreonline",
     "NETUM XL-P801 Thermal A4 Printer": "lodydeals",
     "Nothing Buds 2 Neo": "aniscoupons",
@@ -59485,6 +59495,13 @@
         "channel": "bnddeals",
         "ts": 1798816103.7495408,
         "price": 93.0
+      }
+    ],
+    "1005006861815245": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1798821299.4771879,
+        "price": 10.6
       }
     ]
   },
