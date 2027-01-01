@@ -2425,7 +2425,7 @@
     "TAJMI3AT_zedstoreonline_41616": 1796917832.4271607,
     "1005007784099637": 1796943365.740199,
     "1005013787076352": 1797013211.260626,
-    "1005013750348031": 1798793768.6240404,
+    "1005013750348031": 1798825811.927308,
     "1005013772727400": 1797029243.138675,
     "TAJMI3AT_zedstoreonline_41638": 1797031212.766038,
     "1005013727171219": 1797088455.21305,
@@ -5009,7 +5009,7 @@
     "CUSU SSD SATA 256GB": 1793728844.5794795,
     "Blackview OSCAL MARINE 2 8/128": 1793728859.1630292,
     "HAYLOU S30 Headphones 43dB": 1794500368.8434355,
-    "UGREEN 65W GaN Charger": 1798800065.340347,
+    "UGREEN 65W GaN Charger": 1798825811.927308,
     "MAONO Wave T1 Wireless": 1793733452.578614,
     "Huawei Pura 90 Pro Max 12/256GB": 1793735141.9083512,
     "سماعات لاسلكية Mchose V9 Pro 2 7.1 Wireless": 1794935185.3140237,
@@ -5950,7 +5950,6 @@
     "HONOR CHOICE Watch 2 Pro GPS": 1798821497.690232
   },
   "published_post_keys": [
-    "zedstoreonline:41106",
     "zedstoreonline:41108",
     "aniscoupons:36143",
     "zedstoreonline:41109",
@@ -6949,19 +6948,20 @@
     "zedstoreonline:41778",
     "zedstoreonline:41780",
     "zedstoreonline:41783",
-    "zedstoreonline:41785"
+    "zedstoreonline:41785",
+    "lodydeals:47468"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798825279.4372044,
+  "last_run_time": 1798825811.927308,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6318,
       "last_check_time": 1798815898.8836966
     },
     "lodydeals": {
-      "last_message_id": 47467,
-      "last_check_time": 1798825447.7214544
+      "last_message_id": 47468,
+      "last_check_time": 1798825814.388537
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -52863,6 +52863,16 @@
       "price": 95.0,
       "timestamp": 1798825279.4372044,
       "status": "ACTIVE"
+    },
+    "lodydeals:47468": {
+      "channel_msg_id": 5538,
+      "product_id": "1005013750348031",
+      "title": "UGREEN 65W GaN Charger",
+      "channel": "lodydeals",
+      "source_msg_id": 47468,
+      "price": 14.38,
+      "timestamp": 1798825811.927308,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -52871,17 +52881,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798825290.3612456,
+    "last_deal_post_time": 1798825820.9734023,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798825643.3427508,
+    "last_sweep_time": 1798825831.084606,
     "last_sweep_times": {
-      "algeria": 1798825634.1919491,
-      "france": 1798825643.3427508
+      "algeria": 1798825820.9041016,
+      "france": 1798825831.084606
     },
     "last_deal_post_times": {
-      "algeria": 1798825290.3612456
+      "algeria": 1798825820.9734023
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -58629,6 +58639,11 @@
       {
         "channel": "lodydeals",
         "ts": 1798793763.8831186,
+        "price": 14.38
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1798825807.4515917,
         "price": 14.38
       }
     ],
