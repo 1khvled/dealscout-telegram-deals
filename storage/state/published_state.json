@@ -1887,7 +1887,7 @@
     "9998887678": 1793967678.8184059,
     "9998887703": 1793967703.2348685,
     "1005008708333999": 1796326336.595812,
-    "1005012254132930": 1798058835.0339098,
+    "1005012254132930": 1798793590.2509882,
     "1005013028124905": 1796054817.5490806,
     "1005012691642623": 1794074230.5173922,
     "1005010266233059": 1793977272.9654846,
@@ -1992,7 +1992,7 @@
     "1005013560596944": 1794470859.4033997,
     "1005007038882010": 1794471412.477501,
     "1005007345327497": 1794472329.794574,
-    "1005009560287420": 1795164758.9252188,
+    "1005009560287420": 1798793606.0639927,
     "1005008513502995": 1794475809.562155,
     "1005013525374520": 1794475830.5998907,
     "1005012650636759": 1794606633.373106,
@@ -4964,7 +4964,7 @@
     "Vivo Y600 Pro": 1793969543.5771117,
     "MAONO PD100X USB/XL": 1797015012.5577297,
     "Realme C100D 4G 4/128GB": 1794913830.7898324,
-    "HAYLOU Flowbuds N50 ANC": 1796769511.1673388,
+    "HAYLOU Flowbuds N50 ANC": 1798793590.2509882,
     "Honor 600 Pro 12/256": 1795952240.3391898,
     "HONOR Pad X8a (4/64GB)": 1794683885.7547128,
     "Magcubic HY350 Max 900ANSI": 1796217065.1704047,
@@ -5650,7 +5650,7 @@
     "KingSpec DDR4 16GB 2666Mhz": 1796894057.389015,
     "أفضل صفقة في MOUSE حالياً🖱️": 1796632337.3616183,
     "Oreton 1 TB SATA": 1796632693.9786541,
-    "NOTHING CMF WATCH 3 Pro": 1796632702.218811,
+    "NOTHING CMF WATCH 3 Pro": 1798793606.0639927,
     "HONGTOP H20PRO Smart TV Box 2/16GB": 1796632709.0700693,
     "سماعات قوووووووووووووووة 🎧 🏃‍♂️🏃‍♂️": 1796633964.6741862,
     "Cmf Nothing Buds  Neo": 1796634314.9167678,
@@ -5813,8 +5813,6 @@
     "حبات فقط جننننننننننننننننننننننننننننننننننح ©️©️©️©️⌚": 1798793063.5253158
   },
   "published_post_keys": [
-    "lodydeals:47057",
-    "lodydeals:47058",
     "aniscoupons:36053",
     "zedstoreonline:41011",
     "aniscoupons:36054",
@@ -6812,11 +6810,13 @@
     "aniscoupons:36898",
     "bnddeals:51599",
     "aniscoupons:36901",
-    "lodydeals:47413"
+    "lodydeals:47413",
+    "aniscoupons:36903",
+    "bnddeals:51601"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798793420.0937142,
+  "last_run_time": 1798793606.0639927,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6293,
@@ -6847,12 +6847,12 @@
       "last_check_time": 1798793231.0872016
     },
     "aniscoupons": {
-      "last_message_id": 36902,
-      "last_check_time": 1798793242.0688045
+      "last_message_id": 36903,
+      "last_check_time": 1798793592.381658
     },
     "bnddeals": {
-      "last_message_id": 51599,
-      "last_check_time": 1798793065.6533659
+      "last_message_id": 51601,
+      "last_check_time": 1798793608.2004113
     }
   },
   "published_product_prices": {
@@ -7410,7 +7410,7 @@
     "1005008060391372": 29.9,
     "1005012593794312": 241.5,
     "1005008357913212": 7.7,
-    "1005012254132930": 15.4,
+    "1005012254132930": 13.0,
     "1005008708333999": 138.7,
     "1005013028124905": 445.0,
     "1005012691642623": 37.1,
@@ -7505,7 +7505,7 @@
     "1005013560596944": 9.6,
     "1005007038882010": 8.4,
     "1005007345327497": 2.4,
-    "1005009560287420": 52.3,
+    "1005009560287420": 38.0,
     "1005008513502995": 35.12,
     "1005013525374520": 68.85,
     "1005012650636759": 23.78,
@@ -51406,6 +51406,26 @@
       "price": null,
       "timestamp": 1798793420.0937142,
       "status": "ACTIVE"
+    },
+    "aniscoupons:36903": {
+      "channel_msg_id": 5406,
+      "product_id": "1005012254132930",
+      "title": "HAYLOU Flowbuds N50 ANC",
+      "channel": "aniscoupons",
+      "source_msg_id": 36903,
+      "price": 13.0,
+      "timestamp": 1798793590.2509882,
+      "status": "ACTIVE"
+    },
+    "bnddeals:51601": {
+      "channel_msg_id": 5407,
+      "product_id": "1005009560287420",
+      "title": "NOTHING CMF WATCH 3 Pro",
+      "channel": "bnddeals",
+      "source_msg_id": 51601,
+      "price": 38.0,
+      "timestamp": 1798793606.0639927,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51414,17 +51434,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798793429.1676075,
+    "last_deal_post_time": 1798793608.3290658,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798793436.6978376,
+    "last_sweep_time": 1798793613.9774756,
     "last_sweep_times": {
-      "algeria": 1798793429.1117218,
-      "france": 1798793436.6978376
+      "algeria": 1798793608.2649562,
+      "france": 1798793613.9774756
     },
     "last_deal_post_times": {
-      "algeria": 1798793429.1676075
+      "algeria": 1798793608.3290658
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -52090,7 +52110,7 @@
     "9998887678": "test_channel",
     "9998887703": "test_channel",
     "1005008708333999": "aniscoupons",
-    "1005012254132930": "lodydeals",
+    "1005012254132930": "aniscoupons",
     "1005013028124905": "zedstoreonline",
     "1005012691642623": "zedstoreonline",
     "1005010266233059": "zedstoreonline",
@@ -52195,7 +52215,7 @@
     "1005013560596944": "aniscoupons",
     "1005007038882010": "aniscoupons",
     "1005007345327497": "zedstoreonline",
-    "1005009560287420": "aniscoupons",
+    "1005009560287420": "bnddeals",
     "1005008513502995": "lodydeals",
     "1005013525374520": "lodydeals",
     "1005012650636759": "lodydeals",
@@ -53482,7 +53502,7 @@
     "Vivo Y600 Pro": "aniscoupons",
     "MAONO PD100X USB/XL": "lodydeals",
     "Realme C100D 4G 4/128GB": "lodydeals",
-    "HAYLOU Flowbuds N50 ANC": "zedstoreonline",
+    "HAYLOU Flowbuds N50 ANC": "aniscoupons",
     "Honor 600 Pro 12/256": "zedstoreonline",
     "HONOR Pad X8a (4/64GB)": "aniscoupons",
     "Magcubic HY350 Max 900ANSI": "aniscoupons",
@@ -56978,6 +56998,20 @@
         "channel": "aniscoupons",
         "ts": 1798793233.4992094,
         "price": 21.89
+      }
+    ],
+    "1005012254132930": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798793582.4626904,
+        "price": 13.0
+      }
+    ],
+    "1005009560287420": [
+      {
+        "channel": "bnddeals",
+        "ts": 1798793598.7860386,
+        "price": 38.0
       }
     ]
   },
