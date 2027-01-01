@@ -40,7 +40,7 @@ FOOTER = """لا تنسى استخدام البوت للشراء بأقل الأ
 https://t.me/Alilo07BOT
 
 ━━━━━━━━━━━━━━━━━
-🌐 موقع الصفقات والكوبونات: https://dealscoutgreen.vercel.app/
+🌐 موقع الصفقات والكوبونات: https://dealscoutdz.vercel.app/
 📢 قناة الصفقات الرسمية: @DzAliexpress0"""
 
 

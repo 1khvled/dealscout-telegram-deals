@@ -101,7 +101,7 @@ async def post_bot_advertisement(force: bool = False, variant_idx: Optional[int]
     Enforces randomized 48–72h cooldown unless force=True.
     """
     if not force:
-        eligible, reason = await is_coin_reminder_eligible(min_hours=48.0)
+        eligible, reason = await is_coin_reminder_eligible(min_hours=168.0)
         if not eligible:
             return False, reason
 

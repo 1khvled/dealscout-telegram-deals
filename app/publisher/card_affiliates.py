@@ -243,7 +243,7 @@ async def has_recent_card_post_in_channel(channel_username: str, max_check: int 
     return False
 
 
-async def is_card_affiliate_eligible_dz(min_hours: float = 24.0) -> Tuple[bool, str]:
+async def is_card_affiliate_eligible_dz(min_hours: float = 168.0) -> Tuple[bool, str]:
     """Checks whether the Algerian channel is eligible for the next day-to-day card affiliate post (strictly once every 24h)."""
     # 1. Check local state file
     if STATE_FILE_DZ.exists():
@@ -281,7 +281,7 @@ def record_card_affiliate_published_dz(variant_idx: int):
         logger.error(f"Failed to record card affiliate state (DZ): {e}")
 
 
-async def is_card_affiliate_eligible_fr(min_hours: float = 24.0) -> Tuple[bool, str]:
+async def is_card_affiliate_eligible_fr(min_hours: float = 168.0) -> Tuple[bool, str]:
     """Checks whether the French channel is eligible for the next day-to-day card affiliate post (strictly once every 24h)."""
     # 1. Check local state file
     if STATE_FILE_FR.exists():

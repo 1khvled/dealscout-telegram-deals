@@ -128,7 +128,7 @@ async def has_recent_diastore_post_in_channel(chat_id: str, max_check: int = 18)
     return False
 
 
-async def is_diastore_promo_eligible(min_hours: float = 36.0) -> Tuple[bool, str]:
+async def is_diastore_promo_eligible(min_hours: float = 168.0) -> Tuple[bool, str]:
     """Checks whether the channel is eligible for the next periodic DiaStore promo."""
     if STATE_FILE_DZ.exists():
         try:
@@ -176,7 +176,7 @@ def record_diastore_promo_published(variant_idx: int) -> None:
 
 async def post_diastore_promo_algeria(
     force: bool = False,
-    min_hours: float = 36.0,
+    min_hours: float = 168.0,
 ) -> Tuple[bool, str]:
     """Publishes the next rotating DiaStore promo post to @DzAliexpress0 if eligible."""
     if not force:

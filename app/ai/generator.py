@@ -884,10 +884,19 @@ def format_multi_deal_tajmi3at_1to1(
         line = re.sub(r'(?:https?://)?(?:%D9%80|\u0640)+((?:https?://)?(?:t\.me|s\.click))', r'\1', line, flags=re.IGNORECASE)
 
         # Substitute mapped internal Telegram post links (e.g. t.me/lodydeals/46831 -> https://t.me/DzAliexpress0/3640)
-        # BEFORE stripping bare competitor channel promo lines.
+        # BEFORE stripping bare competitor channel promo lines. Always mask Admitad URLs cleanly!
         for orig_u, mapped_u in link_mapping.items():
             if "t.me/" in orig_u.lower() and orig_u in line:
-                line = line.replace(orig_u, mapped_u)
+                from app.aliexpress.admitad import is_admitad_link
+                if mapped_u and is_admitad_link(mapped_u):
+                    safe_href = html.escape(mapped_u, quote=True)
+                    clean_label = re.sub(r'[✅🔥📢⬇️]+', '', line.replace(orig_u, '')).strip()
+                    if clean_label and len(clean_label) <= 45:
+                        line = f'✅ <a href="{safe_href}">{html.escape(clean_label)}</a>'
+                    else:
+                        line = line.replace(orig_u, format_inline_affiliate_link(mapped_u, norm_backup_map.get(orig_u.lower())))
+                else:
+                    line = line.replace(orig_u, mapped_u)
 
         # Clean any leftover tatweel elongation (preserving 'لـ' and 'بـ') and scheme-glued kashida
         if re.fullmatch(r'[\u0640\s]+', line):
@@ -1351,7 +1360,8 @@ def format_competitor_to_lody_1to1(raw_text: str, affiliate_url: str, coupon_cod
     if m_store:
         sc_val = re.sub(r'[\$ ]', '', m_store.group(1).strip())
         sc_code = (m_store.group(2) or "").strip()
-        if sc_code:
+        from app.aliexpress.parser import is_competitor_branded_code
+        if sc_code and not is_competitor_branded_code(sc_code):
             store_coupon = f"🎫 احجز قسيمة البائع: {sc_val}$ <code>{sc_code}</code>"
         else:
             store_coupon = f"🎫 احجز قسيمة البائع: {sc_val}$"

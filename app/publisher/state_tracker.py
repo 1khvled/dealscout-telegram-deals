@@ -1151,7 +1151,7 @@ def record_calendar_published():
     state["last_calendar_time"] = time.time()
     save_persistent_state(state)
 
-async def is_coin_reminder_eligible(min_hours: float = 48.0) -> Tuple[bool, str]:
+async def is_coin_reminder_eligible(min_hours: float = 168.0) -> Tuple[bool, str]:
     """Checks if the educational Coins & PC guide reminder is eligible (randomized 48-72h interval)."""
     await refresh_channel_cache()
     state = load_persistent_state()
@@ -1175,7 +1175,7 @@ def record_coin_reminder_published():
     import random
     state = load_persistent_state()
     state["last_coin_reminder_time"] = time.time()
-    state["next_reminder_interval_seconds"] = random.randint(48 * 3600, 72 * 3600)
+    state["next_reminder_interval_seconds"] = random.randint(144 * 3600, 192 * 3600)
     state["coin_reminder_variant_idx"] = (state.get("coin_reminder_variant_idx", 0) + 1) % 3
     save_persistent_state(state)
 
@@ -1205,7 +1205,7 @@ def is_recent_deal_flow_heavy(hours: float = 4.0, threshold: int = 3) -> bool:
     count_8h = get_recent_deals_count(hours=8.0)
     return (count_4h >= threshold) or (count_8h >= 5)
 
-async def is_france_cross_promo_eligible(min_hours: float = 48.0, force: bool = False) -> Tuple[bool, str]:
+async def is_france_cross_promo_eligible(min_hours: float = 168.0, force: bool = False) -> Tuple[bool, str]:
     """
     Checks if the French channel (@francedealsdz) cross-marketing post is eligible in @DzAliexpress0:
     - User Rule 1: NEVER post marketing if deals are getting posted heavily (keeps channel clean for deals).
@@ -1270,7 +1270,7 @@ def record_france_cross_promo_published(variant_idx: int):
     now = time.time()
     state["last_france_cross_promo_time"] = now
     # Randomized interval: 48h to 96h (2 to 4 days)
-    state["next_france_cross_promo_interval_seconds"] = random.randint(48 * 3600, 96 * 3600)
+    state["next_france_cross_promo_interval_seconds"] = random.randint(144 * 3600, 192 * 3600)
     state["france_cross_promo_variant_idx"] = variant_idx
     save_persistent_state(state)
 
