@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 478,
-      "published": 437,
+      "seen": 480,
+      "published": 439,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1327,
-      "published": 1224,
+      "seen": 1329,
+      "published": 1226,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,9 +91,6 @@
     }
   },
   "product_prices": {
-    "1005012892577195": [
-      16.27
-    ],
     "1005012594430190": [
       5.89,
       5.69,
@@ -1301,7 +1298,8 @@
       32.8
     ],
     "1005010529820402": [
-      47.1
+      47.1,
+      39.3
     ],
     "1005011620304936": [
       378.0
@@ -2384,34 +2382,21 @@
     ],
     "1005012773207922": [
       2.72
+    ],
+    "1005010472570391": [
+      25.1
     ]
   },
   "counters": {
-    "scored": 3356,
-    "verdict_publish": 3248,
+    "scored": 3358,
+    "verdict_publish": 3250,
     "verdict_hold": 107,
     "verdict_skip": 1,
-    "published": 2926,
+    "published": 2928,
     "skipped": 0
   },
-  "score_sum": 248905.92,
+  "score_sum": 249069.65,
   "recent_decisions": [
-    {
-      "ts": 1798283830,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005013574390301",
-      "score": 81.48,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1798285986,
-      "channel": "lodydeals",
-      "category": "other",
-      "product_id": "1005009794798430",
-      "score": 73.26,
-      "verdict": "publish"
-    },
     {
       "ts": 1798293180,
       "channel": "lodydeals",
@@ -3995,7 +3980,23 @@
       "product_id": "1005007027334636",
       "score": 86.03,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798838046,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005010472570391",
+      "score": 76.1,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798838055,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005010529820402",
+      "score": 87.63,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798837537.9095016
+  "updated_at": 1798838060.2848852
 }
