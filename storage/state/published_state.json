@@ -1670,7 +1670,7 @@
     "1005012644570693": 1793441338.6619778,
     "1005003949106838": 1798796119.7998228,
     "1005012436082838": 1793733101.535615,
-    "1005010716206374": 1796293401.9383872,
+    "1005010716206374": 1798812316.7013018,
     "1005012864273120": 1793399494.1323898,
     "1005006967218963": 1793448582.9150612,
     "1005012675968319": 1793399525.3383162,
@@ -2495,7 +2495,7 @@
     "COUPONS_bedace95": 1798755251.9509048,
     "COUPONS_تنطبق غدًا على الساعة التاسعة صباحًا تخفيضات ال Choice day والممتدة من 1 إلى 7 جانفي 2026": 1798755251.9509048,
     "TAJMI3AT_lodydeals_47413": 1798793420.0937142,
-    "1005011566512526": 1798794874.9426231,
+    "1005011566512526": 1798812304.3239858,
     "1005006660235540": 1798795419.0250115,
     "TAJMI3AT_lodydeals_47416": 1798796293.2635713,
     "1005012964522343": 1798796844.71796,
@@ -5172,7 +5172,7 @@
     "SoundPEATS C30 Hybrid ANC -52dB": 1794407013.7230165,
     "Somnambulist SSD 120GB": 1794524556.2538168,
     "Lexar ARES PRO NVMe SSD PCle5.0x4 M.2 1TB": 1794492627.75024,
-    "Realme P4 Power 8/256GB": 1796287272.662114,
+    "Realme P4 Power 8/256GB": 1798812304.3239858,
     "ASROCK X570M PRO4 MOTHERBOARD": 1794562340.4789197,
     "EASYSMX X05 PRO Controller": 1795799582.844073,
     "ONEPLUS 16 12/256GB": 1796139489.337741,
@@ -5434,7 +5434,7 @@
     "iPhone 13  4/128GB": 1796026555.8166873,
     "iPhone 14  4/128GB": 1796027284.3052793,
     "iPhone 15  6/128GB": 1795878281.7411761,
-    "POCO Pad X1 8/512": 1795521251.4780498,
+    "POCO Pad X1 8/512": 1798812316.7013018,
     "Fifine H6 Dynamic RGB Gaming": 1795521330.5345721,
     "ميكسر صوت احترافي FIFINE AmpliGame SC3W مع 4 قنوات ومدخل XLR": 1795521718.768218,
     "FIFINE H3 Gaming Headset": 1796719622.9507418,
@@ -5906,8 +5906,6 @@
     "EasySMX X05 Pro Wireess": 1798812125.279715
   },
   "published_post_keys": [
-    "zedstoreonline:41076",
-    "aniscoupons:36119",
     "zedstoreonline:41077",
     "aniscoupons:36120",
     "aniscoupons:36121",
@@ -6905,19 +6903,21 @@
     "zedstoreonline:41758",
     "lodydeals:47447",
     "ecksdeal:6302",
-    "aniscoupons:36958"
+    "aniscoupons:36958",
+    "lodydeals:47449",
+    "zedstoreonline:41760"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798812149.8373432,
+  "last_run_time": 1798812316.7013018,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6302,
       "last_check_time": 1798812138.5592635
     },
     "lodydeals": {
-      "last_message_id": 47448,
-      "last_check_time": 1798812128.3640335
+      "last_message_id": 47449,
+      "last_check_time": 1798812306.4316006
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6936,8 +6936,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41759,
-      "last_check_time": 1798812144.1001337
+      "last_message_id": 41760,
+      "last_check_time": 1798812318.809147
     },
     "aniscoupons": {
       "last_message_id": 36958,
@@ -7290,7 +7290,7 @@
     "1005012644570693": 558.0,
     "1005003949106838": 116.4,
     "1005012436082838": 123.6,
-    "1005010716206374": 308.39,
+    "1005010716206374": 290.6,
     "1005012864273120": 154.0,
     "1005006967218963": 17.3,
     "1005012675968319": 30.0,
@@ -7981,7 +7981,7 @@
     "1005013497276463": 3.2,
     "1005013709920135": 5.73,
     "1005013800150572": 3.46,
-    "1005011566512526": 287.9,
+    "1005011566512526": 287.91,
     "1005006660235540": 69.2,
     "1005012964522343": 6.7,
     "1005006863838663": 5.8,
@@ -52423,6 +52423,26 @@
       "price": 41.22,
       "timestamp": 1798812149.8373432,
       "status": "ACTIVE"
+    },
+    "lodydeals:47449": {
+      "channel_msg_id": 5498,
+      "product_id": "1005011566512526",
+      "title": "Realme P4 Power 8/256GB",
+      "channel": "lodydeals",
+      "source_msg_id": 47449,
+      "price": 287.91,
+      "timestamp": 1798812304.3239858,
+      "status": "ACTIVE"
+    },
+    "zedstoreonline:41760": {
+      "channel_msg_id": 5499,
+      "product_id": "1005010716206374",
+      "title": "POCO Pad X1 8/512",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41760,
+      "price": 290.6,
+      "timestamp": 1798812316.7013018,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -52431,17 +52451,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798812155.3947735,
+    "last_deal_post_time": 1798812321.2781792,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798812162.0085328,
+    "last_sweep_time": 1798812326.780908,
     "last_sweep_times": {
-      "algeria": 1798812155.3098629,
-      "france": 1798812162.0085328
+      "algeria": 1798812321.223292,
+      "france": 1798812326.780908
     },
     "last_deal_post_times": {
-      "algeria": 1798812155.3947735
+      "algeria": 1798812321.2781792
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -52885,7 +52905,7 @@
     "1005009118633225": "lodydeals",
     "1005003949106838": "bnddeals",
     "1005012436082838": "lodydeals",
-    "1005010716206374": "aniscoupons",
+    "1005010716206374": "zedstoreonline",
     "1005012864273120": "zedstoreonline",
     "1005006967218963": "zedstoreonline",
     "1005012675968319": "aniscoupons",
@@ -53677,7 +53697,7 @@
     "1005013800150572": "lodydeals",
     "COUPONBULLETIN_lodydeals_47408": "lodydeals",
     "TAJMI3AT_lodydeals_47413": "lodydeals",
-    "1005011566512526": "aniscoupons",
+    "1005011566512526": "lodydeals",
     "1005006660235540": "aniscoupons",
     "TAJMI3AT_lodydeals_47416": "lodydeals",
     "1005012964522343": "bnddeals",
@@ -54662,7 +54682,7 @@
     "SoundPEATS C30 Hybrid ANC -52dB": "lodydeals",
     "Somnambulist SSD 120GB": "lodydeals",
     "Lexar ARES PRO NVMe SSD PCle5.0x4 M.2 1TB": "zedstoreonline",
-    "Realme P4 Power 8/256GB": "aniscoupons",
+    "Realme P4 Power 8/256GB": "lodydeals",
     "ASROCK X570M PRO4 MOTHERBOARD": "aniscoupons",
     "EASYSMX X05 PRO Controller": "aniscoupons",
     "ONEPLUS 16 12/256GB": "aniscoupons",
@@ -58324,6 +58344,11 @@
         "channel": "zedstoreonline",
         "ts": 1798795569.032618,
         "price": 287.0
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1798812299.710731,
+        "price": 287.91
       }
     ],
     "1005007805497968": [
@@ -58796,6 +58821,13 @@
         "channel": "aniscoupons",
         "ts": 1798812146.9028714,
         "price": 41.22
+      }
+    ],
+    "1005010716206374": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1798812312.581498,
+        "price": 290.6
       }
     ]
   },
