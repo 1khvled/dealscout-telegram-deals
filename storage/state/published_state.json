@@ -6884,16 +6884,16 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41730,
-      "last_check_time": 1798799561.0844097
+      "last_message_id": 41731,
+      "last_check_time": 1798799719.1320703
     },
     "aniscoupons": {
       "last_message_id": 36929,
       "last_check_time": 1798799209.1147492
     },
     "bnddeals": {
-      "last_message_id": 51615,
-      "last_check_time": 1798799572.502188
+      "last_message_id": 51616,
+      "last_check_time": 1798799722.744575
     }
   },
   "published_product_prices": {
@@ -51924,10 +51924,10 @@
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798799588.2044628,
+    "last_sweep_time": 1798799729.4448397,
     "last_sweep_times": {
-      "algeria": 1798799572.555745,
-      "france": 1798799588.2044628
+      "algeria": 1798799722.802012,
+      "france": 1798799729.4448397
     },
     "last_deal_post_times": {
       "algeria": 1798799572.609029
@@ -55668,8 +55668,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:41206",
-    "aniscoupons:36226",
     "zedstoreonline:41209",
     "aniscoupons:36228",
     "zedstoreonline:41210",
@@ -56667,7 +56665,9 @@
     "lodydeals:47417",
     "lodydeals:47422",
     "lodydeals:47424",
-    "zedstoreonline:41730"
+    "zedstoreonline:41730",
+    "zedstoreonline:41731",
+    "bnddeals:51616"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -57409,6 +57409,11 @@
         "channel": "ecksdeal",
         "ts": 1798798259.667543,
         "price": 11.97
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1798799718.8529305,
+        "price": 7.5
       }
     ],
     "1005012726037568": [
@@ -57819,6 +57824,11 @@
         "channel": "lodydeals",
         "ts": 1798799172.7847848,
         "price": 15.93
+      },
+      {
+        "channel": "bnddeals",
+        "ts": 1798799722.538094,
+        "price": 15.8
       }
     ],
     "1005012172859239": [
