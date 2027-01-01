@@ -1368,7 +1368,7 @@
     "1005008144855522": 1791026444.9395418,
     "1005008486721357": 1791026452.368309,
     "1005012871566388": 1791026457.7236943,
-    "1005007027334636": 1798808731.130632,
+    "1005007027334636": 1798833207.7131,
     "1005006727600702": 1791027043.7332833,
     "1005009916278058": 1791027049.3509357,
     "1005009719082543": 1791027355.6595695,
@@ -2048,7 +2048,7 @@
     "1005012191587148": 1794568023.9427352,
     "1005012624574517": 1798832475.898224,
     "1005012644923854": 1794577769.242665,
-    "1005005709908265": 1794577943.6825492,
+    "1005005709908265": 1798833218.4157588,
     "1005011887425776": 1794733838.2777092,
     "1005012547730772": 1795017869.777643,
     "1005012840419521": 1794591008.1982286,
@@ -5275,7 +5275,7 @@
     "HOCO E201 ENC Calling": 1794568023.9427352,
     "MAONO Wave T1 Plus Dual": 1798832475.898224,
     "Luxury Quartz Watch": 1794577769.242665,
-    "Maono Gamerwave DGM20S": 1794577943.6825492,
+    "Maono Gamerwave DGM20S": 1798833218.4157588,
     "CUSU SSD CV3500 M2 1TB": 1795863056.4042194,
     "S80 Flash Drive USB 3.2 Type-A 128GB": 1794649534.468107,
     "ATK VXE Dragonfly V3 PRO": 1794733838.2777092,
@@ -5374,7 +5374,7 @@
     "تخزين CUSU K5 SATA Portable USB SSD": 1795022264.1116176,
     "تخزين CUSU C300 Sata SSD": 1795022269.6440833,
     "DOOV R77 4G Touch 3/32GB": 1795023205.68955,
-    "SOMNAMBULIST SSD 120GB": 1795546171.2788475,
+    "SOMNAMBULIST SSD 120GB": 1798833207.7131,
     "Kodak SD Card 128GB": 1795072599.5014904,
     "realme P4 Lite 4/128GB": 1796233633.6116438,
     "12V Cordless Electric Angle Grinder": 1796636649.5007613,
@@ -5972,8 +5972,6 @@
     "تنبيه خاوتي ، كل كوبون تقدر تستعملو ثلث مرات للشراء ✔️🚨": 1798832637.2902467
   },
   "published_post_keys": [
-    "aniscoupons:36152",
-    "zedstoreonline:41125",
     "zedstoreonline:41126",
     "aniscoupons:36153",
     "zedstoreonline:41127",
@@ -6971,19 +6969,21 @@
     "aniscoupons:36992",
     "lodydeals:47476",
     "aniscoupons:36993",
-    "lodydeals:47477"
+    "lodydeals:47477",
+    "lodydeals:47479",
+    "aniscoupons:36994"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798832637.2902467,
+  "last_run_time": 1798833218.4157588,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6321,
       "last_check_time": 1798828872.5792272
     },
     "lodydeals": {
-      "last_message_id": 47478,
-      "last_check_time": 1798832850.7187054
+      "last_message_id": 47479,
+      "last_check_time": 1798833209.8390415
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7006,8 +7006,8 @@
       "last_check_time": 1798829596.525755
     },
     "aniscoupons": {
-      "last_message_id": 36993,
-      "last_check_time": 1798832478.046254
+      "last_message_id": 36994,
+      "last_check_time": 1798833220.5398777
     },
     "bnddeals": {
       "last_message_id": 51639,
@@ -7018,7 +7018,7 @@
     "1005012973772517": 217.8,
     "1005010219205081": 57.2,
     "1005007805638431": 23.02,
-    "1005007027334636": 10.49,
+    "1005007027334636": 31.47,
     "1005009054706827": 24.12,
     "1005007961216287": 20.26,
     "1005008233932899": 294.9,
@@ -7689,7 +7689,7 @@
     "1005012191587148": 6.09,
     "1005012624574517": 30.22,
     "1005012644923854": 0.95,
-    "1005005709908265": 48.5,
+    "1005005709908265": 50.8,
     "1005011887425776": 20.48,
     "1005012547730772": 273.5,
     "1005012840419521": 31.63,
@@ -53078,6 +53078,26 @@
       "price": null,
       "timestamp": 1798832637.2902467,
       "status": "ACTIVE"
+    },
+    "lodydeals:47479": {
+      "channel_msg_id": 5557,
+      "product_id": "1005007027334636",
+      "title": "SOMNAMBULIST SSD 120GB",
+      "channel": "lodydeals",
+      "source_msg_id": 47479,
+      "price": 31.47,
+      "timestamp": 1798833207.7131,
+      "status": "ACTIVE"
+    },
+    "aniscoupons:36994": {
+      "channel_msg_id": 5558,
+      "product_id": "1005005709908265",
+      "title": "Maono Gamerwave DGM20S",
+      "channel": "aniscoupons",
+      "source_msg_id": 36994,
+      "price": 50.8,
+      "timestamp": 1798833218.4157588,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53086,17 +53106,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798832642.5262616,
+    "last_deal_post_time": 1798833222.1355767,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798833014.338902,
+    "last_sweep_time": 1798833234.4518604,
     "last_sweep_times": {
-      "algeria": 1798833006.8053415,
-      "france": 1798833014.338902
+      "algeria": 1798833222.0791135,
+      "france": 1798833234.4518604
     },
     "last_deal_post_times": {
-      "algeria": 1798832642.5262616
+      "algeria": 1798833222.1355767
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -53105,7 +53125,7 @@
   "published_product_channels": {
     "999888104": "test_channel",
     "100500888999777": "lodydeals",
-    "1005007027334636": "aniscoupons",
+    "1005007027334636": "lodydeals",
     "1005009734653254": "lodydeals",
     "1005008333859881": "bnddeals",
     "1005009357018019": "bnddeals",
@@ -58610,6 +58630,11 @@
         "channel": "aniscoupons",
         "ts": 1798808726.334732,
         "price": 10.49
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1798833200.1089716,
+        "price": 31.47
       }
     ],
     "1005011778621042": [
@@ -59994,6 +60019,13 @@
         "channel": "aniscoupons",
         "ts": 1798832469.681828,
         "price": 30.22
+      }
+    ],
+    "1005005709908265": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798833214.6182036,
+        "price": 50.8
       }
     ]
   },
