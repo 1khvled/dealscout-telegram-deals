@@ -1877,7 +1877,7 @@
     "1005008366962319": 1797867134.3538852,
     "1005005058037424": 1793779907.9964287,
     "1005012946895000": 1793793714.105913,
-    "1005012150344482": 1798799178.3430011,
+    "1005012150344482": 1798807639.5776544,
     "1005006972551834": 1793793774.6743867,
     "1005010169268165": 1795880491.1723037,
     "1005010702038861": 1794935200.9462438,
@@ -1940,7 +1940,7 @@
     "1005012048332402": 1794136369.073103,
     "1005011665465731": 1796294837.6587865,
     "1005012377459743": 1795184432.291171,
-    "1005009460475870": 1798653376.4386854,
+    "1005009460475870": 1798807628.3142028,
     "1005009649079564": 1794145536.5317988,
     "1005007038022940": 1794146648.256951,
     "1005007981362777": 1794146655.1062205,
@@ -4982,7 +4982,7 @@
     "HONOR PAD X8A 4/64GB": 1793908989.4952903,
     "Magcubic HY300 Pro Projector": 1795290161.6076646,
     "CUSU SSD SATA3": 1793913777.3174822,
-    "Haylou Solar NEO 2 Amoled": 1796768949.1545691,
+    "Haylou Solar NEO 2 Amoled": 1798807639.5776544,
     "HAYLOU S30 Wireless Bluetooth 5.4 Headphones": 1794313321.761044,
     "HAYLOU Solar Ultra GPS": 1796639887.2993274,
     "NOTHING Watch 3 Pro": 1798802418.190831,
@@ -5078,7 +5078,7 @@
     "OnePlus Turbo 6V": 1795007178.5557232,
     "DJI Mic Mini2  2TX 1RX": 1794216974.0881407,
     "Magcubic HY350Max 900 ANSI": 1794164675.8426867,
-    "Warvank X8 Wireless Gaming": 1794164680.2575803,
+    "Warvank X8 Wireless Gaming": 1798807628.3142028,
     "GameSir X5 Lite Mobile Controller": 1794164684.9082866,
     "Machenike G7 56g RGB": 1796292866.8181195,
     "ضف 4 قطع ثم أدفع": 1794165031.7231321,
@@ -5874,8 +5874,6 @@
     "X8 Brushless Turbo Jet Fan": 1798807446.3188512
   },
   "published_post_keys": [
-    "zedstoreonline:41056",
-    "aniscoupons:36099",
     "zedstoreonline:41057",
     "aniscoupons:36100",
     "zedstoreonline:41059",
@@ -6873,19 +6871,21 @@
     "aniscoupons:36941",
     "zedstoreonline:41739",
     "aniscoupons:36943",
-    "lodydeals:47436"
+    "lodydeals:47436",
+    "lodydeals:47437",
+    "zedstoreonline:41741"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798807446.3188512,
+  "last_run_time": 1798807639.5776544,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6300,
       "last_check_time": 1798800604.8227892
     },
     "lodydeals": {
-      "last_message_id": 47436,
-      "last_check_time": 1798807448.4636278
+      "last_message_id": 47437,
+      "last_check_time": 1798807630.4812973
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6904,8 +6904,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41740,
-      "last_check_time": 1798807456.9185593
+      "last_message_id": 41741,
+      "last_check_time": 1798807641.81978
     },
     "aniscoupons": {
       "last_message_id": 36943,
@@ -7150,7 +7150,7 @@
     "1005012751475098": 2.28,
     "1005012545304504": 123.1,
     "1005012826843176": 60.1,
-    "1005012150344482": 15.93,
+    "1005012150344482": 15.9,
     "1005006678195057": 32.62,
     "1005012398164621": 318.0,
     "1005013400815566": 12.4,
@@ -7508,7 +7508,7 @@
     "1005012048332402": 193.1,
     "1005011665465731": 3.2,
     "1005012377459743": 313.59,
-    "1005009460475870": 5.4,
+    "1005009460475870": 4.3,
     "1005009649079564": 19.4,
     "1005007038022940": 5.49,
     "1005007981362777": 5.69,
@@ -52134,6 +52134,26 @@
       "price": 8.3,
       "timestamp": 1798807446.3188512,
       "status": "ACTIVE"
+    },
+    "lodydeals:47437": {
+      "channel_msg_id": 5473,
+      "product_id": "1005009460475870",
+      "title": "Warvank X8 Wireless Gaming",
+      "channel": "lodydeals",
+      "source_msg_id": 47437,
+      "price": 4.3,
+      "timestamp": 1798807628.3142028,
+      "status": "ACTIVE"
+    },
+    "zedstoreonline:41741": {
+      "channel_msg_id": 5474,
+      "product_id": "1005012150344482",
+      "title": "Haylou Solar NEO 2 Amoled",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41741,
+      "price": 15.9,
+      "timestamp": 1798807639.5776544,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -52142,17 +52162,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798807460.7098243,
+    "last_deal_post_time": 1798807646.2787595,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798807472.749287,
+    "last_sweep_time": 1798807651.8709424,
     "last_sweep_times": {
-      "algeria": 1798807460.64448,
-      "france": 1798807472.749287
+      "algeria": 1798807646.2014353,
+      "france": 1798807651.8709424
     },
     "last_deal_post_times": {
-      "algeria": 1798807460.7098243
+      "algeria": 1798807646.2787595
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -52466,7 +52486,7 @@
     "9998886463": "test_channel",
     "1005012826843176": "zedstoreonline",
     "1005006678195057": "couponsglobal",
-    "1005012150344482": "lodydeals",
+    "1005012150344482": "zedstoreonline",
     "1005012545304504": "lodydeals",
     "1005010385663278": "aniscoupons",
     "1005012398164621": "zedstoreonline",
@@ -52861,7 +52881,7 @@
     "1005012048332402": "aniscoupons",
     "1005011665465731": "lodydeals",
     "1005012377459743": "aniscoupons",
-    "1005009460475870": "aniscoupons",
+    "1005009460475870": "lodydeals",
     "1005009649079564": "zedstoreonline",
     "1005007038022940": "lodydeals",
     "1005007981362777": "lodydeals",
@@ -58131,6 +58151,11 @@
         "channel": "aniscoupons",
         "ts": 1798801686.511495,
         "price": 15.93
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1798807634.9953556,
+        "price": 15.9
       }
     ],
     "1005012172859239": [
@@ -58292,6 +58317,13 @@
         "ts": 1798803483.5052342,
         "price": 22.5
       }
+    ],
+    "1005009460475870": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798807624.1032736,
+        "price": 4.3
+      }
     ]
   },
   "hot_repost_timestamps": {
@@ -58323,7 +58355,8 @@
     "1005013574390301": 1798293184.366924,
     "1005013709920135": 1798754166.5815978,
     "1005013717148086": 1798797009.2929447,
-    "1005009560287420": 1798802418.2576797
+    "1005009560287420": 1798802418.2576797,
+    "1005012150344482": 1798807639.6545446
   },
   "published_tajmi3at": [
     {
