@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 472,
-      "published": 431,
+      "seen": 473,
+      "published": 432,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1322,
-      "published": 1219,
+      "seen": 1323,
+      "published": 1220,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,13 +91,6 @@
     }
   },
   "product_prices": {
-    "1005009278862695": [
-      35.55,
-      32.9,
-      32.9,
-      31.17,
-      31.0
-    ],
     "1005013005786079": [
       18.2,
       18.29,
@@ -2395,26 +2388,21 @@
     ],
     "1005001849536579": [
       18.58
+    ],
+    "1005009384226562": [
+      25.71
     ]
   },
   "counters": {
-    "scored": 3342,
-    "verdict_publish": 3235,
+    "scored": 3343,
+    "verdict_publish": 3236,
     "verdict_hold": 106,
     "verdict_skip": 1,
-    "published": 2912,
+    "published": 2913,
     "skipped": 0
   },
-  "score_sum": 247852.51,
+  "score_sum": 247928.54,
   "recent_decisions": [
-    {
-      "ts": 1798058487,
-      "channel": "lodydeals",
-      "category": "home",
-      "product_id": "1005012150344482",
-      "score": 79.81,
-      "verdict": "publish"
-    },
     {
       "ts": 1798058500,
       "channel": "lodydeals",
@@ -4006,7 +3994,15 @@
       "product_id": "1005006495503659",
       "score": 80.55,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798832300,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005009384226562",
+      "score": 76.03,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798831949.4343274
+  "updated_at": 1798832309.7688458
 }
