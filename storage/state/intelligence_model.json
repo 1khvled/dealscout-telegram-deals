@@ -22,14 +22,14 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 443,
-      "published": 402,
+      "seen": 445,
+      "published": 404,
       "skipped": 0,
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 945,
-      "published": 747,
+      "seen": 946,
+      "published": 748,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -40,22 +40,22 @@
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1540,
-      "published": 1414,
+      "seen": 1541,
+      "published": 1415,
       "skipped": 0,
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 128,
-      "published": 125,
+      "seen": 129,
+      "published": 126,
       "skipped": 0,
       "ewma": 0.9994
     }
   },
   "category_stats": {
     "other": {
-      "seen": 1278,
-      "published": 1175,
+      "seen": 1281,
+      "published": 1178,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -72,14 +72,14 @@
       "ewma": 0.9994
     },
     "home": {
-      "seen": 192,
-      "published": 184,
+      "seen": 193,
+      "published": 185,
       "skipped": 0,
       "ewma": 0.9994
     },
     "accessories": {
-      "seen": 134,
-      "published": 119,
+      "seen": 135,
+      "published": 120,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,28 +91,6 @@
     }
   },
   "product_prices": {
-    "1005010788149535": [
-      364.9,
-      364.9,
-      364.9,
-      364.9,
-      364.9,
-      356.59,
-      358.0,
-      358.0,
-      358.0
-    ],
-    "1005010498953493": [
-      51.15,
-      51.15,
-      51.15,
-      51.15,
-      51.15,
-      51.11,
-      51.15,
-      51.15,
-      51.1
-    ],
     "1005006782790827": [
       47.5,
       47.5,
@@ -1071,7 +1049,8 @@
       20.3,
       20.3,
       20.32,
-      19.9
+      19.9,
+      18.84
     ],
     "1005006648408257": [
       39.8
@@ -1618,7 +1597,8 @@
       8.9,
       8.91,
       9.0,
-      9.9
+      9.9,
+      8.0
     ],
     "1005006408136075": [
       9.9,
@@ -2083,7 +2063,8 @@
     ],
     "1005012150344482": [
       18.1,
-      20.4
+      20.4,
+      15.93
     ],
     "1005013019709835": [
       6.5
@@ -2421,58 +2402,24 @@
     ],
     "1005012374550298": [
       14.0
+    ],
+    "1005013791851247": [
+      14.53
+    ],
+    "1005012959738411": [
+      66.2
     ]
   },
   "counters": {
-    "scored": 3238,
-    "verdict_publish": 3135,
+    "scored": 3243,
+    "verdict_publish": 3140,
     "verdict_hold": 102,
     "verdict_skip": 1,
-    "published": 2808,
+    "published": 2813,
     "skipped": 0
   },
-  "score_sum": 240011.77,
+  "score_sum": 240419.68,
   "recent_decisions": [
-    {
-      "ts": 1797323526,
-      "channel": "aniscoupons",
-      "category": "home",
-      "product_id": "1005007916078341",
-      "score": 76.56,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797324072,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005013319158763",
-      "score": 82.72,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797324788,
-      "channel": "aniscoupons",
-      "category": "phones",
-      "product_id": "1005013784262460",
-      "score": 81.81,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797325701,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005009622556283",
-      "score": 83.78,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797353061,
-      "channel": "zedstoreonline",
-      "category": "phones",
-      "product_id": "1005005875379717",
-      "score": 79.02,
-      "verdict": "publish"
-    },
     {
       "ts": 1797355573,
       "channel": "aniscoupons",
@@ -4032,7 +3979,47 @@
       "product_id": "1005011824838108",
       "score": 85.45,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798799166,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005013791851247",
+      "score": 76.5,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798799172,
+      "channel": "lodydeals",
+      "category": "home",
+      "product_id": "1005012150344482",
+      "score": 83.83,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798799183,
+      "channel": "ecksdeal",
+      "category": "accessories",
+      "product_id": "1005012172859239",
+      "score": 80.42,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798799193,
+      "channel": "zedstoreonline",
+      "category": "other",
+      "product_id": "1005010653559191",
+      "score": 81.6,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798799201,
+      "channel": "aniscoupons",
+      "category": "other",
+      "product_id": "1005012959738411",
+      "score": 85.56,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798798634.1934676
+  "updated_at": 1798799207.0803666
 }
