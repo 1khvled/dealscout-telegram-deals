@@ -2173,7 +2173,7 @@
     "1005012383444183": 1796228769.5945601,
     "1005013519635614": 1795546736.9831076,
     "33061115247": 1795547454.3449724,
-    "1005012374298987": 1797151822.63263,
+    "1005012374298987": 1798797908.6092849,
     "1005013583987856": 1797359731.802228,
     "1005013621783525": 1797066311.8429258,
     "1005010637751071": 1796644395.061923,
@@ -5410,7 +5410,7 @@
     "Digital weight scale": 1798313719.2352452,
     "Lefon F35 Wireless Mouse Vertical": 1795547454.3449724,
     "SoundPEATS Space Hybrid ANC": 1795547826.6655538,
-    "Velec Tv Box 4/32GB": 1797151822.63263,
+    "Velec Tv Box 4/32GB": 1798797908.6092849,
     "HONOR Watch X5 Play": 1798793802.531746,
     "HONOR CHOICE Watch 6i": 1798019772.9246607,
     "Godox C01 Kit 2 Microphone Lavalier": 1796644395.061923,
@@ -5846,7 +5846,6 @@
     "Realme SUPERVOOC EU": 1798797743.3412008
   },
   "published_post_keys": [
-    "zedstoreonline:41032",
     "aniscoupons:36074",
     "lodydeals:47065",
     "zedstoreonline:41034",
@@ -6845,11 +6844,12 @@
     "aniscoupons:36920",
     "zedstoreonline:41719",
     "zedstoreonline:41720",
-    "aniscoupons:36923"
+    "aniscoupons:36923",
+    "zedstoreonline:41721"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798797743.3412008,
+  "last_run_time": 1798797908.6092849,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6297,
@@ -6876,8 +6876,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41720,
-      "last_check_time": 1798797737.843981
+      "last_message_id": 41721,
+      "last_check_time": 1798797910.7578237
     },
     "aniscoupons": {
       "last_message_id": 36923,
@@ -7705,7 +7705,7 @@
     "1005012383444183": 22.3,
     "1005013519635614": 273.26,
     "33061115247": 10.09,
-    "1005012374298987": 24.9,
+    "1005012374298987": 22.5,
     "1005013583987856": 19.2,
     "1005013621783525": 23.69,
     "1005010637751071": 25.9,
@@ -51772,6 +51772,16 @@
       "price": 7.51,
       "timestamp": 1798797743.3412008,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41721": {
+      "channel_msg_id": 5439,
+      "product_id": "1005012374298987",
+      "title": "Velec Tv Box 4/32GB",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41721,
+      "price": 22.5,
+      "timestamp": 1798797908.6092849,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51780,17 +51790,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798797746.954192,
+    "last_deal_post_time": 1798797913.6283822,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798797752.6708324,
+    "last_sweep_time": 1798797919.249515,
     "last_sweep_times": {
-      "algeria": 1798797746.901425,
-      "france": 1798797752.6708324
+      "algeria": 1798797913.514191,
+      "france": 1798797919.249515
     },
     "last_deal_post_times": {
-      "algeria": 1798797746.954192
+      "algeria": 1798797913.6283822
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -57615,6 +57625,13 @@
         "channel": "aniscoupons",
         "ts": 1798797740.038781,
         "price": 7.51
+      }
+    ],
+    "1005012374298987": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1798797902.7869046,
+        "price": 22.5
       }
     ]
   },
