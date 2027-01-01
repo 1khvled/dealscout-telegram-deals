@@ -2256,7 +2256,7 @@
     "TAJMI3AT_lodydeals_46985": 1795814491.8646457,
     "1005005429986681": 1795815415.2610617,
     "1005013516945692": 1796225537.2065752,
-    "1005007792189142": 1795818897.6959238,
+    "1005007792189142": 1798823658.0907357,
     "1005010572861466": 1795819829.0642247,
     "1005011568295224": 1795820013.4851985,
     "1005012181403436": 1795862509.0719414,
@@ -5558,7 +5558,7 @@
     "Kingston USB Pen Drive": 1795815415.2610617,
     "OnePlus Ace7 12/256GB": 1796120960.6279554,
     "OnePlus ACE 6 12/256": 1795817442.1410594,
-    "VA VA VOOM Sports Watch": 1795818897.6959238,
+    "VA VA VOOM Sports Watch": 1798823658.0907357,
     "HTMCK Smart TV Box 8/128GB": 1795819829.0642247,
     "Tanix TX1 Mini 2/16GB": 1795820013.4851985,
     "Honor Win Turbo 12/256": 1795947307.7182465,
@@ -5950,7 +5950,6 @@
     "HONOR CHOICE Watch 2 Pro GPS": 1798821497.690232
   },
   "published_post_keys": [
-    "zedstoreonline:41104",
     "zedstoreonline:41105",
     "aniscoupons:36142",
     "zedstoreonline:41106",
@@ -6949,11 +6948,12 @@
     "zedstoreonline:41775",
     "zedstoreonline:41776",
     "zedstoreonline:41777",
-    "zedstoreonline:41778"
+    "zedstoreonline:41778",
+    "zedstoreonline:41780"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798822210.4015753,
+  "last_run_time": 1798823658.0907357,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6318,
@@ -6980,8 +6980,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41779,
-      "last_check_time": 1798822386.021125
+      "last_message_id": 41780,
+      "last_check_time": 1798823660.2650194
     },
     "aniscoupons": {
       "last_message_id": 36983,
@@ -7844,7 +7844,7 @@
     "1005011755232439": 14.7,
     "1005005429986681": 7.15,
     "1005013516945692": 487.71,
-    "1005007792189142": 5.2,
+    "1005007792189142": 4.4,
     "1005010572861466": 19.9,
     "1005011568295224": 16.1,
     "1005012181403436": 100.0,
@@ -52833,6 +52833,16 @@
       "price": 74.3,
       "timestamp": 1798822210.4015753,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41780": {
+      "channel_msg_id": 5535,
+      "product_id": "1005007792189142",
+      "title": "VA VA VOOM Sports Watch",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41780,
+      "price": 4.4,
+      "timestamp": 1798823658.0907357,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -52841,17 +52851,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798822220.3588514,
+    "last_deal_post_time": 1798823664.2345493,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798823471.4759817,
+    "last_sweep_time": 1798823671.157035,
     "last_sweep_times": {
-      "algeria": 1798823466.279755,
-      "france": 1798823471.4759817
+      "algeria": 1798823664.1537464,
+      "france": 1798823671.157035
     },
     "last_deal_post_times": {
-      "algeria": 1798822220.3588514
+      "algeria": 1798823664.2345493
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -59583,6 +59593,13 @@
         "channel": "aniscoupons",
         "ts": 1798822579.0318782,
         "price": 3.3
+      }
+    ],
+    "1005007792189142": [
+      {
+        "channel": "zedstoreonline",
+        "ts": 1798823650.5468886,
+        "price": 4.4
       }
     ]
   },
