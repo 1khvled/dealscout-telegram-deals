@@ -34,14 +34,14 @@
       "ewma": 0.9994
     },
     "bnddeals": {
-      "seen": 187,
-      "published": 125,
+      "seen": 188,
+      "published": 126,
       "skipped": 0,
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1550,
-      "published": 1424,
+      "seen": 1551,
+      "published": 1425,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1294,
-      "published": 1191,
+      "seen": 1296,
+      "published": 1193,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1028,7 +1028,8 @@
     "1005012741634118": [
       21.5,
       19.5,
-      19.81
+      19.81,
+      21.15
     ],
     "1005013266074956": [
       888.0
@@ -1868,7 +1869,8 @@
       28.85
     ],
     "1005009806856302": [
-      19.0
+      19.0,
+      16.3
     ],
     "1005009820293282": [
       44.6
@@ -2405,31 +2407,15 @@
     ]
   },
   "counters": {
-    "scored": 3272,
-    "verdict_publish": 3168,
+    "scored": 3274,
+    "verdict_publish": 3170,
     "verdict_hold": 103,
     "verdict_skip": 1,
-    "published": 2842,
+    "published": 2844,
     "skipped": 0
   },
-  "score_sum": 242661.49,
+  "score_sum": 242825.8,
   "recent_decisions": [
-    {
-      "ts": 1797547999,
-      "channel": "bnddeals",
-      "category": "other",
-      "product_id": "1005013482874428",
-      "score": 70.05,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797586882,
-      "channel": "zedstoreonline",
-      "category": "home",
-      "product_id": "1005013685013601",
-      "score": 64.68,
-      "verdict": "publish"
-    },
     {
       "ts": 1797599115,
       "channel": "aniscoupons",
@@ -4013,7 +3999,23 @@
       "product_id": "1005006471222041",
       "score": 75.02,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798810523,
+      "channel": "aniscoupons",
+      "category": "other",
+      "product_id": "1005012741634118",
+      "score": 80.24,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798810533,
+      "channel": "bnddeals",
+      "category": "other",
+      "product_id": "1005009806856302",
+      "score": 84.07,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798810333.1345758
+  "updated_at": 1798810540.760882
 }
