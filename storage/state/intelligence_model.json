@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 471,
-      "published": 430,
+      "seen": 472,
+      "published": 431,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -34,8 +34,8 @@
       "ewma": 0.9994
     },
     "bnddeals": {
-      "seen": 193,
-      "published": 131,
+      "seen": 194,
+      "published": 132,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 954,
-      "published": 724,
+      "seen": 955,
+      "published": 725,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -78,8 +78,8 @@
       "ewma": 0.9994
     },
     "accessories": {
-      "seen": 141,
-      "published": 126,
+      "seen": 142,
+      "published": 127,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -878,7 +878,8 @@
     "1005012927159948": [
       188.71,
       188.71,
-      188.71
+      188.71,
+      202.91
     ],
     "1005012971094543": [
       199.98,
@@ -1787,7 +1788,8 @@
     "1005003413514494": [
       21.3,
       20.57,
-      15.92
+      15.92,
+      15.9
     ],
     "1005008908985423": [
       22.3,
@@ -2395,31 +2397,15 @@
     ]
   },
   "counters": {
-    "scored": 3339,
-    "verdict_publish": 3232,
+    "scored": 3341,
+    "verdict_publish": 3234,
     "verdict_hold": 106,
     "verdict_skip": 1,
-    "published": 2909,
+    "published": 2911,
     "skipped": 0
   },
-  "score_sum": 247630.92,
+  "score_sum": 247771.96,
   "recent_decisions": [
-    {
-      "ts": 1798054164,
-      "channel": "aniscoupons",
-      "category": "pc",
-      "product_id": "1005013717148086",
-      "score": 76.79,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1798057931,
-      "channel": "lodydeals",
-      "category": "audio",
-      "product_id": "1005010360796223",
-      "score": 79.35,
-      "verdict": "publish"
-    },
     {
       "ts": 1798058291,
       "channel": "lodydeals",
@@ -4003,7 +3989,23 @@
       "product_id": "1005001849536579",
       "score": 86.37,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798831563,
+      "channel": "lodydeals",
+      "category": "phones",
+      "product_id": "1005012927159948",
+      "score": 70.73,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798831575,
+      "channel": "bnddeals",
+      "category": "accessories",
+      "product_id": "1005003413514494",
+      "score": 70.31,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798831398.9710858
+  "updated_at": 1798831581.3106074
 }
