@@ -2146,7 +2146,7 @@
     "1005013572353302": 1796725930.4655015,
     "1005012172081619": 1796209868.3835084,
     "1005007869625249": 1795794071.5091987,
-    "1005013572273568": 1797015380.1840813,
+    "1005013572273568": 1798790891.3163066,
     "COUPONBULLETIN_lodydeals_46823": 1795474088.8029113,
     "1005006444231276": 1795501553.790957,
     "1005012841531067": 1795521179.58605,
@@ -5781,7 +5781,7 @@
     "Outdoor Inflatable Mat": 1798116976.374588,
     "ADATA XPG 8GB×2 3200MHZ": 1798283834.4440415,
     "Toocki 30W USB C+A": 1798285991.0162954,
-    "ADATA XPG 8Gx2 3200Mhz DDR4": 1798293184.3229504,
+    "ADATA XPG 8Gx2 3200Mhz DDR4": 1798790891.3163066,
     "CUSU USB 3.2 FLASH DRIVE 128GB": 1798478602.121433,
     "Baseus 100W USB A To USB C": 1798479315.236137,
     "📢 جدول تخفيضات شهر جانفي": 1798488674.7734973,
@@ -5801,7 +5801,6 @@
     "1300Mbps WiFi USB Adapter": 1798790703.2086053
   },
   "published_post_keys": [
-    "aniscoupons:36043",
     "lodydeals:47053",
     "zedstoreonline:41002",
     "ecksdeal:6183",
@@ -6800,19 +6799,20 @@
     "lodydeals:47405",
     "lodydeals:47407",
     "lodydeals:47408",
-    "lodydeals:47406"
+    "lodydeals:47406",
+    "lodydeals:47409"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798201923.9568963,
-  "last_run_time": 1798790703.2086053,
+  "last_run_time": 1798790891.3163066,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6293,
       "last_check_time": 1798790707.283866
     },
     "lodydeals": {
-      "last_message_id": 47408,
-      "last_check_time": 1798790703.2086053
+      "last_message_id": 47409,
+      "last_check_time": 1798790893.4937534
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -6839,8 +6839,8 @@
       "last_check_time": 1798790535.3065877
     },
     "bnddeals": {
-      "last_message_id": 51591,
-      "last_check_time": 1798745708.9488635
+      "last_message_id": 51592,
+      "last_check_time": 1798790899.6695383
     }
   },
   "published_product_prices": {
@@ -7641,7 +7641,7 @@
     "1005013572353302": 12.0,
     "1005012172081619": 22.49,
     "1005007869625249": 82.7,
-    "1005013572273568": 80.23,
+    "1005013572273568": 66.83,
     "1005006444231276": 6.8,
     "1005012841531067": 171.97,
     "1005012927159948": 188.71,
@@ -51254,6 +51254,16 @@
       "price": 3.2,
       "timestamp": 1798790703.2086053,
       "status": "ACTIVE"
+    },
+    "lodydeals:47409": {
+      "channel_msg_id": 5392,
+      "product_id": "1005013572273568",
+      "title": "ADATA XPG 8Gx2 3200Mhz DDR4",
+      "channel": "lodydeals",
+      "source_msg_id": 47409,
+      "price": 66.83,
+      "timestamp": 1798790891.3163066,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -51262,17 +51272,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798790711.0020576,
+    "last_deal_post_time": 1798790899.79417,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798790717.085964,
+    "last_sweep_time": 1798790906.7723458,
     "last_sweep_times": {
-      "algeria": 1798790710.9432302,
-      "france": 1798790717.085964
+      "algeria": 1798790899.7323692,
+      "france": 1798790906.7723458
     },
     "last_deal_post_times": {
-      "algeria": 1798790711.0020576
+      "algeria": 1798790899.79417
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -54984,7 +54994,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:41152",
     "zedstoreonline:41156",
     "zedstoreonline:41157",
     "zedstoreonline:41158",
@@ -55983,7 +55992,8 @@
     "zedstoreonline:41690",
     "zedstoreonline:41691",
     "aniscoupons:36888",
-    "ecksdeal:6293"
+    "ecksdeal:6293",
+    "bnddeals:51592"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -56659,6 +56669,13 @@
         "channel": "lodydeals",
         "ts": 1798790698.7760227,
         "price": 3.2
+      }
+    ],
+    "1005013572273568": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798790886.70549,
+        "price": 66.83
       }
     ]
   },
@@ -57481,6 +57498,7 @@
     "lodydeals:47405": "d41d8cd98f00",
     "lodydeals:47406": "d41d8cd98f00",
     "lodydeals:47407": "d41d8cd98f00",
-    "ecksdeal:6290": "c3d667fe32f0"
+    "ecksdeal:6290": "c3d667fe32f0",
+    "bnddeals:51592": "63d5bdd2ee28"
   }
 }
