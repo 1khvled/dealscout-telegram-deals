@@ -1342,7 +1342,7 @@
     "1005008901941749": 1796030412.7782784,
     "1005010178295650": 1793743848.9735239,
     "1005006861002512": 1791151259.5667012,
-    "1005012285327063": 1798793781.4553316,
+    "1005012285327063": 1798822033.020863,
     "1005006581583862": 1797164584.8204849,
     "1005012816171978": 1792157876.0860639,
     "1005006248571160": 1791012946.4110153,
@@ -4333,7 +4333,7 @@
     "Attack Shark X1": 1790972445.6591878,
     "KUULAA USB C Cable": 1790973051.970508,
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": 1790974856.4783835,
-    "HAYLOU Watch Faro": 1798793781.4553316,
+    "HAYLOU Watch Faro": 1798822033.020863,
     "HAYLOU S30": 1798452502.5455477,
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": 1790976654.120254,
     "VIVO Y600 Pro 8/128GB": 1793656161.7382708,
@@ -5950,7 +5950,6 @@
     "HONOR CHOICE Watch 2 Pro GPS": 1798821497.690232
   },
   "published_post_keys": [
-    "zedstoreonline:41102",
     "aniscoupons:36140",
     "zedstoreonline:41104",
     "zedstoreonline:41105",
@@ -6949,11 +6948,12 @@
     "lodydeals:47463",
     "lodydeals:47464",
     "zedstoreonline:41775",
-    "zedstoreonline:41776"
+    "zedstoreonline:41776",
+    "zedstoreonline:41777"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798821497.690232,
+  "last_run_time": 1798822033.020863,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6318,
@@ -6980,8 +6980,8 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41776,
-      "last_check_time": 1798821499.866782
+      "last_message_id": 41777,
+      "last_check_time": 1798822035.1412182
     },
     "aniscoupons": {
       "last_message_id": 36979,
@@ -52813,6 +52813,16 @@
       "price": 36.4,
       "timestamp": 1798821497.690232,
       "status": "ACTIVE"
+    },
+    "zedstoreonline:41777": {
+      "channel_msg_id": 5533,
+      "product_id": "1005012285327063",
+      "title": "HAYLOU Watch Faro",
+      "channel": "zedstoreonline",
+      "source_msg_id": 41777,
+      "price": 12.8,
+      "timestamp": 1798822033.020863,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -52821,17 +52831,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798821504.0998595,
+    "last_deal_post_time": 1798822037.9417155,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798821845.8247685,
+    "last_sweep_time": 1798822043.2440493,
     "last_sweep_times": {
-      "algeria": 1798821840.5418346,
-      "france": 1798821845.8247685
+      "algeria": 1798822037.8884366,
+      "france": 1798822043.2440493
     },
     "last_deal_post_times": {
-      "algeria": 1798821504.0998595
+      "algeria": 1798822037.9417155
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -52922,7 +52932,7 @@
     "1005008901941749": "lodydeals",
     "1005012881256093": "lodydeals",
     "1005006861002512": "lodydeals",
-    "1005012285327063": "aniscoupons",
+    "1005012285327063": "zedstoreonline",
     "1005006581583862": "aniscoupons",
     "1005012816171978": "lodydeals",
     "1005009834132291": "lodydeals",
@@ -54165,7 +54175,7 @@
     "KUULAA USB C Cable": "lodydeals",
     "Honor Watch X5i": "aniscoupons",
     "Wireless WiFi Repeater 300Mbps WiFi Extender Amplifier Booster Router": "bnddeals",
-    "HAYLOU Watch Faro": "aniscoupons",
+    "HAYLOU Watch Faro": "zedstoreonline",
     "HAYLOU S30": "aniscoupons",
     "Lenovo XT88 TWS Wireless Earphones Bluetooth 5.3 Dual MIC Stereo Noise": "aniscoupons",
     "VIVO Y600 Pro 8/128GB": "lodydeals",
@@ -58591,6 +58601,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1798807808.4857497,
+        "price": 12.8
+      },
+      {
+        "channel": "zedstoreonline",
+        "ts": 1798822025.8282757,
         "price": 12.8
       }
     ],
