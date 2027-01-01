@@ -1299,7 +1299,7 @@
     "1005006603602562": 1790941207.5310047,
     "1005010721042860": 1796293572.862658,
     "1005009517247552": 1790941221.8823678,
-    "1005012191191893": 1798814118.5524113,
+    "1005012191191893": 1798841287.5740895,
     "1005012968221708": 1793542591.509991,
     "9998883454": 1790943454.3504107,
     "9998883497": 1790943497.723828,
@@ -5454,7 +5454,7 @@
     "VIVO X300 Ultra 12/256": 1796063837.2071686,
     "Lenovo Legion Y900 11 Tablet CN Version": 1795337128.5106091,
     "WALRAM 2.5  sata 480GB": 1795381363.7169378,
-    "Blackview MEGA 5 8/256GB 4G": 1796221395.3952377,
+    "Blackview MEGA 5 8/256GB 4G": 1798841287.5740895,
     "ViVO X300 Ultra 12/256GB": 1795344836.3762915,
     "JGINYUE B650M PRO V2": 1796131928.1519258,
     "لوووووووووووووووووووز MOTHERBOARD": 1795346646.0617936,
@@ -5984,7 +5984,6 @@
     "Anker Sport X10 Hybrid ANC": 1798838060.1705577
   },
   "published_post_keys": [
-    "aniscoupons:36164",
     "zedstoreonline:41141",
     "zedstoreonline:41142",
     "zedstoreonline:41143",
@@ -6983,19 +6982,20 @@
     "lodydeals:47490",
     "aniscoupons:37003",
     "aniscoupons:37004",
-    "lodydeals:47493"
+    "lodydeals:47493",
+    "lodydeals:47494"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798840950.1815095,
+  "last_run_time": 1798841287.5740895,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6321,
       "last_check_time": 1798828872.5792272
     },
     "lodydeals": {
-      "last_message_id": 47493,
-      "last_check_time": 1798840952.3088555
+      "last_message_id": 47494,
+      "last_check_time": 1798841289.7533233
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7073,7 +7073,7 @@
     "1005006603602562": 181.0,
     "1005010721042860": 362.23,
     "1005009517247552": 236.0,
-    "1005012191191893": 221.5,
+    "1005012191191893": 221.6,
     "1005012968221708": 20.2,
     "1005010111014453": 6.09,
     "1005009828161174": 7.62,
@@ -53271,6 +53271,16 @@
       "price": 116.51,
       "timestamp": 1798840950.1815095,
       "status": "ACTIVE"
+    },
+    "lodydeals:47494": {
+      "channel_msg_id": 5577,
+      "product_id": "1005012191191893",
+      "title": "Blackview MEGA 5 8/256GB 4G",
+      "channel": "lodydeals",
+      "source_msg_id": 47494,
+      "price": 221.6,
+      "timestamp": 1798841287.5740895,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53279,17 +53289,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798840961.2022262,
+    "last_deal_post_time": 1798841296.437049,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798841117.4276192,
+    "last_sweep_time": 1798841302.868206,
     "last_sweep_times": {
-      "algeria": 1798841111.8592396,
-      "france": 1798841117.4276192
+      "algeria": 1798841296.352357,
+      "france": 1798841302.868206
     },
     "last_deal_post_times": {
-      "algeria": 1798840961.2022262
+      "algeria": 1798841296.437049
     }
   },
   "last_coin_reminder_time": 1798622041.023252,
@@ -53313,7 +53323,7 @@
     "1005006603602562": "zedstoreonline",
     "1005010721042860": "lodydeals",
     "1005009517247552": "zedstoreonline",
-    "1005012191191893": "bnddeals",
+    "1005012191191893": "lodydeals",
     "1005012968221708": "ecksdeal",
     "9998883454": "test_channel",
     "9998883497": "test_channel",
@@ -59098,11 +59108,6 @@
     ],
     "1005012374298987": [
       {
-        "channel": "zedstoreonline",
-        "ts": 1798797902.7869046,
-        "price": 22.5
-      },
-      {
         "channel": "lodydeals",
         "ts": 1798811401.91421,
         "price": 22.5
@@ -59611,6 +59616,11 @@
         "channel": "bnddeals",
         "ts": 1798814114.4318686,
         "price": 221.5
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1798841283.6785073,
+        "price": 221.6
       }
     ],
     "1005011742632424": [
