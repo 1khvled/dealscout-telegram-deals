@@ -40,8 +40,8 @@
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1571,
-      "published": 1445,
+      "seen": 1572,
+      "published": 1446,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -66,8 +66,8 @@
       "ewma": 0.9994
     },
     "phones": {
-      "seen": 957,
-      "published": 727,
+      "seen": 958,
+      "published": 728,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -531,7 +531,6 @@
       86.5
     ],
     "1005005905462505": [
-      52.41,
       52.4,
       48.4,
       49.4,
@@ -540,7 +539,8 @@
       52.6,
       51.6,
       54.1,
-      55.4
+      55.4,
+      51.79
     ],
     "1005013354356242": [
       11.8
@@ -2384,23 +2384,15 @@
     ]
   },
   "counters": {
-    "scored": 3348,
-    "verdict_publish": 3240,
+    "scored": 3349,
+    "verdict_publish": 3241,
     "verdict_hold": 107,
     "verdict_skip": 1,
-    "published": 2918,
+    "published": 2919,
     "skipped": 0
   },
-  "score_sum": 248287.91,
+  "score_sum": 248372.42,
   "recent_decisions": [
-    {
-      "ts": 1798059727,
-      "channel": "lodydeals",
-      "category": "audio",
-      "product_id": "1005012478031200",
-      "score": 69.43,
-      "verdict": "publish"
-    },
     {
       "ts": 1798060263,
       "channel": "lodydeals",
@@ -3992,7 +3984,15 @@
       "product_id": "1005007869625249",
       "score": 65.82,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798834290,
+      "channel": "aniscoupons",
+      "category": "phones",
+      "product_id": "1005005905462505",
+      "score": 84.51,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798834095.012457
+  "updated_at": 1798834295.628277
 }
