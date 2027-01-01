@@ -22,26 +22,26 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 446,
-      "published": 405,
+      "seen": 447,
+      "published": 406,
       "skipped": 0,
       "ewma": 0.9994
     },
     "zedstoreonline": {
-      "seen": 947,
-      "published": 749,
+      "seen": 948,
+      "published": 750,
       "skipped": 0,
       "ewma": 0.9994
     },
     "bnddeals": {
-      "seen": 184,
-      "published": 122,
+      "seen": 185,
+      "published": 123,
       "skipped": 0,
       "ewma": 0.9994
     },
     "aniscoupons": {
-      "seen": 1541,
-      "published": 1415,
+      "seen": 1543,
+      "published": 1417,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,14 +54,14 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1283,
-      "published": 1180,
+      "seen": 1285,
+      "published": 1182,
       "skipped": 0,
       "ewma": 0.9994
     },
     "pc": {
-      "seen": 562,
-      "published": 492,
+      "seen": 563,
+      "published": 493,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -72,8 +72,8 @@
       "ewma": 0.9994
     },
     "home": {
-      "seen": 194,
-      "published": 186,
+      "seen": 195,
+      "published": 187,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -84,22 +84,13 @@
       "ewma": 0.9994
     },
     "audio": {
-      "seen": 134,
-      "published": 130,
+      "seen": 135,
+      "published": 131,
       "skipped": 0,
       "ewma": 0.9994
     }
   },
   "product_prices": {
-    "1005006782790827": [
-      47.5,
-      47.5,
-      47.5,
-      47.51,
-      47.5,
-      47.5,
-      47.5
-    ],
     "1005012498496817": [
       196.4
     ],
@@ -131,7 +122,8 @@
       9.68,
       10.6,
       9.6,
-      12.5
+      12.5,
+      9.35
     ],
     "1005006904640542": [
       6.9,
@@ -148,7 +140,8 @@
       18.88,
       18.88,
       18.92,
-      18.92
+      18.92,
+      17.1
     ],
     "1005012479648570": [
       10.4
@@ -187,7 +180,8 @@
       20.2,
       20.0,
       20.21,
-      20.1
+      20.1,
+      18.64
     ],
     "1005008341428946": [
       63.47,
@@ -1568,7 +1562,8 @@
     ],
     "1005010707075064": [
       10.5,
-      10.5
+      10.5,
+      10.0
     ],
     "1005009354854606": [
       9.7
@@ -2411,58 +2406,21 @@
     ],
     "1005012959738411": [
       66.2
+    ],
+    "1005008774483451": [
+      37.8
     ]
   },
   "counters": {
-    "scored": 3246,
-    "verdict_publish": 3143,
+    "scored": 3251,
+    "verdict_publish": 3148,
     "verdict_hold": 102,
     "verdict_skip": 1,
-    "published": 2816,
+    "published": 2821,
     "skipped": 0
   },
-  "score_sum": 240643.77,
+  "score_sum": 241056.39,
   "recent_decisions": [
-    {
-      "ts": 1797359724,
-      "channel": "lodydeals",
-      "category": "phones",
-      "product_id": "1005013583987856",
-      "score": 80.2,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797422893,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005007398627941",
-      "score": 82.8,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797423074,
-      "channel": "aniscoupons",
-      "category": "home",
-      "product_id": "1005012285327063",
-      "score": 82.96,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797423429,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005012172791497",
-      "score": 82.41,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1797423799,
-      "channel": "aniscoupons",
-      "category": "phones",
-      "product_id": "1005013394768852",
-      "score": 83.5,
-      "verdict": "publish"
-    },
     {
       "ts": 1797423974,
       "channel": "aniscoupons",
@@ -4022,7 +3980,47 @@
       "product_id": "1005011748000554",
       "score": 69.5,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798799876,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005007096763939",
+      "score": 78.02,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798799885,
+      "channel": "zedstoreonline",
+      "category": "audio",
+      "product_id": "1005010707075064",
+      "score": 82.95,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798799892,
+      "channel": "aniscoupons",
+      "category": "other",
+      "product_id": "1005010706574985",
+      "score": 85.6,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798799898,
+      "channel": "aniscoupons",
+      "category": "pc",
+      "product_id": "1005011774259648",
+      "score": 83.73,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798799905,
+      "channel": "bnddeals",
+      "category": "home",
+      "product_id": "1005008774483451",
+      "score": 82.32,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798799570.4765708
+  "updated_at": 1798799909.392474
 }
