@@ -1461,6 +1461,120 @@ def update_schedule_config(updates: Dict[str, Any]) -> Dict[str, Any]:
     logger.info(f"Updated schedule config: {merged}")
     return merged
 
+def evaluate_dynamic_pacing(
+    title: str = "",
+    price: Optional[float] = None,
+    has_coupon: bool = False,
+    has_coins: bool = False,
+    is_price_drop: bool = False,
+    is_restock: bool = False,
+    source_channel: str = "",
+    now: Optional[float] = None,
+    active_promo_name: Optional[str] = None,
+) -> Tuple[bool, int, str]:
+    """
+    Dynamic, event-aware deal pacing & quality gate (NO hard daily cap).
+
+    Adapts automatically to the shopping calendar:
+      - Normal day: tighter pacing (12m gap, 3/h comfortable budget, min score 72)
+      - Active promo (Choice Day, Brand Day, Winter/Summer Sale): 7m gap, 6/h budget, min score 60
+      - Mega sale (11.11, Black Friday, Cyber Monday, Anniversary): 3m gap, 14/h budget, min score 45
+
+    When hourly velocity exceeds the tier's comfortable budget, the minimum score
+    escalates smoothly (+10 per extra post, capped at 95) instead of hard-blocking.
+    True bangers (score >= 90, verified price drop, or restock) always pass immediately.
+    """
+    ts_now = now if now is not None else time.time()
+    state = load_persistent_state()
+
+    # 1. Detect event regime from promo_tracker (or explicit override for tests)
+    promo_label = (active_promo_name or "").strip()
+    if active_promo_name is None:
+        try:
+            from app.aliexpress.promos import promo_tracker
+            active = promo_tracker.get_active_promo()
+            if active:
+                promo_label = f"{active.name or ''} {getattr(active, 'name_ar', '') or ''}".strip()
+        except Exception:
+            promo_label = ""
+
+    pl = promo_label.lower()
+    if any(k in pl for k in ("11.11", "11/11", "black friday", "cyber monday", "anniversary", "الجمعة", "العزاب", "الذكرى", "mega")):
+        regime = "mega"
+        hourly_budget, min_gap_sec, base_min_score = 14, 180, 45
+    elif promo_label:
+        regime = "promo"
+        hourly_budget, min_gap_sec, base_min_score = 6, 420, 60
+    else:
+        regime = "normal"
+        hourly_budget, min_gap_sec, base_min_score = 3, 720, 72
+
+    # 2. Compute deterministic deal quality score (0..100+)
+    score = 50
+    if has_coupon:
+        score += 20
+    if has_coins:
+        score += 15
+    if is_price_drop:
+        score += 15
+    if is_restock:
+        score += 15
+    t_low = (title or "").lower()
+    if any(k in t_low for k in (
+        "iphone", "poco", "redmi", "realme", "honor", "oneplus", "xiaomi", "samsung", "pixel",
+        "ryzen", "intel", "gpu", "rtx", "ssd", "nvme", "ddr4", "ddr5", "ram", "tablet", "pad",
+        "monitor", "oled", "amoled", "anc", "mechanical", "gamepad", "hall effect", "watch",
+    )):
+        score += 10
+    if (source_channel or "").lower().lstrip("@") in ("ecksdeal", "bnddeals"):
+        score += 10
+    if price is not None and 0 < price < 4.0 and not has_coupon:
+        score -= 15
+
+    # 3. Express lane: real bangers / price drops / restocks never get held back
+    if score >= 90 or is_price_drop or is_restock:
+        return True, score, f"express:{regime} score={score}"
+
+    # 4. Measure live sliding-window velocity from published product timestamps
+    ts_values = [float(v) for v in state.get("published_product_timestamps", {}).values() if isinstance(v, (int, float))]
+    recent_1h = sum(1 for t in ts_values if (ts_now - t) <= 3600)
+    last_ts = max(ts_values) if ts_values else 0.0
+    gap_sec = (ts_now - last_ts) if last_ts > 0 else 99999.0
+
+    # Elastic score threshold rises smoothly above budget (never a dumb hard cap)
+    overflow = max(0, recent_1h - hourly_budget + 1) if recent_1h >= hourly_budget else 0
+    required_score = min(95, base_min_score + overflow * 10)
+
+    if score < required_score:
+        return False, score, f"pacing:{regime} score={score}<{required_score} (1h={recent_1h}/{hourly_budget})"
+
+    if gap_sec < min_gap_sec and recent_1h >= max(2, hourly_budget // 2):
+        return False, score, f"burst:{regime} gap={int(gap_sec)}s<{min_gap_sec}s (score={score}, 1h={recent_1h})"
+
+    return True, score, f"allow:{regime} score={score}>={required_score} (1h={recent_1h}/{hourly_budget})"
+
+
+def get_pinned_coupon_bulletin_id(promo_key: str) -> Optional[int]:
+    """Returns the message_id of the active pinned coupon bulletin for this sale event, if any."""
+    state = load_persistent_state()
+    entry = (state.get("pinned_coupon_bulletins") or {}).get(promo_key)
+    if isinstance(entry, dict) and entry.get("message_id"):
+        return int(entry["message_id"])
+    return None
+
+
+def record_pinned_coupon_bulletin(promo_key: str, message_id: int) -> None:
+    """Stores the active pinned coupon bulletin message_id so future updates edit in-place."""
+    state = load_persistent_state()
+    m = state.setdefault("pinned_coupon_bulletins", {})
+    m[promo_key] = {"message_id": int(message_id), "updated_at": time.time()}
+    if len(m) > 20:
+        oldest = sorted(m.items(), key=lambda kv: kv[1].get("updated_at", 0))[:-20]
+        for k, _ in oldest:
+            m.pop(k, None)
+    save_persistent_state(state)
+
+
 def is_deal_posting_due(channel: str = "algeria") -> Tuple[bool, str, int]:
     """
     Checks if deal posting is active:
