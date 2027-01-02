@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 490,
-      "published": 447,
+      "seen": 492,
+      "published": 448,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,13 +54,13 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1343,
-      "published": 1238,
+      "seen": 1344,
+      "published": 1239,
       "skipped": 0,
       "ewma": 0.9994
     },
     "pc": {
-      "seen": 581,
+      "seen": 582,
       "published": 511,
       "skipped": 0,
       "ewma": 0.9994
@@ -630,7 +630,8 @@
       212.0,
       212.0,
       212.0,
-      212.0
+      212.0,
+      195.52
     ],
     "1005006460821282": [
       9.7,
@@ -2391,31 +2392,15 @@
     ]
   },
   "counters": {
-    "scored": 3376,
-    "verdict_publish": 3268,
+    "scored": 3378,
+    "verdict_publish": 3270,
     "verdict_hold": 107,
     "verdict_skip": 1,
-    "published": 2944,
+    "published": 2945,
     "skipped": 0
   },
-  "score_sum": 250512.35,
+  "score_sum": 250673.62,
   "recent_decisions": [
-    {
-      "ts": 1798575787,
-      "channel": "lodydeals",
-      "category": "home",
-      "product_id": "1005013849166639",
-      "score": 77.76,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1798575798,
-      "channel": "lodydeals",
-      "category": "home",
-      "product_id": "1005013882974662",
-      "score": 76.83,
-      "verdict": "publish"
-    },
     {
       "ts": 1798575973,
       "channel": "lodydeals",
@@ -3999,7 +3984,23 @@
       "product_id": "1005008908985423",
       "score": 81.02,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798885022,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005009120961416",
+      "score": 81.23,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798885030,
+      "channel": "lodydeals",
+      "category": "pc",
+      "product_id": "1005009110119271",
+      "score": 80.04,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798884488.5193923
+  "updated_at": 1798885030.9554994
 }
