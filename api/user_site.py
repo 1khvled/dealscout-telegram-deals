@@ -4593,6 +4593,10 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
     }
 
     function initTelegramPopupTrigger() {
+      // Never interrupt users on the /tracking utility page
+      if (window.location.pathname.toLowerCase().startsWith('/tracking') || window.location.hash.toLowerCase().includes('tracking')) {
+        return;
+      }
       const dismissedUntil = getStoredItem('dealscout_tg_popup_dismissed_until');
       if (dismissedUntil && Date.now() < parseInt(dismissedUntil, 10)) {
         return; // Respect user choice
@@ -6656,21 +6660,34 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
           const statusBadge = document.getElementById('tracking-status-badge');
           if (statusBadge && statusText) {
             const stageTexts = {
-              'delivered': isFr ? 'Prêt au bureau de poste / Livré 🎉' : 'جاهز للاستلام ببريد بلديتك 🎉',
+              'delivered': isFr ? 'Prêt au bureau de poste / Livré' : 'جاهز للاستلام ببريد بلديتك',
               'customs': isFr ? 'En cours de dédouanement' : 'في المعالجة والرقابة الجمركية',
               'in_destination_country': isFr ? 'Arrivé en Algérie (CTN Alger) 🇩🇿' : 'وصل للجزائر (مركز الفرز CTN) 🇩🇿',
               'in_flight': isFr ? 'En transit aérien international ✈️' : 'في رحلة الشحن الجوي الدولي ✈️',
               'in_transit': isFr ? "En cours d'acheminement" : 'في مسار الشحن الدولي',
-              'registered_awaiting_scan': isFr ? 'Numéro généré — En attente du premier scan' : 'مسجل حديثاً — بانتظار أول فحص فيزيائي ⏳'
+              'registered_awaiting_scan': isFr ? 'Aucun scan en direct — vérifier via portails' : 'بانتظار بيانات التتبع المباشرة'
             };
             statusText.textContent = stageTexts[data.status_stage] || (isFr ? 'En transit' : 'في مسار الشحن');
             if (data.status_stage === 'delivered') {
-              statusBadge.className = 'px-3 py-1 rounded-xl text-xs font-bold bg-amber-500/10 text-amber-400 border border-amber-500/25 flex items-center gap-1.5';
+              statusBadge.className = 'px-3 py-1 rounded-xl text-xs font-bold bg-[#E2F2F4] text-[#0A4E58] border border-[#B2DAE0] flex items-center gap-1.5';
             } else if (data.status_stage === 'registered_awaiting_scan') {
-              statusBadge.className = 'px-3 py-1 rounded-xl text-xs font-bold bg-amber-500/10 text-amber-400 border border-amber-500/25 flex items-center gap-1.5';
+              statusBadge.className = 'px-3 py-1 rounded-xl text-xs font-bold bg-[#FDF2DE] text-[#8A5000] border border-[#EBD09B] flex items-center gap-1.5';
             } else {
-              statusBadge.className = 'px-3 py-1 rounded-xl text-xs font-bold bg-blue-500/10 text-blue-400 border border-blue-500/25 flex items-center gap-1.5';
+              statusBadge.className = 'px-3 py-1 rounded-xl text-xs font-bold bg-[#FBEAE5] text-[#962C1A] border border-[#EBC2B7] flex items-center gap-1.5';
             }
+          }
+
+          // Display Algérie Poste / last-mile sub-tracking number if returned by Cainiao
+          const oldSub = document.getElementById('tracking-last-mile-pill');
+          if (oldSub) oldSub.remove();
+          if (data.last_mile_number && resultNum && resultNum.parentElement) {
+            const pill = document.createElement('span');
+            pill.id = 'tracking-last-mile-pill';
+            pill.className = 'text-[11px] font-mono font-bold px-2.5 py-0.5 rounded border cursor-pointer';
+            pill.style.cssText = 'background:#E2F2F4;color:#0A4E58;border-color:#B2DAE0;';
+            pill.textContent = (isFr ? 'N° local : ' : 'رقم بريد الجزائر: ') + data.last_mile_number;
+            pill.onclick = () => copyTextToClipboard(data.last_mile_number).then(() => showToast(isFr ? 'N° local copié !' : 'تم نسخ رقم بريد الجزائر!'));
+            resultNum.parentElement.appendChild(pill);
           }
 
           // Smart Advisory Card
@@ -6746,7 +6763,7 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
           const pCainiao = document.getElementById('btn-portal-cainiao');
           if (pCainiao && links.cainiao) pCainiao.href = links.cainiao;
           const pPoste = document.getElementById('btn-portal-poste');
-          if (pPoste && links.algerie_poste) pPoste.href = links.algerie_poste;
+          if (pPoste && (links.ems_dz || links.algerie_poste)) pPoste.href = links.ems_dz || links.algerie_poste;
           const pParcels = document.getElementById('btn-portal-parcels');
           if (pParcels && links.parcels_app) pParcels.href = links.parcels_app;
 
@@ -6814,6 +6831,18 @@ USER_WEBSITE_HTML = """<!DOCTYPE html>
       renderRecentTrackingList();
       if (initialRoute !== 'deals') {
         showPage(initialRoute, false);
+      }
+      // Auto-run parcel tracking if ?num= or ?code= query parameter is present
+      if (initialRoute === 'tracking') {
+        const sp = new URLSearchParams(window.location.search);
+        const qNum = (sp.get('num') || sp.get('code') || '').trim();
+        if (qNum) {
+          const inp = document.getElementById('tracking-input-num');
+          if (inp) {
+            inp.value = qNum;
+            setTimeout(() => submitTracking(), 150);
+          }
+        }
       }
       fetchDeals();
       setInterval(() => fetchDeals(false), 180000);

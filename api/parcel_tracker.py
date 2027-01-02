@@ -201,7 +201,7 @@ def detect_carrier(num: str) -> Dict[str, Any]:
 
 
 def get_direct_tracking_links(num: str) -> Dict[str, str]:
-    """Generate verified direct portal links for deep tracking with 17TRACK and Postal Ninja."""
+    """Generate verified direct portal links for deep tracking (17TRACK, Postal Ninja, Cainiao, ParcelsApp, EMS DZ)."""
     cleaned = sanitize_tracking_number(num)
     return {
         "track17": f"https://t.17track.net/ar#nums={cleaned}",
@@ -210,56 +210,75 @@ def get_direct_tracking_links(num: str) -> Dict[str, str]:
         "postal_ninja_en": f"https://postal.ninja/en/track/{cleaned}",
         "cainiao": f"https://global.cainiao.com/detail.html?mailNoList={cleaned}",
         "parcels_app": f"https://parcelsapp.com/en/tracking/{cleaned}",
-        "algerie_poste": f"https://t.17track.net/ar#nums={cleaned}&fc=100071"
+        "ems_dz": f"https://ems.dz/track/index.php?icd={cleaned}",
+        "algerie_poste": f"https://ems.dz/track/index.php?icd={cleaned}",
     }
 
 
-async def query_cainiao_api(num: str, timeout: float = 4.0) -> Dict[str, Any]:
-    """Query Cainiao's public free tracking endpoint without API key."""
+def _classify_status_from_text(desc: str) -> str:
+    low = (desc or "").lower()
+    if any(w in low for w in ["delivered", "livré", "livre", "تم التسليم", "distribue", "distribué", "retiré", "pickup", "pick up"]):
+        return "delivered"
+    if any(w in low for w in ["customs", "douane", "جمارك", "import clearance", "dédouanement", "retained"]):
+        return "customs"
+    if any(w in low for w in ["arrived at destination", "arrivée", "arrive", "algeria", "alger", "ctn", "dzalg", "algérie", "bentalha", "bureau de poste", "tri national"]):
+        return "in_destination_country"
+    if any(w in low for w in ["departed country of origin", "en vol", "handed over", "airline", "flight", "dispatch", "export", "depart", "expédié"]):
+        return "in_flight"
+    return "in_transit"
+
+
+async def query_cainiao_api(num: str, timeout: float = 5.0) -> Dict[str, Any]:
+    """Query Cainiao's public tracking endpoint (extracts events + destMailNo/realMailNo last-mile code)."""
     cleaned = sanitize_tracking_number(num)
-    url = f"https://global.cainiao.com/global/detail.json?mailNos={cleaned}"
+    url = f"https://global.cainiao.com/global/detail.json?mailNos={cleaned}&lang=en-US"
     headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "Referer": "https://global.cainiao.com/newDetail.htm",
         "Accept": "application/json, text/plain, */*",
-        "Accept-Language": "fr,en-US;q=0.9,ar;q=0.8"
+        "Accept-Language": "fr,en-US;q=0.9,ar;q=0.8",
     }
-    
+
     events: List[Dict[str, Any]] = []
-    status_label = "in_transit"
+    status_label = "no_data"
     latest_event = None
+    last_mile_number: Optional[str] = None
+    origin_country = ""
+    dest_country = ""
 
     try:
         async with httpx.AsyncClient(timeout=timeout, follow_redirects=True) as client:
             resp = await client.get(url, headers=headers)
             if resp.status_code == 200:
                 data = resp.json()
-                if data.get("success") and isinstance(data.get("module"), list) and len(data["module"]) > 0:
+                if data.get("success") and isinstance(data.get("module"), list) and data["module"]:
                     mod = data["module"][0]
+                    # Extract Algérie Poste / last-mile sub-tracking number if assigned
+                    for key in ("destMailNo", "realMailNo", "mailNo"):
+                        val = str(mod.get(key) or "").strip().upper()
+                        if val and val != cleaned and 5 <= len(val) <= 35:
+                            last_mile_number = val
+                            break
+                    origin_country = str(mod.get("originCountry") or "").strip()
+                    dest_country = str(mod.get("destCountry") or "").strip()
+
                     detail_list = mod.get("detailList") or []
                     for item in detail_list:
-                        desc = item.get("desc") or item.get("standerdDesc") or ""
-                        time_str = item.get("time") or item.get("timeZone") or ""
-                        action = item.get("action") or ""
+                        desc = (item.get("desc") or item.get("standerdDesc") or item.get("standardDesc") or "").strip()
+                        time_str = str(item.get("timeStr") or item.get("time") or item.get("timeZone") or "").strip()
+                        action = str(item.get("action") or "").strip()
+                        location = str(item.get("address") or item.get("city") or "").strip()
                         if desc:
                             events.append({
                                 "description": html.escape(desc),
                                 "time": time_str,
                                 "action": action,
-                                "location": item.get("address", "")
+                                "location": html.escape(location),
+                                "source": "Cainiao Global",
                             })
                     if events:
                         latest_event = events[0]
-                        first_desc = events[0]["description"].lower()
-                        if any(w in first_desc for w in ["delivered", "livré", "تم التسليم", "pickup", "pick up"]):
-                            status_label = "delivered"
-                        elif any(w in first_desc for w in ["customs", "douane", "جمارك", "import clearance"]):
-                            status_label = "customs"
-                        elif any(w in first_desc for w in ["arrived at destination", "arrivée", "algeria", "alger", "ctn"]):
-                            status_label = "in_destination_country"
-                        elif any(w in first_desc for w in ["departed country of origin", "en vol", "handed over", "airline", "flight"]):
-                            status_label = "in_flight"
-                        else:
-                            status_label = "in_transit"
+                        status_label = _classify_status_from_text(events[0]["description"])
     except Exception:
         pass
 
@@ -268,7 +287,61 @@ async def query_cainiao_api(num: str, timeout: float = 4.0) -> Dict[str, Any]:
         "events_count": len(events),
         "events": events,
         "latest_event": latest_event,
-        "status_stage": status_label if events else "registered_awaiting_scan"
+        "last_mile_number": last_mile_number,
+        "origin_country": origin_country,
+        "dest_country": dest_country,
+        "status_stage": status_label,
+    }
+
+
+async def query_ems_dz(num: str, timeout: float = 5.0) -> Dict[str, Any]:
+    """Query EMS Champion Post Algérie (ems.dz/track/index.php?icd=...) directly (no captcha)."""
+    cleaned = sanitize_tracking_number(num)
+    if not cleaned or cleaned.startswith("LP"):
+        return {"success": False, "events": [], "latest_event": None, "status_stage": "no_data"}
+
+    events: List[Dict[str, Any]] = []
+    try:
+        from bs4 import BeautifulSoup
+        async with httpx.AsyncClient(timeout=timeout, follow_redirects=True) as client:
+            resp = await client.get(
+                "https://ems.dz/track/index.php",
+                params={"icd": cleaned},
+                headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36"},
+            )
+            if resp.status_code == 200 and "cd-timeline__block" in resp.text:
+                soup = BeautifulSoup(resp.text, "html.parser")
+                blocks = soup.select(".cd-timeline__block")
+                for b in blocks:
+                    content = b.select_one(".cd-timeline__content") or b
+                    heading = content.find(["h2", "h3", "h4"])
+                    desc_parts = [heading.get_text(" ", strip=True)] if heading else []
+                    for p_el in content.select("p"):
+                        pt = p_el.get_text(" ", strip=True)
+                        if pt and pt not in desc_parts:
+                            desc_parts.append(pt)
+                    desc = " — ".join([x for x in desc_parts if x]).strip()
+                    date_el = content.select_one(".cd-timeline__date")
+                    time_str = date_el.get_text(" ", strip=True) if date_el else str(b.get("id") or "").strip()
+                    if desc:
+                        events.append({
+                            "description": html.escape(desc),
+                            "time": html.escape(time_str),
+                            "action": "",
+                            "location": "Algérie (EMS / Algérie Poste)",
+                            "source": "EMS Algérie",
+                        })
+    except Exception:
+        pass
+
+    latest_event = events[0] if events else None
+    status_stage = _classify_status_from_text(latest_event["description"]) if latest_event else "no_data"
+    return {
+        "success": len(events) > 0,
+        "events_count": len(events),
+        "events": events,
+        "latest_event": latest_event,
+        "status_stage": status_stage,
     }
 
 
@@ -286,14 +359,37 @@ async def track_algeria_parcel(raw_num: str) -> Dict[str, Any]:
             "error_fr": "Numéro de suivi invalide. Veuillez saisir un numéro valide (5 à 35 caractères)."
         }
 
+    import asyncio as _asyncio
     carrier = detect_carrier(cleaned)
     direct_links = get_direct_tracking_links(cleaned)
-    cainiao_data = await query_cainiao_api(cleaned, timeout=3.5)
+    cainiao_data, ems_data = await _asyncio.gather(
+        query_cainiao_api(cleaned, timeout=4.5),
+        query_ems_dz(cleaned, timeout=4.5),
+    )
 
-    status_stage = cainiao_data["status_stage"]
+    last_mile_num = cainiao_data.get("last_mile_number")
+    if last_mile_num and last_mile_num != cleaned and not ems_data["success"]:
+        # Follow up on EMS DZ with the Algérie Poste / last-mile sub-tracking number!
+        ems_sub = await query_ems_dz(last_mile_num, timeout=4.0)
+        if ems_sub["success"]:
+            ems_data = ems_sub
+            direct_links["ems_dz"] = f"https://ems.dz/track/index.php?icd={last_mile_num}"
+            direct_links["algerie_poste"] = f"https://ems.dz/track/index.php?icd={last_mile_num}"
 
-    # If no physical scan recorded yet (like user's freshly created parcel)
-    is_fresh_awaiting_scan = not cainiao_data["success"]
+    # Merge live checkpoints (EMS DZ local scans prioritized at top when present)
+    merged_events = list(ems_data["events"]) + list(cainiao_data["events"])
+    has_live = len(merged_events) > 0
+    if ems_data["success"]:
+        status_stage = ems_data["status_stage"]
+        latest_event = ems_data["latest_event"]
+    elif cainiao_data["success"]:
+        status_stage = cainiao_data["status_stage"]
+        latest_event = cainiao_data["latest_event"]
+    else:
+        status_stage = "registered_awaiting_scan"
+        latest_event = None
+
+    is_fresh_awaiting_scan = not has_live
 
     # 5 Milestone Algerian e-commerce delivery journey
     algeria_delivery_stages = [
@@ -344,18 +440,18 @@ async def track_algeria_parcel(raw_num: str) -> Dict[str, Any]:
         }
     ]
 
-    # Friendly human-readable advice for Algerian buyer
+    # Honest, helpful guidance for Algerian buyers
     if is_fresh_awaiting_scan:
-        advice_title_ar = "الشحنة مسجلة حديثاً — بانتظار أول فحص فيزيائي لدى الناقل"
-        advice_title_fr = "Numéro généré — En attente du premier scan physique"
+        advice_title_ar = "لا توجد محطات تتبع مباشرة بعد — افحص عبر المنصات الرسمية بالأسفل"
+        advice_title_fr = "Aucun scan en direct disponible — vérifiez sur les portails ci-dessous"
         advice_body_ar = (
-            f"تم حجز بوليصة الشحن بنجاح من قِبل البائع عبر {carrier['name_ar']}. "
-            "في التجارة الدولية، يستغرق استلام شركة الشحن للطرد وتسجيل أول محطة فحص فعلية (First Physical Scan) "
-            "بين 24 إلى 72 ساعة. لا تقلق، شحنتك تسير وفق المسار الطبيعي."
+            f"تعرفنا على نوع الشحنة ({carrier['name_ar']}). إذا كانت الشحنة جديدة قد تستغرق أول محطة 24–72 ساعة، "
+            "وإذا كان الطرد قد وصل أو يستخدم ناقلاً محمياً، اضغط مباشرة على 17TRACK أو Cainiao أو EMS Algérie بالأسفل "
+            "لعرض كل المحطات فوراً."
         )
         advice_body_fr = (
-            f"Le numéro d'expédition a été créé par le vendeur via {carrier['name_fr']}. "
-            "Le premier enregistrement physique dans le centre de tri apparaît généralement sous 24 à 72 heures."
+            f"Transporteur détecté : {carrier['name_fr']}. Si le colis vient d'être expédié, le premier scan prend 24 à 72h. "
+            "Sinon, ouvrez directement 17TRACK, Cainiao ou EMS Algérie ci-dessous pour voir l'historique complet."
         )
     elif status_stage == "in_destination_country":
         advice_title_ar = "وصل الطرد إلى الجزائر! 🇩🇿"
@@ -376,11 +472,12 @@ async def track_algeria_parcel(raw_num: str) -> Dict[str, Any]:
     return {
         "ok": True,
         "tracking_number": cleaned,
+        "last_mile_number": last_mile_num,
         "carrier": carrier,
         "is_fresh_awaiting_scan": is_fresh_awaiting_scan,
-        "has_live_checkpoints": cainiao_data["success"],
-        "live_checkpoints": cainiao_data["events"],
-        "latest_event": cainiao_data["latest_event"],
+        "has_live_checkpoints": has_live,
+        "live_checkpoints": merged_events,
+        "latest_event": latest_event,
         "status_stage": status_stage,
         "delivery_stages": algeria_delivery_stages,
         "advice": {
@@ -392,12 +489,12 @@ async def track_algeria_parcel(raw_num: str) -> Dict[str, Any]:
         "portal_links": direct_links,
         "direct_links": direct_links,
         "source_provider": {
-            "name": "17TRACK & Cainiao Global",
-            "name_ar": "17TRACK والشبكة البريدية الدولية",
-            "name_fr": "17TRACK & Réseau Postal International",
-            "url": "https://t.17track.net/ar",
+            "name": "Cainiao Global & EMS Algérie",
+            "name_ar": "Cainiao و EMS Algérie / 17TRACK",
+            "name_fr": "Cainiao Global & EMS Algérie / 17TRACK",
+            "url": "https://ems.dz/track/index.php",
             "direct_url": direct_links.get("track17"),
-            "flag": "🌐"
+            "flag": "🇩🇿"
         },
         "checked_at": datetime.now(timezone.utc).isoformat()
     }
