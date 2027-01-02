@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 497,
-      "published": 453,
+      "seen": 498,
+      "published": 454,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -54,8 +54,8 @@
   },
   "category_stats": {
     "other": {
-      "seen": 1348,
-      "published": 1243,
+      "seen": 1349,
+      "published": 1244,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -1742,7 +1742,8 @@
       108.9,
       104.25,
       104.2,
-      95.33
+      95.33,
+      110.26
     ],
     "1005007345108759": [
       23.4,
@@ -2389,23 +2390,15 @@
     ]
   },
   "counters": {
-    "scored": 3384,
-    "verdict_publish": 3276,
+    "scored": 3385,
+    "verdict_publish": 3277,
     "verdict_hold": 107,
     "verdict_skip": 1,
-    "published": 2951,
+    "published": 2952,
     "skipped": 0
   },
-  "score_sum": 251151.2,
+  "score_sum": 251228.27,
   "recent_decisions": [
-    {
-      "ts": 1798753985,
-      "channel": "lodydeals",
-      "category": "audio",
-      "product_id": "1005013800150572",
-      "score": 78.11,
-      "verdict": "publish"
-    },
     {
       "ts": 1798753998,
       "channel": "lodydeals",
@@ -3997,7 +3990,15 @@
       "product_id": "1005012332264869",
       "score": 80.79,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798890065,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005007791079105",
+      "score": 77.07,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798887726.575285
+  "updated_at": 1798890069.456297
 }
