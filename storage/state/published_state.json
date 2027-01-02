@@ -1490,7 +1490,7 @@
     "1005006281667276": 1796827094.505507,
     "1005010177152485": 1792017733.3056524,
     "1005012014142030": 1792017738.3981204,
-    "1005009117917540": 1798794885.8709636,
+    "1005009117917540": 1798885743.588279,
     "1005008337650254": 1792017769.7299333,
     "1005013165123874": 1792017774.247927,
     "32983391170": 1792087147.0923955,
@@ -4297,7 +4297,7 @@
     "Honor Choice Watch 2i": 1794306871.9339762,
     "HONOR CHOICE Earbuds X7e Active": 1790888191.2162998,
     "Honor Watch X5i": 1790973641.950298,
-    "UGREEN 45W GaN Charger": 1795272176.5827496,
+    "UGREEN 45W GaN Charger": 1798885743.588279,
     "Realme Pad 3 5G 256GB": 1791012345.6086447,
     "Attack Shark x AJAZZ AJ159P Gaming Mouse With Magnetic Charging Dock, PAW3395 Sensor": 1790888886.4062796,
     "OPPO A6 Pro 8/256": 1794299257.6397457,
@@ -6000,7 +6000,6 @@
     "ASRock B850M STEEL LEGEND": 1798885027.4104245
   },
   "published_post_keys": [
-    "aniscoupons:36170",
     "zedstoreonline:41150",
     "aniscoupons:36171",
     "aniscoupons:36172",
@@ -6999,19 +6998,20 @@
     "aniscoupons:37030",
     "aniscoupons:37033",
     "lodydeals:47511",
-    "lodydeals:47513"
+    "lodydeals:47513",
+    "lodydeals:47515"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798885206.362342,
+  "last_run_time": 1798885743.588279,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6321,
       "last_check_time": 1798828872.5792272
     },
     "lodydeals": {
-      "last_message_id": 47514,
-      "last_check_time": 1798885380.9807632
+      "last_message_id": 47515,
+      "last_check_time": 1798885745.761081
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7248,7 +7248,7 @@
     "1005006281667276": 30.2,
     "1005010177152485": 46.0,
     "1005012014142030": 21.0,
-    "1005009117917540": 8.6,
+    "1005009117917540": 10.67,
     "1005008337650254": 7.89,
     "1005013165123874": 7.79,
     "32983391170": 19.9,
@@ -53431,6 +53431,16 @@
       "price": 54.61,
       "timestamp": 1798885206.362342,
       "status": "ACTIVE"
+    },
+    "lodydeals:47515": {
+      "channel_msg_id": 5595,
+      "product_id": "1005009117917540",
+      "title": "UGREEN 45W GaN Charger",
+      "channel": "lodydeals",
+      "source_msg_id": 47515,
+      "price": 10.67,
+      "timestamp": 1798885743.588279,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53439,17 +53449,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798885215.1633778,
+    "last_deal_post_time": 1798885753.5382798,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798885582.9796486,
+    "last_sweep_time": 1798885757.3926506,
     "last_sweep_times": {
-      "algeria": 1798885575.9898887,
-      "france": 1798885582.9796486
+      "algeria": 1798885753.452922,
+      "france": 1798885757.3926506
     },
     "last_deal_post_times": {
-      "algeria": 1798885215.1633778
+      "algeria": 1798885753.5382798
     }
   },
   "last_coin_reminder_time": 1798868277.9138498,
@@ -53694,7 +53704,7 @@
     "1005006281667276": "aniscoupons",
     "1005010177152485": "bnddeals",
     "1005012014142030": "bnddeals",
-    "1005009117917540": "bnddeals",
+    "1005009117917540": "lodydeals",
     "1005008337650254": "couponsglobal",
     "1005013165123874": "couponsglobal",
     "32983391170": "lodydeals",
@@ -59217,6 +59227,13 @@
         "channel": "aniscoupons",
         "ts": 1798885574.071975,
         "price": 16.56
+      }
+    ],
+    "1005009117917540": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798885740.699725,
+        "price": 10.67
       }
     ]
   },
