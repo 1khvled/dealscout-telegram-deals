@@ -2460,7 +2460,7 @@
     "1005013394768852": 1797423805.778481,
     "1005011748466156": 1797887669.5941763,
     "1005011749768319": 1797457106.738479,
-    "1005013685013601": 1798820405.7719393,
+    "1005013685013601": 1798908795.308905,
     "1005011903899006": 1797460151.3607821,
     "1005006421695189": 1797460509.9640474,
     "1005009082539486": 1797518109.7554274,
@@ -5567,7 +5567,7 @@
     "Ulanzi MA35 MagSafe Smartphone Camera": 1796120502.7654176,
     "NETUM L5 / NT-L8": 1795808964.2742283,
     "العرض الأكثر طلباً": 1795714990.9149463,
-    "16.8V Cordless Drill Driver": 1798800613.2435281,
+    "16.8V Cordless Drill Driver": 1798908795.308905,
     "يد تحكم   Flydigi Dune Wireless Hall Effect": 1795717019.2725039,
     "Realme Adapter SUPERVOOC Charger": 1796657711.005265,
     "يد تحكم لاسلكية مع شاحن GameSir G7 PRO 8K Global Version": 1796644384.773088,
@@ -6022,7 +6022,6 @@
     "فهرس لأفضل عروض التخزين و الذاكرة تخفيضات جانفي Choice Day": 1798899067.2699068
   },
   "published_post_keys": [
-    "aniscoupons:36179",
     "aniscoupons:36185",
     "aniscoupons:36187",
     "aniscoupons:36189",
@@ -7021,11 +7020,12 @@
     "ecksdeal:6330",
     "aniscoupons:37061",
     "aniscoupons:37062",
-    "aniscoupons:37066"
+    "aniscoupons:37066",
+    "aniscoupons:37067"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798908266.4751856,
+  "last_run_time": 1798908795.308905,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6332,
@@ -7056,8 +7056,8 @@
       "last_check_time": 1798907355.9856791
     },
     "aniscoupons": {
-      "last_message_id": 37066,
-      "last_check_time": 1798908268.654289
+      "last_message_id": 37067,
+      "last_check_time": 1798908797.4647486
     },
     "bnddeals": {
       "last_message_id": 51646,
@@ -8055,7 +8055,7 @@
     "1005013394768852": 20.8,
     "1005011748466156": 2.6,
     "1005011749768319": 5.7,
-    "1005013685013601": 14.71,
+    "1005013685013601": 14.7,
     "1005011903899006": 5.0,
     "1005006421695189": 4.8,
     "1005009082539486": 0.38,
@@ -53598,6 +53598,16 @@
       "price": 377.8,
       "timestamp": 1798908266.4751856,
       "status": "ACTIVE"
+    },
+    "aniscoupons:37067": {
+      "channel_msg_id": 5609,
+      "product_id": "1005013685013601",
+      "title": "16.8V Cordless Drill Driver",
+      "channel": "aniscoupons",
+      "source_msg_id": 37067,
+      "price": 14.7,
+      "timestamp": 1798908795.308905,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53606,17 +53616,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798908270.8409684,
+    "last_deal_post_time": 1798908799.1705282,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798908611.279047,
+    "last_sweep_time": 1798908802.9974399,
     "last_sweep_times": {
-      "algeria": 1798908607.2307532,
-      "france": 1798908611.279047
+      "algeria": 1798908799.099391,
+      "france": 1798908802.9974399
     },
     "last_deal_post_times": {
-      "algeria": 1798908270.8409684
+      "algeria": 1798908799.1705282
     }
   },
   "last_coin_reminder_time": 1798868277.9138498,
@@ -54800,7 +54810,7 @@
     "1005013394768852": "aniscoupons",
     "1005011748466156": "bnddeals",
     "1005011749768319": "aniscoupons",
-    "1005013685013601": "lodydeals",
+    "1005013685013601": "aniscoupons",
     "1005011903899006": "aniscoupons",
     "1005006421695189": "aniscoupons",
     "1005009082539486": "lodydeals",
@@ -56174,7 +56184,7 @@
     "Ulanzi MA35 MagSafe Smartphone Camera": "zedstoreonline",
     "NETUM L5 / NT-L8": "zedstoreonline",
     "العرض الأكثر طلباً": "lodydeals",
-    "16.8V Cordless Drill Driver": "zedstoreonline",
+    "16.8V Cordless Drill Driver": "aniscoupons",
     "يد تحكم   Flydigi Dune Wireless Hall Effect": "ecksdeal",
     "Realme Adapter SUPERVOOC Charger": "lodydeals",
     "يد تحكم لاسلكية مع شاحن GameSir G7 PRO 8K Global Version": "ecksdeal",
@@ -59566,6 +59576,11 @@
       {
         "channel": "zedstoreonline",
         "ts": 1798889342.4235008,
+        "price": 14.7
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798908788.2778406,
         "price": 14.7
       }
     ],
