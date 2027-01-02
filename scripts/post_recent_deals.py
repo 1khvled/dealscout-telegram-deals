@@ -513,100 +513,78 @@ async def publish_coupon_bulletin(raw_text: str, source_channel: str, source_msg
         except Exception as render_err:
             logger.warning(f"Coupon bulletin card render failed, sending text only: {render_err}")
 
-        # Keep ONE pinned coupon bulletin per sale event: edit in-place if already pinned!
+        # Push fresh coupon bulletins to the feed like big channels,
+        # but never spam when multiple source channels post them back-to-back.
         from app.publisher.state_tracker import (
             get_pinned_coupon_bulletin_id,
             record_pinned_coupon_bulletin,
+            load_persistent_state,
         )
         promo_pin_key = (re.sub(r"[^a-z0-9]+", "_", promo_title.lower()).strip("_") or "promo") + "_" + datetime.now(timezone.utc).strftime("%Y%m")
         existing_pin_id = get_pinned_coupon_bulletin_id(promo_pin_key)
+
+        # Global anti-spam cooldown: max 1 pushed coupon bulletin every 6h
+        _st_cb = load_persistent_state()
+        _last_cb_ts = float(((_st_cb.get("pinned_coupon_bulletins") or {}).get(promo_pin_key) or {}).get("updated_at") or 0.0)
+        if _last_cb_ts > 0 and (time.time() - _last_cb_ts) < (6 * 3600):
+            print(f"  [COUPON BULLETIN COOLDOWN] Posted {(time.time() - _last_cb_ts)/3600:.1f}h ago (<6h). Skipping spam from {source_channel} #{source_msg_id}")
+            return False
 
         parse_kw = {"parse_mode": "HTML"} if ("<code>" in caption or "<b>" in caption) else {}
         resp = None
         new_msg_id = None
         async with httpx.AsyncClient(timeout=25.0) as client:
-            if existing_pin_id:
+            if card_path and os.path.exists(str(card_path)):
                 photo_caption = compact_photo_caption(caption)
-                if card_path and os.path.exists(str(card_path)):
-                    with open(card_path, "rb") as f_img:
-                        edit_r = await client.post(
-                            f"https://api.telegram.org/bot{bot_token}/editMessageMedia",
-                            data={
-                                "chat_id": target_chat,
-                                "message_id": str(existing_pin_id),
-                                "media": json.dumps({
-                                    "type": "photo",
-                                    "media": "attach://photo",
-                                    "caption": photo_caption,
-                                    **({"parse_mode": "HTML"} if ("<code>" in photo_caption or "<b>" in photo_caption) else {}),
-                                }),
-                            },
-                            files={"photo": (
-                                os.path.basename(str(card_path)), f_img,
-                                mimetypes.guess_type(str(card_path))[0] or "image/png",
-                            )},
-                        )
-                    if edit_r.status_code == 200 and edit_r.json().get("ok"):
-                        resp = edit_r
-                        new_msg_id = existing_pin_id
-                if not new_msg_id:
-                    edit_t = await client.post(
-                        f"https://api.telegram.org/bot{bot_token}/editMessageText",
+                photo_data = {"chat_id": target_chat, "caption": photo_caption}
+                if "<code>" in photo_caption or "<b>" in photo_caption:
+                    photo_data["parse_mode"] = "HTML"
+                with open(card_path, "rb") as f_img:
+                    resp = await client.post(
+                        f"https://api.telegram.org/bot{bot_token}/sendPhoto",
+                        data=photo_data,
+                        files={"photo": (
+                            os.path.basename(str(card_path)), f_img,
+                            mimetypes.guess_type(str(card_path))[0] or "image/png",
+                        )},
+                    )
+                needs_followup = (kind == "business" or any(c not in photo_caption for _, c in coupons))
+                if resp.status_code == 200 and resp.json().get("ok") and photo_caption != caption and needs_followup:
+                    await client.post(
+                        f"https://api.telegram.org/bot{bot_token}/sendMessage",
                         json={
                             "chat_id": target_chat,
-                            "message_id": existing_pin_id,
                             "text": caption,
+                            "reply_to_message_id": resp.json().get("result", {}).get("message_id"),
                             "disable_web_page_preview": True,
                             **parse_kw,
                         },
                     )
-                    if edit_t.status_code == 200 and edit_t.json().get("ok"):
-                        resp = edit_t
-                        new_msg_id = existing_pin_id
-
-            if not new_msg_id:
-                if card_path and os.path.exists(str(card_path)):
-                    photo_caption = compact_photo_caption(caption)
-                    photo_data = {"chat_id": target_chat, "caption": photo_caption}
-                    if "<code>" in photo_caption or "<b>" in photo_caption:
-                        photo_data["parse_mode"] = "HTML"
-                    with open(card_path, "rb") as f_img:
-                        resp = await client.post(
-                            f"https://api.telegram.org/bot{bot_token}/sendPhoto",
-                            data=photo_data,
-                            files={"photo": (
-                                os.path.basename(str(card_path)), f_img,
-                                mimetypes.guess_type(str(card_path))[0] or "image/png",
-                            )},
-                        )
-                    needs_followup = (kind == "business" or any(c not in photo_caption for _, c in coupons))
-                    if resp.status_code == 200 and resp.json().get("ok") and photo_caption != caption and needs_followup:
-                        await client.post(
-                            f"https://api.telegram.org/bot{bot_token}/sendMessage",
-                            json={
-                                "chat_id": target_chat,
-                                "text": caption,
-                                "reply_to_message_id": resp.json().get("result", {}).get("message_id"),
-                                "disable_web_page_preview": True,
-                                **parse_kw,
-                            },
-                        )
-                else:
-                    resp = await client.post(
-                        f"https://api.telegram.org/bot{bot_token}/sendMessage",
-                        json={"chat_id": target_chat, "text": caption, "disable_web_page_preview": True, **parse_kw},
-                    )
-                if resp and resp.status_code == 200 and resp.json().get("ok"):
-                    new_msg_id = resp.json().get("result", {}).get("message_id")
-                    if new_msg_id:
-                        record_pinned_coupon_bulletin(promo_pin_key, new_msg_id)
+            else:
+                resp = await client.post(
+                    f"https://api.telegram.org/bot{bot_token}/sendMessage",
+                    json={"chat_id": target_chat, "text": caption, "disable_web_page_preview": True, **parse_kw},
+                )
+            if resp and resp.status_code == 200 and resp.json().get("ok"):
+                new_msg_id = resp.json().get("result", {}).get("message_id")
+                if new_msg_id:
+                    # Unpin previous coupon bulletin for this sale so the pinned bar stays clean
+                    if existing_pin_id and existing_pin_id != new_msg_id:
                         try:
                             await client.post(
-                                f"https://api.telegram.org/bot{bot_token}/pinChatMessage",
-                                json={"chat_id": target_chat, "message_id": new_msg_id, "disable_notification": True},
+                                f"https://api.telegram.org/bot{bot_token}/unpinChatMessage",
+                                json={"chat_id": target_chat, "message_id": existing_pin_id},
                             )
                         except Exception:
                             pass
+                    record_pinned_coupon_bulletin(promo_pin_key, new_msg_id)
+                    try:
+                        await client.post(
+                            f"https://api.telegram.org/bot{bot_token}/pinChatMessage",
+                            json={"chat_id": target_chat, "message_id": new_msg_id, "disable_notification": True},
+                        )
+                    except Exception:
+                        pass
         if resp and resp.status_code == 200 and resp.json().get("ok"):
             first_line = raw_text.splitlines()[0].strip() if raw_text.splitlines() else "كوبونات"
             record_post_published(
