@@ -6,6 +6,7 @@ AliExpress Choice (LP...), Algérie Poste (DZ), SunYou (SY...), Yanwen (YP...), 
 Provides intelligent carrier/origin detection, milestone progression, and direct deep-links.
 """
 import re
+import json
 import html
 from typing import Optional, Dict, Any, List
 from datetime import datetime, timezone
@@ -210,6 +211,7 @@ def get_direct_tracking_links(num: str) -> Dict[str, str]:
         "postal_ninja_en": f"https://postal.ninja/en/track/{cleaned}",
         "cainiao": f"https://global.cainiao.com/detail.html?mailNoList={cleaned}",
         "parcels_app": f"https://parcelsapp.com/en/tracking/{cleaned}",
+        "sunyou": f"https://www.sypost.net/search?orderNo={cleaned}",
         "ems_dz": f"https://ems.dz/track/index.php?icd={cleaned}",
         "algerie_poste": f"https://ems.dz/track/index.php?icd={cleaned}",
     }
@@ -231,7 +233,7 @@ def _classify_status_from_text(desc: str) -> str:
 async def query_cainiao_api(num: str, timeout: float = 5.0) -> Dict[str, Any]:
     """Query Cainiao's public tracking endpoint (extracts events + destMailNo/realMailNo last-mile code)."""
     cleaned = sanitize_tracking_number(num)
-    url = f"https://global.cainiao.com/global/detail.json?mailNos={cleaned}&lang=en-US"
+    url = f"https://global.cainiao.com/global/detail.json?mailNos={cleaned}&lang=en-US&language=en-US"
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
         "Referer": "https://global.cainiao.com/newDetail.htm",
@@ -345,6 +347,104 @@ async def query_ems_dz(num: str, timeout: float = 5.0) -> Dict[str, Any]:
     }
 
 
+def _format_epoch_ms(val: Any) -> str:
+    """Format epoch ms/s timestamp into YYYY-MM-DD HH:MM if numeric."""
+    if val is None:
+        return ""
+    if isinstance(val, (int, float)):
+        ts = val / 1000.0 if val > 10**11 else float(val)
+        try:
+            return datetime.fromtimestamp(ts, tz=timezone.utc).strftime("%Y-%m-%d %H:%M")
+        except Exception:
+            return str(val)
+    return str(val).strip()
+
+
+async def query_sunyou_api(num: str, timeout: float = 4.5) -> Dict[str, Any]:
+    """Query SunYou Logistics (sypost.net) public open JSONP tracking endpoint (no captcha)."""
+    cleaned = sanitize_tracking_number(num)
+    if not cleaned or cleaned.startswith("LP"):
+        return {"success": False, "events": [], "latest_event": None, "last_mile_number": None, "status_stage": "no_data"}
+
+    events: List[Dict[str, Any]] = []
+    last_mile_number: Optional[str] = None
+    origin_country = ""
+    dest_country = ""
+    display_status = ""
+
+    try:
+        async with httpx.AsyncClient(timeout=timeout, follow_redirects=True) as client:
+            resp = await client.get(
+                "https://www.sypost.net/queryTrack",
+                params={"toLanguage": "en_US", "trackNumber": cleaned},
+                headers={
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36",
+                    "Referer": "https://www.sypost.net/",
+                },
+            )
+            if resp.status_code == 200:
+                text = resp.text.strip()
+                match = re.search(r"^\s*\w+\((.*)\)\s*;?\s*$", text, re.DOTALL)
+                payload = json.loads(match.group(1) if match else text)
+                rows = payload.get("data") or []
+                if rows and isinstance(rows, list):
+                    row = rows[0]
+                    display_status = str(row.get("displayStatus") or "")
+                    origin_country = str(row.get("orgCountry") or "").strip()
+                    dest_country = str(row.get("dstCountry") or "").strip()
+                    alt = str(row.get("trackingNumber") or "").strip().upper()
+                    if alt and alt != cleaned and 5 <= len(alt) <= 35:
+                        last_mile_number = alt
+                    result = row.get("result") or {}
+                    # Combine destination/origin items if present (newest first)
+                    for key in ("dst", "destination", "origin"):
+                        bucket = result.get(key)
+                        items = (bucket.get("items") if isinstance(bucket, dict) else None) or []
+                        for item in items:
+                            desc = str(item.get("content") or "").strip()
+                            if desc:
+                                events.append({
+                                    "description": html.escape(desc),
+                                    "time": html.escape(_format_epoch_ms(item.get("createTime"))),
+                                    "action": "",
+                                    "location": html.escape(dest_country if key != "origin" else origin_country),
+                                    "source": "SunYou Logistics",
+                                })
+    except Exception:
+        pass
+
+    latest_event = events[0] if events else None
+    if display_status == "4":
+        status_stage = "delivered"
+    elif latest_event:
+        status_stage = _classify_status_from_text(latest_event["description"])
+    else:
+        status_stage = "no_data"
+
+    return {
+        "success": len(events) > 0,
+        "events_count": len(events),
+        "events": events,
+        "latest_event": latest_event,
+        "last_mile_number": last_mile_number,
+        "origin_country": origin_country,
+        "dest_country": dest_country,
+        "status_stage": status_stage,
+    }
+
+
+def _dedupe_events(events: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    seen = set()
+    out: List[Dict[str, Any]] = []
+    for ev in events:
+        key = (str(ev.get("time") or "").strip()[:16], str(ev.get("description") or "").strip().lower()[:60])
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(ev)
+    return out
+
+
 async def track_algeria_parcel(raw_num: str) -> Dict[str, Any]:
     """
     World-class tracking coordinator for Algerian AliExpress shoppers.
@@ -362,12 +462,18 @@ async def track_algeria_parcel(raw_num: str) -> Dict[str, Any]:
     import asyncio as _asyncio
     carrier = detect_carrier(cleaned)
     direct_links = get_direct_tracking_links(cleaned)
-    cainiao_data, ems_data = await _asyncio.gather(
+    query_sy = carrier["id"] == "sunyou" or cleaned.startswith("SY")
+    tasks = [
         query_cainiao_api(cleaned, timeout=4.5),
         query_ems_dz(cleaned, timeout=4.5),
-    )
+    ]
+    if query_sy:
+        tasks.append(query_sunyou_api(cleaned, timeout=4.5))
+    results = await _asyncio.gather(*tasks)
+    cainiao_data, ems_data = results[0], results[1]
+    sunyou_data = results[2] if query_sy else {"success": False, "events": [], "latest_event": None, "last_mile_number": None, "status_stage": "no_data"}
 
-    last_mile_num = cainiao_data.get("last_mile_number")
+    last_mile_num = cainiao_data.get("last_mile_number") or sunyou_data.get("last_mile_number")
     if last_mile_num and last_mile_num != cleaned and not ems_data["success"]:
         # Follow up on EMS DZ with the Algérie Poste / last-mile sub-tracking number!
         ems_sub = await query_ems_dz(last_mile_num, timeout=4.0)
@@ -376,15 +482,26 @@ async def track_algeria_parcel(raw_num: str) -> Dict[str, Any]:
             direct_links["ems_dz"] = f"https://ems.dz/track/index.php?icd={last_mile_num}"
             direct_links["algerie_poste"] = f"https://ems.dz/track/index.php?icd={last_mile_num}"
 
-    # Merge live checkpoints (EMS DZ local scans prioritized at top when present)
-    merged_events = list(ems_data["events"]) + list(cainiao_data["events"])
+    # Merge & deduplicate live checkpoints (EMS DZ local scans prioritized at top when present)
+    merged_events = _dedupe_events(list(ems_data["events"]) + list(cainiao_data["events"]) + list(sunyou_data["events"]))
     has_live = len(merged_events) > 0
+    active_sources: List[str] = []
+    if ems_data["success"]:
+        active_sources.append("EMS Algérie")
+    if cainiao_data["success"]:
+        active_sources.append("Cainiao Global")
+    if sunyou_data["success"]:
+        active_sources.append("SunYou Logistics")
+
     if ems_data["success"]:
         status_stage = ems_data["status_stage"]
         latest_event = ems_data["latest_event"]
     elif cainiao_data["success"]:
         status_stage = cainiao_data["status_stage"]
         latest_event = cainiao_data["latest_event"]
+    elif sunyou_data["success"]:
+        status_stage = sunyou_data["status_stage"]
+        latest_event = sunyou_data["latest_event"]
     else:
         status_stage = "registered_awaiting_scan"
         latest_event = None
@@ -489,9 +606,10 @@ async def track_algeria_parcel(raw_num: str) -> Dict[str, Any]:
         "portal_links": direct_links,
         "direct_links": direct_links,
         "source_provider": {
-            "name": "Cainiao Global & EMS Algérie",
-            "name_ar": "Cainiao و EMS Algérie / 17TRACK",
-            "name_fr": "Cainiao Global & EMS Algérie / 17TRACK",
+            "name": " + ".join(active_sources) if active_sources else "Cainiao Global, SunYou & EMS Algérie",
+            "name_ar": " + ".join(active_sources) if active_sources else "Cainiao و SunYou و EMS Algérie / 17TRACK",
+            "name_fr": " + ".join(active_sources) if active_sources else "Cainiao Global, SunYou & EMS Algérie / 17TRACK",
+            "sources": active_sources,
             "url": "https://ems.dz/track/index.php",
             "direct_url": direct_links.get("track17"),
             "flag": "🇩🇿"
