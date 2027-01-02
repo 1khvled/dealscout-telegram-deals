@@ -1503,7 +1503,7 @@
     "1005012933967378": 1792103193.622027,
     "1005010812635861": 1795713798.525022,
     "1005008500550817": 1792025664.1703467,
-    "1005009834132291": 1798812125.279715,
+    "1005009834132291": 1798902131.5659597,
     "1005008077568655": 1798812149.8373432,
     "1005009774318553": 1793543777.6383033,
     "1005012585389764": 1792061322.5579543,
@@ -4571,7 +4571,7 @@
     "ماوس ألعاب سلكي خفيف الوزن من GameSir GM500 مزود بمستشعر بصري يصل إلى 12000 DPI": 1792025644.3094199,
     "Anker Nano 3 Pro 45W GaN + Cable": 1795883973.1054504,
     "محبوبة الجماهير controller🎮": 1792025664.1703467,
-    "EasySMX X05 Pro Wireless Gamepad": 1795465795.9142118,
+    "EasySMX X05 Pro Wireless Gamepad": 1798902131.5659597,
     "MACHENIKE G5Pro Max SE Gaming Controller": 1792032611.9670143,
     "قرص تخزين خارجي محمول CUSU SSD سعة 512 جيجابايت": 1792050974.7243752,
     "CUSU SSD 512GB": 1793966691.5688944,
@@ -6022,7 +6022,6 @@
     "فهرس لأفضل عروض التخزين و الذاكرة تخفيضات جانفي Choice Day": 1798899067.2699068
   },
   "published_post_keys": [
-    "aniscoupons:36183",
     "aniscoupons:36184",
     "bnddeals:51478",
     "aniscoupons:36179",
@@ -7021,11 +7020,12 @@
     "aniscoupons:37054",
     "aniscoupons:37056",
     "aniscoupons:37058",
-    "ecksdeal:6330"
+    "ecksdeal:6330",
+    "aniscoupons:37061"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798899067.2699068,
+  "last_run_time": 1798902131.5659597,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6330,
@@ -7056,8 +7056,8 @@
       "last_check_time": 1798901413.4595993
     },
     "aniscoupons": {
-      "last_message_id": 37060,
-      "last_check_time": 1798901222.9773698
+      "last_message_id": 37061,
+      "last_check_time": 1798902133.6841464
     },
     "bnddeals": {
       "last_message_id": 51646,
@@ -7150,7 +7150,7 @@
     "1005012285327063": 12.8,
     "1005006581583862": 19.0,
     "1005012816171978": 274.46,
-    "1005009834132291": 18.4,
+    "1005009834132291": 18.47,
     "1005010585654037": 22.9,
     "1005006248571160": 16.8,
     "1005009390995992": 27.7,
@@ -53568,6 +53568,16 @@
       "price": null,
       "timestamp": 1798899067.2699068,
       "status": "ACTIVE"
+    },
+    "aniscoupons:37061": {
+      "channel_msg_id": 5606,
+      "product_id": "1005009834132291",
+      "title": "EasySMX X05 Pro Wireless Gamepad",
+      "channel": "aniscoupons",
+      "source_msg_id": 37061,
+      "price": 18.47,
+      "timestamp": 1798902131.5659597,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53576,17 +53586,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798899071.78527,
+    "last_deal_post_time": 1798902135.2310116,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798901949.2535276,
+    "last_sweep_time": 1798902139.5235662,
     "last_sweep_times": {
-      "algeria": 1798901944.9243717,
-      "france": 1798901949.2535276
+      "algeria": 1798902135.17698,
+      "france": 1798902139.5235662
     },
     "last_deal_post_times": {
-      "algeria": 1798899071.78527
+      "algeria": 1798902135.2310116
     }
   },
   "last_coin_reminder_time": 1798868277.9138498,
@@ -53680,7 +53690,7 @@
     "1005012285327063": "zedstoreonline",
     "1005006581583862": "aniscoupons",
     "1005012816171978": "lodydeals",
-    "1005009834132291": "lodydeals",
+    "1005009834132291": "aniscoupons",
     "1005010585654037": "aniscoupons",
     "1005006248571160": "bnddeals",
     "1005009390995992": "aniscoupons",
@@ -55148,7 +55158,7 @@
     "Anker Nano 3 Pro 45W GaN + Cable": "zedstoreonline",
     "Blackview Wave 7C": "bnddeals",
     "محبوبة الجماهير controller🎮": "bnddeals",
-    "EasySMX X05 Pro Wireless Gamepad": "bnddeals",
+    "EasySMX X05 Pro Wireless Gamepad": "aniscoupons",
     "MACHENIKE G5Pro Max SE Gaming Controller": "zedstoreonline",
     "قرص تخزين خارجي محمول CUSU SSD سعة 512 جيجابايت": "zedstoreonline",
     "CUSU SSD 512GB": "zedstoreonline",
@@ -59315,6 +59325,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1798882883.481462,
+        "price": 18.47
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798902128.4496815,
         "price": 18.47
       }
     ],
