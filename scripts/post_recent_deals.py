@@ -815,7 +815,7 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
     except Exception as e:
         print(f"[!] Card affiliate check error: {e}")
 
-    # Automated Check: Periodic DiaStore (@DiaSTORE1BOT) Digital Subscriptions Promo (every 36h)
+    # Automated Check: Periodic DiaStore (@DiaSTORE1BOT) Digital Subscriptions Promo (weekly)
     try:
         from app.publisher.diastore_promos import post_diastore_promo_algeria
         force_diastore = "--diastore" in sys.argv or "--force-diastore" in sys.argv
@@ -824,6 +824,16 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
             print(f"[DIASTORE AUTO-POST] {dia_msg}")
     except Exception as e:
         print(f"[!] DiaStore promo check error: {e}")
+
+    # Automated Check: Monthly 9:00 AM Coupon-Claiming Guide (every 30 days / 720h)
+    try:
+        from app.publisher.coupon_guide_promo import post_coupon_guide_promo
+        force_cg = "--coupon-guide" in sys.argv or "--force-coupon-guide" in sys.argv
+        cg_success, cg_msg = await post_coupon_guide_promo(force=force_cg)
+        if cg_success:
+            print(f"[COUPON GUIDE AUTO-POST] {cg_msg}")
+    except Exception as e:
+        print(f"[!] Coupon guide promo check error: {e}")
 
     # Automated Check: Strategic Cross-Promotion for France Channel (@francedealsdz in @DzAliexpress0)
     try:
@@ -1375,6 +1385,22 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                         record_post_handled(ch, msg_id)
                         continue
 
+                    # 6.55. Historical Price Check across all tracked deals (e.g. Lody, Anis, ZedStore, etc.)
+                    hist_insight = None
+                    if not extracted.is_coupon_list and extracted.current_price and extracted.current_price > 0:
+                        try:
+                            from app.publisher.price_history import check_historical_price
+                            hist_insight = check_historical_price(
+                                product_id=extracted.product_id,
+                                title=extracted.title or "",
+                                current_price=extracted.current_price,
+                            )
+                            if hist_insight.is_all_time_low:
+                                print(f"  [HISTORICAL LOW] {hist_insight.badge_ar} (seen {hist_insight.seen_count}x, via {hist_insight.matched_by})")
+                                is_price_drop = True
+                        except Exception as hist_err:
+                            logger.debug(f"Historical price check skipped: {hist_err}")
+
                     # 6.6. Dynamic event-aware pacing & quality gate (no hard daily cap).
                     from app.publisher.state_tracker import evaluate_dynamic_pacing
                     pace_ok, dyn_score, pace_reason = evaluate_dynamic_pacing(
@@ -1505,7 +1531,9 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                             backup_affiliate_url=backup_aff_link,
                         )
 
-                    if is_hot_repost:
+                    if hist_insight and hist_insight.is_all_time_low and hist_insight.badge_ar:
+                        caption = hist_insight.badge_ar + "\n\n" + caption
+                    elif is_hot_repost:
                         caption = "🚨 <b>الحق قبل ما يخلص — العرض مطلوب بزاف</b>\n\n" + caption
 
                     from app.ai.validator import caption_validator
