@@ -173,12 +173,21 @@ def _titles_match_strict(target_title: str, cand_title: str) -> bool:
     return (len(inter) / float(min_len)) >= 0.70 and (len(inter) / float(union_len)) >= min_jaccard
 
 
+def _fmt_price(val: float) -> str:
+    """Formats price cleanly without ugly .00 (e.g. 77.0 -> '77', 4.60 -> '4.6', 18.47 -> '18.47')."""
+    s = f"{float(val):.2f}".rstrip("0").rstrip(".")
+    return s
+
+
 def _format_month_year(ts: Optional[float]) -> Tuple[str, str]:
     if not ts:
         return "", ""
     try:
         dt = datetime.fromtimestamp(float(ts), tz=timezone.utc)
-        ar = f"{_AR_MONTHS.get(dt.month, '')} {dt.year}".strip()
+        now_year = datetime.now(timezone.utc).year
+        month_ar = _AR_MONTHS.get(dt.month, "")
+        # Natural Darija: omit current year if same year, include year if past year
+        ar = f"{month_ar} {dt.year}".strip() if dt.year != now_year else month_ar
         fr = f"{dt.month:02d}/{dt.year}"
         return ar, fr
     except Exception:
@@ -281,16 +290,11 @@ def check_historical_price(
     badge_ar = ""
     badge_fr = ""
     if is_atl:
-        when_ar = f" ({date_ar})" if date_ar else ""
+        p_str_fmt = _fmt_price(prev_low)
+        when_ar = f" في {date_ar}" if date_ar else ""
         when_fr = f" ({date_fr})" if date_fr else ""
-        badge_ar = (
-            f"📉 <b>أرخص سعر مسجّل!</b> كان <b>${prev_low:.2f}</b>{when_ar} "
-            f"— درك أرخص بـ <b>${drop_usd:.2f}</b> (-{drop_pct:.0f}%)"
-        )
-        badge_fr = (
-            f"📉 <b>Prix le plus bas enregistré !</b> Ancien min. <b>${prev_low:.2f}</b>{when_fr} "
-            f"— <b>-${drop_usd:.2f}</b> (-{drop_pct:.0f}%)"
-        )
+        badge_ar = f"📉 <b>أقل سعر لحد الآن</b> · كان بـ <b>{p_str_fmt}$</b>{when_ar}"
+        badge_fr = f"📉 <b>Prix le plus bas</b> · était à <b>{p_str_fmt}$</b>{when_fr}"
 
     return PriceHistoryInsight(
         is_all_time_low=is_atl,
