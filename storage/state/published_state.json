@@ -1410,7 +1410,7 @@
     "1005010536089199": 1798796469.8902621,
     "1005012385221205": 1791102050.1835058,
     "1005012743092233": 1791104461.903693,
-    "1005007805497968": 1798811768.2156882,
+    "1005007805497968": 1798902674.443201,
     "1005007345108759": 1798833738.838128,
     "1005007394197021": 1792103174.5720932,
     "1005013290515237": 1791110751.0808105,
@@ -4755,7 +4755,7 @@
     "GIGABYTE B550M AORUS ELITE Motherboard": 1793399464.4760919,
     "Redmi Pad 2  4/64": 1793399472.4016223,
     "MSI MAG X670E TOMAHAWK Motherboard": 1793399494.1323898,
-    "GameSir Nova Lite": 1798795748.446295,
+    "GameSir Nova Lite": 1798902674.443201,
     "QCY Crossky C50i Open": 1793399525.3383162,
     "Magcubic HY350MAX": 1793399534.209787,
     "BLACKVIEW OSCAL TANK1": 1793399542.6698716,
@@ -6022,7 +6022,6 @@
     "فهرس لأفضل عروض التخزين و الذاكرة تخفيضات جانفي Choice Day": 1798899067.2699068
   },
   "published_post_keys": [
-    "aniscoupons:36184",
     "bnddeals:51478",
     "aniscoupons:36179",
     "aniscoupons:36185",
@@ -7021,11 +7020,12 @@
     "aniscoupons:37056",
     "aniscoupons:37058",
     "ecksdeal:6330",
-    "aniscoupons:37061"
+    "aniscoupons:37061",
+    "aniscoupons:37062"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798902131.5659597,
+  "last_run_time": 1798902674.443201,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6330,
@@ -7056,8 +7056,8 @@
       "last_check_time": 1798901413.4595993
     },
     "aniscoupons": {
-      "last_message_id": 37061,
-      "last_check_time": 1798902133.6841464
+      "last_message_id": 37062,
+      "last_check_time": 1798902676.5581348
     },
     "bnddeals": {
       "last_message_id": 51646,
@@ -53578,6 +53578,16 @@
       "price": 18.47,
       "timestamp": 1798902131.5659597,
       "status": "ACTIVE"
+    },
+    "aniscoupons:37062": {
+      "channel_msg_id": 5607,
+      "product_id": "1005007805497968",
+      "title": "GameSir Nova Lite",
+      "channel": "aniscoupons",
+      "source_msg_id": 37062,
+      "price": 18.76,
+      "timestamp": 1798902674.443201,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53586,17 +53596,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798902135.2310116,
+    "last_deal_post_time": 1798902678.2447448,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798902489.9423,
+    "last_sweep_time": 1798902682.4726198,
     "last_sweep_times": {
-      "algeria": 1798902485.6879637,
-      "france": 1798902489.9423
+      "algeria": 1798902678.1870697,
+      "france": 1798902682.4726198
     },
     "last_deal_post_times": {
-      "algeria": 1798902135.2310116
+      "algeria": 1798902678.2447448
     }
   },
   "last_coin_reminder_time": 1798868277.9138498,
@@ -53745,7 +53755,7 @@
     "1005005217734986": "pcgamingpart",
     "1005007961216287": "lodydeals",
     "1005012743092233": "pcgamingpart",
-    "1005007805497968": "lodydeals",
+    "1005007805497968": "aniscoupons",
     "1005007345108759": "aniscoupons",
     "1005007394028808": "aniscoupons",
     "1005007394197021": "lodydeals",
@@ -59226,6 +59236,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1798879277.5897455,
+        "price": 18.76
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798902669.3812482,
         "price": 18.76
       }
     ],
