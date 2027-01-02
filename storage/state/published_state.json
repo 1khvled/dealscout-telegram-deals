@@ -2477,7 +2477,7 @@
     "1005012822180880": 1797935740.6499395,
     "1005012161000373": 1797955158.0330446,
     "1005013714874523": 1797955183.3830547,
-    "1005012332264869": 1797955361.0842457,
+    "1005012332264869": 1798887726.4393954,
     "1005006167565080": 1797960372.6115124,
     "1005013821890302": 1797960928.1495037,
     "1005013812933378": 1798792699.111437,
@@ -5901,7 +5901,7 @@
     "Tenda AX12 Pro AX3000 WiFi 6": 1797955158.0330446,
     "AK6 PRO WIRED IEM EARPHONES": 1797955183.3830547,
     "UGREEN 65W GaN Fast": 1797955341.4263153,
-    "Netac  Shadow III DDR4 8GBx2 3200Mhz": 1797955361.0842457,
+    "Netac  Shadow III DDR4 8GBx2 3200Mhz": 1798887726.4393954,
     "UGREEN 3A USB-A to USB-C": 1797960372.6115124,
     "LED Strip Light RGB 5050 LED": 1797960928.1495037,
     "CUSU RAM DDR4 16GB 3200MZH": 1798018876.1554027,
@@ -6006,7 +6006,6 @@
     "بطاقة الام Gigabyte B650M Aorus Elite ICE AX Wifi": 1798887009.3672326
   },
   "published_post_keys": [
-    "aniscoupons:36174",
     "zedstoreonline:41153",
     "zedstoreonline:41154",
     "zedstoreonline:41155",
@@ -7005,19 +7004,20 @@
     "lodydeals:47515",
     "lodydeals:47516",
     "lodydeals:47517",
-    "ecksdeal:6324"
+    "ecksdeal:6324",
+    "lodydeals:47519"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798887009.3672326,
+  "last_run_time": 1798887726.4393954,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6325,
       "last_check_time": 1798887177.8912666
     },
     "lodydeals": {
-      "last_message_id": 47518,
-      "last_check_time": 1798887360.201632
+      "last_message_id": 47519,
+      "last_check_time": 1798887728.6158805
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7040,8 +7040,8 @@
       "last_check_time": 1798887365.751107
     },
     "aniscoupons": {
-      "last_message_id": 37043,
-      "last_check_time": 1798887182.750292
+      "last_message_id": 37044,
+      "last_check_time": 1798887739.2075675
     },
     "bnddeals": {
       "last_message_id": 51644,
@@ -8055,7 +8055,7 @@
     "1005012822180880": 2.8,
     "1005012161000373": 49.02,
     "1005013714874523": 0.4,
-    "1005012332264869": 87.99,
+    "1005012332264869": 82.99,
     "1005006167565080": 2.84,
     "1005013821890302": 1.44,
     "1005013812933378": 20.1,
@@ -53479,6 +53479,16 @@
       "price": 177.23,
       "timestamp": 1798887009.3672326,
       "status": "ACTIVE"
+    },
+    "lodydeals:47519": {
+      "channel_msg_id": 5599,
+      "product_id": "1005012332264869",
+      "title": "Netac  Shadow III DDR4 8GBx2 3200Mhz",
+      "channel": "lodydeals",
+      "source_msg_id": 47519,
+      "price": 82.99,
+      "timestamp": 1798887726.4393954,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53487,17 +53497,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798887016.9434686,
+    "last_deal_post_time": 1798887741.06273,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798887548.5235076,
+    "last_sweep_time": 1798887746.256576,
     "last_sweep_times": {
-      "algeria": 1798887544.7154634,
-      "france": 1798887548.5235076
+      "algeria": 1798887740.976374,
+      "france": 1798887746.256576
     },
     "last_deal_post_times": {
-      "algeria": 1798887016.9434686
+      "algeria": 1798887741.06273
     }
   },
   "last_coin_reminder_time": 1798868277.9138498,
@@ -57311,7 +57321,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:36389",
     "zedstoreonline:41356",
     "zedstoreonline:41357",
     "zedstoreonline:41358",
@@ -58310,7 +58319,8 @@
     "aniscoupons:37043",
     "lodydeals:47518",
     "zedstoreonline:41823",
-    "bnddeals:51644"
+    "bnddeals:51644",
+    "aniscoupons:37044"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -59323,6 +59333,20 @@
         "channel": "bnddeals",
         "ts": 1798887369.707381,
         "price": 16.6
+      }
+    ],
+    "1005012332264869": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798887723.1451478,
+        "price": 82.99
+      }
+    ],
+    "1005006495503659": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798887738.924655,
+        "price": 27.4
       }
     ]
   },
