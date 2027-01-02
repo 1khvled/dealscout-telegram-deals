@@ -1614,7 +1614,7 @@
     "1005010172572484": 1793521744.753259,
     "1005012167596439": 1794394415.6108775,
     "1005005209037696": 1793399509.450536,
-    "1005007145755647": 1794312958.7225254,
+    "1005007145755647": 1798908266.4751856,
     "1005011559072337": 1795725723.7734144,
     "1005008430504420": 1795882323.095919,
     "1005012483491590": 1794499077.363209,
@@ -4651,7 +4651,7 @@
     "Oppo Find X9 12/256": 1793521744.753259,
     "Oppo Find X9s Pro 12/256": 1794437860.4294534,
     "POCO F7  12/256": 1793399509.450536,
-    "KingSpec Memory DDR5  32GB(16GBX2) 6000MHz": 1794312958.7225254,
+    "KingSpec Memory DDR5  32GB(16GBX2) 6000MHz": 1798908266.4751856,
     "AMD Ryzen 9 9900X": 1795725723.7734144,
     "ONEPLUS 13 (12/256)": 1793448854.438805,
     "الأكثر طلباً في فترات سابقة": 1793467365.3420117,
@@ -6022,7 +6022,6 @@
     "فهرس لأفضل عروض التخزين و الذاكرة تخفيضات جانفي Choice Day": 1798899067.2699068
   },
   "published_post_keys": [
-    "bnddeals:51478",
     "aniscoupons:36179",
     "aniscoupons:36185",
     "aniscoupons:36187",
@@ -7021,11 +7020,12 @@
     "aniscoupons:37058",
     "ecksdeal:6330",
     "aniscoupons:37061",
-    "aniscoupons:37062"
+    "aniscoupons:37062",
+    "aniscoupons:37066"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798902674.443201,
+  "last_run_time": 1798908266.4751856,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6332,
@@ -7056,8 +7056,8 @@
       "last_check_time": 1798907355.9856791
     },
     "aniscoupons": {
-      "last_message_id": 37065,
-      "last_check_time": 1798906620.446853
+      "last_message_id": 37066,
+      "last_check_time": 1798908268.654289
     },
     "bnddeals": {
       "last_message_id": 51646,
@@ -7332,7 +7332,7 @@
     "1005010172572484": 513.7,
     "1005012167596439": 553.5,
     "1005005209037696": 328.0,
-    "1005007145755647": 356.9,
+    "1005007145755647": 377.8,
     "1005011559072337": 316.2,
     "1005008430504420": 475.0,
     "1005012483491590": 244.8,
@@ -53588,6 +53588,16 @@
       "price": 18.76,
       "timestamp": 1798902674.443201,
       "status": "ACTIVE"
+    },
+    "aniscoupons:37066": {
+      "channel_msg_id": 5608,
+      "product_id": "1005007145755647",
+      "title": "KingSpec Memory DDR5  32GB(16GBX2) 6000MHz",
+      "channel": "aniscoupons",
+      "source_msg_id": 37066,
+      "price": 377.8,
+      "timestamp": 1798908266.4751856,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53596,17 +53606,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798902678.2447448,
+    "last_deal_post_time": 1798908270.8409684,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798908078.084543,
+    "last_sweep_time": 1798908284.3694868,
     "last_sweep_times": {
-      "algeria": 1798908073.371089,
-      "france": 1798908078.084543
+      "algeria": 1798908270.7550032,
+      "france": 1798908284.3694868
     },
     "last_deal_post_times": {
-      "algeria": 1798902678.2447448
+      "algeria": 1798908270.8409684
     }
   },
   "last_coin_reminder_time": 1798868277.9138498,
@@ -59630,6 +59640,13 @@
         "channel": "lodydeals",
         "ts": 1798902480.3564925,
         "price": 12.8
+      }
+    ],
+    "1005007145755647": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798908257.7025104,
+        "price": 377.8
       }
     ]
   },
