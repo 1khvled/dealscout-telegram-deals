@@ -1863,7 +1863,7 @@
     "1005012871436251": 1793707168.1519766,
     "1005010385663278": 1795949308.6434443,
     "1005009504965110": 1795265573.5780053,
-    "1005008913425060": 1794936466.9727015,
+    "1005008913425060": 1798885206.362342,
     "1005013359761139": 1793649073.112849,
     "1005012267973092": 1793649078.2559402,
     "1005010289640412": 1793649086.527061,
@@ -5128,7 +5128,7 @@
     "XUNYOU-LINK 4G SIM WiFi": 1794065862.849844,
     "BlackShark GS3 Ultra New": 1794068056.674266,
     "KOOTION SSD SATA  256GB": 1794071284.8947144,
-    "MSI AMD A520M-A PRO": 1794072944.774369,
+    "MSI AMD A520M-A PRO": 1798885206.362342,
     "1MORE SonoFlow Pro HQ51": 1794073127.8664527,
     "Ulanzi ST-06S Vertical Shooting": 1794130692.4786665,
     "ميكروفون MAONO DGM20W لاسلكي للألعاب": 1794074230.5173922,
@@ -6000,7 +6000,6 @@
     "ASRock B850M STEEL LEGEND": 1798885027.4104245
   },
   "published_post_keys": [
-    "aniscoupons:36169",
     "aniscoupons:36170",
     "zedstoreonline:41150",
     "aniscoupons:36171",
@@ -6999,19 +6998,20 @@
     "aniscoupons:37026",
     "aniscoupons:37030",
     "aniscoupons:37033",
-    "lodydeals:47511"
+    "lodydeals:47511",
+    "lodydeals:47513"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798885027.4104245,
+  "last_run_time": 1798885206.362342,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6321,
       "last_check_time": 1798828872.5792272
     },
     "lodydeals": {
-      "last_message_id": 47512,
-      "last_check_time": 1798885031.1539423
+      "last_message_id": 47513,
+      "last_check_time": 1798885208.5247607
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7544,7 +7544,7 @@
     "1005012871436251": 200.96,
     "1005010385663278": 54.55,
     "1005009504965110": 99.5,
-    "1005008913425060": 59.1,
+    "1005008913425060": 54.61,
     "1005013359761139": 75.6,
     "1005012267973092": 58.3,
     "1005012287238561": 44.5,
@@ -53421,6 +53421,16 @@
       "price": 195.52,
       "timestamp": 1798885027.4104245,
       "status": "ACTIVE"
+    },
+    "lodydeals:47513": {
+      "channel_msg_id": 5594,
+      "product_id": "1005008913425060",
+      "title": "MSI AMD A520M-A PRO",
+      "channel": "lodydeals",
+      "source_msg_id": 47513,
+      "price": 54.61,
+      "timestamp": 1798885206.362342,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53429,17 +53439,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798885039.1655521,
+    "last_deal_post_time": 1798885215.1633778,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798885044.891385,
+    "last_sweep_time": 1798885219.0667741,
     "last_sweep_times": {
-      "algeria": 1798885039.1091678,
-      "france": 1798885044.891385
+      "algeria": 1798885215.078919,
+      "france": 1798885219.0667741
     },
     "last_deal_post_times": {
-      "algeria": 1798885039.1655521
+      "algeria": 1798885215.1633778
     }
   },
   "last_coin_reminder_time": 1798868277.9138498,
@@ -54051,7 +54061,7 @@
     "1005012648097890": "aniscoupons",
     "1005012871436251": "lodydeals",
     "1005009504965110": "zedstoreonline",
-    "1005008913425060": "ecksdeal",
+    "1005008913425060": "lodydeals",
     "1005013359761139": "ecksdeal",
     "1005012267973092": "ecksdeal",
     "1005012287238561": "ecksdeal",
@@ -59181,6 +59191,13 @@
         "channel": "aniscoupons",
         "ts": 1798885037.7152865,
         "price": 9.7
+      }
+    ],
+    "1005008913425060": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798885203.3039472,
+        "price": 54.61
       }
     ]
   },
