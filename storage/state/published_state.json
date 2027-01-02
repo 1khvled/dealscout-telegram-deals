@@ -2397,7 +2397,7 @@
     "1005009820293282": 1796640253.4276516,
     "1005008251021399": 1796655911.7046988,
     "1005013055705561": 1796656279.5293756,
-    "1005008908985423": 1798797729.5306828,
+    "1005008908985423": 1798884488.3946054,
     "1005009935678268": 1796820616.2231624,
     "1005013708348963": 1796669054.3463438,
     "TAJMI3AT_lodydeals_47237": 1796690468.7694504,
@@ -5202,7 +5202,7 @@
     "CUSU CV3500Q 2TB M.2": 1794305012.9961731,
     "MACHENIKE G5Pro Max SE With Charging Dock": 1798812149.8373432,
     "Xiaoxin Pad Pro GT (8/256)": 1795947509.4551575,
-    "Attack Shark X11": 1798797729.5306828,
+    "Attack Shark X11": 1798884488.3946054,
     "Mic USB Microphone with RGB Modes Professional Condenser Mic for": 1794436007.5288515,
     "MAONO PD100W USB Wireless Dynamic": 1794432872.6767933,
     "MAONO Wave T1 Mini Pro": 1798830675.8546035,
@@ -5998,7 +5998,6 @@
     "M1 Smart TV Stick RK3518": 1798878730.1913939
   },
   "published_post_keys": [
-    "aniscoupons:36168",
     "zedstoreonline:41149",
     "aniscoupons:36169",
     "aniscoupons:36170",
@@ -6997,11 +6996,12 @@
     "aniscoupons:37015",
     "aniscoupons:37025",
     "aniscoupons:37026",
-    "aniscoupons:37030"
+    "aniscoupons:37030",
+    "aniscoupons:37033"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798883595.6966066,
+  "last_run_time": 1798884488.3946054,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6321,
@@ -7032,8 +7032,8 @@
       "last_check_time": 1798884304.1762855
     },
     "aniscoupons": {
-      "last_message_id": 37032,
-      "last_check_time": 1798884307.2135847
+      "last_message_id": 37033,
+      "last_check_time": 1798884490.5556953
     },
     "bnddeals": {
       "last_message_id": 51643,
@@ -53399,6 +53399,16 @@
       "price": 25.3,
       "timestamp": 1798883595.6966066,
       "status": "ACTIVE"
+    },
+    "aniscoupons:37033": {
+      "channel_msg_id": 5592,
+      "product_id": "1005008908985423",
+      "title": "Attack Shark X11",
+      "channel": "aniscoupons",
+      "source_msg_id": 37033,
+      "price": 20.7,
+      "timestamp": 1798884488.3946054,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53407,17 +53417,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798883599.4132905,
+    "last_deal_post_time": 1798884492.267641,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798884312.430209,
+    "last_sweep_time": 1798884496.0771282,
     "last_sweep_times": {
-      "algeria": 1798884308.5384748,
-      "france": 1798884312.430209
+      "algeria": 1798884492.1202092,
+      "france": 1798884496.0771282
     },
     "last_deal_post_times": {
-      "algeria": 1798883599.4132905
+      "algeria": 1798884492.267641
     }
   },
   "last_coin_reminder_time": 1798868277.9138498,
@@ -54548,7 +54558,7 @@
     "1005009820293282": "bnddeals",
     "1005008251021399": "lodydeals",
     "1005013055705561": "aniscoupons",
-    "1005008908985423": "zedstoreonline",
+    "1005008908985423": "aniscoupons",
     "1005009935678268": "lodydeals",
     "1005013708348963": "aniscoupons",
     "TAJMI3AT_lodydeals_47237": "lodydeals",
@@ -55622,7 +55632,7 @@
     "CUSU CV3500Q 2TB M.2": "lodydeals",
     "MACHENIKE G5Pro Max SE With Charging Dock": "aniscoupons",
     "Xiaoxin Pad Pro GT (8/256)": "aniscoupons",
-    "Attack Shark X11": "zedstoreonline",
+    "Attack Shark X11": "aniscoupons",
     "Mic USB Microphone with RGB Modes Professional Condenser Mic for": "aniscoupons",
     "MAONO PD100W USB Wireless Dynamic": "aniscoupons",
     "MAONO Wave T1 Mini Pro": "aniscoupons",
@@ -58888,13 +58898,6 @@
         "price": 59.8
       }
     ],
-    "1005012191191893": [
-      {
-        "channel": "lodydeals",
-        "ts": 1798841283.6785073,
-        "price": 221.6
-      }
-    ],
     "1005007869625249": [
       {
         "channel": "zedstoreonline",
@@ -59146,6 +59149,13 @@
         "channel": "zedstoreonline",
         "ts": 1798884303.9226124,
         "price": 279.6
+      }
+    ],
+    "1005008908985423": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798884485.140796,
+        "price": 20.7
       }
     ]
   },
