@@ -22,8 +22,8 @@
   "flow_target": 24.0,
   "channel_stats": {
     "lodydeals": {
-      "seen": 495,
-      "published": 451,
+      "seen": 496,
+      "published": 452,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -46,16 +46,16 @@
       "ewma": 0.9994
     },
     "ecksdeal": {
-      "seen": 135,
-      "published": 132,
+      "seen": 136,
+      "published": 133,
       "skipped": 0,
       "ewma": 0.9994
     }
   },
   "category_stats": {
     "other": {
-      "seen": 1346,
-      "published": 1241,
+      "seen": 1348,
+      "published": 1243,
       "skipped": 0,
       "ewma": 0.9994
     },
@@ -91,17 +91,6 @@
     }
   },
   "product_prices": {
-    "1005012965284882": [
-      18.03,
-      18.03,
-      18.03,
-      18.03,
-      18.03
-    ],
-    "1005010142208108": [
-      37.25,
-      35.14
-    ],
     "1005004886782975": [
       64.14
     ],
@@ -2390,34 +2379,24 @@
     ],
     "1005006782948472": [
       24.17
+    ],
+    "1005012773302941": [
+      16.72
+    ],
+    "1005006230406839": [
+      177.23
     ]
   },
   "counters": {
-    "scored": 3381,
-    "verdict_publish": 3273,
+    "scored": 3383,
+    "verdict_publish": 3275,
     "verdict_hold": 107,
     "verdict_skip": 1,
-    "published": 2948,
+    "published": 2950,
     "skipped": 0
   },
-  "score_sum": 250904.63,
+  "score_sum": 251070.41,
   "recent_decisions": [
-    {
-      "ts": 1798653913,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005013497504096",
-      "score": 72.2,
-      "verdict": "publish"
-    },
-    {
-      "ts": 1798743003,
-      "channel": "aniscoupons",
-      "category": "other",
-      "product_id": "1005013497276463",
-      "score": 83.61,
-      "verdict": "publish"
-    },
     {
       "ts": 1798744089,
       "channel": "aniscoupons",
@@ -4001,7 +3980,23 @@
       "product_id": "1005006782948472",
       "score": 80.13,
       "verdict": "publish"
+    },
+    {
+      "ts": 1798886996,
+      "channel": "lodydeals",
+      "category": "other",
+      "product_id": "1005012773302941",
+      "score": 78.15,
+      "verdict": "publish"
+    },
+    {
+      "ts": 1798887006,
+      "channel": "ecksdeal",
+      "category": "other",
+      "product_id": "1005006230406839",
+      "score": 87.63,
+      "verdict": "publish"
     }
   ],
-  "updated_at": 1798886285.6943493
+  "updated_at": 1798887009.4555466
 }
