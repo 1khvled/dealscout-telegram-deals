@@ -1926,7 +1926,7 @@
     "1005012691642623": 1794074230.5173922,
     "1005010266233059": 1793977272.9654846,
     "1005007469003552": 1795257430.9310815,
-    "1005010041181003": 1794994376.6272743,
+    "1005010041181003": 1798878910.3061328,
     "1005010265542567": 1794131426.95932,
     "1005003156756854": 1796897652.9404893,
     "1005010142208108": 1798815181.2622724,
@@ -5100,7 +5100,7 @@
     "ميكروفون MAONO DGM20W لاسلكي للألعاب – تقليل الضوضاء مع إضاءة RGB، مثالي للبث المباشر والتسجيل والأل": 1793976348.7503736,
     "Ulanzi A21 Wireless Lavalier Microphone": 1793977272.9654846,
     "ميكروفون Ulanzi A100 لاسلكي صغير": 1795257430.9310815,
-    "Lexar ARES PRO NVMe SSD PCle5.0x4 1TB": 1794994376.6272743,
+    "Lexar ARES PRO NVMe SSD PCle5.0x4 1TB": 1798878910.3061328,
     "Ulanzi A200 Mini Wireless Lavalier Microphone": 1794131426.95932,
     "حامل هاتف Ulanzi ST-06S": 1796897652.9404893,
     "AULA MINI60 HE PRO": 1794753124.2973137,
@@ -5998,7 +5998,6 @@
     "M1 Smart TV Stick RK3518": 1798878730.1913939
   },
   "published_post_keys": [
-    "bnddeals:51474",
     "bnddeals:51475",
     "zedstoreonline:41147",
     "bnddeals:51476",
@@ -6997,19 +6996,20 @@
     "lodydeals:47499",
     "bnddeals:51641",
     "lodydeals:47501",
-    "lodydeals:47504"
+    "lodydeals:47504",
+    "aniscoupons:37015"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798878730.1913939,
+  "last_run_time": 1798878910.3061328,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6321,
       "last_check_time": 1798828872.5792272
     },
     "lodydeals": {
-      "last_message_id": 47504,
-      "last_check_time": 1798878732.3507469
+      "last_message_id": 47505,
+      "last_check_time": 1798878901.5063982
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7032,8 +7032,8 @@
       "last_check_time": 1798878736.0359318
     },
     "aniscoupons": {
-      "last_message_id": 37014,
-      "last_check_time": 1798878369.8493006
+      "last_message_id": 37015,
+      "last_check_time": 1798878912.7240832
     },
     "bnddeals": {
       "last_message_id": 51642,
@@ -7601,7 +7601,7 @@
     "1005012691642623": 37.1,
     "1005010266233059": 17.1,
     "1005007469003552": 17.1,
-    "1005010041181003": 162.3,
+    "1005010041181003": 174.9,
     "1005010265542567": 24.89,
     "1005003156756854": 12.7,
     "1005010142208108": 35.14,
@@ -53359,6 +53359,16 @@
       "price": 19.4,
       "timestamp": 1798878730.1913939,
       "status": "ACTIVE"
+    },
+    "aniscoupons:37015": {
+      "channel_msg_id": 5588,
+      "product_id": "1005010041181003",
+      "title": "Lexar ARES PRO NVMe SSD PCle5.0x4 1TB",
+      "channel": "aniscoupons",
+      "source_msg_id": 37015,
+      "price": 174.9,
+      "timestamp": 1798878910.3061328,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53367,17 +53377,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798878738.554638,
+    "last_deal_post_time": 1798878914.285767,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798878743.1910546,
+    "last_sweep_time": 1798878918.0815814,
     "last_sweep_times": {
-      "algeria": 1798878738.4826365,
-      "france": 1798878743.1910546
+      "algeria": 1798878914.2174711,
+      "france": 1798878918.0815814
     },
     "last_deal_post_times": {
-      "algeria": 1798878738.554638
+      "algeria": 1798878914.285767
     }
   },
   "last_coin_reminder_time": 1798868277.9138498,
@@ -57187,7 +57197,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "zedstoreonline:41311",
     "zedstoreonline:41312",
     "zedstoreonline:41313",
     "zedstoreonline:41314",
@@ -58186,7 +58195,8 @@
     "lodydeals:47503",
     "aniscoupons:37014",
     "zedstoreonline:41803",
-    "zedstoreonline:41804"
+    "zedstoreonline:41804",
+    "lodydeals:47505"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -59012,6 +59022,13 @@
         "channel": "zedstoreonline",
         "ts": 1798878735.800547,
         "price": 4.4
+      }
+    ],
+    "1005010041181003": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798878906.9006763,
+        "price": 174.9
       }
     ]
   },
