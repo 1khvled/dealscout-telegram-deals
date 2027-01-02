@@ -2069,7 +2069,7 @@
     "1005010788231460": 1794604060.7762444,
     "1389260212": 1794605894.0354748,
     "1005012138794873": 1795081588.9428203,
-    "1005007129557126": 1798807995.8727455,
+    "1005007129557126": 1798894754.8720276,
     "1005010519693722": 1798843629.0393739,
     "1005010788149535": 1796298453.244194,
     "1005007857182319": 1794666000.5453608,
@@ -5967,7 +5967,7 @@
     "Ugreen Studio Max2": 1798803488.1376057,
     "HUION H420X Portable Graphics Drawing Tablet": 1798807282.1775153,
     "X8 Brushless Turbo Jet Fan": 1798807446.3188512,
-    "SOYO AMD B550M Gaming Motherboard": 1798807995.8727455,
+    "SOYO AMD B550M Gaming Motherboard": 1798894754.8720276,
     "Lexar V400 USB3.2 Flash Pen Drive 64GB 64GB": 1798810332.9992788,
     "UGREEN 4K Webcam": 1798811046.6083255,
     "KOOTION SSD M2 256GB": 1798811058.1199389,
@@ -6010,7 +6010,6 @@
     "سماعات فخمة ASUS ROG Delta": 1798892047.9284837
   },
   "published_post_keys": [
-    "zedstoreonline:41155",
     "aniscoupons:36176",
     "aniscoupons:36177",
     "aniscoupons:36180",
@@ -7009,11 +7008,12 @@
     "ecksdeal:6324",
     "lodydeals:47519",
     "lodydeals:47522",
-    "ecksdeal:6328"
+    "ecksdeal:6328",
+    "aniscoupons:37054"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798892047.9284837,
+  "last_run_time": 1798894754.8720276,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6328,
@@ -7044,8 +7044,8 @@
       "last_check_time": 1798893862.6098924
     },
     "aniscoupons": {
-      "last_message_id": 37053,
-      "last_check_time": 1798894222.6020887
+      "last_message_id": 37054,
+      "last_check_time": 1798894757.0288904
     },
     "bnddeals": {
       "last_message_id": 51646,
@@ -7740,7 +7740,7 @@
     "1005010788231460": 178.4,
     "1389260212": 14.8,
     "1005012138794873": 86.01,
-    "1005007129557126": 80.0,
+    "1005007129557126": 76.7,
     "1005010519693722": 13.69,
     "1005010788149535": 358.0,
     "1005007857182319": 23.88,
@@ -53514,6 +53514,16 @@
       "price": 52.73,
       "timestamp": 1798892047.9284837,
       "status": "ACTIVE"
+    },
+    "aniscoupons:37054": {
+      "channel_msg_id": 5602,
+      "product_id": "1005007129557126",
+      "title": "SOYO AMD B550M Gaming Motherboard",
+      "channel": "aniscoupons",
+      "source_msg_id": 37054,
+      "price": 76.7,
+      "timestamp": 1798894754.8720276,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53522,17 +53532,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798892055.5802596,
+    "last_deal_post_time": 1798894758.407873,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798894567.6571918,
+    "last_sweep_time": 1798894762.305586,
     "last_sweep_times": {
-      "algeria": 1798894562.4305296,
-      "france": 1798894567.6571918
+      "algeria": 1798894758.336896,
+      "france": 1798894762.305586
     },
     "last_deal_post_times": {
-      "algeria": 1798892055.5802596
+      "algeria": 1798894758.407873
     }
   },
   "last_coin_reminder_time": 1798868277.9138498,
@@ -59486,6 +59496,13 @@
         "channel": "zedstoreonline",
         "ts": 1798893862.4105678,
         "price": 73.3
+      }
+    ],
+    "1005007129557126": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798894749.0970726,
+        "price": 76.7
       }
     ]
   },
