@@ -54,10 +54,21 @@ class MediaRenderer:
         - Optional clean bottom-left editorial ink price tag (#1C1814 + warm white bold type)
         """
         prod = base_img.convert("RGBA")
+        # Keep Telegram bubbles wide & balanced: if an image is unusually skinny portrait,
+        # center it on a clean square canvas instead of letting Telegram shrink the post width.
+        w, h = prod.size
+        if w > 0 and h > 0 and (w / float(h)) < 0.82:
+            side = h
+            bg_col = prod.getpixel((min(4, w - 1), min(4, h - 1)))
+            fill_rgb = (bg_col[0], bg_col[1], bg_col[2], 255) if len(bg_col) >= 3 else (255, 255, 255, 255)
+            sq = Image.new("RGBA", (side, side), fill_rgb)
+            sq.paste(prod, ((side - w) // 2, 0), prod)
+            prod = sq
+            w, h = prod.size
+
         # Normalize to crisp high-res display size (upscale tiny thumbs gently, cap huge ones at 1200px)
         max_dim = 1200
-        min_dim = 760
-        w, h = prod.size
+        min_dim = 900
         if max(w, h) > max_dim:
             prod.thumbnail((max_dim, max_dim), Image.Resampling.LANCZOS)
         elif max(w, h) < min_dim:
