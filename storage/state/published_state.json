@@ -1511,7 +1511,7 @@
     "9998883963": 1792073963.7339156,
     "1005010620269829": 1796064755.1910355,
     "9998886219": 1792086219.2668676,
-    "1005005875379717": 1798792705.017323,
+    "1005005875379717": 1798883595.6966066,
     "9998887185": 1792087185.8637784,
     "9998888020": 1792098020.7307658,
     "9998888253": 1792098253.077623,
@@ -5335,7 +5335,7 @@
     "H20PRO TV Box 2/16GB": 1798799879.7389555,
     "DOOV R77 4G Touch (3/32GB)": 1794676338.751973,
     "Picun G1 Casque Gaming Sans Fil": 1794676695.2288063,
-    "Baseus GH02 Gaming Headphones": 1797937882.90485,
+    "Baseus GH02 Gaming Headphones": 1798883595.6966066,
     "E-YOOSO X-39 USB Wired RGB Gaming Mouse": 1794748963.317494,
     "Ajazz AHW10 Head-mounted Wired Gaming": 1794735719.2115917,
     "AJAZZ AJ179 PRO PAW3395 Wireless Gaming Mouse with RGB Charging Base": 1794677812.6238942,
@@ -5998,7 +5998,6 @@
     "M1 Smart TV Stick RK3518": 1798878730.1913939
   },
   "published_post_keys": [
-    "bnddeals:51476",
     "aniscoupons:36168",
     "zedstoreonline:41149",
     "aniscoupons:36169",
@@ -6997,11 +6996,12 @@
     "lodydeals:47504",
     "aniscoupons:37015",
     "aniscoupons:37025",
-    "aniscoupons:37026"
+    "aniscoupons:37026",
+    "aniscoupons:37030"
   ],
   "last_disclaimer_time": 1798154776.767027,
   "last_calendar_time": 1798806895.2019205,
-  "last_run_time": 1798881976.5241961,
+  "last_run_time": 1798883595.6966066,
   "monitored_channels": {
     "ecksdeal": {
       "last_message_id": 6321,
@@ -7032,8 +7032,8 @@
       "last_check_time": 1798883420.5154886
     },
     "aniscoupons": {
-      "last_message_id": 37029,
-      "last_check_time": 1798882883.690714
+      "last_message_id": 37030,
+      "last_check_time": 1798883597.8075035
     },
     "bnddeals": {
       "last_message_id": 51643,
@@ -53389,6 +53389,16 @@
       "price": 196.9,
       "timestamp": 1798881976.5241961,
       "status": "ACTIVE"
+    },
+    "aniscoupons:37030": {
+      "channel_msg_id": 5591,
+      "product_id": "1005005875379717",
+      "title": "Baseus GH02 Gaming Headphones",
+      "channel": "aniscoupons",
+      "source_msg_id": 37030,
+      "price": 25.3,
+      "timestamp": 1798883595.6966066,
+      "status": "ACTIVE"
     }
   },
   "schedule_config": {
@@ -53397,17 +53407,17 @@
     "current_interval_minutes": 5,
     "is_paused": false,
     "night_mode_enabled": true,
-    "last_deal_post_time": 1798881980.216828,
+    "last_deal_post_time": 1798883599.4132905,
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798883429.3894653,
+    "last_sweep_time": 1798883604.7650323,
     "last_sweep_times": {
-      "algeria": 1798883423.670551,
-      "france": 1798883429.3894653
+      "algeria": 1798883599.3639753,
+      "france": 1798883604.7650323
     },
     "last_deal_post_times": {
-      "algeria": 1798881980.216828
+      "algeria": 1798883599.4132905
     }
   },
   "last_coin_reminder_time": 1798868277.9138498,
@@ -53672,7 +53682,7 @@
     "1005010620269829": "zedstoreonline",
     "1005010149868688": "aniscoupons",
     "9998886219": "test_channel",
-    "1005005875379717": "zedstoreonline",
+    "1005005875379717": "aniscoupons",
     "9998887185": "test_channel",
     "1005013137396211": "bnddeals",
     "1005012575455222": "bnddeals",
@@ -58850,11 +58860,6 @@
     "1005007916078341": [
       {
         "channel": "aniscoupons",
-        "ts": 1798840030.7682097,
-        "price": 38.15
-      },
-      {
-        "channel": "aniscoupons",
         "ts": 1798877106.7333887,
         "price": 38.15
       },
@@ -58910,11 +58915,6 @@
       }
     ],
     "1005012841531067": [
-      {
-        "channel": "lodydeals",
-        "ts": 1798840205.5043154,
-        "price": 179.0
-      },
       {
         "channel": "lodydeals",
         "ts": 1798879084.7298179,
@@ -59120,6 +59120,13 @@
         "channel": "aniscoupons",
         "ts": 1798882883.481462,
         "price": 18.47
+      }
+    ],
+    "1005005875379717": [
+      {
+        "channel": "aniscoupons",
+        "ts": 1798883592.0615928,
+        "price": 25.3
       }
     ]
   },
