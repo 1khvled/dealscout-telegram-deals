@@ -271,12 +271,11 @@ async def post_deal_to_france_channel(
             if p.exists():
                 photo_bytes = p.read_bytes()
 
-    # Premium inline buttons for French deals (Clean CTA + Bot link)
+    # Clean channel standard: inline buttons ONLY on coupon bulletins, never on regular deals
     reply_markup_json = None
-    if affiliate_url and affiliate_url.startswith("http"):
-        btn_text = "🎟️ Voir les codes promo AliExpress" if is_coupon_bulletin else "🛒 Voir le bon plan sur AliExpress ➔"
+    if is_coupon_bulletin and affiliate_url and affiliate_url.startswith("http"):
         inline_keyboard = [
-            [{"text": btn_text, "url": affiliate_url}],
+            [{"text": "🎟️ Voir les codes promo AliExpress", "url": affiliate_url}],
             [{"text": "🪙 Bot Pièces AliExpress (Coins)", "url": "https://t.me/Alilo07BOT"}]
         ]
         reply_markup_json = json.dumps({"inline_keyboard": inline_keyboard})

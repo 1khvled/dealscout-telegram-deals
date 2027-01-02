@@ -48,102 +48,111 @@ class MediaRenderer:
         usd_price: Optional[float] = None
     ) -> Image.Image:
         """
-        Renders a sleek Option A+B mixed card on the native product image:
-        - Full natural product photo (no artificial white bars)
-        - DealScout circular logo with subtle shadow and white ring border (top-right)
-        - Modern glassmorphic dark-slate price pill with glowing gold text (bottom-left)
+        Renders a clean, full-bleed product photo with minimal warm-editorial DealScout branding:
+        - Full natural studio product photo (no bulky neon frame shrinking the item)
+        - Compact top-right warm-ivory DealScout logo pill (#FFFDF8 + crisp ink border)
+        - Optional clean bottom-left editorial ink price tag (#1C1814 + warm white bold type)
         """
         prod = base_img.convert("RGBA")
-        max_dim = 1280
-        if max(prod.size) > max_dim:
+        # Normalize to crisp high-res display size (upscale tiny thumbs gently, cap huge ones at 1200px)
+        max_dim = 1200
+        min_dim = 760
+        w, h = prod.size
+        if max(w, h) > max_dim:
             prod.thumbnail((max_dim, max_dim), Image.Resampling.LANCZOS)
+        elif max(w, h) < min_dim:
+            scale = min_dim / float(max(w, h))
+            prod = prod.resize((int(w * scale), int(h * scale)), Image.Resampling.LANCZOS)
 
         w, h = prod.size
         overlay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         draw = ImageDraw.Draw(overlay)
+        margin = max(18, int(min(w, h) * 0.028))
 
-        # 1. TOP-RIGHT: Circular DealScout Logo with soft shadow & white border
-        if self.logo_path.exists():
-            try:
+        # 1. TOP-RIGHT: Subtle warm-ivory DealScout brand pill (logo + clean wordmark)
+        try:
+            badge_h = max(44, min(56, int(min(w, h) * 0.058)))
+            logo_sz = badge_h - 12
+            font_brand = _get_system_font(
+                ["arialbd.ttf", "DejaVuSans-Bold.ttf", "LiberationSans-Bold.ttf", "segoeuib.ttf"],
+                max(17, min(23, int(badge_h * 0.42))),
+            )
+            brand_txt = "DealScout"
+            tb = draw.textbbox((0, 0), brand_txt, font=font_brand)
+            tw, th = tb[2] - tb[0], tb[3] - tb[1]
+            has_logo = self.logo_path.exists()
+            pad_x = 12
+            gap = 8 if has_logo else 0
+            badge_w = pad_x + (logo_sz if has_logo else 0) + gap + tw + pad_x + 2
+            bx = w - badge_w - margin
+            by = margin
+            rad = badge_h // 2
+
+            # Soft drop shadow
+            sh = Image.new("RGBA", (badge_w + 24, badge_h + 24), (0, 0, 0, 0))
+            ImageDraw.Draw(sh).rounded_rectangle(
+                (10, 12, badge_w + 14, badge_h + 14), radius=rad, fill=(28, 24, 20, 48)
+            )
+            sh = sh.filter(ImageFilter.GaussianBlur(6))
+            overlay.paste(sh, (bx - 12, by - 10), sh)
+
+            # Warm ivory pill with crisp editorial ink border
+            draw.rounded_rectangle(
+                (bx, by, bx + badge_w, by + badge_h),
+                radius=rad,
+                fill=(255, 253, 248, 242),
+                outline=(28, 24, 20, 215),
+                width=2,
+            )
+
+            cursor_x = bx + pad_x
+            if has_logo:
                 with Image.open(self.logo_path) as logo_raw:
-                    logo = logo_raw.convert("RGBA")
-                    logo_size = max(70, min(130, int(w * 0.11)))
-                    logo = logo.resize((logo_size, logo_size), Image.Resampling.LANCZOS)
-                    margin = max(18, int(w * 0.03))
-                    lx = w - logo_size - margin
-                    ly = margin
+                    logo = logo_raw.convert("RGBA").resize((logo_sz, logo_sz), Image.Resampling.LANCZOS)
+                    mask = Image.new("L", (logo_sz, logo_sz), 0)
+                    ImageDraw.Draw(mask).ellipse((0, 0, logo_sz, logo_sz), fill=255)
+                    ly = by + (badge_h - logo_sz) // 2
+                    overlay.paste(logo, (cursor_x, ly), mask)
+                    cursor_x += logo_sz + gap
 
-                    # Soft drop shadow
-                    shadow = Image.new("RGBA", (logo_size + 24, logo_size + 24), (0, 0, 0, 0))
-                    sdraw = ImageDraw.Draw(shadow)
-                    sdraw.ellipse((6, 6, logo_size + 18, logo_size + 18), fill=(0, 0, 0, 80))
-                    shadow = shadow.filter(ImageFilter.GaussianBlur(8))
-                    overlay.paste(shadow, (lx - 12, ly - 12), shadow)
+            ty = by + (badge_h - th) // 2 - tb[1]
+            draw.text((cursor_x, ty), brand_txt, fill=(28, 24, 20, 255), font=font_brand)
+        except Exception as e:
+            logger.warning(f"Failed rendering DealScout corner pill: {e}")
 
-                    # White circular background / ring
-                    draw.ellipse((lx - 3, ly - 3, lx + logo_size + 3, ly + logo_size + 3), fill=(255, 255, 255, 255))
-
-                    # Paste circular logo
-                    mask = Image.new("L", (logo_size, logo_size), 0)
-                    draw_m = ImageDraw.Draw(mask)
-                    draw_m.ellipse((0, 0, logo_size, logo_size), fill=255)
-                    overlay.paste(logo, (lx, ly), mask)
-            except Exception as e:
-                logger.warning(f"Failed rendering logo badge: {e}")
-
-        # 2. BOTTOM-LEFT: Modern Sleek Price Pill Badge
+        # 2. BOTTOM-LEFT: Compact editorial ink price pill (only when price is known)
         if usd_price and usd_price > 0:
             try:
                 price_text = f"${usd_price:.2f}"
-                font_size = max(24, min(42, int(w * 0.035)))
-                font_candidates = [
-                    "arialbd.ttf", "arial.ttf",
-                    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
-                    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
-                    "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
-                    "DejaVuSans-Bold.ttf"
-                ]
-                font_price = None
-                for fc in font_candidates:
-                    try:
-                        font_price = ImageFont.truetype(fc, font_size)
-                        break
-                    except Exception:
-                        continue
-                if not font_price:
-                    font_price = ImageFont.load_default()
-
-                bbox = draw.textbbox((0, 0), price_text, font=font_price)
-                tw = bbox[2] - bbox[0]
-                th = bbox[3] - bbox[1]
-
-                pill_h = max(52, th + 30)
-                pill_w = max(140, tw + 46)
-                margin = max(20, int(w * 0.03))
+                font_price = _get_system_font(
+                    ["arialbd.ttf", "DejaVuSans-Bold.ttf", "LiberationSans-Bold.ttf", "segoeuib.ttf"],
+                    max(24, min(36, int(min(w, h) * 0.036))),
+                )
+                pb = draw.textbbox((0, 0), price_text, font=font_price)
+                pw_t, ph_t = pb[2] - pb[0], pb[3] - pb[1]
+                pill_h = max(46, ph_t + 22)
+                pill_w = max(112, pw_t + 34)
                 px = margin
                 py = h - pill_h - margin
-                radius = pill_h // 2
+                rad = 14
 
-                # Soft shadow behind pill
-                pshadow = Image.new("RGBA", (pill_w + 30, pill_h + 30), (0, 0, 0, 0))
-                psdraw = ImageDraw.Draw(pshadow)
-                psdraw.rounded_rectangle((10, 10, pill_w + 20, pill_h + 20), radius=radius, fill=(0, 0, 0, 85))
-                pshadow = pshadow.filter(ImageFilter.GaussianBlur(7))
-                overlay.paste(pshadow, (px - 15, py - 15), pshadow)
+                psh = Image.new("RGBA", (pill_w + 24, pill_h + 24), (0, 0, 0, 0))
+                ImageDraw.Draw(psh).rounded_rectangle(
+                    (10, 12, pill_w + 14, pill_h + 14), radius=rad, fill=(28, 24, 20, 65)
+                )
+                psh = psh.filter(ImageFilter.GaussianBlur(6))
+                overlay.paste(psh, (px - 12, py - 10), psh)
 
-                # Pill background (deep dark slate #111827 with subtle transparency)
                 draw.rounded_rectangle(
                     (px, py, px + pill_w, py + pill_h),
-                    radius=radius,
-                    fill=(17, 24, 39, 235),
-                    outline=(255, 255, 255, 60),
-                    width=2
+                    radius=rad,
+                    fill=(28, 24, 20, 242),
+                    outline=(246, 242, 233, 210),
+                    width=2,
                 )
-
-                # Price Text in glowing gold (#FBBF24)
-                tx = px + (pill_w - tw) // 2
-                ty = py + (pill_h - th) // 2 - 2
-                draw.text((tx, ty), price_text, fill=(251, 191, 36, 255), font=font_price)
+                tx = px + (pill_w - pw_t) // 2 - pb[0]
+                ty = py + (pill_h - ph_t) // 2 - pb[1]
+                draw.text((tx, ty), price_text, fill=(212, 247, 42, 255), font=font_price)
             except Exception as e:
                 logger.warning(f"Failed rendering price pill: {e}")
 
@@ -157,76 +166,9 @@ class MediaRenderer:
         title: Optional[str] = None
     ) -> Image.Image:
         """
-        Renders product image seamlessly inside DealScout Neon Algerian Deals Frame.
-        If product is Attack Shark, adds official Attack Shark logo.
+        Uses the clean full-bleed editorial deal card (replaces the old neon orange frame).
         """
-        frame_path = settings.BASE_DIR / "storage" / "assets" / "product_frame_template.png"
-        if not frame_path.exists():
-            frame_path = settings.BASE_DIR / "assets" / "product_frame_template.png"
-
-        overlay_path = settings.BASE_DIR / "storage" / "assets" / "frame_overlay.png"
-        if not overlay_path.exists():
-            overlay_path = settings.BASE_DIR / "assets" / "frame_overlay.png"
-
-        if not frame_path.exists():
-            return self._render_deal_card(base_img, usd_price=usd_price)
-
-        try:
-            with Image.open(frame_path) as frame_raw:
-                frame = frame_raw.convert("RGBA")
-                fw, fh = frame.size
-
-                # Inner product display box in DealScout Neon frame: left=105, top=215, width=930, height=860
-                bx, by, bw, bh = 105, 215, 930, 860
-                pad = 14
-                avail_w = bw - (pad * 2)
-                avail_h = bh - (pad * 2)
-
-                prod = base_img.convert("RGBA")
-                iw, ih = prod.size
-                scale = min(avail_w / iw, avail_h / ih)
-                new_w = max(1, int(iw * scale))
-                new_h = max(1, int(ih * scale))
-                scaled_img = prod.resize((new_w, new_h), Image.Resampling.LANCZOS)
-
-                px = bx + (bw - new_w) // 2
-                py = by + (bh - new_h) // 2
-
-                bg_fill = Image.new("RGBA", (bw, bh), (255, 255, 255, 255))
-                canvas = frame.copy()
-                canvas.paste(bg_fill, (bx, by))
-                canvas.paste(scaled_img, (px, py), scaled_img if scaled_img.mode == "RGBA" else None)
-
-                # Check if Attack Shark brand: place official logo
-                is_attack_shark = bool(title and "attack shark" in title.lower())
-                if is_attack_shark:
-                    as_logo_file = settings.BASE_DIR / "storage" / "assets" / "attack_shark_logo.png"
-                    if not as_logo_file.exists():
-                        as_logo_file = settings.BASE_DIR / "assets" / "attack_shark_logo.png"
-                    if as_logo_file.exists():
-                        try:
-                            with Image.open(as_logo_file) as as_raw:
-                                as_logo = as_raw.convert("RGBA")
-                                al_w, al_h = as_logo.size
-                                target_al_w = 170
-                                target_al_h = int(al_h * (target_al_w / al_w))
-                                as_scaled = as_logo.resize((target_al_w, target_al_h), Image.Resampling.LANCZOS)
-                                canvas.paste(as_scaled, (bx + 24, by + 18), as_scaled)
-                        except Exception as as_err:
-                            logger.warning(f"Failed pasting Attack Shark logo: {as_err}")
-
-                # Overlay neon border edges
-                if overlay_path.exists():
-                    try:
-                        with Image.open(overlay_path) as ov_raw:
-                            canvas = Image.alpha_composite(canvas, ov_raw.convert("RGBA"))
-                    except Exception as ov_err:
-                        logger.warning(f"Failed overlaying frame border: {ov_err}")
-
-                return canvas.convert("RGB")
-        except Exception as e:
-            logger.warning(f"Failed rendering framed deal: {e}, falling back to default card")
-            return self._render_deal_card(base_img, usd_price=usd_price)
+        return self._render_deal_card(base_img, usd_price=usd_price)
 
     def _clean_source_watermark(self, im: Image.Image) -> Image.Image:
         """Deprecated: Avoid destructive pixel scrubbing that cuts out product parts."""

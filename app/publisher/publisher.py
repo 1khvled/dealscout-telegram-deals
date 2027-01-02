@@ -202,30 +202,27 @@ class TelegramPublisher:
         # Send via Telegram Bot API
         api_url = f"https://api.telegram.org/bot{self.bot_token}"
         try:
-            # Lody & ZedStore channel standard: Links inside text body, no inline keyboard on regular deals
-            # This ensures that Telegram forwards preserve the affiliate link intact!
+            # Clean channel standard: links & @Alilo07BOT live inside the caption;
+            # NO inline buttons on regular product deals (only on pure coupon/event bulletins).
             reply_markup_json = None
-            if deal.affiliate_url and deal.affiliate_url.startswith("http"):
-                is_coupon_post = getattr(deal, "quality_score", 0) == 95 or "كوبون" in caption or "كود" in caption
+            is_true_coupon_bulletin = bool(
+                (deal.product_id and str(deal.product_id).startswith(("COUPONS_", "EVENT_")))
+                or getattr(deal, "quality_score", 0) == 95
+            )
+            if is_true_coupon_bulletin and deal.affiliate_url and deal.affiliate_url.startswith("http"):
                 is_restricted = "بعض المنتجات فقط" in caption or "Brand Day" in caption or "الموجودة في هذه الصفحة" in caption
-
                 if is_restricted:
                     btn_title = "🛍️ صفحة المنتجات المؤهلة للكوبونات"
                 elif "حجز" in caption:
                     btn_title = "🎟️ رابط حجز وتطبيق الكوبونات"
-                elif is_coupon_post:
-                    btn_title = "🎟️ صفحة الكوبونات والتخفيضات"
                 else:
-                    btn_title = "🛒 رابط الشراء من AliExpress"
-
-                # Attach inline keyboard for coupon bulletins or when link is not already in caption
-                if is_coupon_post or deal.affiliate_url not in caption:
-                    import json
-                    inline_keyboard = [
-                        [{"text": btn_title, "url": deal.affiliate_url}],
-                        [{"text": "🪙 بوت تخفيض العملات DealScout", "url": "https://t.me/Alilo07BOT"}]
-                    ]
-                    reply_markup_json = json.dumps({"inline_keyboard": inline_keyboard})
+                    btn_title = "🎟️ صفحة الكوبونات والتخفيضات"
+                import json
+                inline_keyboard = [
+                    [{"text": btn_title, "url": deal.affiliate_url}],
+                    [{"text": "🪙 بوت تخفيض العملات DealScout", "url": "https://t.me/Alilo07BOT"}]
+                ]
+                reply_markup_json = json.dumps({"inline_keyboard": inline_keyboard})
 
             photo_bytes = None
             photo_url = None

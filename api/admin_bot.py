@@ -353,18 +353,6 @@ async def publish_deal_post(product_id: str, chosen_image: Optional[str] = None,
         if imgs:
             image_url = imgs[0]
 
-    ch_clean = str(TARGET_CHANNEL_ID).lstrip("@")
-    channel_reply_markup = {
-        "inline_keyboard": [
-            [
-                {"text": "🪙 فتح بوت تخفيض العملات", "url": f"https://t.me/{PUBLIC_BOT_USERNAME}"}
-            ],
-            [
-                {"text": "📢 قناة الصفقات المعتمدة", "url": f"https://t.me/{ch_clean}"}
-            ]
-        ]
-    }
-
     api_url = f"https://api.telegram.org/bot{ADMIN_BOT_TOKEN}"
     try:
         async with httpx.AsyncClient(timeout=10.0) as client:
@@ -375,8 +363,7 @@ async def publish_deal_post(product_id: str, chosen_image: Optional[str] = None,
                         "chat_id": TARGET_CHANNEL_ID,
                         "photo": image_url,
                         "caption": caption[:1024],
-                        "parse_mode": "HTML",
-                        "reply_markup": channel_reply_markup
+                        "parse_mode": "HTML"
                     }
                 )
             else:
@@ -385,8 +372,7 @@ async def publish_deal_post(product_id: str, chosen_image: Optional[str] = None,
                     json={
                         "chat_id": TARGET_CHANNEL_ID,
                         "text": caption,
-                        "parse_mode": "HTML",
-                        "reply_markup": channel_reply_markup
+                        "parse_mode": "HTML"
                     }
                 )
 
