@@ -6994,8 +6994,8 @@
       "last_check_time": 1798828872.5792272
     },
     "lodydeals": {
-      "last_message_id": 47496,
-      "last_check_time": 1798843631.153467
+      "last_message_id": 47498,
+      "last_check_time": 1798877463.7506788
     },
     "test_channel": {
       "last_message_id": 1793967703,
@@ -7014,12 +7014,12 @@
       "last_check_time": 1793599663.3444748
     },
     "zedstoreonline": {
-      "last_message_id": 41799,
-      "last_check_time": 1798841109.2298534
+      "last_message_id": 41800,
+      "last_check_time": 1798877469.9483497
     },
     "aniscoupons": {
-      "last_message_id": 37009,
-      "last_check_time": 1798877106.927486
+      "last_message_id": 37010,
+      "last_check_time": 1798877472.4582863
     },
     "bnddeals": {
       "last_message_id": 51640,
@@ -53313,10 +53313,10 @@
     "night_start_hour_dz": 0,
     "night_end_hour_dz": 8,
     "night_pause_enabled": true,
-    "last_sweep_time": 1798877292.7838855,
+    "last_sweep_time": 1798877478.7223566,
     "last_sweep_times": {
-      "algeria": 1798877288.5116138,
-      "france": 1798877292.7838855
+      "algeria": 1798877473.650238,
+      "france": 1798877478.7223566
     },
     "last_deal_post_times": {
       "algeria": 1798843636.0593786
@@ -57122,10 +57122,6 @@
   "published_deals_history": {},
   "settings": {},
   "handled_post_keys": [
-    "aniscoupons:36336",
-    "aniscoupons:36337",
-    "zedstoreonline:41300",
-    "zedstoreonline:41301",
     "zedstoreonline:41302",
     "zedstoreonline:41303",
     "aniscoupons:36338",
@@ -58121,7 +58117,11 @@
     "aniscoupons:37006",
     "aniscoupons:37007",
     "aniscoupons:37008",
-    "aniscoupons:37009"
+    "aniscoupons:37009",
+    "lodydeals:47497",
+    "lodydeals:47498",
+    "zedstoreonline:41800",
+    "aniscoupons:37010"
   ],
   "last_france_cross_promo_time": 1798707540.2712743,
   "next_france_cross_promo_interval_seconds": 327246,
@@ -58738,6 +58738,11 @@
         "channel": "aniscoupons",
         "ts": 1798837532.4706416,
         "price": 10.2
+      },
+      {
+        "channel": "aniscoupons",
+        "ts": 1798877472.296684,
+        "price": 10.89
       }
     ],
     "1005009560287420": [
@@ -58761,6 +58766,11 @@
       {
         "channel": "aniscoupons",
         "ts": 1798877106.7333887,
+        "price": 38.15
+      },
+      {
+        "channel": "lodydeals",
+        "ts": 1798877462.4341507,
         "price": 38.15
       }
     ],
@@ -58827,13 +58837,13 @@
     ],
     "1005007869625249": [
       {
-        "channel": "lodydeals",
-        "ts": 1798834088.58851,
+        "channel": "aniscoupons",
+        "ts": 1798835898.1899955,
         "price": 66.3
       },
       {
-        "channel": "aniscoupons",
-        "ts": 1798835898.1899955,
+        "channel": "zedstoreonline",
+        "ts": 1798877469.7840505,
         "price": 66.3
       }
     ],
@@ -58849,13 +58859,6 @@
         "channel": "lodydeals",
         "ts": 1798840205.5043154,
         "price": 179.0
-      }
-    ],
-    "1005012624574517": [
-      {
-        "channel": "lodydeals",
-        "ts": 1798834083.8766053,
-        "price": 30.23
       }
     ],
     "1005005905462505": [
@@ -58924,6 +58927,13 @@
         "channel": "aniscoupons",
         "ts": 1798876744.802005,
         "price": 12.31
+      }
+    ],
+    "1005010538481521": [
+      {
+        "channel": "lodydeals",
+        "ts": 1798877463.5895507,
+        "price": 12.8
       }
     ]
   },
