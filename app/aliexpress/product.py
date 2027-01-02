@@ -290,7 +290,8 @@ class ProductExtractor:
         has_points = detect_points_discount(text)
         combined_deal_url = f"{ali_url or ''} {resolved.final_url or ''} {resolved.canonical_url or ''}"
         country_info = extract_country_instruction(text, url=combined_deal_url, title=title or "")
-        deal_type = detect_deal_type(text, combined_deal_url)
+        from app.aliexpress.parser import detect_source_deal_type_from_url
+        deal_type = detect_source_deal_type_from_url(resolved.final_url or ali_url, text)
 
         # Fallback to direct AliExpress studio image or page metadata if image still missing
         if not image_url and resolved.product_id:

@@ -17,7 +17,7 @@ from app.aliexpress.admitad import (
 
 class AffiliateProvider(ABC):
     @abstractmethod
-    async def generate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "coin") -> str:
+    async def generate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "item") -> str:
         """Takes a clean canonical product URL and returns an affiliate URL."""
         pass
 
@@ -31,7 +31,10 @@ class DirectAffiliateProvider(AffiliateProvider):
     def __init__(self, tracking_id: Optional[str] = None):
         self.tracking_id = tracking_id or settings.ALIEXPRESS_AFFILIATE_TRACKING_ID or os.getenv("ALIEXPRESS_AFFILIATE_TRACKING_ID", "") or "dzkhvled16"
 
-    async def generate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "coin") -> str:
+    async def generate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "item") -> str:
+        if deal_type == "auto":
+            from app.aliexpress.parser import detect_source_deal_type_from_url
+            deal_type = detect_source_deal_type_from_url(product_url)
         pid = product_id
         if not pid:
             m = re.search(r'/item/(\d+)\.html', product_url)
@@ -49,10 +52,10 @@ class DirectAffiliateProvider(AffiliateProvider):
                 return f"https://www.aliexpress.com/item/{pid}.html?sourceType=561&channel=superdeal&aff_fcid={self.tracking_id}"
             elif deal_type == "coin_item":
                 return f"https://www.aliexpress.com/item/{pid}.html?sourceType=620&channel=coin&aff_fcid={self.tracking_id}"
-            elif deal_type == "item":
-                return f"https://www.aliexpress.com/item/{pid}.html?aff_fcid={self.tracking_id}"
-            else:
+            elif deal_type == "coin":
                 return f"https://m.aliexpress.com/p/coin-index/index.html?_immersiveMode=true&tabname=configTab_1926001&productIds={pid}&aff_fcid={self.tracking_id}"
+            else:
+                return f"https://www.aliexpress.com/item/{pid}.html?aff_fcid={self.tracking_id}"
 
         # Clean campaign URLs to strip noisy tracking parameters
         clean_url = product_url.split("?")[0] if ("aliexpress.com" in product_url and "?" in product_url) else product_url
@@ -67,7 +70,7 @@ class CustomNetworkAffiliateProvider(AffiliateProvider):
     def __init__(self, prefix: str):
         self.prefix = prefix
 
-    async def generate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "coin") -> str:
+    async def generate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "item") -> str:
         if not self.prefix:
             return product_url
         sep = "&ulp=" if "?" in self.prefix else "?ulp="
@@ -104,7 +107,10 @@ class PortalsApiAffiliateProvider(AffiliateProvider):
             except Exception as e:
                 logger.error(f"Failed to initialize AliexpressApi: {e}")
 
-    async def generate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "coin") -> str:
+    async def generate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "item") -> str:
+        if deal_type == "auto":
+            from app.aliexpress.parser import detect_source_deal_type_from_url
+            deal_type = detect_source_deal_type_from_url(product_url)
         pid = product_id
         if not pid:
             m = re.search(r'/item/(\d+)\.html', product_url)
@@ -123,10 +129,10 @@ class PortalsApiAffiliateProvider(AffiliateProvider):
                 target_url = f"https://www.aliexpress.com/item/{pid}.html?sourceType=561&channel=superdeal"
             elif deal_type == "coin_item":
                 target_url = f"https://www.aliexpress.com/item/{pid}.html?sourceType=620&channel=coin"
-            elif deal_type == "item":
-                target_url = f"https://www.aliexpress.com/item/{pid}.html"
-            else:
+            elif deal_type == "coin":
                 target_url = f"https://m.aliexpress.com/p/coin-index/index.html?_immersiveMode=true&tabname=configTab_1926001&productIds={pid}"
+            else:
+                target_url = f"https://www.aliexpress.com/item/{pid}.html"
         else:
             if deal_type == "bundle":
                 target_url = "https://www.aliexpress.com/ssr/300000512/BundleDeals2?disableNav=YES&pha_manifest=ssr&_immersiveMode=true"
@@ -203,7 +209,7 @@ class AdmitadProvider(AffiliateProvider):
         )
 
     @staticmethod
-    def _build_target_url(product_url: str, product_id: Optional[str] = None, deal_type: str = "coin") -> str:
+    def _build_target_url(product_url: str, product_id: Optional[str] = None, deal_type: str = "item") -> str:
         pid = product_id
         if not pid:
             m = re.search(r'/item/(\d+)\.html', product_url)
@@ -221,10 +227,10 @@ class AdmitadProvider(AffiliateProvider):
                 return f"https://www.aliexpress.com/item/{pid}.html?sourceType=561&channel=superdeal"
             elif deal_type == "coin_item":
                 return f"https://www.aliexpress.com/item/{pid}.html?sourceType=620&channel=coin"
-            elif deal_type == "item":
-                return f"https://www.aliexpress.com/item/{pid}.html"
-            else:
+            elif deal_type == "coin":
                 return f"https://m.aliexpress.com/p/coin-index/index.html?_immersiveMode=true&tabname=configTab_1926001&productIds={pid}"
+            else:
+                return f"https://www.aliexpress.com/item/{pid}.html"
 
         if deal_type == "bundle":
             return "https://www.aliexpress.com/ssr/300000512/BundleDeals2?disableNav=YES&pha_manifest=ssr&_immersiveMode=true"
@@ -252,7 +258,7 @@ class AdmitadProvider(AffiliateProvider):
         cls,
         product_url: str,
         product_id: Optional[str] = None,
-        deal_type: str = "coin",
+        deal_type: str = "item",
     ) -> tuple[str, Optional[str]]:
         """
         Ensures we NEVER wrap a competitor `s.click.aliexpress.com` shortlink inside Admitad's `ulp=`.
@@ -277,13 +283,17 @@ class AdmitadProvider(AffiliateProvider):
             if m:
                 pid = m.group(1)
 
+        if deal_type == "auto":
+            from app.aliexpress.parser import detect_source_deal_type_from_url
+            deal_type = detect_source_deal_type_from_url(url)
+
         if "coin-index" in url and pid and deal_type == "coin":
             return f"https://m.aliexpress.com/p/coin-index/index.html?_immersiveMode=true&tabname=configTab_1926001&productIds={pid}", pid
 
         target = cls._build_target_url(url, pid, deal_type=deal_type)
         return cls._strip_competitor_tracking(target), pid
 
-    async def generate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "coin") -> str:
+    async def generate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "item") -> str:
         target_url, resolved_pid = await self._resolve_clean_target_url(product_url, product_id, deal_type=deal_type)
         if self.client.is_configured:
             try:
@@ -330,7 +340,7 @@ class AffiliateService:
                 settings.ALIEXPRESS_AFFILIATE_TRACKING_ID
             )
 
-    async def create_affiliate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "coin") -> str:
+    async def create_affiliate_link(self, product_url: str, product_id: Optional[str] = None, deal_type: str = "item") -> str:
         """Converts raw/canonical AliExpress URL to our verified affiliate URL on aliexpress.com domain."""
         return await self.provider.generate_link(product_url, product_id, deal_type=deal_type)
 
@@ -338,7 +348,7 @@ class AffiliateService:
         self,
         product_url: str,
         product_id: Optional[str] = None,
-        deal_type: str = "coin",
+        deal_type: str = "item",
     ) -> tuple[str, Optional[str]]:
         """
         Returns `(primary_url, backup_url)`.

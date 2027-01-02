@@ -84,52 +84,80 @@ def _clean_tokens(text: str) -> List[str]:
     return out
 
 
-def _model_signature(title: str) -> Tuple[frozenset, frozenset, frozenset]:
+def _extract_spec_tokens(title: str) -> frozenset:
+    """Extracts storage, RAM, wattage, and kit capacity specs so 256GB never matches 1TB and 45W never matches 65W."""
+    low = (title or "").lower()
+    specs = set()
+    # Storage / RAM capacities (GB / Go / TB / جيغا / جيجا / تيرا)
+    for num, unit in re.findall(r"(\d+(?:\.\d+)?)\s*(gb|go|tb|to|جيغا|جيجا|تيرا)\b", low):
+        norm_unit = "tb" if unit in ("tb", "to", "تيرا") else "gb"
+        specs.add(f"{num}{norm_unit}")
+    # RAM/Storage slash combos like 8/256, 4/128, 12/512
+    for a, b in re.findall(r"\b(\d{1,2})\s*/\s*(\d{2,4})(?:gb|go)?\b", low):
+        specs.add(f"{a}/{b}")
+    # Kit multipliers like 2x8, 8gx2, 8gbx2
+    for a, b in re.findall(r"\b(\d{1,2})\s*(?:gb|go|g)?\s*[x×]\s*(\d{1,2})\s*(?:gb|go|g)?\b", low):
+        lo, hi = sorted([int(a), int(b)])
+        specs.add(f"kit:{lo}x{hi}")
+    # Wattage (e.g. 33w, 45w, 65w, 67w, 100w, 120w)
+    for num in re.findall(r"\b(\d{2,4})\s*(?:w|واط)\b", low):
+        specs.add(f"{num}w")
+    return frozenset(specs)
+
+
+def _model_signature(title: str) -> Tuple[frozenset, frozenset, frozenset, frozenset]:
     """
     Extracts:
       - core_tokens: meaningful alphanumeric/word tokens
-      - model_codes: tokens containing digits (e.g. '5700x', '14', '7800x3d', '240hz', '65w')
+      - model_codes: tokens containing digits (e.g. '5700x', '14', '7800x3d')
       - variants: strict suffix/tier words ('pro', 'plus', 'ultra', 'mini', '5g', ...)
+      - specs: capacity/RAM/wattage specs ('256gb', '1tb', '8/256', '65w')
     """
     toks = _clean_tokens(title)
     tok_set = frozenset(toks)
-    # Model codes: contain at least one digit and length >= 2 (ignore tiny bare numbers like '1'/'2' or '3' from ryzen 3 unless no other)
+    specs = _extract_spec_tokens(title)
     model_codes = frozenset(
         t for t in toks
-        if any(ch.isdigit() for ch in t) and len(t) >= 2 and not re.fullmatch(r"\d{1,2}(?:hz|w|v|m|cm|mm|g|gb|tb|mah)?", t)
+        if any(ch.isdigit() for ch in t)
+        and len(t) >= 2
+        and not re.fullmatch(r"\d+(?:hz|w|v|m|cm|mm|g|gb|go|tb|mah|dpi|khz|mhz|mbs|mbps|db|ansi|ml)", t)
     )
     variants = frozenset(t for t in toks if t in _VARIANT_TOKENS)
-    return tok_set, model_codes, variants
+    return tok_set, model_codes, variants, specs
 
 
 def _titles_match_strict(target_title: str, cand_title: str) -> bool:
-    """Strict model-level matching to avoid false cross-variant price comparisons."""
-    t_all, t_models, t_vars = _model_signature(target_title)
-    c_all, c_models, c_vars = _model_signature(cand_title)
+    """Strict model- and spec-level matching to avoid false cross-variant price comparisons."""
+    t_all, t_models, t_vars, t_specs = _model_signature(target_title)
+    c_all, c_models, c_vars, c_specs = _model_signature(cand_title)
     if not t_all or not c_all:
         return False
 
-    # If either side has explicit variant qualifiers (pro/max/ultra/plus/5g/ti/x3d...), require parity on key tiers
+    # 1. Explicit tier/variant parity (pro/max/ultra/plus/mini/lite/ti/x3d/xt...)
     key_tiers = {"pro", "max", "plus", "ultra", "mini", "lite", "fe", "se", "ti", "super", "x3d", "xt", "gt"}
     if (t_vars & key_tiers) != (c_vars & key_tiers):
         return False
 
-    # If target has strong model codes (like '5700x', '14', '7500f', 's24', 'a55'),
-    # candidate MUST share the exact same model codes so 5700X never matches 5700G or 5600X!
-    if t_models:
-        if not c_models:
+    # 2. Capacity / RAM / Wattage parity (so 256GB never compares to 1TB, 45W never compares to 65W)
+    if t_specs and c_specs and t_specs != c_specs:
+        return False
+    if (bool(t_specs) != bool(c_specs)) and any(u in s for s in (t_specs | c_specs) for u in ("tb", "gb", "w", "/")):
+        return False
+
+    # 3. Exact model-code parity (5700x != 5700g != 5600x)
+    if t_models or c_models:
+        if not (t_models and c_models):
             return False
-        # Require exact match on alphanumeric model identifiers (letters+digits like 5700x, 7500f, g305)
         t_alnum = {m for m in t_models if any(c.isalpha() for c in m)}
         c_alnum = {m for m in c_models if any(c.isalpha() for c in m)}
         if t_alnum or c_alnum:
             if t_alnum != c_alnum:
                 return False
         else:
-            if not (t_models <= c_models and c_models <= t_models):
+            if t_models != c_models:
                 return False
 
-    # Token overlap check (Jaccard on meaningful brand/product words)
+    # 4. Brand/product word overlap (require strong overlap AND reject unrelated nouns like webcam vs hub)
     alpha_t = {t for t in t_all if any(c.isalpha() for c in t) and len(t) >= 2}
     alpha_c = {t for t in c_all if any(c.isalpha() for c in t) and len(t) >= 2}
     if not alpha_t or not alpha_c:
@@ -138,7 +166,11 @@ def _titles_match_strict(target_title: str, cand_title: str) -> bool:
     if len(inter) < 2 and not (t_models and len(inter) >= 1):
         return False
     min_len = min(len(alpha_t), len(alpha_c))
-    return (len(inter) / float(min_len)) >= 0.65
+    union_len = len(alpha_t | alpha_c)
+    # Require >= 0.70 coverage of shorter title AND >= 0.45 overall Jaccard (unless exact alphanumeric model matches)
+    has_strong_alnum = bool({m for m in t_models if any(c.isalpha() for c in m)})
+    min_jaccard = 0.35 if has_strong_alnum else 0.55
+    return (len(inter) / float(min_len)) >= 0.70 and (len(inter) / float(union_len)) >= min_jaccard
 
 
 def _format_month_year(ts: Optional[float]) -> Tuple[str, str]:
@@ -241,6 +273,9 @@ def check_historical_price(
     date_ar, date_fr = _format_month_year(prev_low_ts)
 
     is_atl = drop_usd >= min_drop_usd and drop_pct >= min_drop_pct
+    # For title-only matches, cap unrealistic >40% drops (usually a different kit/accessory)
+    if match_type == "title" and drop_pct > 40.0:
+        is_atl = False
     is_below_med = float(current_price) < prev_median - min_drop_usd
 
     badge_ar = ""

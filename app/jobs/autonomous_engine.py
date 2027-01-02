@@ -216,8 +216,10 @@ class AutonomousEngine:
                         # Do not mark as seen so it can be published when cooldown clears
                         return new_published
 
-                # 8. Build affiliate link (Coin link 90%+, Bundle link for bundle deals)
-                deal_type = detect_deal_type(raw_text, extracted.canonical_url)
+                # 8. Build affiliate link matching true source destination mode
+                from app.aliexpress.parser import detect_source_deal_type_from_url
+                src_u = getattr(extracted, "final_url", None) or extracted.original_url or extracted.canonical_url
+                deal_type = "item" if extracted.is_coupon_list else detect_source_deal_type_from_url(src_u, raw_text)
                 aff_link, backup_aff_link = await affiliate_service.create_affiliate_links_pair(
                     product_url=extracted.canonical_url,
                     product_id=extracted.product_id if not extracted.is_coupon_list else None,

@@ -58,11 +58,11 @@ class DealProcessor:
             is_coupon_list=extracted.is_coupon_list
         )
 
-        # Convert to our affiliate link (Default to coin for Algerian channel)
+        # Convert to our affiliate link matching detected deal_type (default item)
         affiliate_url = await affiliate_service.create_affiliate_link(
             product_url=extracted.canonical_url,
             product_id=extracted.product_id,
-            deal_type=getattr(extracted, 'deal_type', 'coin')
+            deal_type=getattr(extracted, 'deal_type', 'item') or 'item'
         )
 
         initial_status = "DETECTED"

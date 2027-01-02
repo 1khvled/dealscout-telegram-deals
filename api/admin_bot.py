@@ -293,7 +293,7 @@ async def build_exact_deal_caption(
     """Builds caption matching authentic Algerian Telegram deal channels using official algorithm."""
     usd = float(price or 0.0)
     eur = float(eur_price) if eur_price is not None else round(usd * 0.92, 2)
-    deal_type = "bundle" if is_bundle else "coin"
+    deal_type = "bundle" if is_bundle else ("coin" if coins_text else "item")
     return _caption_generator._format_deterministic(
         title=title,
         usd_price=usd,
@@ -318,10 +318,17 @@ async def publish_deal_post(product_id: str, chosen_image: Optional[str] = None,
 
     title = deal_state.get("title") or "منتج مميز من AliExpress"
     price = deal_state.get("price")
-    product_link = ensure_affiliate(deal_state.get("product_link"), pid=product_id)
-    deal_link = ensure_affiliate(deal_state.get("primary_link") or deal_state.get("coin_link") or product_link, fallback_link=product_link, pid=product_id)
-    coupon = deal_state.get("coupon")
     coins_text = deal_state.get("coins_text")
+    is_bundle = bool(deal_state.get("is_bundle", False))
+    product_link = ensure_affiliate(deal_state.get("product_link"), pid=product_id)
+    if is_bundle:
+        preferred = deal_state.get("primary_link") or product_link
+    elif coins_text:
+        preferred = deal_state.get("primary_link") or deal_state.get("coin_link") or product_link
+    else:
+        preferred = deal_state.get("product_link") or deal_state.get("primary_link") or product_link
+    deal_link = ensure_affiliate(preferred, fallback_link=product_link, pid=product_id)
+    coupon = deal_state.get("coupon")
     country = deal_state.get("country")
     seller_coupon = deal_state.get("seller_coupon")
 

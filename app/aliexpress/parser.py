@@ -1552,10 +1552,11 @@ def detect_deal_type(raw_text: str, url: str = "") -> str:
     if "superdeal" in url_lower or "sourcetype=561" in url_lower or "سوبر ديل" in text_lower:
         return "super"
 
-    # Explicit non-coin direct deals ("Réductions par article", "Descuentos por artículo",
-    # "Lien direct", "Enlace directo", "Link diretto", "رابط مباشر") without explicit coin cues
+    # Coin deals ONLY when explicitly signaled in the URL or deal text
     has_coin_cue = (
         "coin-index" in url_lower
+        or "sourcetype=620" in url_lower
+        or "channel=coin" in url_lower
         or any(k in text_lower for k in [
             "عملات", "العملات", "نقاط", "النقاط", "coins",
             "par pièces", "par pieces", "par pièce", "par piece",
@@ -1569,10 +1570,11 @@ def detect_deal_type(raw_text: str, url: str = "") -> str:
     ])
     if has_explicit_direct_cue and not has_coin_cue:
         return "item"
+    if has_coin_cue:
+        return "coin"
 
-    # In Algerian Deal channels and DealScout DZ, all standard product deals are coin deals
-    # (they route to the coin-index landing page to maximize discounts).
-    return "coin"
+    # Default to direct product page ("item") so non-coin deals are never forced into coin-index
+    return "item"
 
 
 def detect_source_deal_type_from_url(final_url: Optional[str], raw_text: str = "") -> str:

@@ -137,7 +137,7 @@ async def publish_incoming_multi_deal_post(raw_text: str, source_channel: str, s
             clean_u = u.rstrip('.,;)"\'')
             if clean_u not in link_mapping:
                 try:
-                    monetized, backup_u = await affiliate_service.create_affiliate_links_pair(clean_u)
+                    monetized, backup_u = await affiliate_service.create_affiliate_links_pair(clean_u, deal_type="auto")
                     link_mapping[clean_u] = ensure_affiliate(monetized)
                     if backup_u:
                         backup_link_mapping[clean_u] = ensure_affiliate(backup_u)
@@ -165,7 +165,7 @@ async def publish_incoming_multi_deal_post(raw_text: str, source_channel: str, s
                             if is_aliexpress_url(u) or is_potential_shortener(u)
                         ]
                         if ref_ali:
-                            monetized, backup_u = await affiliate_service.create_affiliate_links_pair(ref_ali[0])
+                            monetized, backup_u = await affiliate_service.create_affiliate_links_pair(ref_ali[0], deal_type="auto")
                             link_mapping[full_ref] = ensure_affiliate(monetized)
                             if backup_u:
                                 backup_link_mapping[full_ref] = ensure_affiliate(backup_u)
@@ -347,7 +347,7 @@ async def publish_incoming_coupon_claim_post(raw_text: str, source_channel: str,
             clean_u = u.rstrip('.,;)"\'')
             if clean_u not in link_mapping:
                 try:
-                    monetized, backup_u = await affiliate_service.create_affiliate_links_pair(clean_u)
+                    monetized, backup_u = await affiliate_service.create_affiliate_links_pair(clean_u, deal_type="item")
                     link_mapping[clean_u] = ensure_affiliate(monetized)
                     if backup_u:
                         backup_link_mapping[clean_u] = ensure_affiliate(backup_u)
@@ -470,7 +470,7 @@ async def publish_coupon_bulletin(raw_text: str, source_channel: str, source_msg
             if clean_u in our_links:
                 continue
             try:
-                monetized = await affiliate_service.create_affiliate_link(clean_u)
+                monetized = await affiliate_service.create_affiliate_link(clean_u, deal_type="item")
                 our_links.append(ensure_affiliate(monetized))
             except Exception as aff_err:
                 logger.warning(f"Failed monetizing coupon bulletin link {clean_u}: {aff_err}")
@@ -1438,16 +1438,14 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                             print(f"  [NO CLEAN PHOTO] Image fetch incomplete for {extracted.product_id}. Leaving for retry.")
                             continue
 
-                    # 8. Build affiliate URL (Coin link 90%+, Bundle link for bundle deals)
-                    deal_type = getattr(extracted, 'deal_type', None) or detect_deal_type(
-                        raw_text,
-                        f"{extracted.original_url} {getattr(extracted, 'final_url', '') or ''} {extracted.canonical_url}"
-                    )
+                    # 8. Build affiliate URL matching the true source destination mode
+                    # (never force coin-index on direct /item/, coupon-only, or high-value deals)
+                    from app.aliexpress.parser import detect_source_deal_type_from_url
+                    resolved_src_url = getattr(extracted, "final_url", None) or extracted.original_url or extracted.canonical_url
                     if extracted.is_coupon_list:
                         deal_type = "item"
-                    elif deal_type != "bundle":
-                        # In @DzAliexpress0, all single product deals must be Coin deals
-                        deal_type = "coin"
+                    else:
+                        deal_type = detect_source_deal_type_from_url(resolved_src_url, raw_text)
 
                     backup_aff_link = None
                     if extracted.is_coupon_list and getattr(extracted, "is_restricted_event", False) and ("_c38iyTZR" in extracted.original_url or "brand" in raw_text.lower()):
@@ -1463,8 +1461,8 @@ async def collect_and_post_last_10_deals(force: bool = False, force_tajmi3at: bo
                     if backup_aff_link:
                         backup_aff_link = ensure_affiliate(backup_aff_link, pid=extracted.product_id if not extracted.is_coupon_list else None)
 
-                    # Ensure coin discount flag is active for coin deals
-                    if deal_type == "coin" and not extracted.is_coupon_list:
+                    # Only mark coin discount flag when the deal is genuinely a coin deal
+                    if deal_type in ("coin", "coin_item") and not extracted.is_coupon_list:
                         extracted.has_points_discount = True
 
                     # 10. Clean noisy titles / filter unpriced slop via Gemini, then generate 1:1 mirror caption
